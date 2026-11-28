@@ -11,6 +11,17 @@
   "fromCloud": "2026-11-28T1903.json"
  },
  {
+  "id": "55b4f67e40dfe134",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "תשעה נעצרו בתקיפת עובדי חשמל בבנימין: מטוס מודיעין סייע - אמס",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oNGRzaEhIaFFrRzNzUk93MFBLYlNjRkZCYVNlZ181VkZhTjBCY1pmaFRGRGhUMS05cmFBWDNyaHh5ek42eW5FRGZxc24wdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oNGRzaEhIaFFrRzNzUk93MFBLYlNjRkZCYVNlZ181VkZhTjBCY1pmaFRGRGhUMS05cmFBWDNyaHh5ek42eW5FRGZxc24wdw?oc=5\" target=\"_blank\">תשעה נעצרו בתקיפת עובדי חשמל בבנימין: מטוס מודיעין סייע</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">אמס</fon",
+  "date": "2026-11-28T18:50:30.000Z",
+  "fetched": "2026-11-28T19:33:10.647Z",
+  "fromCloud": "2026-11-28T1933.json"
+ },
+ {
   "id": "dddc476dbe3903e8",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -64,6 +75,17 @@
   "date": "2026-11-28T18:00:42.000Z",
   "fetched": "2026-11-28T18:03:11.717Z",
   "fromCloud": "2026-11-28T1803.json"
+ },
+ {
+  "id": "79042a2ac812410b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Price to book forward of Invest Green Acquisition Corporation – BOATS:IGAC - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1dsanBQRHp1TFZCdXFhYVhLbm52VVFwVWhpRkhGVkVZUXg3ZEU0OGFEcEpFZ000X0pzSVhpYWIyZ2lDSXJ3c3NSalRWWFZNY0NkSE1jOGM0cU5mUUlqNTlEWTVXZFVhaDF6SXhjNTVRdU0zaU15UjJkMkN5cVpvYVh3VFZ5dF9UZG9vVVdKWHVmX3k4N0wydFRZbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1dsanBQRHp1TFZCdXFhYVhLbm52VVFwVWhpRkhGVkVZUXg3ZEU0OGFEcEpFZ000X0pzSVhpYWIyZ2lDSXJ3c3NSalRWWFZNY0NkSE1jOGM0cU5mUUlqNTlEWTVXZFVhaDF6SXhjNTVRdU0zaU15UjJkMkN5cVpvYVh3VFZ5dF9UZG9vVVdKWHVmX3k4N0wydFRZbw?oc=5\" target=\"_blan",
+  "date": "2026-11-28T17:55:39.000Z",
+  "fetched": "2026-11-28T19:33:10.647Z",
+  "fromCloud": "2026-11-28T1933.json"
  },
  {
   "id": "fe7d87dba7771a34",
@@ -405,6 +427,17 @@
   "date": "2026-11-28T16:10:00.000Z",
   "fetched": "2026-11-28T16:33:12.004Z",
   "fromCloud": "2026-11-28T1633.json"
+ },
+ {
+  "id": "ad3dab7d9a23e7c9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New Providence Acquisition Corp. III (NPACU) Seasonal returns chart - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84SGw5MHJDM2VaSUNTVmhSYVNnVU9WaHp6aVk4MHZqTHc0V014YWQyU2RZUkRkdGtQM2ZlNFJqTXZLTnJHZXBaUjNkUzVremFfU3Y3STVnT25mSkxKaW1SWlNRTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84SGw5MHJDM2VaSUNTVmhSYVNnVU9WaHp6aVk4MHZqTHc0V014YWQyU2RZUkRkdGtQM2ZlNFJqTXZLTnJHZXBaUjNkUzVremFfU3Y3STVnT25mSkxKaW1SWlNRTQ?oc=5\" target=\"_blank\">New Providence Acquisition Corp. III (NPACU) Seasonal returns chart</a>&n",
+  "date": "2026-11-28T16:08:28.000Z",
+  "fetched": "2026-11-28T19:33:10.647Z",
+  "fromCloud": "2026-11-28T1933.json"
  },
  {
   "id": "a8f727e60bcb0812",
@@ -3980,104 +4013,5 @@
   "date": "2026-11-27T19:33:32.000Z",
   "fetched": "2026-11-27T20:03:17.811Z",
   "fromCloud": "2026-11-27T2003.json"
- },
- {
-  "id": "cd4d4b4ace14b3c5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הדירה עומדת ריקה כבר שנים? כך אפשר להגן עליה מפני הונאות מקרקעין - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kek55WXowVG5VYVJQTDl6cFA2WDcteUEzZW55UjNhLU1SVnVZRHJRcVF4alY2TVcwa0YyeGFqc0pOU2JtbkxOZmpZS2ZZMk9sa0k3X3RsZEdMcURhTjJnSWh2RFN0TmVHcUVQTXpLOHZVdXlGQXhGTGxR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5kek55WXowVG5VYVJQTDl6cFA2WDcteUEzZW55UjNhLU1SVnVZRHJRcVF4alY2TVcwa0YyeGFqc0pOU2JtbkxOZmpZS2ZZMk9sa0k3X3RsZEdMcURhTjJnSWh2RFN0TmVHcUVQTXpLOHZVdXlGQXhGTGxR?oc=5\" target=\"_blank\">הדירה עומדת ריקה כבר שנים? כך אפשר להגן עלי",
-  "date": "2026-11-27T19:33:00.000Z",
-  "fetched": "2026-11-27T20:03:17.811Z",
-  "fromCloud": "2026-11-27T2003.json"
- },
- {
-  "id": "f2c8f1f74b5333a7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of SOZOHealth Holdings Limited – FWB:R1J0 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEd6ZkpxM1NxeU1XWVdLdHBvRUZ0a3hTSnRmNXVERElxSHBRWFhqbEZQQl83TnZSLV9FZDVNM3JKMjB6bHh2dTJLd2VLTEQta3dabzhNT1hidWN2UGdPdjlqc25WcWpoa1ZkU2xVWmdIZ0dwMk93d05EZW9vVDlpNlBMTG5XcWp5SS1GVGMyeW1hM1NxXzhRVHpXcC1RcjJ6RDI5ZnFn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEd6ZkpxM1NxeU1XWVdLdHBvRUZ0a3hTSnRmNXVERElxSHBRWFhqbEZQQl83TnZSLV9FZDVNM3JKMjB6bHh2dTJLd2VLTEQta3dabzhNT1hidWN2UGdPdjlqc25WcWpoa1ZkU2xVWmdIZ0dwMk93d05EZW9vVDlpNlBMTG5XcWp5SS1GVGMyeW1hM1NxXzhRVHpXcC1RcjJ6RDI5ZnFn?oc=5\"",
-  "date": "2026-11-27T19:21:36.000Z",
-  "fetched": "2026-11-27T20:33:11.826Z",
-  "fromCloud": "2026-11-27T2033.json"
- },
- {
-  "id": "bc5522289ad0d423",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "EU Commission clears acquisition of Clevertech by CVC - INSIGHT EU MONITORING",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaS1SdHAxS2tXLUJSQl9rM1Bha25tUU1NejBMVXIwWXMzRm4yajRVeUl1SllGLUdDcEpXN3JCbkx6azAwbGt1OVU3eUlKOENkV3pEdEE2V1FKOUU2OUdYdFlmN1NVRHp6SnNBOVlIUUp1eHZJNU9VdzVKWmR5NTR3Ni1MM3RHVGdlQ04xRmNzU0Z5Q1A5b0s4VGF6a1d6OHJsSlNvWHljNmYxN3JQWTRFd3NuS1NlTlFMVHh2Sw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPaS1SdHAxS2tXLUJSQl9rM1Bha25tUU1NejBMVXIwWXMzRm4yajRVeUl1SllGLUdDcEpXN3JCbkx6azAwbGt1OVU3eUlKOENkV3pEdEE2V1FKOUU2OUdYdFlmN1NVRHp6SnNBOVlIUUp1eHZJNU9VdzVKWmR5NTR3Ni1MM3RHVGdlQ04xRmNzU0Z5Q1A5b0s4VGF6a1d6OHJsSlNvWHljNmYxN3",
-  "date": "2026-11-27T19:19:46.000Z",
-  "fetched": "2026-11-27T19:33:11.214Z",
-  "fromCloud": "2026-11-27T1933.json"
- },
- {
-  "id": "9f004ef2b87f12df",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Shopify Generated $816 Million in Free Cash Flow. Can Commerce Growth Carry Its Valuation? - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFlQjVIU1FILWlnYlpEaG1CdWZ0eE9RLUxya1ROMXhjU3FZS0lYSE9jSEtUTGJjMjBUWFRXZG50eG1JdUQ0b1pjMlJacWdWVkNMS2hpRk12WlpuLS1wWVpTUHRRbWRzak5KckJpZ1B1QnpKQ1M1a2Fad1NZa1dOWFpmNTREenROQUlVYWNtZ3pWNlh0SjNVRWZ3ZERtNG5r?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFlQjVIU1FILWlnYlpEaG1CdWZ0eE9RLUxya1ROMXhjU3FZS0lYSE9jSEtUTGJjMjBUWFRXZG50eG1JdUQ0b1pjMlJacWdWVkNMS2hpRk12WlpuLS1wWVpTUHRRbWRzak5KckJpZ1B1QnpKQ1M1a2Fad1NZa1dOWFpmNTREenROQUlVYWNtZ3pWNlh0SjNVRWZ3ZERtNG5r?oc=5\" target=",
-  "date": "2026-11-27T19:18:30.000Z",
-  "fetched": "2026-11-27T20:03:17.811Z",
-  "fromCloud": "2026-11-27T2003.json"
- },
- {
-  "id": "af8c65add93771d4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Form DEF 14A Gesher Acquisition Corp. For: Dec 18 - StreetInsider",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFhDV3NQSjFUekpnSGRVcGVwUnFWU29HRjhSN1kyOGlIOU45MEd5WHZFZWVzV2JvMmVPbktHdDE1U2ctcjZaREdoM2FsdHRKR2V5NGprZWp1d2Fkay1MQ0lUc0VCU1pjMlRzekExS19SckpFYkdUaE9fNXNNSkVkczlkNHZoc0JzaVIzZ0pQekFrTXVMb3UzRTBwOWtFVGdWXzZoTDFmaUtzWlU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFhDV3NQSjFUekpnSGRVcGVwUnFWU29HRjhSN1kyOGlIOU45MEd5WHZFZWVzV2JvMmVPbktHdDE1U2ctcjZaREdoM2FsdHRKR2V5NGprZWp1d2Fkay1MQ0lUc0VCU1pjMlRzekExS19SckpFYkdUaE9fNXNNSkVkczlkNHZoc0JzaVIzZ0pQekFrTXVMb3UzRTBwOWtFVGdWXzZoTDFmaUtzWl",
-  "date": "2026-11-27T19:09:06.000Z",
-  "fetched": "2026-11-27T19:33:11.214Z",
-  "fromCloud": "2026-11-27T1933.json"
- },
- {
-  "id": "3fda2e4f13b96ad7",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "בדרך לממשלה חדשה? איזנקוט צפוי להודיע בשבוע הבא כי הצליח להרכיב ממשלה - כאן 11",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSEt5cDBWRmFCOWNjZXotWDBGVWdkLUM0eG1Rb1dLWnBkOHRkS3FnQ0s2czdLSjh4YXpOUmYydkE4OVdaSEh4c2dDbUMwVWVlZmlBWXRfTG5Od09WTldyMk1vRGMzaHA4ZUduZU9Pc1Q4LTY2RWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSEt5cDBWRmFCOWNjZXotWDBGVWdkLUM0eG1Rb1dLWnBkOHRkS3FnQ0s2czdLSjh4YXpOUmYydkE4OVdaSEh4c2dDbUMwVWVlZmlBWXRfTG5Od09WTldyMk1vRGMzaHA4ZUduZU9Pc1Q4LTY2RWc?oc=5\" target=\"_blank\">בדרך לממשלה חדשה? איזנקוט צפוי להודיע בשבוע הבא ",
-  "date": "2026-11-27T19:07:36.000Z",
-  "fetched": "2026-11-28T01:33:16.804Z",
-  "fromCloud": "2026-11-28T0133.json"
- },
- {
-  "id": "dbb1583aaea7db94",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ניתוחים ודעות כתבות נוספות - עמוד 652 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTnQ4eU14WUlXRmlZS2RSM2ZPTjJJSjhsSVJuUDJiQ2NFSF9JRm1FaV9EdktNaFZPd245ZzlwSG5sM0lINDZzUEEzOWxQRFItbzE5RWxhckZEYmUzVlZRdGcycVNpQ3M?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTnQ4eU14WUlXRmlZS2RSM2ZPTjJJSjhsSVJuUDJiQ2NFSF9JRm1FaV9EdktNaFZPd245ZzlwSG5sM0lINDZzUEEzOWxQRFItbzE5RWxhckZEYmUzVlZRdGcycVNpQ3M?oc=5\" target=\"_blank\">ניתוחים ודעות כתבות נוספות - עמוד 652</a>&nbsp;&nbsp;<font color=\"#6",
-  "date": "2026-11-27T19:05:49.000Z",
-  "fetched": "2026-11-27T20:33:11.826Z",
-  "fromCloud": "2026-11-27T2033.json"
- },
- {
-  "id": "586d7367854c7e1f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Tim Hodgson Touts Support for Tla’amin Nation’s Acquisition of Forestry Op - CPAC",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUdnVDh6ZkJCMnVVMFV3NGt1SFlFUDNsSkNHZW8yckNmLVBDZHpfWXdiRWZyOEw1VGZWTFZrQmF6Q0lYWE1mcFFXejljWVJ6TUZNbUNqTnNyOWw0V09ZN1BaR05HOFd0Y0loQnYtMGRNNnZucnJucDJRcE9kTG14Zkh5aVAtU08wd014UUFYODNWWUNkWjNWSHh1VC1SWllnSHJNV3FLS0V6d09CLVNHRXlPNHpCek1nTUIxNkp6Y2RlM1hNUW5iYUNhS1ZLLVdBckhndE1YckZmd1hmckZ0NnJuZVU2MnlMbGV2UVZRUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUdnVDh6ZkJCMnVVMFV3NGt1SFlFUDNsSkNHZW8yckNmLVBDZHpfWXdiRWZyOEw1VGZWTFZrQmF6Q0lYWE1mcFFXejljWVJ6TUZNbUNqTnNyOWw0V09ZN1BaR05HOFd0Y0loQnYtMGRNNnZucnJucDJRcE9kTG14Zkh5aVAtU08wd014UUFYODNWWUNkWjNWSHh1VC1SWllnSHJNV3FLS0V6d0",
-  "date": "2026-11-27T19:05:22.000Z",
-  "fetched": "2026-11-27T21:03:11.365Z",
-  "fromCloud": "2026-11-27T2103.json"
- },
- {
-  "id": "f0a5d2d155f1a964",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of ENERGY TRANSITION MINERALS LTD – OTC:ETMMF - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXYycFM4czhXS0kwZlVobjhPNHhZNU5rVUc1bWVtcVV0VTJyNkhEWllQUEZfZlZjaTR1T01pVkNXeURrcFQ3dFNTR2ZMRGw0RnZ2OVdpa1JMQUtIOFI4b1ZhUWR3RVdnYzF3VVpDMTBxbWJZNzZoTFpWX1ZpR3AyTWhKTzBWTGhpdVE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXYycFM4czhXS0kwZlVobjhPNHhZNU5rVUc1bWVtcVV0VTJyNkhEWllQUEZfZlZjaTR1T01pVkNXeURrcFQ3dFNTR2ZMRGw0RnZ2OVdpa1JMQUtIOFI4b1ZhUWR3RVdnYzF3VVpDMTBxbWJZNzZoTFpWX1ZpR3AyTWhKTzBWTGhpdVE?oc=5\" target=\"_blank\">Free cash flow of EN",
-  "date": "2026-11-27T19:04:22.000Z",
-  "fetched": "2026-11-28T12:03:15.913Z",
-  "fromCloud": "2026-11-28T1203.json"
  }
 ]
