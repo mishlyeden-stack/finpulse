@@ -1,6 +1,6 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "numbers": [
     {
       "key": "cpi",
@@ -16,12 +16,12 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "3,847",
-      "change": "-0.86%",
-      "note": "נעילת 24 נובמבר 2026",
-      "source": "https://www.themarker.com/markets/2026-11-24/ty-article-live/000001a2-0c54-d7ca-abf6-6e5c4afa0000",
-      "by": "TheMarker",
-      "asOf": "2026-11-24",
+      "value": "3,941",
+      "change": "+2.44%",
+      "note": "נעילת 27 נובמבר 2026",
+      "source": "https://www.bizportal.co.il/capitalmarket/indices/generalview/33343333",
+      "by": "Bizportal",
+      "asOf": "2026-11-27",
       "maxAgeDays": 3
     },
     {
@@ -38,12 +38,12 @@
     {
       "key": "us10y",
       "label": "אג״ח 10ש׳ ארה״ב",
-      "value": "4.91%",
-      "change": "0.00",
-      "note": "24 נובמבר 2026",
-      "source": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield",
-      "by": "Investing.com",
-      "asOf": "2026-11-24",
+      "value": "4.94%",
+      "change": "+0.03",
+      "note": "27 נובמבר 2026",
+      "source": "https://tradingeconomics.com/united-states/government-bond-yield",
+      "by": "Trading Economics",
+      "asOf": "2026-11-27",
       "maxAgeDays": 3
     },
     {
