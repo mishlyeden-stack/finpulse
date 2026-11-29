@@ -1,5 +1,49 @@
 [
  {
+  "id": "9c13659e0515e508",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קילוואט, קוט\"ש וטווח: רכב חשמלי בשישה שיעורים קצרים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HZ3J3Q1pKc2NXSTZ0V0ZHczhoS1c1OS13cWd3UWZ1ZXdqMU52UV9pNko2cUp1RDBaY0dFa0FiQVMtRUtFQW1WVW9vcC1pR1pldUVVNXBlNGVReVEtdWl3aVFJTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HZ3J3Q1pKc2NXSTZ0V0ZHczhoS1c1OS13cWd3UWZ1ZXdqMU52UV9pNko2cUp1RDBaY0dFa0FiQVMtRUtFQW1WVW9vcC1pR1pldUVVNXBlNGVReVEtdWl3aVFJTQ?oc=5\" target=\"_blank\">קילוואט, קוט\"ש וטווח: רכב חשמלי בשישה שיעורים קצרים</a>&nbsp;&nbsp;<font ",
+  "date": "2026-11-29T02:00:00.000Z",
+  "fetched": "2026-11-29T02:03:12.536Z",
+  "fromCloud": "2026-11-29T0203.json"
+ },
+ {
+  "id": "c3d66209cd3c525d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Form 4 Lifezone Metals Ltd: Ingo Hofmaier (CFO) For: 7 September - Investing.com Nigeria",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnhtaW40ZUxOdzg5cVpHOVVjdlpFT2hXamNHaWVKQ3QtVy1YajBGcnFsTlA4SjlhVzNIcFhxTlFYd0MwX2tNRGJMeU1iSXg0LTZZVTRXekQyOHFXdEVkVnNURFc0WE1GMHdNd3NDU3YyNTdVSHlneWZUT2M2U25IclJFNUMxUEJwMjVjWndhMktBdGFyTjd0WUVuejhMM21lR21Ba3RESHBnQWt1QWFxN1FoaW9UdkxUSlFpMlB3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnhtaW40ZUxOdzg5cVpHOVVjdlpFT2hXamNHaWVKQ3QtVy1YajBGcnFsTlA4SjlhVzNIcFhxTlFYd0MwX2tNRGJMeU1iSXg0LTZZVTRXekQyOHFXdEVkVnNURFc0WE1GMHdNd3NDU3YyNTdVSHlneWZUT2M2U25IclJFNUMxUEJwMjVjWndhMktBdGFyTjd0WUVuejhMM21lR21Ba3RESHBnQW",
+  "date": "2026-11-29T01:42:20.000Z",
+  "fetched": "2026-11-29T02:03:12.536Z",
+  "fromCloud": "2026-11-29T0203.json"
+ },
+ {
+  "id": "6682068c573f01dc",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "China’s green energy trading revolution",
+  "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+  "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+  "date": "2026-11-29T01:16:40.000Z",
+  "fetched": "2026-11-29T02:03:12.536Z",
+  "fromCloud": "2026-11-29T0203.json"
+ },
+ {
+  "id": "e7e41117c101d114",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אמיתי או מזויף? משחק זיהוי שטרות של בנק ישראל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NDZTNTB6anhsRC1udGZDYXpHV2NpR2VWMVptWXR3U2ZuTHMzcHhmQm5CUFFlaTd5Rzg0S1AtMVpaMllTNldvOTBqRXhBU21NYUZmb3h5MUI3b05XUjgzSVZJTzVGZWstVWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NDZTNTB6anhsRC1udGZDYXpHV2NpR2VWMVptWXR3U2ZuTHMzcHhmQm5CUFFlaTd5Rzg0S1AtMVpaMllTNldvOTBqRXhBU21NYUZmb3h5MUI3b05XUjgzSVZJTzVGZWstVWc?oc=5\" target=\"_blank\">אמיתי או מזויף? משחק זיהוי שטרות של בנק ישראל</a>&nbsp;&nbsp;<fo",
+  "date": "2026-11-29T00:16:44.000Z",
+  "fetched": "2026-11-29T02:03:12.536Z",
+  "fromCloud": "2026-11-29T0203.json"
+ },
+ {
   "id": "9e0269eface7556a",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -570,6 +614,17 @@
   "date": "2026-11-28T18:05:51.000Z",
   "fetched": "2026-11-28T18:33:10.143Z",
   "fromCloud": "2026-11-28T1833.json"
+ },
+ {
+  "id": "b578a23a397c617d",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סטרס-טסט לתיק ההשקעות: כמה הוא היה מפסיד בכל משבר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DTzdzWm10bE9NVU0zQjFpaGFrVk1JNnVFYnRIRS1vbVd0QW9mT3BfR2tUMW9vZEM1VjV4MDVNTGxDX0QzSW84TmlSaDhzeHp0OTZDaWpFVUVoYTNZaWlHdEQySXBMSFlUM19EbnhlamlFdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9DTzdzWm10bE9NVU0zQjFpaGFrVk1JNnVFYnRIRS1vbVd0QW9mT3BfR2tUMW9vZEM1VjV4MDVNTGxDX0QzSW84TmlSaDhzeHp0OTZDaWpFVUVoYTNZaWlHdEQySXBMSFlUM19EbnhlamlFdw?oc=5\" target=\"_blank\">סטרס-טסט לתיק ההשקעות: כמה הוא היה מפסיד בכל משבר</a>",
+  "date": "2026-11-28T18:02:26.000Z",
+  "fetched": "2026-11-29T02:03:12.536Z",
+  "fromCloud": "2026-11-29T0203.json"
  },
  {
   "id": "0dedcdad5369403f",
@@ -3342,38 +3397,5 @@
   "date": "2026-11-28T02:13:20.000Z",
   "fetched": "2026-11-28T23:03:14.620Z",
   "fromCloud": "2026-11-28T2303.json"
- },
- {
-  "id": "4c5b80045836de12",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אורוליתין A הגביר את זרימת הדם למוח בזמן מטלת זיכרון, אבל הביצועים לא השתפרו - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUDlCQUdwSG5xc3FsQ0J6VHlEcV85QU9PT1RhMEl3cEhSeEVaNnlqZ1RIMTZEdFhtcEM3bTFQdFJEa05aVnZ4SHBQQW0tRWJVa1VQZHVHOWNQUTl3UEVqaTZZM284emdj?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUDlCQUdwSG5xc3FsQ0J6VHlEcV85QU9PT1RhMEl3cEhSeEVaNnlqZ1RIMTZEdFhtcEM3bTFQdFJEa05aVnZ4SHBQQW0tRWJVa1VQZHVHOWNQUTl3UEVqaTZZM284emdj?oc=5\" target=\"_blank\">אורוליתין A הגביר את זרימת הדם למוח בזמן מטלת זיכרון, אבל הביצועים ",
-  "date": "2026-11-28T01:47:00.000Z",
-  "fetched": "2026-11-28T02:03:11.802Z",
-  "fromCloud": "2026-11-28T0203.json"
- },
- {
-  "id": "06d39a80bcaa6ba2",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "S&P העבירה את צרפת לתחזית שלילית ביום שבו התברר שהיא במיתון - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qemttWVFSaUlTWjk4WnVFNWlFeTJMVUV1WlkyQjRkTDY5N1ZvTFlQVDlOYmJQeWRQUVdkTEQyVGpXczdma2xsMWdjcG9CYkVEM3dwVUFKeTh1eC01Z2JQYWVFaEE0NVpLUFBpWHE5b1I?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1qemttWVFSaUlTWjk4WnVFNWlFeTJMVUV1WlkyQjRkTDY5N1ZvTFlQVDlOYmJQeWRQUVdkTEQyVGpXczdma2xsMWdjcG9CYkVEM3dwVUFKeTh1eC01Z2JQYWVFaEE0NVpLUFBpWHE5b1I?oc=5\" target=\"_blank\">S&P העבירה את צרפת לתחזית שלילית ביום שבו התברר שהיא במי",
-  "date": "2026-11-28T01:44:00.000Z",
-  "fetched": "2026-11-28T02:03:11.802Z",
-  "fromCloud": "2026-11-28T0203.json"
- },
- {
-  "id": "4c6f2a5591e44c49",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Eversource CFO John M. Moreira Sells 2,700 Shares in November 24 Transactions - Kalkine Media",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalpldl9uUFFoSGp4N0hfZDJOS0NseXpDVEVQSUlHTnZQTzhZYVpJQjBoYks2T3V5ZXpGeFNYYUc3N21zUjFoWnBvT0NldFAtek5yeldraE1uc0Ewd1RnUnA5MnBQRmpNd2xRbXlaVjhkRm92eDBjbXhjR014MldKUXdiNEZRNUNWY2JCSnBDejVNcllVeXN3MDR5TFZvc2VPZzdlYWZDSmVjbFlsRGNXUzJKa0RCZHljNkFtMDF6dw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQalpldl9uUFFoSGp4N0hfZDJOS0NseXpDVEVQSUlHTnZQTzhZYVpJQjBoYks2T3V5ZXpGeFNYYUc3N21zUjFoWnBvT0NldFAtek5yeldraE1uc0Ewd1RnUnA5MnBQRmpNd2xRbXlaVjhkRm92eDBjbXhjR014MldKUXdiNEZRNUNWY2JCSnBDejVNcllVeXN3MDR5TFZvc2VPZzdlYWZDSmVjbF",
-  "date": "2026-11-28T01:38:48.000Z",
-  "fetched": "2026-11-28T20:03:11.536Z",
-  "fromCloud": "2026-11-28T2003.json"
  }
 ]
