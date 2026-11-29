@@ -1,33 +1,5 @@
 [
  {
-  "key": "ישראל | שקל נחלש + מבחן בנק ישראל הערב + קרנות גידור לונדון | נובמבר 2026",
-  "level": "red",
-  "first": 1794747982127,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "GFI | התחייבות פירעון חוב — ובקשת דחייה מלאה: מקרה נזילות | נובמבר 2026",
-  "level": "learn",
-  "first": 1794747982127,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "GFI | דחיית פירעון חוב 85 מיליון שקל — משבר נזילות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794747982127,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פנטגון | שינוי שם CDAO ל-Super Intelligence Office — טראמפ מחליף AI בסופר-אינטליג׳נס | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794747982127,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | משרות פנויות מתכווצות — ייטק מוביל בירידה | נובמבר 2026",
   "level": "yellow",
   "first": 1794751568108,
@@ -2810,6 +2782,13 @@
   "key": "נתיבי ישראל / SAP לענן / AI / נובמבר 2026",
   "level": "yellow",
   "first": 1795955849914,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רבולוט / מינוי דורית סלינגר / כניסה לשוק הבנקאות הישראלי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795959322390,
   "sentLive": false,
   "candidate": true
  }
