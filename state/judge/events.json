@@ -1,12 +1,5 @@
 [
  {
-  "key": "מובילאיי | הטבות מדינה 162 מיליון דולר — יותר מכל המס בשלוש שנים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794742535050,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | שקל נחלש + מבחן בנק ישראל הערב + קרנות גידור לונדון | נובמבר 2026",
   "level": "red",
   "first": 1794747982127,
@@ -2775,6 +2768,20 @@
   "key": "AWS / אסטרטגיית הוצאות AI / CFO מסביר / נובמבר 2026",
   "level": "yellow",
   "first": 1795949213444,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סופטבנק / צניחה 65% / מגדל קלפים AI / נובמבר 2026",
+  "level": "learn",
+  "first": 1795952158273,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בר דוד / איום השבתה / קרנות השתלמות / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795952158273,
   "sentLive": false,
   "candidate": true
  }
