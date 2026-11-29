@@ -1,47 +1,5 @@
 [
  {
-  "key": "בנק אש | גיוס 130–150 מיליון שקל אחרי נפילת עסקת ישראכרט | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794724463637,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה–הואנג | קריאות להחזרת מנכ״ל + מאסק מצטרף לעצומה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794724463637,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה–ישראל | הכפלת מס לכ-2.6 מיליארד דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794726306496,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה | דוח ראשון ללא הואנג + הזדמנות מס | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794726306497,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק אש | גיוס 150 מיליון שקל + ניר צוק | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794726306497,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב–תעופה | שיתוק מערכות + 50 מיליארד דולר לשדרוג | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794726306497,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "טאטא סטיל | מיזוג NINL — CFO מכוון לסיום לפני סוף שנת הכספים | נובמבר 2026",
   "level": "learn",
   "first": 1794728098421,
@@ -2775,6 +2733,34 @@
   "key": "Suncor Energy / מינוי CFO חדש / ינואר 2027 / נובמבר 2026",
   "level": "learn",
   "first": 1795932285002,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Orlen / פיטורי CFO / ניעור מנהיגות / נובמבר 2026",
+  "level": "learn",
+  "first": 1795935933618,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "United Fidelity Bank / קריסה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795935933618,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טראמפ / הנחיה להסיר AI מדיווחים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795935933618,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראכרט / רכישת בנק דיגיטלי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795935933618,
   "sentLive": false,
   "candidate": true
  }
