@@ -2784,5 +2784,33 @@
   "first": 1795952158273,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "רפאל / CFO פורש / שיעורי ניהול כספים ביטחוני / נובמבר 2026",
+  "level": "learn",
+  "first": 1795955849913,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלביט / ATMOS / ארגנטינה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795955849913,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנקים ישראליים / רווחי שיא 8 מיליארד שקל / רבעון שלישי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795955849913,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נתיבי ישראל / SAP לענן / AI / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795955849914,
+  "sentLive": false,
+  "candidate": true
  }
 ]

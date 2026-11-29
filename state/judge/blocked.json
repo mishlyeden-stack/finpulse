@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 359,
+  "ok": 360,
   "blocked": 6
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 336
+  "blocked": 339
  },
  "13tv.co.il": {
   "ok": 0,
@@ -40,8 +40,8 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 44,
-  "blocked": 63
+  "ok": 45,
+  "blocked": 64
  },
  "ft.com": {
   "ok": 0,
@@ -72,7 +72,7 @@
   "blocked": 24
  },
  "calcalistech.com": {
-  "ok": 102,
+  "ok": 103,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -944,6 +944,10 @@
   "blocked": 0
  },
  "medicaldialogues.in": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "zoha.org.il": {
   "ok": 1,
   "blocked": 0
  }
