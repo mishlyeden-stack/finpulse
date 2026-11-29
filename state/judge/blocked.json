@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 353,
+  "ok": 354,
   "blocked": 6
  },
  "calcalist.co.il": {
@@ -12,7 +12,7 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 450,
+  "ok": 451,
   "blocked": 11
  },
  "news.google.com": {
@@ -932,6 +932,10 @@
   "blocked": 0
  },
  "inavateonthenet.net": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "indianchemicalnews.com": {
   "ok": 1,
   "blocked": 0
  }
