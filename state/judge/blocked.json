@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 352,
+  "ok": 353,
   "blocked": 6
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 312
+  "blocked": 330
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 189
+  "blocked": 192
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 34,
-  "blocked": 76
+  "blocked": 77
  },
  "funder.co.il": {
   "ok": 0,

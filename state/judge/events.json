@@ -1,131 +1,5 @@
 [
  {
-  "key": "Foundation Future Industries | מנכ״ל לקח הלוואה 4.6 מיליון מהחברה — עובדים ללא משכורת | נובמבר 2026",
-  "level": "learn",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הרץ | סגירת כל סניפי מכירת רכב — כיווץ אסטרטגי לאחר פשיטת רגל | נובמבר 2026",
-  "level": "learn",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "זהב | נפילה מתחת ל-3,900 דולר + גולדמן חתכה תחזית 2027 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מטרו ת״א | עלות מתקרבת ל-200 מיליארד שקל — השלכות תקציביות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בואינג | קיצוץ 5% בחטיבת המטוסים + דחיית ייצור 737 ל-2027 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ברנשטיין | הבהלה ממניות חוות שרתים מוגזמת — פגיעה 2%–4% בלבד | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI וסייבר | האם AI פוגע בחשיבה הביקורתית של צוותי אבטחה? | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Westend Real Assets | רכישת שני מרכזי נתונים בהמבורג | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794716228680,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה | מחיקת 1.7 טריליון — שבוע שישי ברציפות ירידות + מחליפת הואנג | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708579,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד | ריבית עולה בדצמבר — ויכוח עבר לינואר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ווסטרן יוניון | ביטול רכישה 500 מיליון דולר — לאן הלכה העסקה | נובמבר 2026",
-  "level": "learn",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט | השבתה עולמית יממה שלמה — שדרוג רשת פגום | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלביט | תאי דלק לכלים תת-ימיים — שהייה מורחבת מתחת למים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנתרופיק | ביקוש להנפקה פי 6 + גולדמן מובילה + פגישת אמודיי–דיימון | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סין | מודלי AI אומנו על שבבי אנבידיה אסורים — ראיות בקוד | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וויז אייר | 14 איומי פצצה בשבוע + רווח נקי צנח 67% | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סין | כל תוספת החשמל עד 2030 מאנרגיה נקייה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794717708580,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שיקגו | התפטרות CFO על רקע גירעון 882 מיליון דולר | נובמבר 2026",
-  "level": "learn",
-  "first": 1794717753825,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "איראן | תקיפת בית הצי החמישי בבחריין — השלכות נפט ושווקים | נובמבר 2026",
   "level": "red",
   "first": 1794722723076,
@@ -2887,6 +2761,13 @@
   "key": "ארה״ב / בלאק פריידיי / מכירות אונליין 13.1 מיליארד דולר / נובמבר 2026",
   "level": "yellow",
   "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נורס אטלנטיק / קריסה תוך 3 ימים / חברת תעופה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795927381798,
   "sentLive": false,
   "candidate": true
  }
