@@ -1,30 +1,30 @@
 {
  "globes.co.il": {
-  "ok": 358,
+  "ok": 359,
   "blocked": 6
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 250
+  "blocked": 257
  },
  "en.globes.co.il": {
   "ok": 68,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 457,
-  "blocked": 11
+  "ok": 461,
+  "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 332
+  "blocked": 336
  },
  "13tv.co.il": {
   "ok": 0,
   "blocked": 1
  },
  "ad-hoc-news.de": {
-  "ok": 15,
+  "ok": 17,
   "blocked": 0
  },
  "israeldefense.co.il": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 137
+  "blocked": 139
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 44,
-  "blocked": 61
+  "blocked": 62
  },
  "ft.com": {
   "ok": 0,
@@ -69,10 +69,10 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 22
+  "blocked": 24
  },
  "calcalistech.com": {
-  "ok": 101,
+  "ok": 102,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -400,11 +400,11 @@
   "blocked": 1
  },
  "neoteo.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "pulse2.com": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "cbc.ca": {
@@ -940,6 +940,10 @@
   "blocked": 0
  },
  "tradingkey.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "medicaldialogues.in": {
   "ok": 1,
   "blocked": 0
  }

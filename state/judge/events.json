@@ -1,19 +1,5 @@
 [
  {
-  "key": "אנתרופיק | שריפת מזומנים 100 מיליארד דולר — מבחן שוק AI | נובמבר 2026",
-  "level": "learn",
-  "first": 1794737603999,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנתרופיק | הנפקה מחר בנאסד״ק — טווח 70–78 דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794737603999,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מובילאיי | הטבות מדינה 162 מיליון דולר — יותר מכל המס בשלוש שנים | נובמבר 2026",
   "level": "yellow",
   "first": 1794742535050,
@@ -2719,6 +2705,76 @@
   "key": "פאלו אלטו / מנכ״ל / AI משבש עובדי IT הודו / נובמבר 2026",
   "level": "yellow",
   "first": 1795946710116,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / עצמאות חימושית / תוכנית פעולה עד 2028 / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795948627827,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI / איום על מיליון משרות בישראל / היי-טק בחזית / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795948627827,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Siemens Energy / תזרים חופשי vs רכישה עצמית / נובמבר 2026",
+  "level": "learn",
+  "first": 1795948627827,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דלק ישראל / ירידת מחיר דצמבר 2026 / הנחת בלו מסתיימת",
+  "level": "yellow",
+  "first": 1795948627827,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / מימון נעול / שוק שואל מה הרווח / נובמבר 2026",
+  "level": "learn",
+  "first": 1795948789730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / עלות מיירטי פטריוט / 4-5.6 מיליארד דולר במערכה אחת / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795949089561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ברקשייר / חברת חשמל PacifiCorp / תביעות ענק אסונות טבע / נובמבר 2026",
+  "level": "learn",
+  "first": 1795949089561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נפט ברנט / 95 דולר + איום איראני על מצור ימי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795949089561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Zebra Technologies / רפינננסינג 3.5 מיליארד דולר + הרחבת אשראי / נובמבר 2026",
+  "level": "learn",
+  "first": 1795949213444,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AWS / אסטרטגיית הוצאות AI / CFO מסביר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795949213444,
   "sentLive": false,
   "candidate": true
  }
