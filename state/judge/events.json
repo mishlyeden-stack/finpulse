@@ -1,33 +1,5 @@
 [
  {
-  "key": "אנבידיה | ארבעה איומים מרכזיים לעידן שאחרי הואנג | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794731761160,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הייטק ישראל | מחפשי עבודה עוקפים פתחי משרות — היפוך שוק | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794731761161,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אקסטל | ביטול גיוס אג״ח בת״א — חברות נדל״ן זרות מתקשות בשוק הישראלי | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794731761161,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בזק | תוכנית אופציות 10 מיליון שקל ליו״ר ומנכ״ל | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794731761161,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "CopperDragon | נוזקות סיניות — 21 מדינות, 3 קמפיינים | נובמבר 2026",
   "level": "yellow",
   "first": 1794733706471,
@@ -2768,6 +2740,69 @@
   "key": "וויי בוקס / צחי אבו / השקעה 60 מיליון שקל + הזרמה נוספת / נובמבר 2026",
   "level": "learn",
   "first": 1795939499963,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ChatGPT / אתרים חושפים נתוני עסקים / מחקר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenAI / תביעה נגדית נגד אפל / גניבת סודות מסחריים / נובמבר 2026",
+  "level": "learn",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חיל האוויר האמריקאי / פריצה למערכת ענן / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יוון / קבלת תחמושת SPICE ורמפייג' מישראל / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גרמניה / בדיקת תחמושת מתמועעת עם AI בליטא / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BAE Systems / שדרוג מערכות IFF / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל וארה״ב / ניסוי משותף ראשון ליירוט רחפנים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיסוי קריפטו ישראל / המרת ביטקוין לאתריום חייבת במס / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סי.אי / הזמנה אסייתית 3.5 מיליון דולר / שבבים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795941486290,
   "sentLive": false,
   "candidate": true
  }
