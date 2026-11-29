@@ -1,19 +1,5 @@
 [
  {
-  "key": "כביש 6 צפון | מכרז שפיר — מנגנון תאמה הכריע מול הצעה גבוהה יותר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794735361137,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל–דובאי | עצירת טיסות חברות ישראליות — סכסוך ביטחוני | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794735361138,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנתרופיק | שריפת מזומנים 100 מיליארד דולר — מבחן שוק AI | נובמבר 2026",
   "level": "learn",
   "first": 1794737603999,
@@ -2719,6 +2705,20 @@
   "key": "דלק ישראל / ירידת מחיר דצמבר 2026",
   "level": "yellow",
   "first": 1795944322249,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המסים / התנגדות לביטול פטור קרנות השתלמות / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795946710115,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / מנכ״ל / AI משבש עובדי IT הודו / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795946710116,
   "sentLive": false,
   "candidate": true
  }
