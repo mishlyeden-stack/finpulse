@@ -1,0 +1,106 @@
+{
+ "batch": "2026-11-29T0633",
+ "created": "2026-11-29T06:33:12.266Z",
+ "items": [
+  {
+   "id": "1162221b4c53d338",
+   "source": "TheMarker (Google News)",
+   "group": "israel-press",
+   "title": "עוד מנכ\"ל במגדל עוזב. והפעם זה לא בגלל שלמה אליהו - שוק ההון - TheMarker - TheMarker",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFFBNkVFeDJGNkx1V2gtZjlQZDhsMkd0RWtCNkZ4SmF1UWJvcHRwdGVQelFHVV9fZHpscHdadnBJWm8wcVA5NXBSRVYtT19tcy1JNkNxclBXV0thTnBya2JucGZCSnBvVHh3NGNMT3BXZW0tSzlZaTJQcVFCeVZVS2VTVDNmSWlwcnpZM3FjZ0xqclJxS29N?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxONFFBNkVFeDJGNkx1V2gtZjlQZDhsMkd0RWtCNkZ4SmF1UWJvcHRwdGVQelFHVV9fZHpscHdadnBJWm8wcVA5NXBSRVYtT19tcy1JNkNxclBXV0thTnBya2JucGZCSnBvVHh3NGNMT3BXZW0tSzlZaTJQcVFCeVZVS2VTVDNmSWlwcnpZM3FjZ0xqclJxS29N?oc=5\" target=\"_blank\">עוד",
+   "date": "2026-11-29T06:17:00.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "02b0588dc7264514",
+   "source": "ביזפורטל (Google News)",
+   "group": "israel-press",
+   "title": "הרצוג קורא שוב לנתניהו ובהרב-מיארה לקיים הידברות בחסותו - ביזפורטל",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OUWl2NlhKRHdOd296QnAyY3lTbkhPNjU5WVNRM2phZk45YmZqY0Qza1hzNU5VWl9YUUVuN2dURGgwQ25xa0lwWVlDNkQ1MmttVUY3bnZ0cEVOdGR1ZlNkZWZVR0U5ZEE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OUWl2NlhKRHdOd296QnAyY3lTbkhPNjU5WVNRM2phZk45YmZqY0Qza1hzNU5VWl9YUUVuN2dURGgwQ25xa0lwWVlDNkQ1MmttVUY3bnZ0cEVOdGR1ZlNkZWZVR0U5ZEE?oc=5\" target=\"_blank\">הרצוג קורא שוב לנתניהו ובהרב-מיארה לקיים הידברות בחסותו</a>&nbsp;&nb",
+   "date": "2026-11-29T06:19:00.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "f3fd19239f755b71",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+   "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+   "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+   "date": "2026-11-29T05:00:11.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "f411ba12a8bc75c2",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+   "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+   "date": "2026-11-29T05:00:11.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "58ebb5fe78076b41",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "AI disruption prompts US law firms to delay private equity deals",
+   "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+   "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+   "date": "2026-11-29T05:01:08.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "fe4390a4fe09010d",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+   "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+   "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
+   "date": "2026-11-29T05:00:18.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "5ab04141aeb779c7",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+   "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+   "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+   "date": "2026-11-29T05:00:11.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "d42cb2514b029416",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Live Oak Acquisition Corp. V (NASDAQ:TMS) Stock Moved Down to \"Strong Sell\" by Wall Street Zen - MarketBeat",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORF9YZHJIcVpkUGxzY0VydnllVHBuYzkwOVN4b0JhbDBwUTA3UXhpa0dDRHlnR216Q3pTLTJCa1pSOFJnX01XaHFhUWxiRGVNelQ1bFljWUNJd0xJMnZkMEdYX19ENHhZMEF5SVBtV2xDeWM2WkVGZU42SUNBY1Itbkp6ZkNrN1hGM1N5VGhBUjg4YWVuYjFqaFg2c0R1NHU2cEFLb0dYRHdYaXBlNU5zQS1JQ1F2UDRyWEpCWFdhNHh6Rzc0QnlweGJ0U0hHOGZRZE50d256ZkVYR3ZNdG1RSXlsS0J4QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxORF9YZHJIcVpkUGxzY0VydnllVHBuYzkwOVN4b0JhbDBwUTA3UXhpa0dDRHlnR216Q3pTLTJCa1pSOFJnX01XaHFhUWxiRGVNelQ1bFljWUNJd0xJMnZkMEdYX19ENHhZMEF5SVBtV2xDeWM2WkVGZU42SUNBY1Itbkp6ZkNrN1hGM1N5VGhBUjg4YWVuYjFqaFg2c0R1NHU2cEFLb0dYRHdYaX",
+   "date": "2026-11-29T06:12:28.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "91e8d78260c57456",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Mangalore Institute of Oncology Launches Cancer Screener App - eHealth Magazine",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rOF9ZQUE4OTVoMWJlbno2RkloZFN5MjV6SC01Yy1yQm9OTmRZX1paaXlpZ2YxM3p3dGZtaDBscThQM1lxNWdCS2pCbExhb3dkQlJBZ3U5LUFnOHc2Uk15TFN0VEgwcWxfRnEtdDJKR1pKdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1rOF9ZQUE4OTVoMWJlbno2RkloZFN5MjV6SC01Yy1yQm9OTmRZX1paaXlpZ2YxM3p3dGZtaDBscThQM1lxNWdCS2pCbExhb3dkQlJBZ3U5LUFnOHc2Uk15TFN0VEgwcWxfRnEtdDJKR1pKdw?oc=5\" target=\"_blank\">Mangalore Institute of Oncology Launches Cancer Scree",
+   "date": "2026-11-29T02:49:51.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  },
+  {
+   "id": "8b7753a8e34e620c",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Land Acquisition Act 1894 | 12% Additional Amount Under S 23(1A) Payable From Date Of Local Public... - Live Law",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTzg0STBhMVczUUxDMjRXeVZ4Nmd2UGtjRGtBXzJmSmtTUDdPRlpDZHBfemtXc3hYbHlXMTlGTEZGS1o4REluQkczNFg2NHd1VFpWSDBiWXZuRTVMQVc1WDIwZUUzbnNYVTRMQ1FrUzA4cXJnQklCN002VG5MQzdKYnRTVk91MXlKTmR3bjB2bnNGWU1RVUNIZEdWZGI2dHMwN1U3cEw2ajRmY0JKbWt6eGczVlZ6bGdyRGtzZ2ltUi1BVVNnNG1sOFM0YU1aSUpZOFpFX0dwX05kMXctZXdpOXdNeDl2aENkTHlxRzZCVdIB9AFBVV95cUxPUGg0Z1FDanhtVnFuTFFlZEt1YllYa1hrV2xnOWN0RFJYR25BU0Z6QjUyb2NsdWlWRkFJVXhvRmwyX1RFTmNNM1JMejU5YnVyQ2c3TEdJcDJYdTlmdF9yTTRBdUZVYk1SV3JtNzV2cEwtTGdhY3hGbzVOaUZzUWg0NkdTdzVnTldQbnVmYWdDbUFvc3Y2T3JIbHpIMWxWRFF2bDNuSnNBdDlkRHFjeExnWFdtc0ZJSmZaVVRiMU5NaElhOHZ6MFBGY2tCVG9Ma0QxQkpzUVhWeHRiNVRIWTFPcGpyU2RCRjRPeGFVcUEySFBwdUFI?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTzg0STBhMVczUUxDMjRXeVZ4Nmd2UGtjRGtBXzJmSmtTUDdPRlpDZHBfemtXc3hYbHlXMTlGTEZGS1o4REluQkczNFg2NHd1VFpWSDBiWXZuRTVMQVc1WDIwZUUzbnNYVTRMQ1FrUzA4cXJnQklCN002VG5MQzdKYnRTVk91MXlKTmR3bjB2bnNGWU1RVUNIZEdWZGI2dHMwN1U3cEw2ajRmY0",
+   "date": "2026-11-29T06:20:22.000Z",
+   "fetched": "2026-11-29T06:33:12.266Z"
+  }
+ ]
+}
