@@ -1,68 +1,5 @@
 [
  {
-  "key": "ישראל | מדד נובמבר ותחזית ריבית — למה בנק ישראל לא יוריד | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921406,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד–קולינס | תמיכה בהעלאות ריבית הדרגתיות — השוק מתמחר צעד דצמבר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים | שבוע מכריע — דוחות אנבידיה ראשונים אחרי הואנג + הנפקת אנתרופיק | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארקיע | הפסד 70–80 מיליון דולר + מאבק שליטה עובדים–נקש–לרנר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רבולוט ישראל | לקחים מהחדירה האירופאית — 80 מיליון לקוחות, 100 מיליארד אירו שווי | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מאסק | מיזוג SpaceX–טסלה כדלת אחורית ל-S&P 500 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ת״א | שבוע הבנקים — דוחות Q3 ומניית שבבים ישראלית צפויה לצנוח | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ברקשייר | שיא רביעי ברציפות — מניה עלתה 19% ברבעון | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פנטגון | קיצוץ מתון מהצפוי בכוחות באירופה — 80 אלף חיילים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794715921407,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Foundation Future Industries | מנכ״ל לקח הלוואה 4.6 מיליון מהחברה — עובדים ללא משכורת | נובמבר 2026",
   "level": "learn",
   "first": 1794716228680,
@@ -2796,6 +2733,160 @@
   "key": "סנאט ארה״ב / טילים בקונטיינרים / 544 מיליון דולר / נובמבר 2026",
   "level": "yellow",
   "first": 1795703413129,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / ביטול קרנות השתלמות / נובמבר 2026",
+  "level": "red",
+  "first": 1795925181291,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "AI Financial / החלפת CFO + שינוי שנת כספים / נובמבר 2026",
+  "level": "learn",
+  "first": 1795925181291,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BAE Systems / קיצוץ 1070 עובדים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925181291,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / חלופות לאימות SMS / טלפונים כשרים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925181291,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תקציב המשכי 2027 / מנגנון חשבת כללית / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "KFC ישראל / פירוק מהיר ומכירה ב-800 אלף דולר / נובמבר 2026",
+  "level": "learn",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / התאוששות שבועית / נאסד״ק +6.7% ות״א 90 +8% / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק יפן / העלאת ריבית שלישית ל-1.5% / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מרכזי נתונים / תחרות כוח אדם / קבלן חשמל בטקסס / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / מחסור בבד מפוחם / עיכוב ייצור מיירטי פטריוט / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / סיכום נובמבר / האם ראלי יחזיק / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וואווי / שבבי אסנד / פחות מ-4% מכוח מחשוב אנבידיה / 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווייץ / הצבעה על העלאת מע״מ ל-8.5% למימון פנסיה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נאוויטס / ניצחון משפטי / קידוחי פוקלנד ימשיכו / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כלכלת הרכב ארה״ב / מהפכת AI ורכב אוטונומי / 2027 / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925492367,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פולין / השקעה 300 מיליון דולר בתוכנת AI של פאלנטיר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סעודיה / קיצוץ פרויקטי ענק / גירעון 65 מיליארד דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גוגל / חוזה מחשוב ענן 920 מיליון דולר בחודש / הרחבה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / שימוש ב-150 מיירטי THAAD ב-12 ימים / משבר ייצור / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרן עושר נורווגיה / הצבעה נגד שכר מאסק / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ת״א / פתיחת מסחר / טבע ופאלו אלטו פרמיה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / בלאק פריידיי / מכירות אונליין 13.1 מיליארד דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1795925738075,
   "sentLive": false,
   "candidate": true
  }

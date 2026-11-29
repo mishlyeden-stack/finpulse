@@ -558,3 +558,4 @@ time,kind,claude_calls,input_tokens,output_tokens,cache_read_tokens,cache_write_
 2026-11-26 15:33,judge,1,0,0,0,0,0.0000,0,0,60,0,0,0,0,0,0,74,1,claude exit 1 success: You've hit your limit · re et  4:20pm (A ia/Jeru alem)
 2026-11-26 16:03,probe,1,0,0,0,0,0.0000,0,0,0,0,0,0,0,0,0,0,1,
 2026-11-26 16:33,probe,1,110,4,0,0,0.0004,0,0,0,0,0,0,0,0,0,0,1,
+2026-11-29 06:15,judge,8,24,27628,6356,151702,1.1341,0,498,180,22,0,7,3,0,0,131,729,
