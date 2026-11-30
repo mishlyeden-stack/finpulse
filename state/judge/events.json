@@ -1,33 +1,5 @@
 [
  {
-  "key": "רבולוט ישראל | פיקוח שיפוטי על הלבנת הון רגע לפני כניסה לישראל | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794838077091,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים | מיקרון -8%, אנבידיה -5%, נאסד״ק חוזים -1.4% | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794838077092,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ריבית עולמית | סקירת מצב ריביות מרכזיות בעולם | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794838077092,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנתרופיק | הנפקה מחר בנאסד״ק | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794838077092,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנתרופיק | הנפקה בנאסד״ק — שאלות מאחורי שווי 1.4 טריליון דולר | נובמבר 2026",
   "level": "yellow",
   "first": 1794888553801,
@@ -2824,6 +2796,27 @@
   "key": "הבורסה / רכישת שליטה במס״ב / 300 מיליון שקל / נובמבר 2026",
   "level": "yellow",
   "first": 1796046082936,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיקרון / תשלומים מראש 12.9 מיליארד דולר / שבבים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796049488498,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שקל / פיחות נוסף / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796049488498,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביג-טק 50 / פירוק שותפות / אין יכולת גיוס הון / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796049488499,
   "sentLive": false,
   "candidate": true
  }

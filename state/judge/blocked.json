@@ -12,12 +12,12 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 479,
+  "ok": 481,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 351
+  "blocked": 352
  },
  "13tv.co.il": {
   "ok": 0,
@@ -40,7 +40,7 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 47,
+  "ok": 48,
   "blocked": 67
  },
  "ft.com": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 34,
-  "blocked": 80
+  "blocked": 81
  },
  "funder.co.il": {
   "ok": 0,
@@ -966,5 +966,9 @@
  "medianews4u.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "srugim.co.il": {
+  "ok": 1,
+  "blocked": 0
  }
 }
