@@ -5,19 +5,19 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 263
+  "blocked": 269
  },
  "en.globes.co.il": {
   "ok": 71,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 464,
+  "ok": 468,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 343
+  "blocked": 346
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 139
+  "blocked": 144
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -61,7 +61,7 @@
  },
  "ice.co.il": {
   "ok": 14,
-  "blocked": 11
+  "blocked": 12
  },
  "datacenterdynamics.com": {
   "ok": 34,
@@ -508,7 +508,7 @@
   "blocked": 3
  },
  "lightwaveonline.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "ladaat.co": {
@@ -572,7 +572,7 @@
   "blocked": 0
  },
  "theglobeandmail.com": {
-  "ok": 3,
+  "ok": 4,
   "blocked": 0
  },
  "idnfinancials.com": {
@@ -962,5 +962,9 @@
  "businesstimes.com.sg": {
   "ok": 1,
   "blocked": 0
+ },
+ "medianews4u.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }

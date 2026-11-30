@@ -1,26 +1,5 @@
 [
  {
-  "key": "ישראכרט | רווח נקי נפל 43%, קיצוץ 370 משרות, עלות חד-פעמית 45 מיליון | נובמבר 2026",
-  "level": "learn",
-  "first": 1794812750031,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | מכסת חוות שרתים — פליטות מזהמים +10% | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794812750031,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק הפועלים | דוח Q3 2026 — רווח 2.4 מיליארד, דיבידנד מיליארד+ | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794812750031,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מלם תים | רווח +83% — תוצאות חריגות | נובמבר 2026",
   "level": "yellow",
   "first": 1794816384062,
@@ -2761,6 +2740,48 @@
   "key": "AI / פריצת הצפנה בנקים / נגיד בנק אנגליה מזהיר / נובמבר 2026",
   "level": "yellow",
   "first": 1796015193149,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רכבת ישראל / שכר עולה 9% + סיכון נזילות / נובמבר 2026",
+  "level": "learn",
+  "first": 1796022361972,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הואנג / עדות קונגרס / שבוע קריטי שווקים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796022778552,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נטפליקס / רכישה עצמית עולה על תזרים מזומנים / נובמבר 2026",
+  "level": "learn",
+  "first": 1796023015271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וריזון / רכישת Fidium / 6 מיליארד דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796023015271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אופ״ק פלוס / עלות שילוח וביטוח / שליש משווי הנפט / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796023015271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווייץ / הקלת יצוא נשק / התחמשות אירופה / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796023015271,
   "sentLive": false,
   "candidate": true
  }
