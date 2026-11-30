@@ -5,14 +5,14 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 275
+  "blocked": 276
  },
  "en.globes.co.il": {
   "ok": 71,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 472,
+  "ok": 479,
   "blocked": 12
  },
  "news.google.com": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 146
+  "blocked": 147
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 47,
-  "blocked": 66
+  "blocked": 67
  },
  "ft.com": {
   "ok": 0,
