@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 371,
+  "ok": 372,
   "blocked": 6
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 270
+  "blocked": 271
  },
  "en.globes.co.il": {
   "ok": 71,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 103,
+  "ok": 104,
   "blocked": 0
  },
  "ice.co.il": {
@@ -412,7 +412,7 @@
   "blocked": 0
  },
  "bizzness.net": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "cryptobriefing.com": {
