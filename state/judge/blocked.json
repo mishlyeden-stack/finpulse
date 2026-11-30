@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 372,
-  "blocked": 6
+  "ok": 373,
+  "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 271
+  "blocked": 272
  },
  "en.globes.co.il": {
   "ok": 71,
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 347
+  "blocked": 348
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,24 +28,24 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 68,
+  "ok": 69,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 145
+  "blocked": 146
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 46,
-  "blocked": 65
+  "ok": 47,
+  "blocked": 66
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 196
+  "blocked": 197
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -72,7 +72,7 @@
   "blocked": 24
  },
  "calcalistech.com": {
-  "ok": 105,
+  "ok": 106,
   "blocked": 0
  },
  "ptnow.co.il": {

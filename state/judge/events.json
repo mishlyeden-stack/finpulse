@@ -1,61 +1,5 @@
 [
  {
-  "key": "מיקרוסופט | השבתה עולמית + קמפיין פישינג מנצל את האירוע | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794820042430,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Stratasys | ביטול רכישת Markforged + צמיחה בביטחון ואווירונאוטיקה | נובמבר 2026",
-  "level": "learn",
-  "first": 1794820042430,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק הפועלים | דוח Q3 2026 — רווח 733 מיליון דולר, ירידה 14% | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794820042431,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Cyera | השלמת רכישת Oasis Security | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794820042431,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | עובדים זרים בבנייה — האוצר קורא לבחון מחדש את המדיניות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794820042431,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | מחירי דירות — ירידה שנתית 1.5%, מחיר ממוצע צנח 137 אלף שקל | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794820042431,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנלייט ושמן נדל״ן | חוות שרתים מפרץ חיפה 100 מיליון שקל | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794823647792,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אירופה | סקר — מחצית בעד השעיית הסכם סחר עם ישראל | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794823647792,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | תוצר Q3 2026 — צמיחה 8% עם אנבידיה, 4% בלעדיה | נובמבר 2026",
   "level": "yellow",
   "first": 1794827227249,
@@ -2810,6 +2754,27 @@
   "key": "הדריאן אוטומיישן / הלוואת פנטגון 15 מיליארד דולר / ניגוד עניינים / נובמבר 2026",
   "level": "yellow",
   "first": 1796029602323,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אינטל / מיקוד קרן 5 מיליארד דולר / קוונטום ו-AI / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796033307082,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "FBI / פריצה ל-NCIC מאגר פלילי לאומי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796033307082,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אופ״ק / עיראק מאיימת לפרוש / משבר מכסות 2027 / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796033307082,
   "sentLive": false,
   "candidate": true
  }
