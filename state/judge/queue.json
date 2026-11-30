@@ -1,5 +1,192 @@
 [
  {
+  "id": "f1b1ab4c39419e8a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Eureka Acquisition Corp (0002000410) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2000410/000121390026124977/0001213900-26-124977-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001213900-26-124977 <b>Size:</b> 351 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 3.02",
+  "date": "2026-11-30T22:02:24.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "4c8c6b4219de5df9",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Contango Silver & Gold Inc. (0001502377) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1502377/000119312526482210/0001193125-26-482210-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001193125-26-482210 <b>Size:</b> 17 MB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-11-30T22:00:21.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "9c3110ce95310267",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K/A - Algorhythm Holdings, Inc. (0000923601) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/923601/000149315226054681/0001493152-26-054681-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001493152-26-054681 <b>Size:</b> 596 KB <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-11-30T22:00:16.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "ec3feeac44bd70df",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Karman Holdings Inc. (0002040127) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/0001193125-26-482208-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001193125-26-482208 <b>Size:</b> 343 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-11-30T22:00:15.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "e07c85b2148d85c3",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Antares Strategic Credit Fund (0001993402) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1993402/000119312526482198/0001193125-26-482198-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001193125-26-482198 <b>Size:</b> 200 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-11-30T21:59:20.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "9f16950de4da57e4",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Tempest Therapeutics, Inc. (0001544227) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/0001213900-26-124969-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001213900-26-124969 <b>Size:</b> 489 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-11-30T21:57:37.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "358716698c9580ff",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BlueOne Technologies, Inc. (0001496690) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826009189/0001683168-26-009189-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001683168-26-009189 <b>Size:</b> 57 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-11-30T21:57:29.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "a3aadf4423422cf1",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Antares Private Credit Fund (0001976336) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1976336/000119312526482193/0001193125-26-482193-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001193125-26-482193 <b>Size:</b> 209 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-11-30T21:57:19.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "7735c31bc0c19e7a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Antares Strategic Credit Fund II LLC (0002065397) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2065397/000119312526482192/0001193125-26-482192-index.htm",
+  "summary": "<b>Filed:</b> 2026-11-30 <b>AccNo:</b> 0001193125-26-482192 <b>Size:</b> 214 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-11-30T21:56:03.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "726c04330b0463cc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "MARA closes $1.5B Long Ridge acquisition, eyes 2028 for first live AI site - Blockspace Media",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE14RXZrOHBDOFR0SGthNXNkclI5alRHMG5jdFhwWUVFRVEwb0Q2SVVzMGZiRVhncG9tOWwtUzVaN3ZjXzQ2ZjRBOEtkR2d3SWJIZ3d0bFNoTmZ2cjhvWXBhcUVBQkxZQnoydEp2ZWtfQTVRSHR6UWxCenZKYmU0RHZqOE1xV3BnUXBFSVZ6NnJNdUdsWkVtd2tlbGUySjZKY21xckNKNA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE14RXZrOHBDOFR0SGthNXNkclI5alRHMG5jdFhwWUVFRVEwb0Q2SVVzMGZiRVhncG9tOWwtUzVaN3ZjXzQ2ZjRBOEtkR2d3SWJIZ3d0bFNoTmZ2cjhvWXBhcUVBQkxZQnoydEp2ZWtfQTVRSHR6UWxCenZKYmU0RHZqOE1xV3BnUXBFSVZ6NnJNdUdsWkVtd2tlbGUySjZKY21xckNKNA?oc=",
+  "date": "2026-11-30T21:51:46.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "29b0f5d97c34c207",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "סוף עצוב: לא נמצא רוכש, ונאמני \"עונות\" ו\"ג'אמפ\" מבקשים לסגור את הרשתות - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6MHNyekJvQTJkeTJVQVlwN3RiNGp6S1JnZ0czSmxGZ1NoVWc3OGlkSFgzY3ZSUkhadm9taVp1WV9CZlJwcEFRN3U3SjRhWlVTZjdITEJxQjNuUzU4cG5OR0toRVdlSGt0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6MHNyekJvQTJkeTJVQVlwN3RiNGp6S1JnZ0czSmxGZ1NoVWc3OGlkSFgzY3ZSUkhadm9taVp1WV9CZlJwcEFRN3U3SjRhWlVTZjdITEJxQjNuUzU4cG5OR0toRVdlSGt0?oc=5\" target=\"_blank\">סוף עצוב: לא נמצא רוכש, ונאמני \"עונות\" ו\"ג'אמפ\" מבקשים לסגור את הרש",
+  "date": "2026-11-30T21:50:00.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "f84b1067d4b30672",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Metro Atlanta wealth manager enters San Francisco in 13th acquisition this year - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUhLQTdBc0t2amo4ZUVIa3RXUURpSXRUTXhEdGRXX1YxenNIcEpGZkd4enpyYzFiRmVGbEFLTFBnV0RhYW9LaV9wUVN0cE9ZdTFobWJTMl8zalhybndCX2dVOWdzdnFkVzRsYXVqRHZ2NkVaeFpzMkRSdjhpTVNQV1BLVVN5dll2OW9Z?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUhLQTdBc0t2amo4ZUVIa3RXUURpSXRUTXhEdGRXX1YxenNIcEpGZkd4enpyYzFiRmVGbEFLTFBnV0RhYW9LaV9wUVN0cE9ZdTFobWJTMl8zalhybndCX2dVOWdzdnFkVzRsYXVqRHZ2NkVaeFpzMkRSdjhpTVNQV1BLVVN5dll2OW9Z?oc=5\" target=\"_blank\">Metro Atlanta wealt",
+  "date": "2026-11-30T21:39:00.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "dfc6c5175e143ec4",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קיזוז הפסדים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRzNhOElDQ3JyUHFkUm9jRm9IQlRJZWRGajNWeDA3eFZ3VW9YQW1pRlJBOEVVZ3BkUVUzcHJ2QVVNaWtkbmdfSHJ1aktrTDRrSzR3cE9R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRzNhOElDQ3JyUHFkUm9jRm9IQlRJZWRGajNWeDA3eFZ3VW9YQW1pRlJBOEVVZ3BkUVUzcHJ2QVVNaWtkbmdfSHJ1aktrTDRrSzR3cE9R?oc=5\" target=\"_blank\">קיזוז הפסדים</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-11-30T21:38:40.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "35c58536859d6e64",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "F5 in talks to acquire Israeli AI security startup Zenity in deal valued at $1 billion - www.calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVY3ZLTnE3VnBvQUdaUG9BaVh0aW53Zzk0R0E1bGNUOUJTQ2lTRlQ5dDU5UnNtdzZpbjlRdlZTY3NrTHE4Q29idzBfaWpWUF9YQnpPYVk4c0RiYTdPOEpIa1ZxTGJ3eEk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVY3ZLTnE3VnBvQUdaUG9BaVh0aW53Zzk0R0E1bGNUOUJTQ2lTRlQ5dDU5UnNtdzZpbjlRdlZTY3NrTHE4Q29idzBfaWpWUF9YQnpPYVk4c0RiYTdPOEpIa1ZxTGJ3eEk?oc=5\" target=\"_blank\">F5 in talks to acquire Israeli AI security startup Zenity in deal va",
+  "date": "2026-11-30T21:37:00.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "9717907ece82f76e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Permian midstream consolidation gains momentum with Targa acquisition - Oil & Gas 360",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGIzelNmU0QzUnpiWXctekNoUkx2bWVaR2oyR3dQNDJLMmF0T2ZlRmdkWUlXUFRZRVdKV29vUTVndmc5LTk0WnhiVFNLa1kwWWZ5bUZMd2hFRzRDTm1FYXlkaWQ5NUQxbW5HV2FaUWd5aWhuaDBWYWl2M1FPUDhzNlB5SXNpY3VrUGx2eFlXVG9zanUxblhldzk3RklGSnRh?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGIzelNmU0QzUnpiWXctekNoUkx2bWVaR2oyR3dQNDJLMmF0T2ZlRmdkWUlXUFRZRVdKV29vUTVndmc5LTk0WnhiVFNLa1kwWWZ5bUZMd2hFRzRDTm1FYXlkaWQ5NUQxbW5HV2FaUWd5aWhuaDBWYWl2M1FPUDhzNlB5SXNpY3VrUGx2eFlXVG9zanUxblhldzk3RklGSnRh?oc=5\" target=",
+  "date": "2026-11-30T21:34:51.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "f96492862721d20e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Qualcomm grants CEO, CFO collective $65M in incentive awards - CFO Dive",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHh6aVFQQTdsdUVSVEVuUmhobzZFRERJM253SThkZ3dZODMwd3pKTEdpM3FJVnUxZ3d1T29rZkxRRFc0cWdSNUxGTmJyd25BV2I2ZEMwZEZjQTJNN2ExTHk4RlQ1dVBvdU96NEdVdDhxM1pPMGdBUDA3elZlTmhjLXJQcXRmUU9NOWR4UXNsOWFsaEdzUGtxSGZzTFNqOTBBaEFHdmx3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHh6aVFQQTdsdUVSVEVuUmhobzZFRERJM253SThkZ3dZODMwd3pKTEdpM3FJVnUxZ3d1T29rZkxRRFc0cWdSNUxGTmJyd25BV2I2ZEMwZEZjQTJNN2ExTHk4RlQ1dVBvdU96NEdVdDhxM1pPMGdBUDA3elZlTmhjLXJQcXRmUU9NOWR4UXNsOWFsaEdzUGtxSGZzTFNqOTBBaEFHdmx3?oc=5\"",
+  "date": "2026-11-30T21:33:21.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
+  "id": "6283002cb7e03c02",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "NatWest hires BBVA vet to succeed retiring CFO - CFO Dive",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRE9QY3FLdENZN2ZDcXhTbzh0NTJKOHRyWWtMblVmS2FSOHk1ZERfQmdzck1QOE5mSVlselptTExDUzJxdlZhU3ZlNVhKdm1fZ3h0QnEwSVhIaUNUSWxMd3dmeVkwaVdLYkE5OVJCd3hIVTh1a09JRUxoaDZpZlNtVnFacW5TWjA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQRE9QY3FLdENZN2ZDcXhTbzh0NTJKOHRyWWtMblVmS2FSOHk1ZERfQmdzck1QOE5mSVlselptTExDUzJxdlZhU3ZlNVhKdm1fZ3h0QnEwSVhIaUNUSWxMd3dmeVkwaVdLYkE5OVJCd3hIVTh1a09JRUxoaDZpZlNtVnFacW5TWjA?oc=5\" target=\"_blank\">NatWest hires BBVA vet t",
+  "date": "2026-11-30T21:32:57.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
   "id": "4dd47bdaf82654e6",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +196,17 @@
   "date": "2026-11-30T21:32:46.000Z",
   "fetched": "2026-11-30T21:33:17.967Z",
   "fromCloud": "2026-11-30T2133.json"
+ },
+ {
+  "id": "f46c9a4b6051c86e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "MDA Space Closes Blue Canyon Technologies Acquisition - Via Satellite",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTRKWGxLeWFKcnR4d0V6d19QQkdpOEpDVTYyU2pOOUx3bjVDQVRjS0RIc29KOWFqSWFzaThPZG5nVnlRb1QyVFpsS004Ym1DMjFvTjBzZHVHdUlPelB6OTBiRUdSRmF6Q0JfdVNPbXJuNEk5Rm9RZnZZbFRLMGZJb1k4Z0pSNHBfMUYzY0NoS3gxSjVXWlNEUEtKb1JzcE4wQXNSazFtRQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTRKWGxLeWFKcnR4d0V6d19QQkdpOEpDVTYyU2pOOUx3bjVDQVRjS0RIc29KOWFqSWFzaThPZG5nVnlRb1QyVFpsS004Ym1DMjFvTjBzZHVHdUlPelB6OTBiRUdSRmF6Q0JfdVNPbXJuNEk5Rm9RZnZZbFRLMGZJb1k4Z0pSNHBfMUYzY0NoS3gxSjVXWlNEUEtKb1JzcE4wQXNSazFtRQ?oc=",
+  "date": "2026-11-30T21:31:58.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "b887af77f228f531",
@@ -88,6 +286,17 @@
   "fromCloud": "2026-11-30T2133.json"
  },
  {
+  "id": "8c10d1e268a8acfe",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Tyler Technologies Executive VP and CFO Sold Shares Worth Over $1.1M - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFZzaUEtS1BwV0lrVzhEa3JPRUR2S2dWTFBnTGtKcHRnM0FrQzhDV2ItOUJ5U2o4TVgwVzNVSE1HMlZyZk52dnQyWGkwcllRakN2c1RONGh5REprSnIyRWxEZFYtUTh1MGh0NWhsYzhub2t3MWZwRHpnemtDTUUtT0ZfTWRvdjdxRF9BSjNWalUxdTl5MWVSTGZVa2gwNjRCeGtNZEZpT0thdUJVQVB2TlVvem90aXRMM0xPNUdlaDg5T21hNGdDTg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFZzaUEtS1BwV0lrVzhEa3JPRUR2S2dWTFBnTGtKcHRnM0FrQzhDV2ItOUJ5U2o4TVgwVzNVSE1HMlZyZk52dnQyWGkwcllRakN2c1RONGh5REprSnIyRWxEZFYtUTh1MGh0NWhsYzhub2t3MWZwRHpnemtDTUUtT0ZfTWRvdjdxRF9BSjNWalUxdTl5MWVSTGZVa2gwNjRCeGtNZEZpT0thdU",
+  "date": "2026-11-30T21:30:03.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
   "id": "fb5fa7dc4780a632",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -108,6 +317,17 @@
   "date": "2026-11-30T21:18:00.000Z",
   "fetched": "2026-11-30T21:33:17.967Z",
   "fromCloud": "2026-11-30T2133.json"
+ },
+ {
+  "id": "4a135d4ed0a252df",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ashland stock rating cut by BMO Capital on Clariant acquisition deal - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjI5TU15Z3NqMnMwSjV1TlA2OXNTbkpSMm5aVEVCZzVDYjlNcWxVSUNXUzZCa2VrXzktUW14RVZIU0dRcVV4aEVCUHFoYUZoZVR6amlXdEo5SHg2M1o5S3lRN1FjdW9NMnByaGkzbmRyc056U0RtajBZOHhYR2pzNnduSlJRWHZxSHVoeVZkYkl1eGZXNXY5TnhoelpuZHlWZDlCMUNVZndtenZSTXptNnpMd1U4ekR5OHpoaDcwTFRUYVpic21V?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjI5TU15Z3NqMnMwSjV1TlA2OXNTbkpSMm5aVEVCZzVDYjlNcWxVSUNXUzZCa2VrXzktUW14RVZIU0dRcVV4aEVCUHFoYUZoZVR6amlXdEo5SHg2M1o5S3lRN1FjdW9NMnByaGkzbmRyc056U0RtajBZOHhYR2pzNnduSlJRWHZxSHVoeVZkYkl1eGZXNXY5TnhoelpuZHlWZDlCMUNVZndten",
+  "date": "2026-11-30T21:13:47.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "6361b13d755cd083",
@@ -165,6 +385,17 @@
   "fromCloud": "2026-11-30T2103.json"
  },
  {
+  "id": "8e8768d7785c11dc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Pirates Could Trade 29-Year-Old Infielder Following Tim Tawa Acquisition - Yahoo Sports",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTlsZHpjcURVdVBCbFNSNjhRWEs4S2RHTW1OcFI2QllYTTAzV0xnYjI0TkhNSVNJTVJodUU0UXRnek1vcnZyTFQ0MTBuSHdKMnE5WkZWN1N3Z0w1Rm1tS1lDZXE3eTNaX2VZcnBfa1NTZXY4ek9fbGkwTTI3Z0FyQXJGWXh3UQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTlsZHpjcURVdVBCbFNSNjhRWEs4S2RHTW1OcFI2QllYTTAzV0xnYjI0TkhNSVNJTVJodUU0UXRnek1vcnZyTFQ0MTBuSHdKMnE5WkZWN1N3Z0w1Rm1tS1lDZXE3eTNaX2VZcnBfa1NTZXY4ek9fbGkwTTI3Z0FyQXJGWXh3UQ?oc=5\" target=\"_blank\">Pirates Could Trade 29-Ye",
+  "date": "2026-11-30T21:00:04.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
   "id": "6beb0b4756915cef",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -196,6 +427,17 @@
   "date": "2026-11-30T20:52:00.000Z",
   "fetched": "2026-11-30T21:33:17.967Z",
   "fromCloud": "2026-11-30T2133.json"
+ },
+ {
+  "id": "dcd0c8f3721fad00",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "מפעלי בינה מלאכותית - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFdoOGtJbm9yeEtXQzZrd0w0b2FRZC1DSlJlcUx1OXpFT0dMSXRRWUNxNTQxWHNHSlFjNGJVN3paaU9uTFl2YS1uaExZNHNuYnJpVUpmR21DV3V6YlZacTlDNHBnLUx6NGdVUHBqYUxldTRQMHR1czdSOWhrTWdCN2VVSTRjMkhiekdzOTItbXpLS0FsVWRaY3F4WEppaXlTNlcwVEN6ZF9DWUlYeW5jR1RUQjE3MmNEWVFXNkNVZUVhZElxVlVlb2VWTkhoX3pvaTEw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFdoOGtJbm9yeEtXQzZrd0w0b2FRZC1DSlJlcUx1OXpFT0dMSXRRWUNxNTQxWHNHSlFjNGJVN3paaU9uTFl2YS1uaExZNHNuYnJpVUpmR21DV3V6YlZacTlDNHBnLUx6NGdVUHBqYUxldTRQMHR1czdSOWhrTWdCN2VVSTRjMkhiekdzOTItbXpLS0FsVWRaY3F4WEppaXlTNlcwVEN6ZF9DWU",
+  "date": "2026-11-30T20:51:07.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "7c4196a82a79c062",
@@ -383,6 +625,17 @@
   "date": "2026-11-30T20:21:00.000Z",
   "fetched": "2026-11-30T20:33:18.889Z",
   "fromCloud": "2026-11-30T2033.json"
+ },
+ {
+  "id": "e8c7f50a8595291b",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "בקשה לייצוגית נגד בנק דיסקונט בגין גביית עמלת שורה מעסקים גדולים - News1 מחלקה ראשונה",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jN3ozYl9vOVZEOFdiZkZHcnRObzRvei1ReWpkLUV5YWVjamFFR2pBVi1xNFpUYzRJWEZIYmNZdVFuMXRLMzRLLU1BUzNDYUlpbzdYXzdFMHR1ZFV0X3Atd2NB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jN3ozYl9vOVZEOFdiZkZHcnRObzRvei1ReWpkLUV5YWVjamFFR2pBVi1xNFpUYzRJWEZIYmNZdVFuMXRLMzRLLU1BUzNDYUlpbzdYXzdFMHR1ZFV0X3Atd2NB?oc=5\" target=\"_blank\">בקשה לייצוגית נגד בנק דיסקונט בגין גביית עמלת שורה מעסקים גדולים</a>&nbsp;&",
+  "date": "2026-11-30T20:18:32.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "d22fa9764fcf4a1e",
@@ -825,6 +1078,17 @@
   "fromCloud": "2026-11-30T1903.json"
  },
  {
+  "id": "51e4780a2ad5b1ab",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Louis Vuitton picks new chief after struggle to boost sales",
+  "link": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
+  "summary": "Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana",
+  "date": "2026-11-30T18:51:35.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
+ },
+ {
   "id": "77d639169b4377ea",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -834,6 +1098,17 @@
   "date": "2026-11-30T18:51:05.000Z",
   "fetched": "2026-11-30T19:03:13.250Z",
   "fromCloud": "2026-11-30T1903.json"
+ },
+ {
+  "id": "9408a3778d1b3b9c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "12 מניות ב-S&P 500 איבדו יותר מחמישית בנובמבר, החודש הגרוע מאז מרץ - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uQnhoM1BDZm1wbThTdDZaUjhvcmZCZTJEaGNaUFJxS2czR3JiYWUwelE1UHBXRWJCYjJldktXZ3pueDJQYTE1eFpOMmtTVllMbXlNZ0JvX3ZHVDk4WWRkdFdMeUd4VF9xbGt3YkFZc0c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5uQnhoM1BDZm1wbThTdDZaUjhvcmZCZTJEaGNaUFJxS2czR3JiYWUwelE1UHBXRWJCYjJldktXZ3pueDJQYTE1eFpOMmtTVllMbXlNZ0JvX3ZHVDk4WWRkdFdMeUd4VF9xbGt3YkFZc0c?oc=5\" target=\"_blank\">12 מניות ב-S&P 500 איבדו יותר מחמישית בנובמבר, החודש הגר",
+  "date": "2026-11-30T18:50:00.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "cd395541ad1b0d8c",
@@ -1109,6 +1384,17 @@
   "date": "2026-11-30T18:05:41.000Z",
   "fetched": "2026-11-30T20:03:12.567Z",
   "fromCloud": "2026-11-30T2003.json"
+ },
+ {
+  "id": "be63f65261a7c837",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "הבורסה היום – ת\"א 35, וול סטריט ומדדי העולם בסיום המסחר - חדשות מבזק לייב",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53YVU5RkwtXzUzYUw3NFBzMl9zTTh2ak1WUEFHTElnVmw5TUItekJhMEtmSGdKQ3hteDliS1VzYVlnVDItRDh2TFotT01QTFo5OE9YY1gtUWh4MFJO?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE53YVU5RkwtXzUzYUw3NFBzMl9zTTh2ak1WUEFHTElnVmw5TUItekJhMEtmSGdKQ3hteDliS1VzYVlnVDItRDh2TFotT01QTFo5OE9YY1gtUWh4MFJO?oc=5\" target=\"_blank\">הבורסה היום – ת\"א 35, וול סטריט ומדדי העולם בסיום המסחר</a>&nbsp;&nbsp;<font color=",
+  "date": "2026-11-30T18:05:40.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "f93794d46a91dc14",
@@ -2297,6 +2583,17 @@
   "date": "2026-11-30T15:42:00.000Z",
   "fetched": "2026-11-30T16:03:14.220Z",
   "fromCloud": "2026-11-30T1603.json"
+ },
+ {
+  "id": "f6f27dd150b39ba9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מוטי אברג'יל, שהיה בעליה של קבוצת יעדים, הודה בעבירות ניירות ערך - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Z2ZqTHVxQktDSUE0czZDdjhNR2c2VTBWc3NlbVhJRGJEN0t4cEhYUzB5UWdfTXoxam02c1hQc2lDME82LWthMUpFcFp6Ry1XOGNwcWtxYUtiTHhXYV9rNEFJbUtuMlk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Z2ZqTHVxQktDSUE0czZDdjhNR2c2VTBWc3NlbVhJRGJEN0t4cEhYUzB5UWdfTXoxam02c1hQc2lDME82LWthMUpFcFp6Ry1XOGNwcWtxYUtiTHhXYV9rNEFJbUtuMlk?oc=5\" target=\"_blank\">מוטי אברג'יל, שהיה בעליה של קבוצת יעדים, הודה בעבירות ניירות ערך</a>",
+  "date": "2026-11-30T15:41:00.000Z",
+  "fetched": "2026-11-30T22:03:13.051Z",
+  "fromCloud": "2026-11-30T2203.json"
  },
  {
   "id": "f0db78a0fef0aa3b",
