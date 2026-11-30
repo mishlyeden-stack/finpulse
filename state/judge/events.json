@@ -1,26 +1,5 @@
 [
  {
-  "key": "מלם תים | רווח +83% — תוצאות חריגות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794816384062,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Cellebrite | פיטורים ורעידת אדמה ניהולית | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794816384063,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רמי לוי | רישיון אשראי חוץ-בנקאי מורחב | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794816384063,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מיקרוסופט | השבתה עולמית + קמפיין פישינג מנצל את האירוע | נובמבר 2026",
   "level": "yellow",
   "first": 1794820042430,
@@ -2782,6 +2761,34 @@
   "key": "שווייץ / הקלת יצוא נשק / התחמשות אירופה / נובמבר 2026",
   "level": "yellow",
   "first": 1796023015271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צה״ל וארה״ב / AI בסייבר ביטחוני / תרגיל משולב ראשון / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796026074940,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביל אקמן / תחזית ראלי סוף שנה + ריבית פד דצמבר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796026074940,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סמארט שוטר / חוזה נאט״ו נוסף / 1.1 מיליון דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796026074940,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שוק ישראלי / חוסר ודאות פוליטי + לונג גמא / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796026074940,
   "sentLive": false,
   "candidate": true
  }
