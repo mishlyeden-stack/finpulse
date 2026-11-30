@@ -1,47 +1,5 @@
 [
  {
-  "key": "ישראל | תוצר Q3 2026 — צמיחה 8% עם אנבידיה, 4% בלעדיה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794827227249,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שיכון ובינוי | הצעה 19% זולה מהמתחרים במכרז פנסילבניה — תמחור אגרסיבי | נובמבר 2026",
-  "level": "learn",
-  "first": 1794827227249,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלרון | הצעת רכישה בפרמיה 100% — בלוגייט קפיטל ומיכה אבני | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794827227249,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קורמה | יוניקורן סייבר ישראלי — מודל שפה הגנתי 125 מיליון דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794830846977,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל–עולם | מס חברות מינימלי גלובלי — ניסיון האוצר לקדם | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794830846977,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | גירעון מסחרי 50 מיליארד בשנה — מחזק דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794830846977,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Uber | פרצת נתונים — 150 אלף לקוחות | נובמבר 2026",
   "level": "yellow",
   "first": 1794830994155,
@@ -2782,6 +2740,48 @@
   "key": "אוקראינה / לוויין ישראלי במקום ספייסX / נובמבר 2026",
   "level": "yellow",
   "first": 1796036768715,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SCN Top 50 / אינטגרטורי Pro AV 2026 / דוח שנתי / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796040476331,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Diversified / מינוי CFO חדש / Pro AV / נובמבר 2026",
+  "level": "learn",
+  "first": 1796040476332,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקון לאבס / גיוס 23 מיליון דולר / איתור רחפנים וכטב״מים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796040476332,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "LG / מסגרת אבטחה B2B לתצוגות מסחריות / LG Shield / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796040476332,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גילת / פרויקט התראת צונאמי צ׳ילה / 303 מיליון דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796040476332,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חוב פרטי ישראל / הלוואות ישירות ואשראי מגובה נכסים / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796040476332,
   "sentLive": false,
   "candidate": true
  }
