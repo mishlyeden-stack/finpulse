@@ -1,33 +1,5 @@
 [
  {
-  "key": "Home Depot | CFO הופך CEO + עדכון תחזית FY26 | נובמבר 2026",
-  "level": "learn",
-  "first": 1794920828786,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בזק–נתיבי ישראל | פריסת סיבים 200 מיליון שקל — 48 יישובים ביו״ש ורמת הגולן | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794920828787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | התנהגות נוטלי משכנתאות — 28% פריים למרות אינפלציה נמוכה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794920828787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גרמניה | איסור שימוש מבצעי ברחפנים סיניים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794920828787,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "תדיראן | רווח נקי זינק 84% אחרי שנתיים קשות — Q3 2026 | נובמבר 2026",
   "level": "yellow",
   "first": 1794921134208,
@@ -2817,6 +2789,41 @@
   "key": "עיראק / הכחשת פרישה מאופ״ק / דצמבר 2026",
   "level": "yellow",
   "first": 1796126915158,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שקל מתחזק + בורסה זינקה / איזנקוט הסכמים קואליציוניים / דצמבר 2026",
+  "level": "red",
+  "first": 1796130395256,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "F5 / רכישת זניטי הישראלית / 700 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796130598893,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סרברס / שיתוף פעולה עם אנבידיה / קפיצת 20% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796130598894,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראייר / רבעון שיא + אזהרת רווח שנתי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796130598894,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Rheinmetall / הזמנת 66 כלי Lynx לרומניה / 738 מיליון אירו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796130598894,
   "sentLive": false,
   "candidate": true
  }
