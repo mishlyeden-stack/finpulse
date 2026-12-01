@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 355
+  "blocked": 356
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 149
+  "blocked": 150
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -72,7 +72,7 @@
   "blocked": 25
  },
  "calcalistech.com": {
-  "ok": 113,
+  "ok": 114,
   "blocked": 0
  },
  "ptnow.co.il": {
