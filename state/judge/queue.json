@@ -1,5 +1,93 @@
 [
  {
+  "id": "8562aed8f103cb05",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "AWS launches new inference chip and agentic reasoning model",
+  "link": "https://www.datacenterdynamics.com/en/news/aws-launches-new-inference-chip-and-agentic-reasoning-model/",
+  "summary": "<p data-block-key=\"aomhp\">Trainium3SR includes SRAM-based chip to work with Trainium3</p>",
+  "date": "2026-12-01T19:32:57.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "a5887e82b62b72e2",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
+  "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+  "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
+  "date": "2026-12-01T19:28:34.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "88757bdd1aabe8da",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Partners Real Estate Acquires Legacy25 Capital - Bisnow",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX2pWUTNSb19Qb1g0bmlBNENiN1Bka1BoTGZsTjRYeVlTS05ZQm5OT05fbTN4anp3clltcU1pYUU5eEZvRU9SSWVjanFRVjA5bG5GOUw1aV94RHkwT0dqa3N6M05POU5GRkVzUU1qV09QNE9pREJUZzZHc005eUlNZG1oRWI5WnVKVVU3RW8xOVRicVZ6X193RFZvZWw3ZW5ndWgzTUx2end6NFhuTk1ka1o0Tm5KYTZjLVZV?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX2pWUTNSb19Qb1g0bmlBNENiN1Bka1BoTGZsTjRYeVlTS05ZQm5OT05fbTN4anp3clltcU1pYUU5eEZvRU9SSWVjanFRVjA5bG5GOUw1aV94RHkwT0dqa3N6M05POU5GRkVzUU1qV09QNE9pREJUZzZHc005eUlNZG1oRWI5WnVKVVU3RW8xOVRicVZ6X193RFZvZWw3ZW5ndWgzTUx2end6NF",
+  "date": "2026-12-01T19:25:32.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "26249d0d51a39728",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring - Barron's",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnQtd3R6ajR0MzR1b3VNRk9xQlVFejNiU3BhelhQTXhodDlGRm91cUdSbE9YdVhWRFIybGNJYkM3V3Q3Mm9HZ2Q2X3ZKNVdGczRtOEpYYUlESEZjNGNtMGg1VzNzOEdEU2xsMzdzSHpHbldFSXNnVXk0eXFlZ0xQQ2JZRl9qbWM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnQtd3R6ajR0MzR1b3VNRk9xQlVFejNiU3BhelhQTXhodDlGRm91cUdSbE9YdVhWRFIybGNJYkM3V3Q3Mm9HZ2Q2X3ZKNVdGczRtOEpYYUlESEZjNGNtMGg1VzNzOEdEU2xsMzdzSHpHbldFSXNnVXk0eXFlZ0xQQ2JZRl9qbWM?oc=5\" target=\"_blank\">Nvidia CFO’s Endorsement",
+  "date": "2026-12-01T19:24:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "76a6af5d155234ab",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Pin Machine Enters the Golf Market With Acquisition of Barrington Manufacturing - members.asicentral.com",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkpHbTY4TnRUTFFMcHlFU25Vbm41YU5vbHAxWkxTVUZFYVA5OEQwWWFCZ0JscFQwRHVZVkdDY1ZNQktxcUo2Vm83S3o4WmMweGFsZ1E1dENtdmZ2QkEtOEZndzFVVlZXck1XZXFIWjlNYkF0T3k1ckZjc1ZEZG9uWXBnX0FHem5aUnEwT2d3RjlYdWxFRTA0ZU1sWGN0VWQtUXdrbmdFaDB0bmVyaC1HXzlLQ1E5VFlla25kaUNGZlB6WmJ4d0plbGlGS0pUd2hZYnk2ZjBVQ0pTZy1f?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkpHbTY4TnRUTFFMcHlFU25Vbm41YU5vbHAxWkxTVUZFYVA5OEQwWWFCZ0JscFQwRHVZVkdDY1ZNQktxcUo2Vm83S3o4WmMweGFsZ1E1dENtdmZ2QkEtOEZndzFVVlZXck1XZXFIWjlNYkF0T3k1ckZjc1ZEZG9uWXBnX0FHem5aUnEwT2d3RjlYdWxFRTA0ZU1sWGN0VWQtUXdrbmdFaDB0bm",
+  "date": "2026-12-01T19:20:21.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "5373fad6be4f74fa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nextchem completes MEAB acquisition to expand critical metals technologies - ChemEngOnline",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1BQa3U4UTk5TWxXUTF1ZmRRbjd1akhaVUFZOXo0Rms0S1JEX3pfWUlfa25CQlB3ZDMxRG5OTWlTdFVjVDB6X2trVllJbnliNnQ3SFFoTWI2WnB4WTcyS0RFellsSWpzNzdDLUdJNlhHWk5lc2QwWXQxQkwteHVzVGMtMzBRcnFkcjVENEdMQjMzT0lPd2hNZ3h1MTcwekpmVkwyX3pKYnA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1BQa3U4UTk5TWxXUTF1ZmRRbjd1akhaVUFZOXo0Rms0S1JEX3pfWUlfa25CQlB3ZDMxRG5OTWlTdFVjVDB6X2trVllJbnliNnQ3SFFoTWI2WnB4WTcyS0RFellsSWpzNzdDLUdJNlhHWk5lc2QwWXQxQkwteHVzVGMtMzBRcnFkcjVENEdMQjMzT0lPd2hNZ3h1MTcwekpmVkwyX3pKYnA?oc",
+  "date": "2026-12-01T19:15:20.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "42aac8ace6e14f28",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Japex’s Global Deal Push Follows $1.5B US Acquisition Spree - Hart Energy",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2ctNXdrVkxPVDNYZ0FlaWdPVWtlMHRPcm56SDZXWmNnWHptaEJyLWJadDRsYjVaSG9ISmRPREJJMHUxb05TUXZQcnFUTldFaUFUZ0RSV3hIM2RJSDM2RHM1Q3FNMGZhQk9YNDRQWmI5VklWRnBkdXJYdHJXa3hTVXowSkVMZ3JSY1Z2d1hldjU5cmt4QXZsaWJ1QlRqRjl5eDhuNmR4OU5NNzhKcF9zMV9RSnp4MVJ4X2pwVUxJYmEtX1pK?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2ctNXdrVkxPVDNYZ0FlaWdPVWtlMHRPcm56SDZXWmNnWHptaEJyLWJadDRsYjVaSG9ISmRPREJJMHUxb05TUXZQcnFUTldFaUFUZ0RSV3hIM2RJSDM2RHM1Q3FNMGZhQk9YNDRQWmI5VklWRnBkdXJYdHJXa3hTVXowSkVMZ3JSY1Z2d1hldjU5cmt4QXZsaWJ1QlRqRjl5eDhuNmR4OU5NNz",
+  "date": "2026-12-01T19:00:49.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "89579397d87928d1",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "הסנקציות מתחילות בהתנחלויות, הסיכון מגיע לכל המשק - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NS0hjZGlRQWJXUTBEeGhyM1N4OS1JaEx5WGw0b01kYmRoWmxPckx1THFiV3BZaE4yb2pEYzBGMDF1TW55TDFpanpNaXpIOFphNWVBa2RLTHlOLURja0J1Zk1GMEtpMGNOUkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9NS0hjZGlRQWJXUTBEeGhyM1N4OS1JaEx5WGw0b01kYmRoWmxPckx1THFiV3BZaE4yb2pEYzBGMDF1TW55TDFpanpNaXpIOFphNWVBa2RLTHlOLURja0J1Zk1GMEtpMGNOUkE?oc=5\" target=\"_blank\">הסנקציות מתחילות בהתנחלויות, הסיכון מגיע לכל המשק</a>&nbsp;&nbsp",
+  "date": "2026-12-01T19:00:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "8968222064451658",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -20,6 +108,17 @@
   "date": "2026-12-01T18:54:22.000Z",
   "fetched": "2026-12-01T19:03:14.427Z",
   "fromCloud": "2026-12-01T1903.json"
+ },
+ {
+  "id": "6337e0620b615bfc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Coreweave CFO: We Do Not Supply Compute Power - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDJycF94cllBSWw1OVN0a3phdHRqNzNKNXdMcEZ3andhZXFCY1RBb2FMb19feXhrVklEMnd2QWY0b0NvTV9ITEJrTU44TmsyWHVFbXdzeGpKaFlTdnVUelgtUzhMVTFaY0lEd2dlaUZHaFZUVlBnMURmOGZNSVZ5czJ5dThwdHR1bjJ4SXphQ01Xdms1VUpCQTktbkt2WXpTTWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDJycF94cllBSWw1OVN0a3phdHRqNzNKNXdMcEZ3andhZXFCY1RBb2FMb19feXhrVklEMnd2QWY0b0NvTV9ITEJrTU44TmsyWHVFbXdzeGpKaFlTdnVUelgtUzhMVTFaY0lEd2dlaUZHaFZUVlBnMURmOGZNSVZ5czJ5dThwdHR1bjJ4SXphQ01Xdms1VUpCQTktbkt2WXpTTWc?oc=5\" targ",
+  "date": "2026-12-01T18:53:12.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "f8b93e902e0a3a8c",
@@ -110,6 +209,17 @@
   "fromCloud": "2026-12-01T1833.json"
  },
  {
+  "id": "5f3e5bca4e43bcfd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets By Reuters - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRktheW1Tb3k1VWw5Q3RGR3ZqeUF6Y2NMRmpqZDhyRmtfYXlrRnNqZ3BwUTAtUkFIaUFGNHNmQ1lJX0xQTlFfbjNsay16S0JyeFJOWjZKbHhUWks4VlhFdW1lREI3N2p5QlVic01vcFhWb2RxY0VfeUJmU3pFRC1JWGdvVU82WDFBWmtuYnBGeERGWkJqSWx0X3o1SnNVUnpmSDlSNndqU2RTWDdVRDExT1N3UFZ1UElpOVJqT1R1SDJBR0dieEE0ZA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRktheW1Tb3k1VWw5Q3RGR3ZqeUF6Y2NMRmpqZDhyRmtfYXlrRnNqZ3BwUTAtUkFIaUFGNHNmQ1lJX0xQTlFfbjNsay16S0JyeFJOWjZKbHhUWks4VlhFdW1lREI3N2p5QlVic01vcFhWb2RxY0VfeUJmU3pFRC1JWGdvVU82WDFBWmtuYnBGeERGWkJqSWx0X3o1SnNVUnpmSDlSNndqU2RTWD",
+  "date": "2026-12-01T18:26:37.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "cce19e0c2ef4cde5",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -141,6 +251,17 @@
   "date": "2026-12-01T18:20:00.000Z",
   "fetched": "2026-12-01T19:03:14.427Z",
   "fromCloud": "2026-12-01T1903.json"
+ },
+ {
+  "id": "c7785ad0c1b45749",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "VINFAST ANNOUNCES ACQUISITION OF MANUFACTURING FACILITY IN MEXICO FROM MERCEDES-BENZ AND NISSAN – BeBeez International - BeBeez International",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckVyV3E0NGFNOXl1NXdCSkU0amZhdGFWR1RPb1BJZWJFQnRVMTdsN0t1M0haZlNGVXQ2VWItOV9RdXViVTVQUEF6eVlodDJZUTF6dldaWVFfa3ZEQlRBMzlHWnZfN0Q4OWNuQURPcllobm5SeHQ1ZFczbVhZY1Y4ZTJ5QXkyU0J4RFExT2RBTEdkaDBQSDBzYnh2TG0yZllVbFRFNVJ3MnZJd1E4Q0VrcXE2MHpaS29lWkpjZWxuOEctMXM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckVyV3E0NGFNOXl1NXdCSkU0amZhdGFWR1RPb1BJZWJFQnRVMTdsN0t1M0haZlNGVXQ2VWItOV9RdXViVTVQUEF6eVlodDJZUTF6dldaWVFfa3ZEQlRBMzlHWnZfN0Q4OWNuQURPcllobm5SeHQ1ZFczbVhZY1Y4ZTJ5QXkyU0J4RFExT2RBTEdkaDBQSDBzYnh2TG0yZllVbFRFNVJ3MnZJd1",
+  "date": "2026-12-01T18:14:07.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "5d8b375eb069ad84",
@@ -187,6 +308,28 @@
   "fromCloud": "2026-12-01T1833.json"
  },
  {
+  "id": "e8cc02c4d7ae3adc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Virbac to expand cattle health business with $315M acquisition - The National Provisioner",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbDBKMC1ZUTkxWmR3aXhDRDBhMWRWUlIzNmQ1ZFpkYkdtbmk3LWhOaW5fYTNmZ0dxVWlsREphdE5tbHpTVDU0NDFWV0EtOUxmam8zRVpQNnJlOG50bERxTlBKWjYxWWhlb0xsLWJvaHRsdFAxa1V3LUNkcDNMaWQzLWNSYWU5X20xWUNzLWxWd2ZHMkFPelJmc3BHSnNPb3dmZHNaVXRRb2VZbDVmLU96Tg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQbDBKMC1ZUTkxWmR3aXhDRDBhMWRWUlIzNmQ1ZFpkYkdtbmk3LWhOaW5fYTNmZ0dxVWlsREphdE5tbHpTVDU0NDFWV0EtOUxmam8zRVpQNnJlOG50bERxTlBKWjYxWWhlb0xsLWJvaHRsdFAxa1V3LUNkcDNMaWQzLWNSYWU5X20xWUNzLWxWd2ZHMkFPelJmc3BHSnNPb3dmZHNaVXRRb2VZbD",
+  "date": "2026-12-01T18:05:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "9f95e8caf1477714",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "OpenAI מתקשה להשלים גיוס של 20 מיליארד דולר גם אחרי שהורידה את השווי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hYUJYeXdYQ3ludlIzbzdsR1hZSmY2WHNnTk4yLWpySUpJSlFKVG9BcmNFSV9yQ3JkRk9McHhlM2psSkFyWnFqVExQS2ZCR0V0WWF5V2I2VjI3cGMzRHZXUWs5cVU3WGllb0EzWFZLMHg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5hYUJYeXdYQ3ludlIzbzdsR1hZSmY2WHNnTk4yLWpySUpJSlFKVG9BcmNFSV9yQ3JkRk9McHhlM2psSkFyWnFqVExQS2ZCR0V0WWF5V2I2VjI3cGMzRHZXUWs5cVU3WGllb0EzWFZLMHg?oc=5\" target=\"_blank\">OpenAI מתקשה להשלים גיוס של 20 מיליארד דולר גם אחרי שהור",
+  "date": "2026-12-01T18:02:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "adc275d80636c5e9",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -231,6 +374,17 @@
   "fromCloud": "2026-12-01T1833.json"
  },
  {
+  "id": "7416d7612c96d4f7",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בלקרוק מגדילה את החשיפה למניות ארה\"ב: השוק עדיין לא מתמחר את מלוא פוטנציאל ה-AI - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bkpBY1kwemh6RXBrck5sZWo2S1hlZ2ZwU1ZzU3lrRGdhQW5lRThZMTBkZmxLY2ROSDByaTBTRjZWbFhfU09TLWVtV3RqcERwOWlWTEs4Wm9peS1jTXZrZFFNNHhhT3NEZDJpU3FwM0s?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bkpBY1kwemh6RXBrck5sZWo2S1hlZ2ZwU1ZzU3lrRGdhQW5lRThZMTBkZmxLY2ROSDByaTBTRjZWbFhfU09TLWVtV3RqcERwOWlWTEs4Wm9peS1jTXZrZFFNNHhhT3NEZDJpU3FwM0s?oc=5\" target=\"_blank\">בלקרוק מגדילה את החשיפה למניות ארה\"ב: השוק עדיין לא מתמח",
+  "date": "2026-12-01T17:57:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "89c339fdb9266172",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -262,6 +416,17 @@
   "date": "2026-12-01T17:50:26.000Z",
   "fetched": "2026-12-01T18:03:16.982Z",
   "fromCloud": "2026-12-01T1803.json"
+ },
+ {
+  "id": "e67b5a9084d7cee2",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מאילת עד קריית שמונה: רשימת הערים והבניינים שיאירו בלילה סגול - שווים",
+  "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNOGFiQzlMd0FZV1dQeGg1bmh3SUtLSVRzaDhLVmZnVkZ3VzhNSWUyc0QxRjVtSDlLNUZoOEdEbjIyNFVQLW01eFRHSFI2WV9jT1VpUmhEUGE2RzlXenFPTmVwRDhzdWJ6R3VmVlF0Z3J3MmdqM2RhMm9vYzdOaW1tbk9WWTl1ZG5BUE1IbloyR2dqZ29FaC10NEtmMWpQTkZyelFpbXYtN3IyVU9wcFA3bGloUVhkUFdMdFRnVzZkQlJHWEdOV0plRW5QRWg2RFV6ZmZwYnl5Vlk5UWRuWnNKZ0gzSF9uQ0h5UnhKM0J0RERmMHRWbDVPWlpYbmZ5dTYtNDRIX3VtVVcwUG1ua1NOR0ZBTHJ4a3JrU1BUVk5SYm8zb1VMaDZZSmJNZnhRMUlTeW5qUGdHX1hrbkk4WlBBRWFXR0kzRnFxY0FDVTNLVGRCZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gJBVV95cUxNOGFiQzlMd0FZV1dQeGg1bmh3SUtLSVRzaDhLVmZnVkZ3VzhNSWUyc0QxRjVtSDlLNUZoOEdEbjIyNFVQLW01eFRHSFI2WV9jT1VpUmhEUGE2RzlXenFPTmVwRDhzdWJ6R3VmVlF0Z3J3MmdqM2RhMm9vYzdOaW1tbk9WWTl1ZG5BUE1IbloyR2dqZ29FaC10NEtmMWpQTkZyelFpbXYtN3IyVU",
+  "date": "2026-12-01T17:50:18.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "a71d6df59a47a899",
@@ -297,6 +462,17 @@
   "fromCloud": "2026-12-01T1803.json"
  },
  {
+  "id": "61f2588b318b5b7a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אלקטרה חוברת לסימנס במכרז הרכבות של המטרו, בהיקף של כ-30 מיליארד שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KeE5DNzRWZ1ZIZ2VlVzdlQ1JGY01NRFNNUWlVTkYzaW9XeXJvaEUwZFpJUVdaLWJ2VzhwbF9PRnU2OU50OWUtWF9sRGhJTGxob2xpY3cxVTlKWUR2YjU4d0k2Sy04Q05aNEZocFgwWWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1KeE5DNzRWZ1ZIZ2VlVzdlQ1JGY01NRFNNUWlVTkYzaW9XeXJvaEUwZFpJUVdaLWJ2VzhwbF9PRnU2OU50OWUtWF9sRGhJTGxob2xpY3cxVTlKWUR2YjU4d0k2Sy04Q05aNEZocFgwWWc?oc=5\" target=\"_blank\">אלקטרה חוברת לסימנס במכרז הרכבות של המטרו, בהיקף של כ-30",
+  "date": "2026-12-01T17:42:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "a248f354a57fd4da",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -328,6 +504,17 @@
   "date": "2026-12-01T17:40:00.000Z",
   "fetched": "2026-12-01T18:03:16.982Z",
   "fromCloud": "2026-12-01T1803.json"
+ },
+ {
+  "id": "7e7dcdd4c825bf8d",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Nuclear threats are not deterring anyone anymore",
+  "link": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
+  "summary": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
+  "date": "2026-12-01T17:37:50.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "9421d8a8a5cc887d",
@@ -427,6 +614,17 @@
   "date": "2026-12-01T17:25:00.000Z",
   "fetched": "2026-12-01T18:03:16.982Z",
   "fromCloud": "2026-12-01T1803.json"
+ },
+ {
+  "id": "faf9e04829c9ed68",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שיא חדש בסייבר מאנדיי: האמריקאים הוציאו 15.6 מיליארד דולר ביום אחד - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTa3M3cDQzOS1rYzFnZnJBQ0o3cm44TG1Rb0dDcUxSeEhkZnp3YlJPUUYyeExhUDU5R2syYnM0TVdKd0RpQW1CQWFwVnZTWU1OMzZtSjkwV1ZaWUc1X3Vidml6bmhLMDlnMk5qM2ZrUTk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBTa3M3cDQzOS1rYzFnZnJBQ0o3cm44TG1Rb0dDcUxSeEhkZnp3YlJPUUYyeExhUDU5R2syYnM0TVdKd0RpQW1CQWFwVnZTWU1OMzZtSjkwV1ZaWUc1X3Vidml6bmhLMDlnMk5qM2ZrUTk?oc=5\" target=\"_blank\">שיא חדש בסייבר מאנדיי: האמריקאים הוציאו 15.6 מיליארד דול",
+  "date": "2026-12-01T17:21:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "acbf71a7829e60b3",
@@ -570,6 +768,28 @@
   "date": "2026-12-01T17:00:00.000Z",
   "fetched": "2026-12-01T19:03:14.427Z",
   "fromCloud": "2026-12-01T1903.json"
+ },
+ {
+  "id": "06ac25018d6c56bc",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בלי טופס W-8BEN, ארה\"ב לוקחת 30% מהדיבידנד במקום 25% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ad2l4eFdEVkVlQkJkVHZkLUVwNWN4c2xjZFI0OGtFZHdMS0Z0OHJ6Q010V0JkN1dxUE5pUWZ5M1FIbVFnTktSTm50MGVWSUZTNlBVcVh3MDVHRkZRME1hM25GbUdFcUU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ad2l4eFdEVkVlQkJkVHZkLUVwNWN4c2xjZFI0OGtFZHdMS0Z0OHJ6Q010V0JkN1dxUE5pUWZ5M1FIbVFnTktSTm50MGVWSUZTNlBVcVh3MDVHRkZRME1hM25GbUdFcUU?oc=5\" target=\"_blank\">בלי טופס W-8BEN, ארה\"ב לוקחת 30% מהדיבידנד במקום 25%</a>&nbsp;&nbsp;",
+  "date": "2026-12-01T17:00:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "7042f092a979832f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "REXEL: Rexel completes the acquisition of GCG - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUFyM3h0aTB4ajVXRTVsWkZYRkt2REZtcHF5b005VE5GdENJdlNLSVp2TmNsczFvUWgzLWotaU9mVldOZzJIX2RVUWZoR0VwREV2OHBfQ1E0MmR5ZElZaW85UndKSGZDRE5CNE9WaG8wOG4wdWxRcTVNZjdKRElPRGczTHlsV3JYU0dpV2k0WDM4dUJlM0IxYnRIZTRrNjhuNUJhdA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUFyM3h0aTB4ajVXRTVsWkZYRkt2REZtcHF5b005VE5GdENJdlNLSVp2TmNsczFvUWgzLWotaU9mVldOZzJIX2RVUWZoR0VwREV2OHBfQ1E0MmR5ZElZaW85UndKSGZDRE5CNE9WaG8wOG4wdWxRcTVNZjdKRElPRGczTHlsV3JYU0dpV2k0WDM4dUJlM0IxYnRIZTRrNjhuNUJhdA?oc=5\" t",
+  "date": "2026-12-01T17:00:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "388eab68d7b5bf91",
@@ -990,6 +1210,17 @@
   "fromCloud": "2026-12-01T1633.json"
  },
  {
+  "id": "5297f5fe90ec594c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הדחייה של אנתרופיק היא מסר לוושינגטון לא פחות מצעד בטיחות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04MDNZd2xrdGxEY0pYeldDeGlTQTIxNlpUMUlyMmRxZ1Z6bVpvT2ZhRVZwOGV1OE9lSnhBR1NWRjFwM2pWUklBTG15Qm5US19QZkVMcU0xZ01OdWR2bzhwTGxYVVZkeFRv?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE04MDNZd2xrdGxEY0pYeldDeGlTQTIxNlpUMUlyMmRxZ1Z6bVpvT2ZhRVZwOGV1OE9lSnhBR1NWRjFwM2pWUklBTG15Qm5US19QZkVMcU0xZ01OdWR2bzhwTGxYVVZkeFRv?oc=5\" target=\"_blank\">הדחייה של אנתרופיק היא מסר לוושינגטון לא פחות מצעד בטיחות</a>&nbsp;",
+  "date": "2026-12-01T16:03:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "ece42197d79dfc1a",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -1109,6 +1340,39 @@
   "date": "2026-12-01T15:51:00.000Z",
   "fetched": "2026-12-01T16:33:21.313Z",
   "fromCloud": "2026-12-01T1633.json"
+ },
+ {
+  "id": "8485622651e991f7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Navy Talent Acquisition Group San Antonio Welcomes New Commanding Officer [Image 1 of 4] - DVIDS",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3NWSEFDVUdEVjJ5T0tZU2xwd05hY1cwMzJLc3RMVzJrLTY2c1NfY29BTTZYQWtCZTVCZzR2SDJvVWN1cWR5OTR1VnpaTGl2NG5vckd4ZWJUUjVvS3otZHg0dlpuZ29wLXFZWFRCa3EwQktjWHdYRV9ac2ZnU3N0VjJiTTgwb3FJMWZyQ2V3ay05czM5eFJubWpzakd0eGkyLXJTMGpvM1h6XzhYaTdkU2otaw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3NWSEFDVUdEVjJ5T0tZU2xwd05hY1cwMzJLc3RMVzJrLTY2c1NfY29BTTZYQWtCZTVCZzR2SDJvVWN1cWR5OTR1VnpaTGl2NG5vckd4ZWJUUjVvS3otZHg0dlpuZ29wLXFZWFRCa3EwQktjWHdYRV9ac2ZnU3N0VjJiTTgwb3FJMWZyQ2V3ay05czM5eFJubWpzakd0eGkyLXJTMGpvM1h6Xz",
+  "date": "2026-12-01T15:51:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "3c62ec767f9f9db2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Navy Talent Acquisition Group San Antonio Welcomes New Commanding Officer [Image 3 of 4] - DVIDS",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmhJdGU0VU02THBTVkV5UjY3VjZIY3lDb3J3RnNmRUJrX2VFUnVGSTZyd3h2RV93QkZHUU5rRXBmSDdyX2VXWjJsTkdkSDNwaU9NNDdPUXVZM3IyUHVxQ1dULU1JR2lJOXh6VVNZMXZjcDRZR1pLYlpwOU9rSHlIdU9BU0o2cklzSGZDNDRHVGlqZlpfVnpjN0hqa0I5RHNKOU1DN1pnWlZCTnd3WmNodG9Kdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmhJdGU0VU02THBTVkV5UjY3VjZIY3lDb3J3RnNmRUJrX2VFUnVGSTZyd3h2RV93QkZHUU5rRXBmSDdyX2VXWjJsTkdkSDNwaU9NNDdPUXVZM3IyUHVxQ1dULU1JR2lJOXh6VVNZMXZjcDRZR1pLYlpwOU9rSHlIdU9BU0o2cklzSGZDNDRHVGlqZlpfVnpjN0hqa0I5RHNKOU1DN1pnWlZCTn",
+  "date": "2026-12-01T15:51:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "353ab3022153b757",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Navy Talent Acquisition Group San Antonio Welcomes New Commanding Officer [Image 2 of 4] - DVIDS",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWExEUVg5bUhSUS1mRl81RzA1aHBkRUN3THJCOF9BSzhEdmpqZkxweE5uQkk5VGpPV3h1OU9pNjV3R3RJaVc4RVQ4bjQ5RWxmSzF5SU5yYXg4SzVtWmhDWTlJN1dPeUxvZTYyYjI3b2JleERkU3RhWkkyMi1VMXhVSHNaMDVacHNCZ0gyS3BZWk9yRHJ5QVduamNwNnJmNDcwWmlGb1VURmI1a21ZWE1MdXp6SQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPWExEUVg5bUhSUS1mRl81RzA1aHBkRUN3THJCOF9BSzhEdmpqZkxweE5uQkk5VGpPV3h1OU9pNjV3R3RJaVc4RVQ4bjQ5RWxmSzF5SU5yYXg4SzVtWmhDWTlJN1dPeUxvZTYyYjI3b2JleERkU3RhWkkyMi1VMXhVSHNaMDVacHNCZ0gyS3BZWk9yRHJ5QVduamNwNnJmNDcwWmlGb1VURmI1a2",
+  "date": "2026-12-01T15:51:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "c63802544bc2accb",
@@ -1538,6 +1802,17 @@
   "date": "2026-12-01T15:13:00.000Z",
   "fetched": "2026-12-01T18:33:22.371Z",
   "fromCloud": "2026-12-01T1833.json"
+ },
+ {
+  "id": "1e34e0cd6ad88151",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ג'נסן הואנג נחקר בקונגרס על הקשר לבכירה החשודה בריגול לטובת סין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oMXo5THZxMjRRUkVUVjh0SXdzM0JzV1RVbUFOQlhHVTFaSUltTjNkUGJFZTRDN2U1bkpMWGtRZTNHY0pINmRoa2tOTWhMTmNXQ2dPVktoa2VNVEhuQTdSR0dlbER0Ty1xOEFaOTFDcDM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5oMXo5THZxMjRRUkVUVjh0SXdzM0JzV1RVbUFOQlhHVTFaSUltTjNkUGJFZTRDN2U1bkpMWGtRZTNHY0pINmRoa2tOTWhMTmNXQ2dPVktoa2VNVEhuQTdSR0dlbER0Ty1xOEFaOTFDcDM?oc=5\" target=\"_blank\">ג'נסן הואנג נחקר בקונגרס על הקשר לבכירה החשודה בריגול לט",
+  "date": "2026-12-01T15:13:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "d578eff6730a7fb3",
@@ -2519,6 +2794,17 @@
   "fromCloud": "2026-12-01T1733.json"
  },
  {
+  "id": "5c4d147373d24cfd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "NOVAGOLD Completes Acquisition of Donlin Gold, Consolidating 100% Ownership of an Asset Projected to be America’s Largest Single Gold Mine¹ - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2JlRVY3S0kyQV9xRzdxeE1BY0tfOTkwRm1FWmRITG9CSGRDUzUwRmUyZ2JYdjkwMl9HX3ZISHJ6TGN6ZmY5ZWZQcmdKUmNnTnVSczlmUWp0d1I5SmF6Y0ZPX2w0TzJQQ0RLVEpzWFJ3MXk3XzZxb2pJTUZTV0E5TmxoUUZXMDF1U1B2NzhpYXVrNjVSa0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2JlRVY3S0kyQV9xRzdxeE1BY0tfOTkwRm1FWmRITG9CSGRDUzUwRmUyZ2JYdjkwMl9HX3ZISHJ6TGN6ZmY5ZWZQcmdKUmNnTnVSczlmUWp0d1I5SmF6Y0ZPX2w0TzJQQ0RLVEpzWFJ3MXk3XzZxb2pJTUZTV0E5TmxoUUZXMDF1U1B2NzhpYXVrNjVSa0E?oc=5\" target=\"_blank\">NOVA",
+  "date": "2026-12-01T14:00:00.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
+ },
+ {
   "id": "bfd6f9039223d8ab",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2817,6 +3103,17 @@
   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3OW5OMkdhN1lUaXdhS2RieVB4ZmoyaXZiT0s5UHhTeTN2ZGh3aUJ0dzhKTmxIYUhWNHE0Tk02b1k0Q1RuR3l5ckl4SXdaQlRiSnY4cTAzUVZpNG9XcEVFbURscGJyMldP?oc=5\" target=\"_blank\">רבולוט מתקרבת להשקה בישראל: חוברה למערכות התשלומים המרכזיות במשק</a",
   "date": "2026-12-01T13:10:00.000Z",
   "id": "51ae2a9c6eb844dd"
+ },
+ {
+  "id": "6c4b5d40710294a7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "French GP Eiffel leaps into North America with GDEV acquisition - Infrastructure Investor",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0RfTzlobFJZM0N3b3ROT2Jta1RUUVMxS3gzRGFwSmhYc3BnczMwb2FWdUh3LU00Z3NhZW5sYkp5T2VsNXZLb1pDUTJwNUYxV0ZhbVdYUGxtTzZwZUhtR25PdWVEdWFFT3NqUm9EM0pVekZGVnNpQURrNFZSY2lsdnJqMnlkbi01ZGhCaHMxVzRISy1KOTFUTmNvai0xb0hjSHFhRTZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0RfTzlobFJZM0N3b3ROT2Jta1RUUVMxS3gzRGFwSmhYc3BnczMwb2FWdUh3LU00Z3NhZW5sYkp5T2VsNXZLb1pDUTJwNUYxV0ZhbVdYUGxtTzZwZUhtR25PdWVEdWFFT3NqUm9EM0pVekZGVnNpQURrNFZSY2lsdnJqMnlkbi01ZGhCaHMxVzRISy1KOTFUTmNvai0xb0hjSHFhRTZB?oc=5\"",
+  "date": "2026-12-01T13:05:21.000Z",
+  "fetched": "2026-12-01T19:33:15.655Z",
+  "fromCloud": "2026-12-01T1933.json"
  },
  {
   "id": "b9ef50bc36993cb9",
