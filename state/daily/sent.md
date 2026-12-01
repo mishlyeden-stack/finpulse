@@ -160,3 +160,5 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261129-06 | שולי רווח גולמי \| כדאי להכיר — מנגנון gross margin ומה זה אומר לעסקי ביצוע \| — | https://www.investopedia.com/terms/g/gross_profit_margin.asp | Daily 29.11 (כדאי להכיר) | — | 📰 |
 | S-20261201-R549d | אנבידיה / מפעלי AI ישראל / 200 אלף GPU / 2030 | https://www.pc.co.il/featured/462476/ | Live RSS 2026-12-01 09:54 | — | 🔴 |
 | S-20261201-R2d8f | פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026 | https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/ | Live RSS 2026-12-01 09:54 | — | 🔴 |
+| S-20261201-R424a | בנק הפועלים / אזהרת סנקציות / ועידת ישראל לעסקים / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001565702#utm_source=RSS | Live RSS 2026-12-01 12:23 | — | 🔴 |
+| S-20261201-R53a9 | שקל / התחזקות חדה / דולר 3.25 / דצמבר 2026 | https://www.bizportal.co.il/forex/news/article/20051183 | Live RSS 2026-12-01 12:23 | התפתחות | 🔴 |
