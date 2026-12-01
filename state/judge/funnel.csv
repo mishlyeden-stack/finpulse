@@ -6309,3 +6309,8 @@ time,type,round,items_in_call,input_chars,flagged,noise,event_key,level,score,im
 2026-12-01 08:34,event,1,,,,,שווקים ישראל / פתיחת מסחר / דצמבר 2026,yellow,6,5,0,below_display_floor,0,פתיחת מסחר ת״א: עליות טכנולוגיה  שקל יציב אחרי ירידה של 5% בנובמבר
 2026-12-01 08:34,event,1,,,,,קלוד / חולשות הצפנה מתקדמת / דצמבר 2026,yellow,6,5,0,below_display_floor,0,קלוד מצא חולשות בהצפנה מתקדמת: אין איום מיידי
 2026-12-01 08:34,event,1,,,,,ישראייר / תוצאות רבעוניות + תשלום מראש איסתא / דצמבר 2026,learn,7,4,0,below_display_floor,0,ישראייר: מטיסה יותר  מרוויחה פחות לנוסע – ואיסתא שילמה 86.5 מיליון דולר מראש על מושבים
+2026-12-01 09:04,judge,1,12,15501,4,7,,,,,,,,
+2026-12-01 09:04,event,1,,,,,בנק הבינלאומי / תקלה באפליקציה ואתר / דצמבר 2026,yellow,5,4,0,below_display_floor,0,תקלה בבנק הבינלאומי: לקוחות מדווחים על בעיה בגישה לאפליקציה ולאתר
+2026-12-01 09:04,event,1,,,,,OVHcloud / מינוי CFO חדש / דצמבר 2026,yellow,5,3,0,below_display_floor,0,OVHcloud ממנה CFO חדש: ז׳אן-פרנסואה לנדרי
+2026-12-01 09:04,event,1,,,,,HUBER+SUHNER / רכישת Connected Intelligence / דצמבר 2026,yellow,6,4,0,below_display_floor,0,HUBER+SUHNER משלימה רכישת Connected Intelligence - הרחבה לתחום הקישוריות החכמה
+2026-12-01 09:04,event,1,,,,,Hoffmann / הצעת רכישה Townsquare 30 מיליון דולר / דצמבר 2026,yellow,5,2,0,below_display_floor,0,הופמן מציע 30 מיליון דולר לרכישת Townsquare לאחר שהצעה קודמת נדחתה
