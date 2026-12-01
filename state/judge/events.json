@@ -1,40 +1,5 @@
 [
  {
-  "key": "אלביט | תחזית 2027 — צמיחה 17% + פיצוי משב״ט | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794913651906,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Optimizely | פגיעות מנוצלת — נוזקות באתרי BBC, CNN, Zoom | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794913651906,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מזרחי טפחות | אובדן נתח משכנתאות — שוק גדל 12%, מזרחי 2% | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794917288132,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מורגן סטנלי | המלצת מקסימום חשיפה — S&P 500 יעלה 15%+ עד סוף 2027 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794917288132,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טבע | כניסה למדד ראסל 1000 — ביקוש פסיבי למניה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794917288133,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Home Depot | CFO הופך CEO + עדכון תחזית FY26 | נובמבר 2026",
   "level": "learn",
   "first": 1794920828786,
@@ -2796,6 +2761,62 @@
   "key": "אייר קנדה / חזרה לישראל / עלייה 30% במחיר / דצמבר 2026",
   "level": "yellow",
   "first": 1796123236337,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בזק / מיזוגים ורכישות / כבלים תת-ימיים וחוות שרתים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915157,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Top Integrators 2026 / שווקים אנכיים / AV Network / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915157,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "React2Keys / גניבת 50,000 קרדנציאלים / ניצול React2Shell / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915157,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קנדה / מתקפת סייבר AI-Assisted על ממשלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915157,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוקראינה / מיזוג פלטפורמות AI ליירוט רחפנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915158,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ISE 2027 / תוכן ותחומים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915158,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רגולציה / קרנות גידור נאמנות / חובת השקעה 2 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915158,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "עיראק / הכחשת פרישה מאופ״ק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796126915158,
   "sentLive": false,
   "candidate": true
  }
