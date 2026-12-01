@@ -162,3 +162,4 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261201-R2d8f | פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026 | https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/ | Live RSS 2026-12-01 09:54 | — | 🔴 |
 | S-20261201-R424a | בנק הפועלים / אזהרת סנקציות / ועידת ישראל לעסקים / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001565702#utm_source=RSS | Live RSS 2026-12-01 12:23 | — | 🔴 |
 | S-20261201-R53a9 | שקל / התחזקות חדה / דולר 3.25 / דצמבר 2026 | https://www.bizportal.co.il/forex/news/article/20051183 | Live RSS 2026-12-01 12:23 | התפתחות | 🔴 |
+| S-20261201-R7dc2 | ישראל / שקל מתחזק + בורסה זינקה / איזנקוט הסכמים קואליציוניים / דצמבר 2026 | https://www.ynet.co.il/economy/article/hyintvhy7g | Live RSS 2026-12-01 15:23 | — | 🔴 |
