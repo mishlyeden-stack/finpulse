@@ -158,3 +158,5 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261129-04 | תקציב המשכי \| ישראל ללא תקציב 2027 — פער 80 מיליארד שקל, מכרזים חדשים קפואים \| 11.2026 | https://www.calcalistech.com/ctechnews/article/z3g4nx8j4 | Daily 29.11 (כדאי להבין) | — | 🧠 |
 | S-20261129-05 | Traeger CFO \| בונוס שימור $270K + עזיבה 8 חודשים אחר כך — $403M הלוואה ל-2028 \| 19.11.2026 | https://www.cfodive.com/news/traeger-cfo-resigns-months-retention-bonus-award-compensation/875778/ | Daily 29.11 (כדאי לחשוב) | — | 🎓 |
 | S-20261129-06 | שולי רווח גולמי \| כדאי להכיר — מנגנון gross margin ומה זה אומר לעסקי ביצוע \| — | https://www.investopedia.com/terms/g/gross_profit_margin.asp | Daily 29.11 (כדאי להכיר) | — | 📰 |
+| S-20261201-R549d | אנבידיה / מפעלי AI ישראל / 200 אלף GPU / 2030 | https://www.pc.co.il/featured/462476/ | Live RSS 2026-12-01 09:54 | — | 🔴 |
+| S-20261201-R2d8f | פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026 | https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/ | Live RSS 2026-12-01 09:54 | — | 🔴 |
