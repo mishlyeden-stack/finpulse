@@ -1,5 +1,126 @@
 [
  {
+  "id": "b2ac908127503607",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CREDIT ACCEPTANCE CORP (0000885550) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/885550/000088555026000214/0000885550-26-000214-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0000885550-26-000214 <b>Size:</b> 3 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 8.01: ",
+  "date": "2026-12-01T21:01:51.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "fccbdf88236deffb",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Midland States Bancorp, Inc. (0001466026) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926133326/0001104659-26-133326-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0001104659-26-133326 <b>Size:</b> 265 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-01T21:01:14.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "3b7dff0245036c9d",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226054838/0001493152-26-054838-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0001493152-26-054838 <b>Size:</b> 237 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-01T21:01:12.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "039ea32b863d08ab",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Macquarie Infrastructure Income Opportunities Fund (0002050809) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2050809/000119312526483670/0001193125-26-483670-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0001193125-26-483670 <b>Size:</b> 2 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
+  "date": "2026-12-01T21:00:15.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "cbcaa1ffd1177ac5",
+  "source": "Federal Reserve",
+  "group": "global-official",
+  "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+  "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+  "date": "2026-12-01T21:00:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "a81e819a2def3d8e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Fiduciary Services Group Makes Fourth TPA Acquisition of 2026, Plans Faster Deal Pace Next Year - AdvisorHub",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORVlKN2RrOGdYVjBrV3hZWUVVSzU0cVd0R214T0FGNTVfTXZwWnJWUDdWbGhfTmNYNmFwMXB3NWlvV0lQNTNNbkdmWV95MW9pMDQ5SGQ2WTlXUUhSMnZWMVZaNVpKVmFUbHVTQmVVaV82X1NzQ2lrM2l4M3BzV20wOTlSU2xTNnQzREZnNVZjTkFqdjd4MEhWTUlfN2RkV1NkOWNtcHNKNTZGMnRuR2RsUy1ULVRYenJfTFRpOVVBRjF3cHp0b1RrSkNINko?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxORVlKN2RrOGdYVjBrV3hZWUVVSzU0cVd0R214T0FGNTVfTXZwWnJWUDdWbGhfTmNYNmFwMXB3NWlvV0lQNTNNbkdmWV95MW9pMDQ5SGQ2WTlXUUhSMnZWMVZaNVpKVmFUbHVTQmVVaV82X1NzQ2lrM2l4M3BzV20wOTlSU2xTNnQzREZnNVZjTkFqdjd4MEhWTUlfN2RkV1NkOWNtcHNKNTZGMn",
+  "date": "2026-12-01T20:55:25.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "2346d9efd6c37dc5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Macquarie Infrastructure Fund, L.P. (0002079966) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2079966/000119312526483664/0001193125-26-483664-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0001193125-26-483664 <b>Size:</b> 178 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-01T20:52:54.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "2b6f39a0973b6366",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Versiti adds new executive to leadership team - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWp4VTQ3Zm1ONW9HM3FwSUlxaVp1LUlTZ0pxd0VTVjZhWGlISndvMUtzZUUzWk5oMnF1aVU5enpxYWl6Z08zLXFhS3FNVnFxQnZOTkk1djIwMktnMGNpU3FLUXhmT2htTUktYmNsb19icm84em13ZExVM3NZUVppUkhPWUsxbkJNcFAwQ1JsMU1GWkptVUpQMTB5TEtmdHBkZkpWdWpR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWp4VTQ3Zm1ONW9HM3FwSUlxaVp1LUlTZ0pxd0VTVjZhWGlISndvMUtzZUUzWk5oMnF1aVU5enpxYWl6Z08zLXFhS3FNVnFxQnZOTkk1djIwMktnMGNpU3FLUXhmT2htTUktYmNsb19icm84em13ZExVM3NZUVppUkhPWUsxbkJNcFAwQ1JsMU1GWkptVUpQMTB5TEtmdHBkZkpWdWpR?oc=5\"",
+  "date": "2026-12-01T20:52:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "c8e0a2bec353edd6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Smith+Nephew Announces New CFO - HME Business",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1COGI4cHFsSV9XT3BaVXlTNUpOblN2ci1HSmxTUERLeFpnZkQ5R1RvZTdsaTZOSGw5bzdVS0hCOW92a00zYktCT1FnQy1NQUMxUVRIdFFYNGUteDFWbVJHQ0JqTVBCUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1COGI4cHFsSV9XT3BaVXlTNUpOblN2ci1HSmxTUERLeFpnZkQ5R1RvZTdsaTZOSGw5bzdVS0hCOW92a00zYktCT1FnQy1NQUMxUVRIdFFYNGUteDFWbVJHQ0JqTVBCUQ?oc=5\" target=\"_blank\">Smith+Nephew Announces New CFO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">H",
+  "date": "2026-12-01T20:50:53.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "fbd29bcde06627d1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Signature Aviation Expands UK Footprint With Global Trek Acquisition - Aviation Week",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3hoU2ZFdVNTdW92bjZSR25YVktQaUNLeWdPVnI0aEpBeXRTdlRKdk1kQ2pPYzQwbDVLb253S2x4cDBET3A0V3ZYYk0zdUZSOXBnMGZYSDBYb0Q1TlJidEtta3BJdXVpanJFNm1pdHpDNDloRkl2a3NnbFI0a2RYQktfNUNlTUhmMTRuN0p1RTFkTHNSb0ZUc1FhZndtSkFvOU51U20wUjBfTkxZZ0lIZWZ0Smx3ME5kV2c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3hoU2ZFdVNTdW92bjZSR25YVktQaUNLeWdPVnI0aEpBeXRTdlRKdk1kQ2pPYzQwbDVLb253S2x4cDBET3A0V3ZYYk0zdUZSOXBnMGZYSDBYb0Q1TlJidEtta3BJdXVpanJFNm1pdHpDNDloRkl2a3NnbFI0a2RYQktfNUNlTUhmMTRuN0p1RTFkTHNSb0ZUc1FhZndtSkFvOU51U20wUjBfTk",
+  "date": "2026-12-01T20:40:18.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "d2f52d9a96c5b78a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FarmTogether Closes on its First Avocado Grove Acquisition for $3.6M - Agriculture Investment Marketplace",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWZad2ZNaVFfTHo5OGszLUVtX1JKQ3BabndKN0c1YlpYNVVBMVA0X1VaUHhHd2E4N2tIOGRQSGxjRVdkdHdLYUZrTGhWR3pIVzNsZGhDcFkxM2RBUGFELXdHVi1ybV9yYmtoR2Y3dTJjWW9VR1N4V2VmNzdmYkFXbGJHV3FNUDNUYUFFUjFDOWFHSVptdEVKYms2Vk5jVjBYWXhYbQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWZad2ZNaVFfTHo5OGszLUVtX1JKQ3BabndKN0c1YlpYNVVBMVA0X1VaUHhHd2E4N2tIOGRQSGxjRVdkdHdLYUZrTGhWR3pIVzNsZGhDcFkxM2RBUGFELXdHVi1ybV9yYmtoR2Y3dTJjWW9VR1N4V2VmNzdmYkFXbGJHV3FNUDNUYUFFUjFDOWFHSVptdEVKYms2Vk5jVjBYWXhYbQ?oc=5\" t",
+  "date": "2026-12-01T20:39:30.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
   "id": "e31b2c148e8ab622",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +130,50 @@
   "date": "2026-12-01T20:32:31.000Z",
   "fetched": "2026-12-01T20:33:12.716Z",
   "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "555f8670435edb3a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSi1JQi1FaFlaVmd0QkQ4aFUyaHZ5RUlMVXQ3WGhtbERxSU1oTm83alpDS1ljU2J2b29PYzBsWnpYUndxVTVTTFFzdWlMYlNhbXZvd3JBd3BTNEc4eHA3TGh2RlNWanN0Smk3Nzc0LVAwaEwyZG1lUkR0bnFGd0dMeHZZbXZURVV6TVJ5b0xsR2I5VE1OWkdFUWRBZlR3NHNtNno3OFlxaFNQXzFHbGdXLWpIUm1RTVQ4S0RNN3J3RVRERURoRnRGbdIBzgFBVV95cUxQM09JcXVOTm81cWZNUW5XdVR3dHFRZGx0VXhxMk13M0E3OEl0TGJOZFI3bGdBZ2J6VTN2M2hTZ0R2S184R3o3MThwYi02ZW5LRThxUEgwUDdpc2FXYmNVVi0tMVRzRmEzOTFraTZEa0JQN3U2LVFYUk9kME1FMHlYOHBJNHZmc2NtdndBengzQzdXRkVjMFNMNHRlUlZnMUJKcklYOUgyMG04Vm4xZkNlb1A2a0ZzS0d5b2F0MXdCS1lLZm9xSEVZVmJ1czJnZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSi1JQi1FaFlaVmd0QkQ4aFUyaHZ5RUlMVXQ3WGhtbERxSU1oTm83alpDS1ljU2J2b29PYzBsWnpYUndxVTVTTFFzdWlMYlNhbXZvd3JBd3BTNEc4eHA3TGh2RlNWanN0Smk3Nzc0LVAwaEwyZG1lUkR0bnFGd0dMeHZZbXZURVV6TVJ5b0xsR2I5VE1OWkdFUWRBZlR3NHNtNno3OFlxaFNQXz",
+  "date": "2026-12-01T20:32:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "c91440e13d78333f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "MDA Space Completes Acquisition of Blue Canyon Technologies as MDA Space USA - satnews.com",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3ZrYTA3Y29zMW90SWhlQUVLZ2ZwYUlUdEtlUXJsdGM2YlJVb2hDSE9TUFdtLWQ2UGp2dGFzdHhUSGl5ZFFVelk2bm9XMzY4QjJnNFBPLXJ6d3NXRXhxRmRMcThsQ0c3dWo0M3VfeERMZU5IQmxSWXlyRGM3dzNiRU1XVmlKZGk5cUVReUxmVldMVGprQVRjVDUwSThDY3psMGZlN1RnSUw4bHpk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3ZrYTA3Y29zMW90SWhlQUVLZ2ZwYUlUdEtlUXJsdGM2YlJVb2hDSE9TUFdtLWQ2UGp2dGFzdHhUSGl5ZFFVelk2bm9XMzY4QjJnNFBPLXJ6d3NXRXhxRmRMcThsQ0c3dWo0M3VfeERMZU5IQmxSWXlyRGM3dzNiRU1XVmlKZGk5cUVReUxmVldMVGprQVRjVDUwSThDY3psMGZlN1RnSUw4bH",
+  "date": "2026-12-01T20:30:12.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "e8362d975bdd428f",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "דיסקונט יעמוד בדדליין? בנק ירושלים בוחן רכישת מניות בכאל - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Y3VmQ2FyQ21iNlFxVml0bmctbzRYS1JZR3lWQ0ZiNGpTaC1TUy1ORmc4Rmx4NkNFUUN4SGRkTkM0dk42dVdxeGVxRTA1MEZVNk9MVGsweGtUMEY2ekxFdWZvdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Y3VmQ2FyQ21iNlFxVml0bmctbzRYS1JZR3lWQ0ZiNGpTaC1TUy1ORmc4Rmx4NkNFUUN4SGRkTkM0dk42dVdxeGVxRTA1MEZVNk9MVGsweGtUMEY2ekxFdWZvdw?oc=5\" target=\"_blank\">דיסקונט יעמוד בדדליין? בנק ירושלים בוחן רכישת מניות בכאל</a>&nbsp;&nbsp;<",
+  "date": "2026-12-01T20:30:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "5fe0aa7bbc3136b0",
+  "source": "The Economist – Finance & economics",
+  "group": "global-press",
+  "title": "China’s communists have too much faith in the stock market",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+  "summary": "They see share prices as a test of their “performance legitimacy”",
+  "date": "2026-12-01T20:29:23.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
  },
  {
   "id": "0879063463f1230f",
@@ -31,6 +196,39 @@
   "date": "2026-12-01T20:28:46.000Z",
   "fetched": "2026-12-01T20:33:12.716Z",
   "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "272d86ae1c1bb5d4",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "וולס פארגו מעריכה שהראלי ב-S&P 500 ייעצר סביב 7,500 נקודות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TN3Z0THBnb1Y2Q292cVRVbzlzMjVzQjRyUW92bGZBN1hKZG9fVjZfMTJ6Tzg2N3VpcWlxZkh1aWxOVW5qQzkxemxKc3pwVTBYeHBSM3ZaSjNfV1NvTmt3ZGRISzYyMGpObHJGUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1TN3Z0THBnb1Y2Q292cVRVbzlzMjVzQjRyUW92bGZBN1hKZG9fVjZfMTJ6Tzg2N3VpcWlxZkh1aWxOVW5qQzkxemxKc3pwVTBYeHBSM3ZaSjNfV1NvTmt3ZGRISzYyMGpObHJGUQ?oc=5\" target=\"_blank\">וולס פארגו מעריכה שהראלי ב-S&P 500 ייעצר סביב 7,500 נקודות</a",
+  "date": "2026-12-01T20:28:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "6df38c024b965063",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כרטיס סופרפליי פרימיום ייתן טיסה לניו יורק למי שיוציא 120 אלף שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwU1JnbXA3UGMyUHFSOW5veWtfS0hYT29VTTctR3A0Z2lpakY4NzFYYlYzS1JVMzFPTHo3RUZCeUI3cHZCZ18tbUN1ODVVX2U2YTRnWVk3clpzeklRWEIzUXpJN1ZIT3dOeHBZYzhWV0g1SXBqQmJ5VS1B?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBwU1JnbXA3UGMyUHFSOW5veWtfS0hYT29VTTctR3A0Z2lpakY4NzFYYlYzS1JVMzFPTHo3RUZCeUI3cHZCZ18tbUN1ODVVX2U2YTRnWVk3clpzeklRWEIzUXpJN1ZIT3dOeHBZYzhWV0g1SXBqQmJ5VS1B?oc=5\" target=\"_blank\">כרטיס סופרפליי פרימיום ייתן טיסה לניו יורק ",
+  "date": "2026-12-01T20:28:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "5ba6fb04cce881e1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הנגיד אמיר ירון צופה \"מפץ במערכת הפיננסית\" בשנתיים הקרובות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lMDFKS054cGx4TUJhMjFFall5M2taRzJudDFGSDFXYlJaVHBNY3R1U1pnME02OTdrM1NScHNtekowQ1NXTXlST0w0LWtNbXpfTngxckp0Y3k2VUpDZnZSaU1jT1VQbXhU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lMDFKS054cGx4TUJhMjFFall5M2taRzJudDFGSDFXYlJaVHBNY3R1U1pnME02OTdrM1NScHNtekowQ1NXTXlST0w0LWtNbXpfTngxckp0Y3k2VUpDZnZSaU1jT1VQbXhU?oc=5\" target=\"_blank\">הנגיד אמיר ירון צופה \"מפץ במערכת הפיננסית\" בשנתיים הקרובות</a>&nbsp",
+  "date": "2026-12-01T20:25:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
  },
  {
   "id": "9ee54f7733c93d5b",
@@ -152,6 +350,28 @@
   "date": "2026-12-01T19:48:00.000Z",
   "fetched": "2026-12-01T20:03:14.394Z",
   "fromCloud": "2026-12-01T2003.json"
+ },
+ {
+  "id": "be9274c77119757d",
+  "source": "The Economist – Finance & economics",
+  "group": "global-press",
+  "title": "Youngsters are AI-proofing their future careers",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+  "summary": "Even before the technology disrupts the jobs market, they are changing what they learn",
+  "date": "2026-12-01T19:47:54.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "cf818abbf4481d98",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Total Wine & More CFO Joins Vertosa Board of Directors - mg Magazine",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUtDTTFHYXJFVzdvaHgtRlhWemRLckVvZTVKRW1CZGZsTEt3TlJFbGx6aG1CTWFkSkx1OHdCSXFZb1MzRnBrN2lBT1JTeWw0elowVnlEd0Q3bndLbFQ2TzBkcVVQNGVRd25EdHptY2hnWHZaWnJ3QmlVM0ppU1BqUWxsTlNJRWEtV3lzaDJRZkdzeFhvLXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUtDTTFHYXJFVzdvaHgtRlhWemRLckVvZTVKRW1CZGZsTEt3TlJFbGx6aG1CTWFkSkx1OHdCSXFZb1MzRnBrN2lBT1JTeWw0elowVnlEd0Q3bndLbFQ2TzBkcVVQNGVRd25EdHptY2hnWHZaWnJ3QmlVM0ppU1BqUWxsTlNJRWEtV3lzaDJRZkdzeFhvLXc?oc=5\" target=\"_blank\">Tota",
+  "date": "2026-12-01T19:33:26.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
  },
  {
   "id": "8562aed8f103cb05",
@@ -451,6 +671,17 @@
   "fromCloud": "2026-12-01T1833.json"
  },
  {
+  "id": "6618958960e7f8fb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO says ‘everything still intact’ in first public remarks since Jensen Huang’s return - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTluSGpHV19CSzNrdk9waFNHR0hZTUVHMjloVlg2dnNqZXljM2lYZ2h2bEtqVUR1Ymx4WFBEdkQ4Nmg3emtTZEZtaG5iUjlTQkxhejc3VzU0Ylg1OW1xWHI1TnhaUTZEc1RNRWh4SjNHdEFRejlvbjdKV2EwN3hpZ2hUWjFmRmtOdVl5dHliNGNibWFYZExrZlZtQVFqcFk4NC1N?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTluSGpHV19CSzNrdk9waFNHR0hZTUVHMjloVlg2dnNqZXljM2lYZ2h2bEtqVUR1Ymx4WFBEdkQ4Nmg3emtTZEZtaG5iUjlTQkxhejc3VzU0Ylg1OW1xWHI1TnhaUTZEc1RNRWh4SjNHdEFRejlvbjdKV2EwN3hpZ2hUWjFmRmtOdVl5dHliNGNibWFYZExrZlZtQVFqcFk4NC1N?oc=5\" tar",
+  "date": "2026-12-01T18:20:11.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
+ },
+ {
   "id": "d357ed1554c0b21b",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -526,6 +757,17 @@
   "date": "2026-12-01T18:05:00.000Z",
   "fetched": "2026-12-01T19:33:15.655Z",
   "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "13872b1e77c46ecb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FlightSafety International Completes Acquisition of Acron Technologies’ Commercial Training Solutions - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFFfbjFBY01PMG1DUjByaU1TWUo2V2VLb1hTb2NRWjVuV0NGN0dEOW8wdERXdURKNVhzckYxdjNMQlBPdFAyZk5MT1JXRVNJWmliNGlLd0trWnFsalhLSmxRa3U1amRDajJUQXFDUFUwRXNNUjkxak1faktTMmRyb2huVDZfMTZtVmVZUlA1UkVRWDJSb1ItclI0bjNaSlVvMzFzc085S1hRUjBlM3g0YmlEcGRDWk1ncW9j?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFFfbjFBY01PMG1DUjByaU1TWUo2V2VLb1hTb2NRWjVuV0NGN0dEOW8wdERXdURKNVhzckYxdjNMQlBPdFAyZk5MT1JXRVNJWmliNGlLd0trWnFsalhLSmxRa3U1amRDajJUQXFDUFUwRXNNUjkxak1faktTMmRyb2huVDZfMTZtVmVZUlA1UkVRWDJSb1ItclI0bjNaSlVvMzFzc085S1hRUj",
+  "date": "2026-12-01T18:05:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
  },
  {
   "id": "9f95e8caf1477714",
@@ -768,6 +1010,17 @@
   "date": "2026-12-01T17:34:00.000Z",
   "fetched": "2026-12-01T18:03:16.982Z",
   "fromCloud": "2026-12-01T1803.json"
+ },
+ {
+  "id": "4676f38daa755b60",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ניאו צונחת בכ-10% - צופה ירידה בהכנסות ברבעון הרביעי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNEtBekE3QmdaMVVKcTJlZ1RiSG5xOVg3MUk4SVE4TmdzM1pUMmFFME8xLWhLNXFwOVJ2N0FzSEpRS05mZnloS3Z2SVFUMnAybFZ1TGxoNGc4UUhkUWVtbFp1R1pCdm9UZjVTUVFJd2o?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNEtBekE3QmdaMVVKcTJlZ1RiSG5xOVg3MUk4SVE4TmdzM1pUMmFFME8xLWhLNXFwOVJ2N0FzSEpRS05mZnloS3Z2SVFUMnAybFZ1TGxoNGc4UUhkUWVtbFp1R1pCdm9UZjVTUVFJd2o?oc=5\" target=\"_blank\">ניאו צונחת בכ-10% - צופה ירידה בהכנסות ברבעון הרביעי</a>",
+  "date": "2026-12-01T17:34:00.000Z",
+  "fetched": "2026-12-01T21:03:12.024Z",
+  "fromCloud": "2026-12-01T2103.json"
  },
  {
   "id": "ea3bb928e926966c",
