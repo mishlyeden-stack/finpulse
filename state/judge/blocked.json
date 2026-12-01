@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 381,
+  "ok": 383,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -12,7 +12,7 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 494,
+  "ok": 497,
   "blocked": 12
  },
  "news.google.com": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 150
+  "blocked": 151
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 49,
-  "blocked": 67
+  "blocked": 68
  },
  "ft.com": {
   "ok": 0,
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 35,
-  "blocked": 82
+  "blocked": 83
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 25
  },
  "calcalistech.com": {
-  "ok": 114,
+  "ok": 115,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -189,7 +189,7 @@
  },
  "mckinsey.com": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "wsj.com": {
   "ok": 0,

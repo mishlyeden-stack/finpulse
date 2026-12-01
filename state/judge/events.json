@@ -1,12 +1,5 @@
 [
  {
-  "key": "אלביט | פיצוי על עיכובי תשלום מהמדינה — ספקים קטנים ממתינים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794910006265,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלביט | תחזית 2027 — צמיחה 17% + פיצוי משב״ט | נובמבר 2026",
   "level": "yellow",
   "first": 1794913651906,
@@ -2740,6 +2733,48 @@
   "key": "ישראל / רישיון יצוא יחיד לכל מוצרי הצפנה / דצמבר 2026",
   "level": "yellow",
   "first": 1796112410914,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק הפועלים / אזהרת סנקציות / ועידת ישראל לעסקים / דצמבר 2026",
+  "level": "red",
+  "first": 1796119744926,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "שקל / התחזקות חדה / דולר 3.25 / דצמבר 2026",
+  "level": "red",
+  "first": 1796119744926,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "משרד הביטחון / דיבידנד ביטחון / תקציב ביטחון עולמי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796119744926,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / גזירות מס על חיסכון מעמד ביניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796119744926,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / גיוסי הון נובמבר / 940 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796119744926,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / קטאר / שבבי AI יותר מישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796119744926,
   "sentLive": false,
   "candidate": true
  }
