@@ -1,96 +1,5 @@
 [
  {
-  "key": "JPMorgan | עדכון פלטפורמת חובות לקבל (AR) — שחרור הון חוזר ללקוחות | נובמבר 2026",
-  "level": "learn",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב | כלל חדש — מרכזי נתונים חייבים לזהות משתמשים סופיים ממדינות אויב | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | מניות IT (מלם תים, מטריקס, וואן, חילן) — עלייה 50% + אזהרת AI על רווחיות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | גל פיטורים 2,000 עובדים בהייטק ובורסאיות — AI והתייעלות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ריבית דצמבר | האם העלאה תזרז מחזורי חוב קונצרני? | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד–וורש | הפד בוחן השפעת AI על הכלכלה האמריקאית — פוטנציאל בום ורעידה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מט״ח | אירו נפל מתחת ל-1.10 דולר לראשונה מאז אפריל 2025 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הואנג | תכנון מס — מ-51 מיליון ל-10.5 מיליארד דולר בנאמנויות צדקה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | ריבית גבוהה פוגעת בהיצע דירות — קבלנים מזהירים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "UniCredit–Commerzbank | האיחוד האירופי אישר רכישה ללא תנאים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב | תקלות בנקים גדולים — אלפי לקוחות מדווחים על קשיי גישה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "זהב | גולדמן: הזהב יחזור לשיא בעוד כשנתיים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנתרופיק | ביטקוין מאבד גובה לקראת ההנפקה — תבנית שחזרה על עצמה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794890474328,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אירלנד | משטרה רוכשת טכנולוגיה ישראלית נגד רחפנים למרות הצהרת חרם | נובמבר 2026",
   "level": "yellow",
   "first": 1794890801458,
@@ -2860,7 +2769,7 @@
   "level": "red",
   "first": 1796098607809,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026",
@@ -2901,6 +2810,34 @@
   "key": "חד קרן AI רפואי / אירוע אבטחה שני / דצמבר 2026",
   "level": "yellow",
   "first": 1796098607810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נגיד בנק ישראל / סנקציות + רבולוט + צמיחה / ועידת ישראל לעסקים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796099877323,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / תשואות אג״ח עולות / קראת דוח תעסוקה וריבית פד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796099877324,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשתות 4G/5G פרטיות / 9600 ברחבי העולם / 135 מדינות / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796100213722,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנט / תיק אוצר / דרישות ורפורמות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796100379153,
   "sentLive": false,
   "candidate": true
  }
