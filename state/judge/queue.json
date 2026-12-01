@@ -1,5 +1,71 @@
 [
  {
+  "id": "e31b2c148e8ab622",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Next Technology Holding Inc. (0001784970) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026125441/0001213900-26-125441-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-01 <b>AccNo:</b> 0001213900-26-125441 <b>Size:</b> 209 KB <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 8.01: Other Events",
+  "date": "2026-12-01T20:32:31.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "0879063463f1230f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO Colette Kress speaks up about recent leadership tumult: ‘A very interesting couple of weeks’ - Fortune",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3FsYlhZc1hqTVN4NVZkdDRTcWhnQnVad3hjeVJuXzVSZW1kbk9wMGVHc1R2ZFY1Nk1jdUs2d3pIYzlIcEkyOVBrczdtZXBsWVZPRzdBRHpmN3k3UDkwT3dlRWZTTFYydXNmN1NnVFRfVHVXc242RkhNUy11RUFFaW11eTYxZUVlVjNrcVlXaWdXUzdxU280YS1FTTB1YzN0b2o5TmlRTGdnN2FPUnh0cmYwX24wN1hfUndnRHlZdWxWd3B1WGxNX25DZFc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3FsYlhZc1hqTVN4NVZkdDRTcWhnQnVad3hjeVJuXzVSZW1kbk9wMGVHc1R2ZFY1Nk1jdUs2d3pIYzlIcEkyOVBrczdtZXBsWVZPRzdBRHpmN3k3UDkwT3dlRWZTTFYydXNmN1NnVFRfVHVXc242RkhNUy11RUFFaW11eTYxZUVlVjNrcVlXaWdXUzdxU280YS1FTTB1YzN0b2o5TmlRTGdnN2",
+  "date": "2026-12-01T20:29:00.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "8b071c213c4843bc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Clearcover promotes CFO Kemp to president - The Insurer",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaHR6ZlRDbVNJTGM3OXV5NUlKclV1elI4M0FNTV92cTcwVFc1YkZJNEJXZi10V0RaWU45dHVOUWJoekJ2SlZxRk5ubjJsZy03emRPRUk4X0xFc0JvcDYwSktLWWVEUVlKVm9UQ3NXTUNZSnVQd3ZoTG1aWUNQYU40MUhTZnpWLURDMmtuUzlUVDNDUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQaHR6ZlRDbVNJTGM3OXV5NUlKclV1elI4M0FNTV92cTcwVFc1YkZJNEJXZi10V0RaWU45dHVOUWJoekJ2SlZxRk5ubjJsZy03emRPRUk4X0xFc0JvcDYwSktLWWVEUVlKVm9UQ3NXTUNZSnVQd3ZoTG1aWUNQYU40MUhTZnpWLURDMmtuUzlUVDNDUQ?oc=5\" target=\"_blank\">Clearcove",
+  "date": "2026-12-01T20:28:46.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "9ee54f7733c93d5b",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "AWS says AI agents are driving a new cloud revolution - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcXRPM0dTWlhHemRDTzA2QnFHTTM1R3NyQ0RqbFo4TUhYcnJvQ3M3UFZUbUZURlRLMVJtVFFVaHFDTmVxWDJrd3BBTnRTVXpXcXc1dmlobmt1NDhXWjZhaXBpTUdQalZy?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcXRPM0dTWlhHemRDTzA2QnFHTTM1R3NyQ0RqbFo4TUhYcnJvQ3M3UFZUbUZURlRLMVJtVFFVaHFDTmVxWDJrd3BBTnRTVXpXcXc1dmlobmt1NDhXWjZhaXBpTUdQalZy?oc=5\" target=\"_blank\">AWS says AI agents are driving a new cloud revolution</a>&nbsp;&nbs",
+  "date": "2026-12-01T20:14:00.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "3b4231b7c4c602e0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "I/ITSEC NEWS: Modeling, Simulation Foundational to Acquisition Transformation Strategy - National Defense Magazine",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUFsbzRzUjkxZ25DRTNBWkJKcUg4ODNJajRuZUZRNC1FdHZsWnRGa2hDOEoyWE5GVDFhb0EzWkVQaEpqQnhPS3BXS2Y2UU1JbWU4ak1TZ2hqTkgwYkd2VVZfazdqTTA0ajVwWWxaNUdRM0kzYXV6bnhwZm0tdnhrLW9LTU5xaG1jZ0VibTlzVG9uQTUybVhuZ2puTVM5cVFDOThfSS0xV3pybjBZQnFwTzNMZkFVUWZ5MXdtZjdyam1YLTQwWlhwZHpn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUFsbzRzUjkxZ25DRTNBWkJKcUg4ODNJajRuZUZRNC1FdHZsWnRGa2hDOEoyWE5GVDFhb0EzWkVQaEpqQnhPS3BXS2Y2UU1JbWU4ak1TZ2hqTkgwYkd2VVZfazdqTTA0ajVwWWxaNUdRM0kzYXV6bnhwZm0tdnhrLW9LTU5xaG1jZ0VibTlzVG9uQTUybVhuZ2puTVM5cVFDOThfSS0xV3pybj",
+  "date": "2026-12-01T20:06:38.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
+  "id": "d522b2b0fedc415d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bristol Myers Squibb CFO leaving for Coca-Cola - NJBIZ",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReURMcTJGYUs4WkQ1Y0xnODZrdjdCNUZLVVd0azZ2ajQ1YkY3M015MG1nLWJhN2U4Y21YT01XMEk3SThybkRmNU84aXNMYWlGZ29Mall3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReURMcTJGYUs4WkQ1Y0xnODZrdjdCNUZLVVd0azZ2ajQ1YkY3M015MG1nLWJhN2U4Y21YT01XMEk3SThybkRmNU84aXNMYWlGZ29Mall3?oc=5\" target=\"_blank\">Bristol Myers Squibb CFO leaving for Coca-Cola</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NJBIZ</",
+  "date": "2026-12-01T20:03:25.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
   "id": "70bb4ef6d74fdd1d",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -187,6 +253,17 @@
   "fromCloud": "2026-12-01T1933.json"
  },
  {
+  "id": "de9860f3ae549a9e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Corewell Health doubles earnings but faces Medicaid funding cuts - Crain's Grand Rapids Business",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcnVKQWpXb2pMVFA4NExBRkNhSE5jdnJRNmNuUDNMN0VCUFJHVjRTMUVzd3RzR3hER1B0ZjVPMkp1V0JUckwtTHVqUFhZdHVwR1RQTEVhQ3BFM3RlY3dYMW9sOUdxcVNNU0NuREJUdnBxSWg4M2pobjU0NUtucnNMX0pBN0VDYlFxTV9rMmlKbUg2VFd6R0M5UUZpUkhoOTZSejIxbmo5djg2bVhHck01RWo2c3E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOcnVKQWpXb2pMVFA4NExBRkNhSE5jdnJRNmNuUDNMN0VCUFJHVjRTMUVzd3RzR3hER1B0ZjVPMkp1V0JUckwtTHVqUFhZdHVwR1RQTEVhQ3BFM3RlY3dYMW9sOUdxcVNNU0NuREJUdnBxSWg4M2pobjU0NUtucnNMX0pBN0VDYlFxTV9rMmlKbUg2VFd6R0M5UUZpUkhoOTZSejIxbmo5djg2bV",
+  "date": "2026-12-01T18:58:00.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
   "id": "8968222064451658",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -196,6 +273,17 @@
   "date": "2026-12-01T18:56:08.000Z",
   "fetched": "2026-12-01T19:03:14.427Z",
   "fromCloud": "2026-12-01T1903.json"
+ },
+ {
+  "id": "6e6ddc1b17315e04",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "איילון הסתירה חוות דעת מתלמיד שנפצע, וספגה ריבית שהכפילה את הפיצוי - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjFCY3VEQnJVWllWb1JIYUloa21qdU5TZ0xoXzN2WlgtVFRnaEJnT3hjUFRrYmRZYW9FNXZZdzh5NEZ1RlRfSGdlY1hSRXJoX1Ywa0hqbFFLZmJzVE1USWVuMGQwZThLell1Y2VpZzNLUzc1MzZKb3pyOHN4dWZXUUJTdEg2MzVwSzl2NTF5dWhuUWRleFV0aTRwY0tFTXFCQ3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjFCY3VEQnJVWllWb1JIYUloa21qdU5TZ0xoXzN2WlgtVFRnaEJnT3hjUFRrYmRZYW9FNXZZdzh5NEZ1RlRfSGdlY1hSRXJoX1Ywa0hqbFFLZmJzVE1USWVuMGQwZThLell1Y2VpZzNLUzc1MzZKb3pyOHN4dWZXUUJTdEg2MzVwSzl2NTF5dWhuUWRleFV0aTRwY0tFTXFCQ3c?oc=5\" targ",
+  "date": "2026-12-01T18:56:00.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
  },
  {
   "id": "f5602ee7218de974",
@@ -218,6 +306,17 @@
   "date": "2026-12-01T18:53:12.000Z",
   "fetched": "2026-12-01T19:33:15.655Z",
   "fromCloud": "2026-12-01T1933.json"
+ },
+ {
+  "id": "935b1a6cb0b18841",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "עודד פאינרו - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV05YSXBMWWxDVDlkMnc4dlJ1ZWM4S1VRYnozWEZJWElhd0xmMW5mZW5tZHJMXzdtTEpWemRsWXloVmpKMnhHMmVjeW9qdnM1Q0ctZ0lUVmlLcERQakhJM3g2d2pkTnExZXpBTFhxTkNKNkc5OFFUMXZLbk9qalJQenlCaHRyX3BJbFplNXhOZ2JZZDFhdGJUQjd3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOV05YSXBMWWxDVDlkMnc4dlJ1ZWM4S1VRYnozWEZJWElhd0xmMW5mZW5tZHJMXzdtTEpWemRsWXloVmpKMnhHMmVjeW9qdnM1Q0ctZ0lUVmlLcERQakhJM3g2d2pkTnExZXpBTFhxTkNKNkc5OFFUMXZLbk9qalJQenlCaHRyX3BJbFplNXhOZ2JZZDFhdGJUQjd3?oc=5\" target=\"_blank\"",
+  "date": "2026-12-01T18:47:01.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
  },
  {
   "id": "f8b93e902e0a3a8c",
@@ -704,6 +803,17 @@
   "fromCloud": "2026-12-01T1733.json"
  },
  {
+  "id": "fa6ef090b87e6ea3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Swedish Legal Intelligence Provider Karnov Group Completes $35M Acquisition of Juridika - Law.com",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUtWM0RiamVYOG4xSkxMN185X01EZXZZeTlodFRlYzRPbDJGdWhiRDBtcWc5RzJSa1A5MlgwSVVlWGlXWHUtcF9mdHFYdWhXMHVuQ29ERlRoZlJWN2F5emVLWHVrYkxrZy1hdWpCd205TEdjdVc5X3Q2cm5GaEVBbGFUS0FXWV85dThYb3FTNEdiak8yUGxhLUNkOTVrTmhYVUFBUmt0SWt4a2tFSWh6UnV1WUFNSHN0VE1INldaSDNfYkh2YnQwajFoQWU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUtWM0RiamVYOG4xSkxMN185X01EZXZZeTlodFRlYzRPbDJGdWhiRDBtcWc5RzJSa1A5MlgwSVVlWGlXWHUtcF9mdHFYdWhXMHVuQ29ERlRoZlJWN2F5emVLWHVrYkxrZy1hdWpCd205TEdjdVc5X3Q2cm5GaEVBbGFUS0FXWV85dThYb3FTNEdiak8yUGxhLUNkOTVrTmhYVUFBUmt0SWt4a2",
+  "date": "2026-12-01T17:28:26.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
+ },
+ {
   "id": "bfb74e4912dc0097",
   "source": "Globes English",
   "group": "israel-press",
@@ -834,6 +944,17 @@
   "date": "2026-12-01T17:10:00.000Z",
   "fetched": "2026-12-01T17:33:24.324Z",
   "fromCloud": "2026-12-01T1733.json"
+ },
+ {
+  "id": "ab18aced97c15520",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "PLD Space CFO on Mitsubishi Electric Deal ‘Clear Sign’ Industry in Good Place - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkQ4NTZQT2QzbFN3VC16MExVbUxnbmxhNktHVGY1RlZnMnBNSzhyQkd6bkFRVy1sNGFEY3N4QWpmZzdXazhOVHNXUXBXSlJsT002dVRKVnU4R3V1b1RkTUl2RHZMTi1HbEFxNmFSNmZsWjFFMFdpc0hpYnhUc25CUkljSFQ0YTA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkQ4NTZQT2QzbFN3VC16MExVbUxnbmxhNktHVGY1RlZnMnBNSzhyQkd6bkFRVy1sNGFEY3N4QWpmZzdXazhOVHNXUXBXSlJsT002dVRKVnU4R3V1b1RkTUl2RHZMTi1HbEFxNmFSNmZsWjFFMFdpc0hpYnhUc25CUkljSFQ0YTA?oc=5\" target=\"_blank\">PLD Space CFO on Mitsubi",
+  "date": "2026-12-01T17:07:08.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
  },
  {
   "id": "2128ec2528502845",
@@ -1197,6 +1318,17 @@
   "date": "2026-12-01T16:26:00.000Z",
   "fetched": "2026-12-01T16:33:21.313Z",
   "fromCloud": "2026-12-01T1633.json"
+ },
+ {
+  "id": "fc0855959cc4ab6b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "Airbnb גילתה שמודל קטן משלה עושה את העבודה של ChatGPT ב-1% מהמחיר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXV0tVUHZMOXl5SURsUl9NRUpNVkJRdGVyQjRRYmprdFEtUGJKMDlMclduaEFVVDYzdFFIN1dleEpBdjNuMFVnOERUdVlFOVBWTG1vQ1htZ0ZKUHM1a3NfNXlVcFdNRmxL?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXV0tVUHZMOXl5SURsUl9NRUpNVkJRdGVyQjRRYmprdFEtUGJKMDlMclduaEFVVDYzdFFIN1dleEpBdjNuMFVnOERUdVlFOVBWTG1vQ1htZ0ZKUHM1a3NfNXlVcFdNRmxL?oc=5\" target=\"_blank\">Airbnb גילתה שמודל קטן משלה עושה את העבודה של ChatGPT ב-1% מהמחיר</",
+  "date": "2026-12-01T16:26:00.000Z",
+  "fetched": "2026-12-01T20:33:12.716Z",
+  "fromCloud": "2026-12-01T2033.json"
  },
  {
   "id": "d53dc9eb21278aa6",
