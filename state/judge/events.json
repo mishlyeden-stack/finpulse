@@ -1,12 +1,5 @@
 [
  {
-  "key": "אלביט | דוח Q3 2026 — הכנסות 2.3 מיליארד דולר, רווח +33%, הסכם פיצוי עם משב״ט | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794902776489,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלביט | פיצוי על עיכובי תשלום מהמדינה — ספקים קטנים ממתינים | נובמבר 2026",
   "level": "yellow",
   "first": 1794910006265,
@@ -2726,6 +2719,27 @@
   "key": "Rival / סוכני AI לסייבר / גיוס 10 מיליון דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796103652564,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow / AI חסך 9500 משרות / פיטורים נמשכים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796112410913,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / הימור גדול על תשתית AI ישראלית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796112410914,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רישיון יצוא יחיד לכל מוצרי הצפנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796112410914,
   "sentLive": false,
   "candidate": true
  }
