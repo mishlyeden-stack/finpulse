@@ -8,7 +8,7 @@
   "blocked": 280
  },
  "en.globes.co.il": {
-  "ok": 71,
+  "ok": 72,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 49,
+  "ok": 50,
   "blocked": 68
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 204
+  "blocked": 205
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 35,
-  "blocked": 83
+  "blocked": 84
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 25
  },
  "calcalistech.com": {
-  "ok": 115,
+  "ok": 117,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -153,7 +153,7 @@
  },
  "govconwire.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "news.chemnet.com": {
   "ok": 0,
@@ -252,7 +252,7 @@
   "blocked": 0
  },
  "mako.co.il": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "moomoo.com": {
