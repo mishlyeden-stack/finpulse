@@ -1,18 +1,18 @@
 {
  "globes.co.il": {
-  "ok": 375,
+  "ok": 378,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 276
+  "blocked": 278
  },
  "en.globes.co.il": {
   "ok": 71,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 481,
+  "ok": 492,
   "blocked": 12
  },
  "news.google.com": {
@@ -33,19 +33,19 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 147
+  "blocked": 148
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 48,
+  "ok": 49,
   "blocked": 67
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 198
+  "blocked": 202
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -72,7 +72,7 @@
   "blocked": 25
  },
  "calcalistech.com": {
-  "ok": 109,
+  "ok": 111,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 36,
+  "ok": 37,
   "blocked": 1
  },
  "businesswire.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 24
+  "blocked": 25
  },
  "techtarget.com": {
   "ok": 1,
@@ -288,7 +288,7 @@
   "blocked": 2
  },
  "citybiz.co": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 1
  },
  "breakingthenews.net": {
@@ -970,5 +970,13 @@
  "srugim.co.il": {
   "ok": 1,
   "blocked": 0
+ },
+ "navy.mil": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "news1.co.il": {
+  "ok": 0,
+  "blocked": 1
  }
 }

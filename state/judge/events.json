@@ -1,40 +1,5 @@
 [
  {
-  "key": "אנתרופיק | הנפקה בנאסד״ק — שאלות מאחורי שווי 1.4 טריליון דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794888553801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AMD | רכישת World Labs של פיי-פיי לי — חיזוק תשתיות AI | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794888553801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סנאט ארה״ב | חוק ביטחון תומך בבניית חלל אך מטיל שאלות על אסטרטגיית רכש | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794888553801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "JPMorgan Chase | תקלת תוכנה זמנית בבנקאות צרכנית | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794888553801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "יונייטד איירליינס | השבתת מערכות — שיבוש טיסות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794888553801,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "JPMorgan | עדכון פלטפורמת חובות לקבל (AR) — שחרור הון חוזר ללקוחות | נובמבר 2026",
   "level": "learn",
   "first": 1794890474328,
@@ -2817,6 +2782,125 @@
   "key": "ביג-טק 50 / פירוק שותפות / אין יכולת גיוס הון / נובמבר 2026",
   "level": "yellow",
   "first": 1796049488499,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיטרוניקס / פער שווי ספרים מול הצעת רכישה / פימי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הקפאת מדרגות מס הכנסה / שנה שלישית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קשרי תעופה / חוב בנקאי עלה 42% / הרחבה לנדל'ן אירופי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / נובמבר הגרוע מאז 2008 / תחזית דצמבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מודי'ס / טריליון דולר השקעות ענן ב-AI / 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בלום אנרג'י / הסכם SpaceX מרכז נתונים / קפיצת 18% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סין / הידוק פיקוח על כסף טכנולוגיה ועובדים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רובינהוד / מסחר בשבת במניות אמריקאיות / ינואר 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098134425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "F5 / רכישת Zenity הישראלית / מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098301257,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Leonardo DRS / רכישת Raft 450 מיליון דולר / תוכנה צבאית ו-AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098301258,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / מפעלי AI ישראל / 200 אלף GPU / 2030",
+  "level": "red",
+  "first": 1796098607809,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026",
+  "level": "red",
+  "first": 1796098607810,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "רפא / הורדת תחזית רווח / 4 חודשים אחרי הנפקה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796098607810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חברה לא ידועה / פיטורי CFO חודשיים אחרי מינוי / ממשל תאגידי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796098607810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיקרוסופט / הצבעת בעלי מניות / מרכזי נתונים ישראל ומפרץ / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098607810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פנטגון / כיפת הזהב / הדחת ספייסX ופיירפליי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098607810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חד קרן AI רפואי / אירוע אבטחה שני / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796098607810,
   "sentLive": false,
   "candidate": true
  }
