@@ -6314,3 +6314,9 @@ time,type,round,items_in_call,input_chars,flagged,noise,event_key,level,score,im
 2026-12-01 09:04,event,1,,,,,OVHcloud / מינוי CFO חדש / דצמבר 2026,yellow,5,3,0,below_display_floor,0,OVHcloud ממנה CFO חדש: ז׳אן-פרנסואה לנדרי
 2026-12-01 09:04,event,1,,,,,HUBER+SUHNER / רכישת Connected Intelligence / דצמבר 2026,yellow,6,4,0,below_display_floor,0,HUBER+SUHNER משלימה רכישת Connected Intelligence - הרחבה לתחום הקישוריות החכמה
 2026-12-01 09:04,event,1,,,,,Hoffmann / הצעת רכישה Townsquare 30 מיליון דולר / דצמבר 2026,yellow,5,2,0,below_display_floor,0,הופמן מציע 30 מיליון דולר לרכישת Townsquare לאחר שהצעה קודמת נדחתה
+2026-12-01 09:35,judge,1,16,18438,5,9,,,,,,,,
+2026-12-01 09:35,event,1,,,,,קופות גמל וקרנות השתלמות / ביצועי נובמבר / דצמבר 2026,yellow,6,5,0,below_display_floor,0,קופות הגמל וקרנות ההשתלמות: נובמבר היה החודש הגרוע מאז מרץ
+2026-12-01 09:35,event,1,,,,,SpaceX / טסלה / דיונים על מיזוג ענק / דצמבר 2026,yellow,6,5,0,below_display_floor,0,SpaceX וטסלה מנהלות מגעי מיזוג: עסקת החלפת מניות ללא מזומן
+2026-12-01 09:35,event,1,,,,,Stena AB / רפינננסינג 900 מיליון דולר / דצמבר 2026,learn,7,3,0,below_display_floor,0,Stena AB: רפינננסינג 900 מיליון דולר לצד חשיפת מכירת ספינה משומשת
+2026-12-01 09:35,event,1,,,,,יגאל אונא / מינוי יועץ סייבר בכיר / קוקירמן / דצמבר 2026,yellow,6,4,0,below_display_floor,0,ראש מערך הסייבר לשעבר יגאל אונא הצטרף לקוקירמן כיועץ בכיר
+2026-12-01 09:35,event,1,,,,,שוק VC / סביבת גיוס קשה / רק 50 חברות חמות / דצמבר 2026,yellow,6,3,0,below_display_floor,0,משקיע בכיר: זו אחת הסביבות הקשות ביותר לגיוס הון שראיתי  מחוץ ל-50 החברות הכי חמות
