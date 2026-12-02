@@ -1,75 +1,5 @@
 [
  {
-  "key": "אנבידיה | ועדת ביטחון לאומי + הואנג מסיר תואר מנכ״ל מ-X | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794926234435,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | גירעון 2026 — הפתעות מס מול דרישת 22 מיליארד ביטחון | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794974816994,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה | דוח Q3 ראשון ללא הואנג — צמיחה 75%, מנכ״לית משדרת יציבות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794974816994,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "NSA | קריסת רשת תקשורת מסווגת NSANet — שיבוש מבצעי | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794974816994,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארקיע | התפוצצות מגעים עם רמי לוי — 30 מיליון דולר מיידי הפילו העסקה | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794974816994,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אינטל | תביעת בעלי מניות נגד מנכ״ל ו-CFO על נפילת מניה | נובמבר 2026",
-  "level": "learn",
-  "first": 1794975111329,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב | אופטימיות כלכלית בשפל מאז המיתון הגדול — גאלופ | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794975111330,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Optimum | דחיית תשלום חוב 102.5 מיליון + משא ומתן על 22 מיליארד חוב | נובמבר 2026",
-  "level": "learn",
-  "first": 1794975353238,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סייבר | מסגרות AI סוכניות מנשקות פגיעויות באופן אוטונומי — גוגל מאשרת | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794975353238,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "FAA | הקפאת התקנת נתבים חדשים אחרי עצירת טיסות ארצית | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794975353238,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנקים ישראל | סיכום דוחות Q3 2026 — לאומי מוביל, דיבידנדים 10.7 מיליארד | נובמבר 2026",
   "level": "yellow",
   "first": 1794976652009,
@@ -2768,6 +2698,104 @@
   "key": "מינט סקיוריטי / יציאה מ-Stealth / גיוס 35 מיליון דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796134262971,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנט / אוצר / גזירות 40 מיליארד + מתחים ביטחוניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184389757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה CFO / תוכניות צמיחה למרות מגבלות יצוא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184389757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Transocean / רכישת Valaris / יצירת ציי קידוח ענק / דצמבר 2026",
+  "level": "learn",
+  "first": 1796184389757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נגיד בנק ישראל / אזהרת מפץ פיננסי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184874090,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה CFO / עיכוב 10-Q + הרגעת שוק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184874091,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / מרכזי נתונים יישאו עלויות שדרוג רשת חשמל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184874091,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / משרות פתוחות עולות / אין קטסטרופת AI בתעסוקה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796184874091,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מנור אוורגרין / רכישת מחצית ממלכה-עמית / 400 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796184874091,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלקטרה-סימנס / מכרז מטרו 30 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נפט / מכלית שלישית על מוקש בהורמוז / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AWS / Nvidia Vera Rubin + 2 מיליון GPU / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סימנס-אנבידיה-Stulz / תבנית מרכז נתונים 100MW משולב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AMD / עסקה עם ויימו / זינוק 8% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בלקרוק / הגדלת חשיפה מניות ארה״ב / AI לא מתומחר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796185152561,
   "sentLive": false,
   "candidate": true
  }
