@@ -1,40 +1,5 @@
 [
  {
-  "key": "ישראל | בנק ישראל חושף צמיחה מפתיעה — צריכה, הייטק והשקעות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795010968405,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל | שקל בשפל מול הדולר — ניתוח גלובס | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795010968405,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Star Blizzard | APT רוסי מתחזה לעובד של חברה פרוצה — פישינג שרשרת אמון | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795010968405,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים | גלובל-אי צונחת 13% + אנבידיה עולה 2.5% אחרי הדוח | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795010968405,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט Ignite | Autopilot וסביבת עבודה משולבת עובדים+סוכני AI | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795010968405,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "CrowdStrike / Zscaler / רכישה / נובמבר 2026",
   "level": "red",
   "first": 1795505809052,
@@ -2859,6 +2824,153 @@
   "key": "תעשייה האווירית ואלביט / הרחבת שותפות ביטחונית מרוקו / דצמבר 2026",
   "level": "yellow",
   "first": 1796220530257,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלפבית / תזרים חופשי שלילי 9.1 מיליארד דולר / הוצאות AI / דצמבר 2026",
+  "level": "learn",
+  "first": 1796234463698,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sony / ירידת תקציבים ב-AV מסחרי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234463714,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנט / תוכניות כלכליות לאוצר / פירוק מונופולים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234463720,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sony / BRAVIA מקצועי 115 אינץ / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234463724,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות ניירות ערך / הונאות הרצת מניות ווטסאפ / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234463727,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ECB / Philip Lane / ריבית ומדיניות מוניטרית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234463733,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFO / פער בין אחריות לשליטה / סקר CFO.com / דצמבר 2026",
+  "level": "learn",
+  "first": 1796234732177,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Rival Security / מודל תמחור תוצאות בלבד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234732188,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / רשות התחרות חוסמת רכישת שליטה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234732192,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ECB / Philip Lane / עקום תשואות אירו 2026 מול 2019 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234732195,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פלייטיקה / סבב פיטורים שלישי 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234732198,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פרמיאן / גז שלילי / מרכז נתונים AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234732201,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ויזה / רכישת BioCatch ישראלית 2.4 מיליארד דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1796234989682,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / תעסוקה מגזר פרטי נובמבר / ADP 76 אלף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234989692,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מארוול / תחזית 22 מיליארד דולר + רכישת לומנטום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234989697,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סלולר ישראל / רווחיות שיא + דיבידנדים / רבעון שלישי 2026",
+  "level": "yellow",
+  "first": 1796234989702,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טופ גרופ / רכישת סמארט בריין / הרחבה לענן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796234989707,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "GFI / מחזיקי אג״ח אישרו הסדר חוב עד 2029 / דצמבר 2026",
+  "level": "learn",
+  "first": 1796235303501,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / הכפלת כוח אדם בישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796235303507,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AWS / סוכני AI מניעים מהפכת ענן חדשה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796235303510,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טנסנט / העברת תקציב שבבים לספקים סיניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796235303514,
   "sentLive": false,
   "candidate": true
  }
