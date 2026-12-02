@@ -1,5 +1,159 @@
 [
  {
+  "id": "5deaa8ce29e9e4dd",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013046/0001829126-26-013046-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-02 <b>AccNo:</b> 0001829126-26-013046 <b>Size:</b> 191 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-02T22:00:19.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "c1447aa4d28fa080",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blockfusion Digital Infrastructure, Inc. (0002097508) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2097508/000118518526005741/0001185185-26-005741-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-02 <b>AccNo:</b> 0001185185-26-005741 <b>Size:</b> 188 KB <br>Item 1.02: Termination of a Material Definitive Agreement",
+  "date": "2026-12-02T21:52:56.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "83f96e22fee112b3",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מאות מבנים הוארו בסגול: גשר המיתרים, טדי ובית מפעל הפיס ב\"לילה סגול\" - keif.co.il",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUVqVk9jYjE2NHEyVlZmMzNqOGxKek5lb3oxRkllN3hnWU92bjV4cHJaYnlBZl9rbF9hZ3loZmdBVS1WSFNscDVGZnY5dW1MQ2hPSWtSOF9kejZfcXg0LVRWZFBRc2ZXM3l5S2wtN04xRkNPY0drekpQcmEzUjY5czRMRQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUVqVk9jYjE2NHEyVlZmMzNqOGxKek5lb3oxRkllN3hnWU92bjV4cHJaYnlBZl9rbF9hZ3loZmdBVS1WSFNscDVGZnY5dW1MQ2hPSWtSOF9kejZfcXg0LVRWZFBRc2ZXM3l5S2wtN04xRkNPY0drekpQcmEzUjY5czRMRQ?oc=5\" target=\"_blank\">מאות מבנים הוארו בסגול: גשר ה",
+  "date": "2026-12-02T21:50:32.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "d375532c875605de",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Elroy Air and Inflection Point Acquisition Corp. VII Complete Business Combination - Eagle-Tribune",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcFRkVzN6NGNsVm02LVlENEdJclVUNlRyNFNtd2drTUZPVHVCcXZjU015QXk5RlBDNWpMZjhSSnBWZFNTeTU1N0xiVkVJOEstLXVIV3JqaWVHbHNyVXhLWkw5TFNNeEN1Q0R2ZGxIMGdZeWNfZUhuYWpLTnZrNHo1bW5lWHYzTkozWGZ5SDg0bVBGQ0dhUzlYWVR5TkJkYThMX0tpQXQ4WUJuM0IyWEFXb1Jod2RJRFZ2LW9yWkJSeFdBcmIzeFNHeU52NVFVVkhOT3pMUmFUN21VMFlvdlNjcUZVcE1HVXMxNmRnT29sbHlLYXNyd0UyRGdnZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcFRkVzN6NGNsVm02LVlENEdJclVUNlRyNFNtd2drTUZPVHVCcXZjU015QXk5RlBDNWpMZjhSSnBWZFNTeTU1N0xiVkVJOEstLXVIV3JqaWVHbHNyVXhLWkw5TFNNeEN1Q0R2ZGxIMGdZeWNfZUhuYWpLTnZrNHo1bW5lWHYzTkozWGZ5SDg0bVBGQ0dhUzlYWVR5TkJkYThMX0tpQXQ4WUJuM0",
+  "date": "2026-12-02T21:49:47.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "5a0e86c54ea8f0d4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Navy Picks Former Acquisition Chief Jeffrey Dodge as NAWCAD Executive Director - ExecutiveGov",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzdCb2FVbXdFY0RWalRMZGVYRnJraC02YW1CNmJOQjBtOXNtNWdMVTFkZ1dJSm5DUl8wR1BCcm1laWxGcWo4SmVSb29CcW9wU0Q1d2x4QTFkencxZndPazRyUmZ4ZHlCeWNEWno1Z19OUUhYYVV2NmZFSFEtOS1WdDhMQ1JwX0V6emUwWkVDSmpzSnNKQkYweXJ3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzdCb2FVbXdFY0RWalRMZGVYRnJraC02YW1CNmJOQjBtOXNtNWdMVTFkZ1dJSm5DUl8wR1BCcm1laWxGcWo4SmVSb29CcW9wU0Q1d2x4QTFkencxZndPazRyUmZ4ZHlCeWNEWno1Z19OUUhYYVV2NmZFSFEtOS1WdDhMQ1JwX0V6emUwWkVDSmpzSnNKQkYweXJ3?oc=5\" target=\"_blank\"",
+  "date": "2026-12-02T21:49:10.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "5befb89fd9226ceb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cleveland-Cliffs CFO Celso Goncalves will succeed his father as CEO in 2027 - Crain's Cleveland",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1lETmZmMVowaFlUQk0tT1JXbUszZTdIV2IyeHpPcTl5dUlIZ1pfY05pRFdMUWtxemgtdmU5UlBhVXI2Q2cyVmNQZ0ZGNk1pSHZpek55VS1rck9OY2tZbWIyeVBiMHE2T3B3M3prNDdnd2NzTWJuYU9KWnpjOHctVjlBbWRxLThIR1AyUVNneTVMaU16T0xzZ1hmVU9tZFoySzgwMw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1lETmZmMVowaFlUQk0tT1JXbUszZTdIV2IyeHpPcTl5dUlIZ1pfY05pRFdMUWtxemgtdmU5UlBhVXI2Q2cyVmNQZ0ZGNk1pSHZpek55VS1rck9OY2tZbWIyeVBiMHE2T3B3M3prNDdnd2NzTWJuYU9KWnpjOHctVjlBbWRxLThIR1AyUVNneTVMaU16T0xzZ1hmVU9tZFoySzgwMw?oc=5\" t",
+  "date": "2026-12-02T21:46:00.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "49e82acb7296999a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Berto Acquisition Corp. (0002033122) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626013043/0001829126-26-013043-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-02 <b>AccNo:</b> 0001829126-26-013043 <b>Size:</b> 316 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-02T21:44:55.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "e1afae6933e95035",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - JATT II Acquisition Corp. (0002112446) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2112446/000121390026126036/0001213900-26-126036-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-02 <b>AccNo:</b> 0001213900-26-126036 <b>Size:</b> 224 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-02T21:43:23.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "b8e64ee509b708a9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Drilling Tools International Mails Proxy Materials for Acquisition Vote - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWFFc0psYW5tREp4ckZ1UXIxVER2Q1pGVm02Q0FGRDZ2T0NLanVSam1vVnJ3UVlkYTh1TE9XY0pIaktubG95TFhnaFNiWmdnRGlwWnpleHdGX1cwMGJYa2FfUHlWOWRVeWREeHR6SmxLUk1ITUF0SGIwbjZqR19pR0xQTEI4QTVuWmNUV1JGT2lIempkX1VsZlZ2X1Y0VHBDSFFIV1c5VmlTMFRWRzFGMm11NVAzdmpTNWRWZHpETlZzcTJGNHJDbHB5UFozUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWFFc0psYW5tREp4ckZ1UXIxVER2Q1pGVm02Q0FGRDZ2T0NLanVSam1vVnJ3UVlkYTh1TE9XY0pIaktubG95TFhnaFNiWmdnRGlwWnpleHdGX1cwMGJYa2FfUHlWOWRVeWREeHR6SmxLUk1ITUF0SGIwbjZqR19pR0xQTEI4QTVuWmNUV1JGT2lIempkX1VsZlZ2X1Y0VHBDSFFIV1c5VmlTMF",
+  "date": "2026-12-02T21:43:03.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "ca2283e888f632b6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Meshflow Acquisition Announces Confidential S-4 Submission for HGP Combination - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVc1eU9FS2VyM21CaGtXdkt2UVVMNVNmU1NFU2tEeTZmYzNwMHMwaE9KV2E5SzEzcklRMTZUaU02MHp2TXFrZU5ueUVVQTRqQmZiVkRBNUxtWEVZczFKSl9iSFRxOXBXZkhqaHZNYjZnSmI0cDhHVmN6YVZPWnFpWnBwbE5hVXRzYlZzR2dYemxEUlpHMlZJR1BudGdKeHZhMTlLY3pZeUxsTGFxQTlwOUowNmpIMjhYWFltV0Y5aXNQQVg1bGNsZEtwWUtuT1YxMlhTN2Jqaw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVc1eU9FS2VyM21CaGtXdkt2UVVMNVNmU1NFU2tEeTZmYzNwMHMwaE9KV2E5SzEzcklRMTZUaU02MHp2TXFrZU5ueUVVQTRqQmZiVkRBNUxtWEVZczFKSl9iSFRxOXBXZkhqaHZNYjZnSmI0cDhHVmN6YVZPWnFpWnBwbE5hVXRzYlZzR2dYemxEUlpHMlZJR1BudGdKeHZhMTlLY3pZeUxsTG",
+  "date": "2026-12-02T21:43:03.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "a171212b895f4eaa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "HomeFront Brands Acquires Bloomin’ Blinds, Its Second Acquisition of 2026 - citybiz",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTNGVTFrYnBWdlNZMHhUalVmSGxxSTVMY3VKNzMtVUxtSTVIZElfNkwycjllT1V6dmxmSlF5dHZZa200WnhqSEpEa1ZWU09SXy1hdGJKQ3ZKaGpGN1l1NDM4N095RXNKRzQ3T2o1eGpqQlAzYkZJa2hsdnE4T243dlJBM3IyUzROdnNUSmREcGpKVHctRENZR09NdUt6Vy1yZVBBR2c4WXRkQUxLdXUw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTNGVTFrYnBWdlNZMHhUalVmSGxxSTVMY3VKNzMtVUxtSTVIZElfNkwycjllT1V6dmxmSlF5dHZZa200WnhqSEpEa1ZWU09SXy1hdGJKQ3ZKaGpGN1l1NDM4N095RXNKRzQ3T2o1eGpqQlAzYkZJa2hsdnE4T243dlJBM3IyUzROdnNUSmREcGpKVHctRENZR09NdUt6Vy1yZVBBR2c4WXRkQU",
+  "date": "2026-12-02T21:39:26.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "bb19e4027c93ce7a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Lycia Therapeutics, Inc. (0001806540) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-02 <b>AccNo:</b> 0001628280-26-076810 <b>Size:</b> 233 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangement",
+  "date": "2026-12-02T21:35:34.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "430cbe7756eb2c8b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cleveland-Cliffs names new CEO and CFO effective January 1, 2027 - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONTh0TmRMTmJkNmJFWTZONWphbDJRZktWVjVWejhySE94YVFHZi1sRXo2UGhia0RaV2dGMUxGUGVKbXpIT1R3bGE5SDJTVTkxZFBsMVhOelFocWFmdUdZQWRvd09KS0FQcTN3ZGt3dFZrS2xrN041RThaNm1pV0dqTTRlUVNPclhxcGZvTkxhbGRRSXVxTm9iTHB0M05CZ01pdTJNUnhSY2VNVEJnYm1nZG1LUzZFUnRpanc4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxONTh0TmRMTmJkNmJFWTZONWphbDJRZktWVjVWejhySE94YVFHZi1sRXo2UGhia0RaV2dGMUxGUGVKbXpIT1R3bGE5SDJTVTkxZFBsMVhOelFocWFmdUdZQWRvd09KS0FQcTN3ZGt3dFZrS2xrN041RThaNm1pV0dqTTRlUVNPclhxcGZvTkxhbGRRSXVxTm9iTHB0M05CZ01pdTJNUnhSY2VNVE",
+  "date": "2026-12-02T21:34:59.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "ddb58cda65935bb0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Alvarez & Marsal Appoints Jeff Goltara as Managing Director in CFO Services - citybiz",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTFRWWtnTHVhekZKZzgxZ0M4VGl0SEhSSkd1OXJlMXQ5Y1R6Y3RvcTM2Wi1tSmduSjVZRzd4NnFjblBaZFdubVZPX3l5VWh1aTRqT3F2cE1LZXA3dkVJSDNsVmJlLXd6MXFsWm02WlNPTUhsU0cwWDRrb0RLdm9zWXF3c1o1OWJDcDMxZGRYRzVZUFo1aHQ3MUNmeV9kWXFDT2tRZzQwa0YtdjgtMzZyNGpR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTFRWWtnTHVhekZKZzgxZ0M4VGl0SEhSSkd1OXJlMXQ5Y1R6Y3RvcTM2Wi1tSmduSjVZRzd4NnFjblBaZFdubVZPX3l5VWh1aTRqT3F2cE1LZXA3dkVJSDNsVmJlLXd6MXFsWm02WlNPTUhsU0cwWDRrb0RLdm9zWXF3c1o1OWJDcDMxZGRYRzVZUFo1aHQ3MUNmeV9kWXFDT2tRZzQwa0Ytdj",
+  "date": "2026-12-02T21:31:43.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
   "id": "9681cab88d6bac9b",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -33,6 +187,17 @@
   "fromCloud": "2026-12-02T2133.json"
  },
  {
+  "id": "a45b613eba5dd917",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Snowflake Stock Soars on Q3 Earnings, New CFO, Microsoft Collaboration - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlzZExYdjNfbEkwTkNKU0xTY0o4bzdQM1hqYnhSaEFIMWVGWURhLWQyNnBlY093OEZlaFo1VUcwRGptaDJUZmZabU01TVNiU3gxd3VxU1dUMlhsdmZpSEV6Zkdrb1hZNHh4b1lybm1oUGtVMmNLTE1DVl9yTjhteEhqZkdVUWFNZUxjUDRfd2hOMWpBNVVCTWpnZjdRYmEwQkRqOEVtNE9XX2lrbDJJcG1yZTI0YjllWFdhMFJQUHVkRWM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlzZExYdjNfbEkwTkNKU0xTY0o4bzdQM1hqYnhSaEFIMWVGWURhLWQyNnBlY093OEZlaFo1VUcwRGptaDJUZmZabU01TVNiU3gxd3VxU1dUMlhsdmZpSEV6Zkdrb1hZNHh4b1lybm1oUGtVMmNLTE1DVl9yTjhteEhqZkdVUWFNZUxjUDRfd2hOMWpBNVVCTWpnZjdRYmEwQkRqOEVtNE9XX2",
+  "date": "2026-12-02T21:30:21.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
   "id": "bb115b6013e4e5c1",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -42,6 +207,17 @@
   "date": "2026-12-02T21:30:18.000Z",
   "fetched": "2026-12-02T21:33:14.183Z",
   "fromCloud": "2026-12-02T2133.json"
+ },
+ {
+  "id": "60ac96bf1585e111",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "BLBD: Sales grew 22%, with acquisition gains lifting net income and Adjusted EBITDA margin easing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVlhKNjJyWDRFSWNmcHp6cVVjSVYxTWplOHlNUzZ4bDQtcVZhZFk1a1J4S1gyeTFHLTNrM3R2clQ1Y2Vqb1Y3TmJlUkQ1c21LY0paY2hzUWFLbzhsWGdQeUljci1sMHUwV2YwU2NVZFpXM0xrTGk3Uk9ZRkhGZHhLUW1SZ2lhRUU3cXYzbEFwR1A4X0d3eDNTM1Nmcjc2MkgxSnlRSTBPalF2LXhmcHFTLWNSZ1lPX0NXM1VsZER2QlB1YkUxa3ZHekh4RnRqWUhfRDZGRHRhc0xHXzZ1NWtKdGZxeE5vVTZzS3RrMHJmVmEzYmh0ZnVndkNjQ0t3T0ZkcXQwbWZUTzc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVlhKNjJyWDRFSWNmcHp6cVVjSVYxTWplOHlNUzZ4bDQtcVZhZFk1a1J4S1gyeTFHLTNrM3R2clQ1Y2Vqb1Y3TmJlUkQ1c21LY0paY2hzUWFLbzhsWGdQeUljci1sMHUwV2YwU2NVZFpXM0xrTGk3Uk9ZRkhGZHhLUW1SZ2lhRUU3cXYzbEFwR1A4X0d3eDNTM1Nmcjc2MkgxSnlRSTBPalF2LX",
+  "date": "2026-12-02T21:30:14.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "5bcb29a2c955dc30",
@@ -64,6 +240,17 @@
   "date": "2026-12-02T21:24:49.000Z",
   "fetched": "2026-12-02T21:33:14.183Z",
   "fromCloud": "2026-12-02T2133.json"
+ },
+ {
+  "id": "395eb780adec8062",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New America Acquisition I Corp. Files Definitive Proxy Statement For 2026 Annual Meeting Of Shareholders - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZFRPS2QydG1aMGc5eGt5SmdTRFN4c0VpNktPc3k0ajIxcVg1V195UmE2X0JfWnVQbEJRRnZ0Y2Jaa2ZuQ3EyVGVFSTNYTTlYLVk2eUZaZ2lvakRIMXZ2M0FHNEFKTnJXUVJoZi05VVVhZlh5SlpOcC1VLUNraTlkbnc3ZjJDZUxBbFFZR3N3N2d4My1TajhBdERNX3RHejlJQnNGYmp1QlBwRVRnMGZjZkNYXzVQUEFPeGY1WFVpVVpYUmE3em5aUlJCSTJ5T3BEbVlfcW9kZXl5aDB2M3ZsUHBaRXJMX2NneUNkcjBxbC1wR3psYWo3RnFhZmZGbi1sdkRV?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxOZFRPS2QydG1aMGc5eGt5SmdTRFN4c0VpNktPc3k0ajIxcVg1V195UmE2X0JfWnVQbEJRRnZ0Y2Jaa2ZuQ3EyVGVFSTNYTTlYLVk2eUZaZ2lvakRIMXZ2M0FHNEFKTnJXUVJoZi05VVVhZlh5SlpOcC1VLUNraTlkbnc3ZjJDZUxBbFFZR3N3N2d4My1TajhBdERNX3RHejlJQnNGYmp1QlBwRV",
+  "date": "2026-12-02T21:24:49.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "6bfbaa6f9b93780c",
@@ -99,6 +286,17 @@
   "fromCloud": "2026-12-02T2133.json"
  },
  {
+  "id": "01de2154d1b70f6e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Salesforce Beat Estimates by 20% but Free Cash Flow Fell 33% - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWZUa1VHWWVaaWpQRmVLMnVJWXZ5Nk15Z09VdWlZcXJObXVmNDJMeUJLSUFxbXlKaDZ6TVo3dHEtSV96bExFcjVpMEVfb0ptU0JWbFRKZXNRODV2QmhwWEJBXzFaQzM1STlSSHI2RnN5RnJnWWI5RDNCWUxMbzdQTEJ5QS11RGhIeEtpcGZHOA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWZUa1VHWWVaaWpQRmVLMnVJWXZ5Nk15Z09VdWlZcXJObXVmNDJMeUJLSUFxbXlKaDZ6TVo3dHEtSV96bExFcjVpMEVfb0ptU0JWbFRKZXNRODV2QmhwWEJBXzFaQzM1STlSSHI2RnN5RnJnWWI5RDNCWUxMbzdQTEJ5QS11RGhIeEtpcGZHOA?oc=5\" target=\"_blank\">Salesforce Be",
+  "date": "2026-12-02T21:16:52.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
   "id": "0c7da3e5575a2f5c",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -108,6 +306,39 @@
   "date": "2026-12-02T21:15:00.000Z",
   "fetched": "2026-12-02T21:33:14.183Z",
   "fromCloud": "2026-12-02T2133.json"
+ },
+ {
+  "id": "855567f2ff6cc57d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Blue Bird's Q4 revenue beats expectations helped by Micro Bird acquisition and higher unit sales - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTDVBaUxiYkE1VlhTN1c2RzVpWEFuclFEUGYtWXVsZ21mSnE1RHdYM0J3Q1poak9XYmZXanZONUFZRnFoa0EzQXJJM2RNSTI3TGwyLXlUZXlUVDRvMmpJY2llZWtQbkEzNHhfYVk5QmVsLTZzTkpFdHA3clFkamdsQXgzNkQtYkdKOHhtdnl6d0ItclhESTlsWmNmRzY5bzZtVGxieVA2c3FlTmhRaGdBY18xVTBLY3QyN1lhVnBMSVM5bTFQSXFvaTRMVVROMl96NnJMRExJRm5DX2lFNjRkZ1p3V2haZlNsOHg4N3hPTnJzMjVpek9aMzZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTDVBaUxiYkE1VlhTN1c2RzVpWEFuclFEUGYtWXVsZ21mSnE1RHdYM0J3Q1poak9XYmZXanZONUFZRnFoa0EzQXJJM2RNSTI3TGwyLXlUZXlUVDRvMmpJY2llZWtQbkEzNHhfYVk5QmVsLTZzTkpFdHA3clFkamdsQXgzNkQtYkdKOHhtdnl6d0ItclhESTlsWmNmRzY5bzZtVGxieVA2c3FlTm",
+  "date": "2026-12-02T21:14:21.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "38a7e73ab4650189",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Snowflake names Brad Floering as CFO, succeeding Brian Robins - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXdVX2xteV91X3lEU2FLRl9TUTNXTWpObTNYWWxOTDlaRHcxTzJ2VXhXaGo4YVNDdV9ocUdpMGFLZWhpb19vZVdza1R6VDh3cGtGSUVId1RkY0VNUHpLVENta1RVclhpVEx0dGk3TFFrU055clByZWllaFIzX0h0aFIyNC00T19TRWtGWGJobHMxakI4anVXdTd3eE94RjVVRDhwakV2R3dicVhORG00QVZsMjAyUGFu?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXdVX2xteV91X3lEU2FLRl9TUTNXTWpObTNYWWxOTDlaRHcxTzJ2VXhXaGo4YVNDdV9ocUdpMGFLZWhpb19vZVdza1R6VDh3cGtGSUVId1RkY0VNUHpLVENta1RVclhpVEx0dGk3TFFrU055clByZWllaFIzX0h0aFIyNC00T19TRWtGWGJobHMxakI4anVXdTd3eE94RjVVRDhwakV2R3dicV",
+  "date": "2026-12-02T21:13:38.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
+  "id": "2a7564599bdd1aa9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Netskope names Greg Kitchener CFO as Andrew Del Matto retires - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzBMaGVpRmx4VFNsbFgwMHJ4OENhN0dEU2lMV24wVTdRWVJvZnc0TjZmczlJbWgzZ0FDYzFsT0pZVlk4cTc4dlFHQW1vQnRxYUF3NDA5N1lhUnJiLTZwbXQ1Z2hSN0Fsek1yak53OF9sM1RfNXFkcEFTdkI4bXAyRzlBTzNxQkFiM1BJTVczRHk1MngtMkJZS3F4c0FLRWx4OWRwZWhZckZkS01CYV8tTERXR1RYcVl4bDU2RlJTZWU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzBMaGVpRmx4VFNsbFgwMHJ4OENhN0dEU2lMV24wVTdRWVJvZnc0TjZmczlJbWgzZ0FDYzFsT0pZVlk4cTc4dlFHQW1vQnRxYUF3NDA5N1lhUnJiLTZwbXQ1Z2hSN0Fsek1yak53OF9sM1RfNXFkcEFTdkI4bXAyRzlBTzNxQkFiM1BJTVczRHk1MngtMkJZS3F4c0FLRWx4OWRwZWhZckZkS0",
+  "date": "2026-12-02T21:13:06.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "3cb808d7d0e0d17c",
@@ -130,6 +361,17 @@
   "date": "2026-12-02T21:12:00.000Z",
   "fetched": "2026-12-02T21:33:14.183Z",
   "fromCloud": "2026-12-02T2133.json"
+ },
+ {
+  "id": "36716d6ac0088487",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "JBLU: JetForward and BlueFirst underpin the path to positive free cash flow and at least $1 EPS in 2028 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONW1HcWxZQVk5NWQxdXFHUGQ2QWdTS2tPb2k5djU4Rll3VTlRVE9GSTJTaFV6TWRESVVBSkU1ZlB1Mmk5V2ZwSzQxNk1FTm1VX0xYN29wblIxMW9JMi1ZcGdHd3RHUW04MEpNZ2tWUnQ1WElZWEFDWHhoY3pnWVp4dmljd0JpS0JWdklGUmdxNElvY1Vhb200SG9SSmhXWWdXSU5ucG12YklmSjRvbUQ2QlBST3FXeVQweFVSUTF1Ti1UVWFGeVRxRmV6QmRSWDM1Xzdob3pySVdVeklFcENOTnVyYUZJaHR3QWpZWjVJWkI2Xzk2MlVQaDhtdFRuRWc1TmREd2hydzEwVnRuMnpLNWdGNXQyOUU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxONW1HcWxZQVk5NWQxdXFHUGQ2QWdTS2tPb2k5djU4Rll3VTlRVE9GSTJTaFV6TWRESVVBSkU1ZlB1Mmk5V2ZwSzQxNk1FTm1VX0xYN29wblIxMW9JMi1ZcGdHd3RHUW04MEpNZ2tWUnQ1WElZWEFDWHhoY3pnWVp4dmljd0JpS0JWdklGUmdxNElvY1Vhb200SG9SSmhXWWdXSU5ucG12YklmSj",
+  "date": "2026-12-02T21:10:13.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "e45a015609765955",
@@ -174,6 +416,17 @@
   "date": "2026-12-02T20:58:00.000Z",
   "fetched": "2026-12-02T21:33:14.183Z",
   "fromCloud": "2026-12-02T2133.json"
+ },
+ {
+  "id": "d75d213fcc20a004",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "EY-Parthenon rolls out AI agents for M&A advisory work",
+  "link": "https://www.cfodive.com/news/ey-parthenon-rolls-out-ai-agents-mergers-acquisitions-advisory-work/876224/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/OaEFG3hcLK5dzQUtOdyuJQU4vxM9TnT5_riglIocFxw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcwNDg4ODgyLmpwZw==.webp\"/></div></figure><p>The new platform reflects a broader push by consulting",
+  "date": "2026-12-02T20:57:13.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "785bfc9ad448428c",
@@ -242,6 +495,17 @@
   "fromCloud": "2026-12-02T2103.json"
  },
  {
+  "id": "e1fda6689482e631",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Starbucks CFO Indicates Coffee Giant May be Open to Acquisitions Beyond Coffee - CoffeeTalk Magazine",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vR2F1SVJJLW95WkEtTHBzaHB6ZVF1TkZmVUpyUlkzQXQ4N2tYd1dmR3lQa0E2VGl3QU5iNE9PSXEzQTZQbU1uaXBkSDdaUTNMUC05MWpoc0Z2c1VBaFREMjRPUnFYTEUwVHRQLWc5bEZXVllwRmYzZTlLNWw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5vR2F1SVJJLW95WkEtTHBzaHB6ZVF1TkZmVUpyUlkzQXQ4N2tYd1dmR3lQa0E2VGl3QU5iNE9PSXEzQTZQbU1uaXBkSDdaUTNMUC05MWpoc0Z2c1VBaFREMjRPUnFYTEUwVHRQLWc5bEZXVllwRmYzZTlLNWw?oc=5\" target=\"_blank\">Starbucks CFO Indicates Coffee Giant May",
+  "date": "2026-12-02T20:39:29.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
+ },
+ {
   "id": "5f05610f1742b144",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -251,6 +515,17 @@
   "date": "2026-12-02T20:30:00.000Z",
   "fetched": "2026-12-02T21:03:18.838Z",
   "fromCloud": "2026-12-02T2103.json"
+ },
+ {
+  "id": "1a9f7bd4a79a6b76",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "גוגל מאיצה את המרוץ מול מטא ומשיקה מודלי AI חדשים למשקפיים החכמים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NY3Q3UVpacXptZVp1cy1MaHZmVVUwcW9KUWxpWmtzb2ZEeXJ2SEhHcDliY2FITDJzU0FZc1czV2t5eGhEd0hzNGFwTlVoMk4tb0pnNUlUZnoyaUpxWFVNRVNLX3ZUTDdH?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NY3Q3UVpacXptZVp1cy1MaHZmVVUwcW9KUWxpWmtzb2ZEeXJ2SEhHcDliY2FITDJzU0FZc1czV2t5eGhEd0hzNGFwTlVoMk4tb0pnNUlUZnoyaUpxWFVNRVNLX3ZUTDdH?oc=5\" target=\"_blank\">גוגל מאיצה את המרוץ מול מטא ומשיקה מודלי AI חדשים למשקפיים החכמים</",
+  "date": "2026-12-02T20:28:00.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "0ebd891b9ee69a9c",
@@ -361,6 +636,17 @@
   "date": "2026-12-02T20:12:06.000Z",
   "fetched": "2026-12-02T20:33:11.667Z",
   "fromCloud": "2026-12-02T2033.json"
+ },
+ {
+  "id": "707e42b0882f227d",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כולם יכולים ללמוד מבאפט. מעטים יכולים להשקיע כמוהו - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPR1VBLUVXRkVBZEtqeFpzWTgtU3ZpeWtWYm82NXZ3MjBnUmVtMHBJYTBuYU15bHBkYnZ2WGRCWnplbnF4LUF1S21pWi1MRUYtRHNfSWZNbU11MldqVklfXzhibFlMeTZxb0FVMUtPTy0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBPR1VBLUVXRkVBZEtqeFpzWTgtU3ZpeWtWYm82NXZ3MjBnUmVtMHBJYTBuYU15bHBkYnZ2WGRCWnplbnF4LUF1S21pWi1MRUYtRHNfSWZNbU11MldqVklfXzhibFlMeTZxb0FVMUtPTy0?oc=5\" target=\"_blank\">כולם יכולים ללמוד מבאפט. מעטים יכולים להשקיע כמוהו</a>&n",
+  "date": "2026-12-02T20:11:00.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "b342ac95239310b6",
@@ -779,6 +1065,17 @@
   "date": "2026-12-02T18:39:12.000Z",
   "fetched": "2026-12-02T20:33:11.667Z",
   "fromCloud": "2026-12-02T2033.json"
+ },
+ {
+  "id": "4115063b1af87be7",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מכת ההתעללות בגנים: מעצרים וחקירות חדשות בחשד להתעללות ברחבי הארץ - כאן 11",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaX2l1eVdEX0dqcjhZQW9sZWh5Qk9MSHV5ZVFxb2t6Sy02bWlmQkU2XzIxNE1QZ283cXJiTzNueGRFS2lTd1NJMDZwN3BZLUFmTFhiVDZLbm1aOFl6LWlxclZtYjllYUhOYkNXQWl5clVIdEhQT0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBaX2l1eVdEX0dqcjhZQW9sZWh5Qk9MSHV5ZVFxb2t6Sy02bWlmQkU2XzIxNE1QZ283cXJiTzNueGRFS2lTd1NJMDZwN3BZLUFmTFhiVDZLbm1aOFl6LWlxclZtYjllYUhOYkNXQWl5clVIdEhQT0E?oc=5\" target=\"_blank\">מכת ההתעללות בגנים: מעצרים וחקירות חדשות בחשד לה",
+  "date": "2026-12-02T18:36:35.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "a4d87ccad48d4439",
@@ -1307,6 +1604,17 @@
   "date": "2026-12-02T16:47:00.000Z",
   "fetched": "2026-12-02T18:03:12.317Z",
   "fromCloud": "2026-12-02T1803.json"
+ },
+ {
+  "id": "bbb68c53dd0298ff",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ג'ף דין גייס 1.2 מיליארד דולר לסטארטאפ שרוצה להפוך את המחקר לאוטומטי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53X2JLQ196MFR0cXUxZXFFZ3RTaElfd1ROZ3dlV1pBTXFKek03U1FmcWZLdDVOVU1oRnZNS3Z1eTY0NXVJOWJTQzVrMWVqVWtpWm15LS1QLV9kLVptbjJScWw1VlVuNjZp?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE53X2JLQ196MFR0cXUxZXFFZ3RTaElfd1ROZ3dlV1pBTXFKek03U1FmcWZLdDVOVU1oRnZNS3Z1eTY0NXVJOWJTQzVrMWVqVWtpWm15LS1QLV9kLVptbjJScWw1VlVuNjZp?oc=5\" target=\"_blank\">ג'ף דין גייס 1.2 מיליארד דולר לסטארטאפ שרוצה להפוך את המחקר לאוטומט",
+  "date": "2026-12-02T16:40:00.000Z",
+  "fetched": "2026-12-02T22:03:14.883Z",
+  "fromCloud": "2026-12-02T2203.json"
  },
  {
   "id": "e4a50830558554dd",
