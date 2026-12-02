@@ -1,5 +1,16 @@
 [
  {
+  "id": "8d89139295fca94f",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Asian stocks pick up as AI demand resumes",
+  "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+  "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+  "date": "2026-12-02T01:18:39.000Z",
+  "fetched": "2026-12-02T02:03:23.606Z",
+  "fromCloud": "2026-12-02T0203.json"
+ },
+ {
   "id": "8a17c7d3d833d041",
   "source": "Financial Times",
   "group": "global-press",
