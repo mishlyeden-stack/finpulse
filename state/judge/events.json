@@ -1,12 +1,5 @@
 [
  {
-  "key": "וואן טכנולוגיות | הכנסות 1.27 מיליארד + רווח מתואם +11% — Q3 2026 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794992751527,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ECB | אזהרת יציבות פיננסית — בועת AI ומחויבויות מחוץ למאזן | נובמבר 2026",
   "level": "yellow",
   "first": 1794996529884,
@@ -2789,6 +2782,20 @@
   "key": "סייברסטארס / גיוס 460 מיליון דולר לשתי קרנות המשך / דצמבר 2026",
   "level": "yellow",
   "first": 1796198842831,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וורן באפט / פטירה בגיל 96 / דצמבר 2026",
+  "level": "red",
+  "first": 1796202424603,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "ישראל / ניסוי חץ 4 ראשון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796202424603,
   "sentLive": false,
   "candidate": true
  }
