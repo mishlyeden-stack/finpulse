@@ -44,6 +44,17 @@
   "fromCloud": "2026-12-02T0233.json"
  },
  {
+  "id": "cd27e424e4a9123a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FuboTV CFO sells $211,305 in shares to cover tax obligations - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUdiVDgxRjdjQWhNWVYzUFI2NkdZUEs5T2NrN2hXVko1a05xbFM4R0M4OHVxMHJERC1EcVN1RXlwYjQ0NFR1R251d3dUeFBXQUh5ck5sSktKRzBXU1pLV1FFQjlNTHlHWnliR1NQWjBrNXpLQjJMOF9sMmt2a2hKZTdFV3AtSHBMUWhzdDF1QnI2TWROOURrbFNWS3hzRzB3bVNUU3M4ckFyRXd2N2RsNFc2SWE2Sy16dVJqZXh6TXk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUdiVDgxRjdjQWhNWVYzUFI2NkdZUEs5T2NrN2hXVko1a05xbFM4R0M4OHVxMHJERC1EcVN1RXlwYjQ0NFR1R251d3dUeFBXQUh5ck5sSktKRzBXU1pLV1FFQjlNTHlHWnliR1NQWjBrNXpLQjJMOF9sMmt2a2hKZTdFV3AtSHBMUWhzdDF1QnI2TWROOURrbFNWS3hzRzB3bVNUU3M4ckFyRX",
+  "date": "2026-12-02T01:42:55.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
+ },
+ {
   "id": "f7fc694e252a15ec",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -548,6 +559,17 @@
   "date": "2026-12-01T22:00:30.000Z",
   "fetched": "2026-12-01T22:03:11.521Z",
   "fromCloud": "2026-12-01T2203.json"
+ },
+ {
+  "id": "c36f4142ea20c9b0",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טופס 1301: גם שכיר עם 2.1 מיליון שקל בחו\"ל חייב בדוח שנתי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeHF4VHFQZHJubzRrXzVDVmcxa0lrN1E4dWllTjBKVGdvR3h4N210LW44eUZTYzZ3M0lMU3FvbGVIN2UwN29la1M0TDFveGM2YjBBamVpSkVJbWxMYnVtdjBrUUhqQlk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeHF4VHFQZHJubzRrXzVDVmcxa0lrN1E4dWllTjBKVGdvR3h4N210LW44eUZTYzZ3M0lMU3FvbGVIN2UwN29la1M0TDFveGM2YjBBamVpSkVJbWxMYnVtdjBrUUhqQlk?oc=5\" target=\"_blank\">טופס 1301: גם שכיר עם 2.1 מיליון שקל בחו\"ל חייב בדוח שנתי</a>&nbsp;&",
+  "date": "2026-12-01T22:00:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
  },
  {
   "id": "e1d4a9ec9394ae77",
@@ -1155,6 +1177,17 @@
   "fromCloud": "2026-12-01T2203.json"
  },
  {
+  "id": "a431f2bd15bec0c3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פקטוריאל אנרג'י מזנקת ב-15% בעקבות הסכם עם יצרנית רכב מובילה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWkNraS10X1hGX0p5aUNZWUJtalZ5SjJRRlBNSkF3VVk2VFJWUkYxSHJCdnhMd29NTFl5cjg4MkdYWnA3M0lPdEdMd3hUYW81Vk5wdnJYdENTNkg4M3c2ZG9jNUVfSl80dGdPMUEya0k?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWkNraS10X1hGX0p5aUNZWUJtalZ5SjJRRlBNSkF3VVk2VFJWUkYxSHJCdnhMd29NTFl5cjg4MkdYWnA3M0lPdEdMd3hUYW81Vk5wdnJYdENTNkg4M3c2ZG9jNUVfSl80dGdPMUEya0k?oc=5\" target=\"_blank\">פקטוריאל אנרג'י מזנקת ב-15% בעקבות הסכם עם יצרנית רכב מו",
+  "date": "2026-12-01T20:47:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
+ },
+ {
   "id": "5dd277bd5eabb2a1",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1199,6 +1232,17 @@
   "fromCloud": "2026-12-01T2233.json"
  },
  {
+  "id": "b3e3930bbf75816b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מנור אוורגרין רוכשת מחצית ממלכה-עמית ב-400 מיליון שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4ZkFjY3Nrc0liUnJXbzdMM0dvZG5SWk4zaEo0UjNObmhka3Z4UjVNdEtVSnBBb1ZIRjQzWk1YdjlZajhMZ2JwLWwxQzZrRUxZVmdTaDdjUk1YTDZlWDlscHNRSjk4YnZX?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4ZkFjY3Nrc0liUnJXbzdMM0dvZG5SWk4zaEo0UjNObmhka3Z4UjVNdEtVSnBBb1ZIRjQzWk1YdjlZajhMZ2JwLWwxQzZrRUxZVmdTaDdjUk1YTDZlWDlscHNRSjk4YnZX?oc=5\" target=\"_blank\">מנור אוורגרין רוכשת מחצית ממלכה-עמית ב-400 מיליון שקל</a>&nbsp;&nbs",
+  "date": "2026-12-01T20:34:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
+ },
+ {
   "id": "56cb0835b5de4476",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1208,6 +1252,28 @@
   "date": "2026-12-01T20:33:00.000Z",
   "fetched": "2026-12-02T01:03:11.331Z",
   "fromCloud": "2026-12-02T0103.json"
+ },
+ {
+  "id": "5a613d3b8ed853f8",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כמה דירות יוסיפו שני מתחמי התעסוקה ברחובות? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56QmdQWUl5dE5sU0RqOC1JYVJnVUQzZEc2T3NmWUNSNVdEQ1FxSHo0dFNjQ2VvNVNlWmlFdk5uZ0tWR3NHOWdiWjl3SF9Gb1V5aHhKbURfYXFZOUItWTRCU2hfQndZTWg5V2ZYUEpB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE56QmdQWUl5dE5sU0RqOC1JYVJnVUQzZEc2T3NmWUNSNVdEQ1FxSHo0dFNjQ2VvNVNlWmlFdk5uZ0tWR3NHOWdiWjl3SF9Gb1V5aHhKbURfYXFZOUItWTRCU2hfQndZTWg5V2ZYUEpB?oc=5\" target=\"_blank\">כמה דירות יוסיפו שני מתחמי התעסוקה ברחובות?</a>&nbsp;&nbsp;",
+  "date": "2026-12-01T20:33:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
+ },
+ {
+  "id": "858ed77e008a1730",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מה שכירים עלולים לפספס לפני סוף השנה? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lM1J6TDBJcmNLU01FWjRrN3dnM2NqZmJlMzZUQ21uak5acEJ2clJkNjlBXzd6NDBvYkYzMXJfLTVDSlJlNlRIRGxmaUpiZDFfQU1wTUNrR0JLU0tMVzA1cncxSEdzc1U?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lM1J6TDBJcmNLU01FWjRrN3dnM2NqZmJlMzZUQ21uak5acEJ2clJkNjlBXzd6NDBvYkYzMXJfLTVDSlJlNlRIRGxmaUpiZDFfQU1wTUNrR0JLU0tMVzA1cncxSEdzc1U?oc=5\" target=\"_blank\">מה שכירים עלולים לפספס לפני סוף השנה?</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-01T20:33:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
  },
  {
   "id": "e31b2c148e8ab622",
@@ -1241,6 +1307,17 @@
   "date": "2026-12-01T20:31:00.000Z",
   "fetched": "2026-12-01T23:03:10.997Z",
   "fromCloud": "2026-12-01T2303.json"
+ },
+ {
+  "id": "935ce9d070395701",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ואנגארד ממליצה על אג\"ח ממשלתיות כגידור מפני המעבר לעידן ה-AI - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rMW82cFFtMlNYd016OXFpeWZDclVjd3ROcDljeWpMdmJfY2wyNXVHV3NxOFlFbkF5UWFnNnhuNXB4MnNfRWRLakNMNWRWUEpIc19mallvVXcwVzQ5UjUwcWNIaGdqZDl4Ulh4WUVJSUc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9rMW82cFFtMlNYd016OXFpeWZDclVjd3ROcDljeWpMdmJfY2wyNXVHV3NxOFlFbkF5UWFnNnhuNXB4MnNfRWRLakNMNWRWUEpIc19mallvVXcwVzQ5UjUwcWNIaGdqZDl4Ulh4WUVJSUc?oc=5\" target=\"_blank\">ואנגארד ממליצה על אג\"ח ממשלתיות כגידור מפני המעבר לעידן ",
+  "date": "2026-12-01T20:31:00.000Z",
+  "fetched": "2026-12-02T03:03:12.474Z",
+  "fromCloud": "2026-12-02T0303.json"
  },
  {
   "id": "c91440e13d78333f",
