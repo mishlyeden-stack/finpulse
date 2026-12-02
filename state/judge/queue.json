@@ -1,5 +1,16 @@
 [
  {
+  "id": "de9c87d282e4b0a3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Pentagon to grade acquisition leaders on open systems - Federal News Network",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV9MMTFRSDRYdld3NTh4ZjBMWWt1QnZLLTNtbzZSV3Z2TWFqcmhUZDQ4VUdURXg4bnVTYllQYjVTcjRwYUU1Y2kzX3FBOGo4NHNsVjhCbkJDNUIxMnBINlBJQmFRN3FYWkJUcmE2LW5YNzNYVFExdVVaN2JOWmxEZXBKWFBCUkJtRDZKOGZIWVAtSjlDcTN0RmwybklhYzBfSkRwdGxyY3RNQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV9MMTFRSDRYdld3NTh4ZjBMWWt1QnZLLTNtbzZSV3Z2TWFqcmhUZDQ4VUdURXg4bnVTYllQYjVTcjRwYUU1Y2kzX3FBOGo4NHNsVjhCbkJDNUIxMnBINlBJQmFRN3FYWkJUcmE2LW5YNzNYVFExdVVaN2JOWmxEZXBKWFBCUkJtRDZKOGZIWVAtSjlDcTN0RmwybklhYzBfSkRwdGxyY3RNQQ",
+  "date": "2026-12-02T00:24:03.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
   "id": "d68748db41a32aa2",
   "source": "Financial Times",
   "group": "global-press",
@@ -11,6 +22,28 @@
   "fromCloud": "2026-12-02T0033.json"
  },
  {
+  "id": "103777b8078595dd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vietnamese carmaker enters LatAm with Mexico acquisition - LatinFinance",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWxiaU56YnB2dWRnUXQ1SkdxSVdZempCQ3JkS0dHN2d0dk9mUXFibENLWUozQmJ3dmFWSG4xakRPVWNGNzNLZjJYU2RkbEV1LU1rQlZ4WGZ2MVpGUzRjUEVHMzZBd2VtbUtKc3d5V2pjUlVkcjlFcEhZMEhUUVlqNVU2M2N4ZUEyNUM0bXdwd252bjdfeTFyX0l5M28ySHB0THRrRDhfbGU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWxiaU56YnB2dWRnUXQ1SkdxSVdZempCQ3JkS0dHN2d0dk9mUXFibENLWUozQmJ3dmFWSG4xakRPVWNGNzNLZjJYU2RkbEV1LU1rQlZ4WGZ2MVpGUzRjUEVHMzZBd2VtbUtKc3d5V2pjUlVkcjlFcEhZMEhUUVlqNVU2M2N4ZUEyNUM0bXdwd252bjdfeTFyX0l5M28ySHB0THRrRDhfbGU?oc",
+  "date": "2026-12-02T00:04:20.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
+  "id": "f26da590777814d7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Virtuix CFO buys $9.8k in stock - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFBPaFZGN1RmeGQxVE4zQWVoZXlBTjk3bHdqaGZHMDVfcnU2VmxiZ3JOTHppYTBnTC1aUkJnMmFYYVRfWlBRVG54bXRlSk1qVF9VNnBCZ1lsR1JKS0VjR3hpU20zR244b2R3eUlJWmdHb1JYTjhVMW5XWDRCUjVNSmE5Ti1tYklIX3BkQWEyUmlfeGNQdXVzQWF3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFBPaFZGN1RmeGQxVE4zQWVoZXlBTjk3bHdqaGZHMDVfcnU2VmxiZ3JOTHppYTBnTC1aUkJnMmFYYVRfWlBRVG54bXRlSk1qVF9VNnBCZ1lsR1JKS0VjR3hpU20zR244b2R3eUlJWmdHb1JYTjhVMW5XWDRCUjVNSmE5Ti1tYklIX3BkQWEyUmlfeGNQdXVzQWF3?oc=5\" target=\"_blank\"",
+  "date": "2026-12-02T00:00:25.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
   "id": "4e111f645c62ab51",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -20,6 +53,28 @@
   "date": "2026-12-01T23:52:00.000Z",
   "fetched": "2026-12-02T00:03:12.028Z",
   "fromCloud": "2026-12-02T0003.json"
+ },
+ {
+  "id": "2924cec5dd70ea92",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Mifal HaPais - calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tZUJNVjFTRl9LSE9aWTk1dDRYdWtyQ0VuNVgySVlwQ1ZzYm56dzBCZk1ndk43R2FfN3ZlZmZWdk5RVU9YQkJOd21Xc3cwczBwTGt3dWFMd2d5dw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tZUJNVjFTRl9LSE9aWTk1dDRYdWtyQ0VuNVgySVlwQ1ZzYm56dzBCZk1ndk43R2FfN3ZlZmZWdk5RVU9YQkJOd21Xc3cwczBwTGt3dWFMd2d5dw?oc=5\" target=\"_blank\">Mifal HaPais</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
+  "date": "2026-12-01T23:48:07.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
+  "id": "7b2097a06f81c96d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CEO denies leak allegations, CFO affirms growth plans amid scrutiny - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3RZbkY1eG1GQUQzNEdrOVRMeU5IMUtLM051S2pFNzQ2WDg4R0c2YVlueGlJc0VHY2ZJYnVDUkpwU25BVXFxWXRXOUlJMnNUOFd2Sk5EdHk0Z0M1VHRIa3E4QnFxMVdTaUhSZS1RWlU5X21IUnVVUzRqNFBKeDNoZUE4SU5oWkZBcndHU2REUngtTDc5UHIwYWludUdhLW1RUVM4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3RZbkY1eG1GQUQzNEdrOVRMeU5IMUtLM051S2pFNzQ2WDg4R0c2YVlueGlJc0VHY2ZJYnVDUkpwU25BVXFxWXRXOUlJMnNUOFd2Sk5EdHk0Z0M1VHRIa3E4QnFxMVdTaUhSZS1RWlU5X21IUnVVUzRqNFBKeDNoZUE4SU5oWkZBcndHU2REUngtTDc5UHIwYWludUdhLW1RUVM4?oc=5\" tar",
+  "date": "2026-12-01T23:47:48.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
  },
  {
   "id": "5b62f5639b516daa",
@@ -119,6 +174,17 @@
   "date": "2026-12-01T22:48:51.000Z",
   "fetched": "2026-12-01T23:03:10.997Z",
   "fromCloud": "2026-12-01T2303.json"
+ },
+ {
+  "id": "9c15886f85e26c11",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ace Green Recycling Announces Closing of Business Combination with Athena Technology Acquisition Corp. II - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNHRVSHB2cmYxaElpSzdGdElQd3piYjV0SWxCZHpCd0JzRjZWM2lEUnU5M29udEpUdXR4aWtJMGVtWWxBeHU1VW9OZkx0Q3ZFM1NrNEJaLXlWTW9xYU5UbXVIUXVfRG45VmZ3MnVMbWVHcmFBM2tQQ1pTQ0hUSkNOcjN5ZUhxY2N2OXlwd3JDZUU2ajNna2lqRVN6clhYMGtlcVl1WExpRzl0RWRGc3FIVkx5QVJoZy1SaFFJcXBJWjd5STU5NVBqeXRDTDJ1dEFZNGpPcUxrR0hhMjZ2UEtPSmdWUFpCN1ZKOVdjbUFCUTR4UV9zSVBfbQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNHRVSHB2cmYxaElpSzdGdElQd3piYjV0SWxCZHpCd0JzRjZWM2lEUnU5M29udEpUdXR4aWtJMGVtWWxBeHU1VW9OZkx0Q3ZFM1NrNEJaLXlWTW9xYU5UbXVIUXVfRG45VmZ3MnVMbWVHcmFBM2tQQ1pTQ0hUSkNOcjN5ZUhxY2N2OXlwd3JDZUU2ajNna2lqRVN6clhYMGtlcVl1WExpRzl0RW",
+  "date": "2026-12-01T22:48:00.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
  },
  {
   "id": "c8277acf441911c7",
@@ -858,6 +924,17 @@
   "fromCloud": "2026-12-01T2203.json"
  },
  {
+  "id": "7d43df64333ba2c9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Armani must remain independent, L'Oreal CFO says - Euronext Markets: Real-time Stock Market Data | live",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazdSc1Z6dmVRWVNPMjhHcWJnZU1aVTNhUHU2MnZKNUxOa2ZzWncyejRqZHJ3aEpvdFNDMzAtSHl4ejBfNk1hNXVPYjVRNDBfRW9WcU5QWXp5N2c1VDFIWnBUVjVKUFpzMm5oUGE0Sk12ZkRid284cUVGZzNMSTV0Mmh3RUp6Vy1YUVJHT25obWR6dnM0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNazdSc1Z6dmVRWVNPMjhHcWJnZU1aVTNhUHU2MnZKNUxOa2ZzWncyejRqZHJ3aEpvdFNDMzAtSHl4ejBfNk1hNXVPYjVRNDBfRW9WcU5QWXp5N2c1VDFIWnBUVjVKUFpzMm5oUGE0Sk12ZkRid284cUVGZzNMSTV0Mmh3RUp6Vy1YUVJHT25obWR6dnM0?oc=5\" target=\"_blank\">Armani ",
+  "date": "2026-12-01T21:00:46.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
   "id": "039ea32b863d08ab",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -946,6 +1023,17 @@
   "fromCloud": "2026-12-01T2103.json"
  },
  {
+  "id": "78142f1253084199",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "וול-סטריט ננעלה בעליות; סול-ג׳ל זינקה ב-37%, טאואר קפצה ב-11% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHbmM0d3d5eFJzOUcydnNrSnJUVjhIdVI5ZmxsRXdraUs5NndGY1JuaC1HbWNrTFFjNkZsVVR4X212cHlYUlpvX1VXb2JINFhFNTZEUXA0V3laTXZyd3JJNWRSVTV3OFZQRFRLTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBHbmM0d3d5eFJzOUcydnNrSnJUVjhIdVI5ZmxsRXdraUs5NndGY1JuaC1HbWNrTFFjNkZsVVR4X212cHlYUlpvX1VXb2JINFhFNTZEUXA0V3laTXZyd3JJNWRSVTV3OFZQRFRLTQ?oc=5\" target=\"_blank\">וול-סטריט ננעלה בעליות; סול-ג׳ל זינקה ב-37%, טאואר קפצה ב-11%",
+  "date": "2026-12-01T20:52:00.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
+ },
+ {
   "id": "c8e0a2bec353edd6",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1010,6 +1098,17 @@
   "date": "2026-12-01T20:34:00.000Z",
   "fetched": "2026-12-01T22:33:13.081Z",
   "fromCloud": "2026-12-01T2233.json"
+ },
+ {
+  "id": "56cb0835b5de4476",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "רפפורט במו\"מ מתקדם על המשחק המרכזי בליגת האלופות לערוץ 13 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5\" target=\"_blank\">רפפורט במו\"מ מתקדם על המשחק המרכזי ב",
+  "date": "2026-12-01T20:33:00.000Z",
+  "fetched": "2026-12-02T01:03:11.331Z",
+  "fromCloud": "2026-12-02T0103.json"
  },
  {
   "id": "e31b2c148e8ab622",
