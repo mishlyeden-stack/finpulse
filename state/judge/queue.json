@@ -1,5 +1,27 @@
 [
  {
+  "id": "8a17c7d3d833d041",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "FT series: Berkshire after Buffett (published 2024)",
+  "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
+  "summary": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
+  "date": "2026-12-02T01:16:14.000Z",
+  "fetched": "2026-12-02T01:33:18.457Z",
+  "fromCloud": "2026-12-02T0133.json"
+ },
+ {
+  "id": "f67ed01849840d67",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Sometimes 8% growth is better than 10%",
+  "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
+  "summary": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
+  "date": "2026-12-02T01:00:09.000Z",
+  "fetched": "2026-12-02T01:33:18.457Z",
+  "fromCloud": "2026-12-02T0133.json"
+ },
+ {
   "id": "de9c87d282e4b0a3",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
