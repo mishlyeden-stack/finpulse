@@ -1,19 +1,5 @@
 [
  {
-  "key": "ישראל | דולר מטפס לשיא שנה מול השקל — ניתוח מזרחי טפחות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795003632646,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סייבר | Microsoft Agent Framework נגוע — גנבת קרדנשיאלס ב-PyPI | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795003632646,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | אקזיטים 2025 — 19.5 מיליארד דולר ב-182 עסקאות | נובמבר 2026",
   "level": "yellow",
   "first": 1795007427574,
@@ -2789,6 +2775,41 @@
   "key": "ישראל / תוכנית לוויינים / עשרות מיליארדים לכיסוי 24 שעות / דצמבר 2026",
   "level": "yellow",
   "first": 1796209663118,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / חוות שרתים / חסמי חיבור ומודל BYOP / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796213316652,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Top Integrators 2026 / AI Workflows / Pro AV / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796213316653,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פלייטיקה / סבב פיטורים שני / 375 עובדים + AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796213316653,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קנדה / אישור גניבת נתונים ממשלתיים / אזהרת AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796213316653,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איראן / גביית פרוטקשן הורמוז בקריפטו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796213316653,
   "sentLive": false,
   "candidate": true
  }
