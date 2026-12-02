@@ -121,3 +121,7 @@
 | S-20261129-04 | תקציב המשכי \| ישראל ללא תקציב 2027 — פער 80 מיליארד שקל, מכרזים חדשים קפואים \| 11.2026 | https://www.calcalistech.com/ctechnews/article/z3g4nx8j4 | Daily 29.11 (כדאי להבין) | — | 🧠 |
 | S-20261129-05 | Traeger CFO \| בונוס שימור $270K + עזיבה 8 חודשים אחר כך — $403M הלוואה ל-2028 \| 19.11.2026 | https://www.cfodive.com/news/traeger-cfo-resigns-months-retention-bonus-award-compensation/875778/ | Daily 29.11 (כדאי לחשוב) | — | 🎓 |
 | S-20261129-06 | שולי רווח גולמי \| כדאי להכיר — מנגנון gross margin ומה זה אומר לעסקי ביצוע \| — | https://www.investopedia.com/terms/g/gross_profit_margin.asp | Daily 29.11 (כדאי להכיר) | — | 📰 |
+| S-20261129-03 | אפקון \| Q3 2026: הכנסות +15.3% ל-517 מיליון שקל, שולי רווח גולמי נשחקים ל-15.6% \| 29.11.2026 | https://www.bizportal.co.il/capitalmarket/news/article/20050206 | Daily 29.11 (כדאי לדעת) | — | 📰 |
+| S-20261129-04 | תקציב המשכי \| ישראל ללא תקציב 2027 — פער 80 מיליארד שקל, מכרזים חדשים קפואים \| 11.2026 | https://www.calcalistech.com/ctechnews/article/z3g4nx8j4 | Daily 29.11 (כדאי להבין) | — | 🧠 |
+| S-20261129-05 | Traeger CFO \| בונוס שימור $270K + עזיבה 8 חודשים אחר כך — $403M הלוואה ל-2028 \| 19.11.2026 | https://www.cfodive.com/news/traeger-cfo-resigns-months-retention-bonus-award-compensation/875778/ | Daily 29.11 (כדאי לחשוב) | — | 🎓 |
+| S-20261129-06 | שולי רווח גולמי \| כדאי להכיר — מנגנון gross margin ומה זה אומר לעסקי ביצוע \| — | https://www.investopedia.com/terms/g/gross_profit_margin.asp | Daily 29.11 (כדאי להכיר) | — | 📰 |
