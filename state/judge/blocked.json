@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 400,
+  "ok": 401,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -12,12 +12,12 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 515,
+  "ok": 516,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 373
+  "blocked": 374
  },
  "13tv.co.il": {
   "ok": 0,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 39,
-  "blocked": 91
+  "blocked": 92
  },
  "funder.co.il": {
   "ok": 0,
@@ -193,7 +193,7 @@
  },
  "wsj.com": {
   "ok": 0,
-  "blocked": 6
+  "blocked": 7
  },
  "cfobrew.com": {
   "ok": 5,
