@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 385,
+  "ok": 391,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 282
+  "blocked": 286
  },
  "en.globes.co.il": {
-  "ok": 73,
+  "ok": 74,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 509,
+  "ok": 514,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 366
+  "blocked": 367
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 152
+  "blocked": 157
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -64,15 +64,15 @@
   "blocked": 12
  },
  "datacenterdynamics.com": {
-  "ok": 37,
-  "blocked": 89
+  "ok": 39,
+  "blocked": 91
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 26
  },
  "calcalistech.com": {
-  "ok": 117,
+  "ok": 118,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -85,7 +85,7 @@
  },
  "bloomberg.com": {
   "ok": 1,
-  "blocked": 8
+  "blocked": 9
  },
  "fortworthinc.com": {
   "ok": 0,
@@ -132,7 +132,7 @@
   "blocked": 0
  },
  "cfo.com": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "cfodive.com": {
@@ -149,7 +149,7 @@
  },
  "tradingview.com": {
   "ok": 9,
-  "blocked": 16
+  "blocked": 17
  },
  "govconwire.com": {
   "ok": 0,
@@ -257,11 +257,11 @@
  },
  "moomoo.com": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "reuters.com": {
   "ok": 0,
-  "blocked": 11
+  "blocked": 12
  },
  "globalbankingandfinance.com": {
   "ok": 0,
@@ -416,7 +416,7 @@
   "blocked": 0
  },
  "cryptobriefing.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "news.futunn.com": {
@@ -1002,5 +1002,9 @@
  "passportnews.co.il": {
   "ok": 0,
   "blocked": 1
+ },
+ "poenta.co.il": {
+  "ok": 1,
+  "blocked": 0
  }
 }
