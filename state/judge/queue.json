@@ -1,5 +1,71 @@
 [
  {
+  "id": "9aab36e81e79893b",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+  "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+  "summary": "America’s most influential business leaders reflect on the investor’s legacy",
+  "date": "2026-12-02T02:17:14.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
+  "id": "5e51b72b5d041ea6",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Warren Buffett in his own words",
+  "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+  "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+  "date": "2026-12-02T01:58:41.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
+  "id": "ceeec939dbdce3ff",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXJTeVlFd1NpT3dZREZRTDV2alU2eFgyT3BDMHU3MUF2cDJVcEEzemNpdUpoalVGc3BfZDJ2eWt0SC1Tb2lCQTVSZnQ2SEVzakVjazVTLVhsRmdxR25ENHFtQTZuX0xDLTdRa1JwZlkyeHNfZEdOdGczLXNKZnB0bVVYYWxQelhxbVJTajVweWRDbWJOUzVrekhTa3BFbEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXJTeVlFd1NpT3dZREZRTDV2alU2eFgyT3BDMHU3MUF2cDJVcEEzemNpdUpoalVGc3BfZDJ2eWt0SC1Tb2lCQTVSZnQ2SEVzakVjazVTLVhsRmdxR25ENHFtQTZuX0xDLTdRa1JwZlkyeHNfZEdOdGczLXNKZnB0bVVYYWxQelhxbVJTajVweWRDbWJOUzVrekhTa3BFbEU?oc=5\" target=\"",
+  "date": "2026-12-02T01:56:00.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
+  "id": "eeee057925458825",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia CFO keeps growth plans amid export curbs - CASRAI",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0WTMwM3hDWHppMlotWGxCVVhxR1pSbkpqNFVKUHRQR0dBQk9rNFZVcGdRQUp0eDZlUzRoYVBPWXRXMzJmZ0w3QUItZG5oWFRsNGc3TnlnWmhtM2M5SjRaRFhhbkwxQnNxMzlQX3otSy00VW5tQ2VN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB0WTMwM3hDWHppMlotWGxCVVhxR1pSbkpqNFVKUHRQR0dBQk9rNFZVcGdRQUp0eDZlUzRoYVBPWXRXMzJmZ0w3QUItZG5oWFRsNGc3TnlnWmhtM2M5SjRaRFhhbkwxQnNxMzlQX3otSy00VW5tQ2VN?oc=5\" target=\"_blank\">Nvidia CFO keeps growth plans amid export curbs",
+  "date": "2026-12-02T01:48:29.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
+  "id": "f7fc694e252a15ec",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Navigator Investments Nyrt. – BET:NAVIG - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUtwZUxnZlBzSHVZdUFTTGhYNVU1TnZZQjMzM0p1T0lCT1ljcFQyS0dNd29MSG1RbHpmeXRHWHRzbTlFRU5XNUh4NUY1MURBZHEwWjlyY2hCWlhTOWVTZlFvdmlrYnhQdDRHSUlZMFZyeWVLZUJTLTZ0eWwwQy1EMDBOUzVDUkN2bkdKOEJfOXVKXzJHcE0zNEZCa1FNMUlPbTJ2STRXcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUtwZUxnZlBzSHVZdUFTTGhYNVU1TnZZQjMzM0p1T0lCT1ljcFQyS0dNd29MSG1RbHpmeXRHWHRzbTlFRU5XNUh4NUY1MURBZHEwWjlyY2hCWlhTOWVTZlFvdmlrYnhQdDRHSUlZMFZyeWVLZUJTLTZ0eWwwQy1EMDBOUzVDUkN2bkdKOEJfOXVKXzJHcE0zNEZCa1FNMUlPbTJ2STRXcw?oc=",
+  "date": "2026-12-02T01:31:24.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
+  "id": "116b4a7d58f5b687",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Signature Aviation Expands UK Presence with Acquisition of Global Trek Aviation - The National Law Review",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOERZQThVVzhGM3FaVzg4ZXdhdGlpM1k5VFVzUjdQVmE0cjh3TzhkSTZicWRGTHlBdV94aG80dFhMZUtvcmEzaFozSkpVOG04aGwxU0RmdW5ZY0t1UHJFdXNzcGtESHFFTHhlT1lYY0FqVFF6aTh6MXFQbENwOUE2NEt1UnNjZXBzZFd3SVRXRXRHT19DdngtOUJkd09xZXRLN0doV1c4Y1k1cmpJWTdEag?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQOERZQThVVzhGM3FaVzg4ZXdhdGlpM1k5VFVzUjdQVmE0cjh3TzhkSTZicWRGTHlBdV94aG80dFhMZUtvcmEzaFozSkpVOG04aGwxU0RmdW5ZY0t1UHJFdXNzcGtESHFFTHhlT1lYY0FqVFF6aTh6MXFQbENwOUE2NEt1UnNjZXBzZFd3SVRXRXRHT19DdngtOUJkd09xZXRLN0doV1c4Y1k1cm",
+  "date": "2026-12-02T01:26:11.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
+ },
+ {
   "id": "8d89139295fca94f",
   "source": "Financial Times",
   "group": "global-press",
@@ -1296,6 +1362,17 @@
   "date": "2026-12-01T20:25:00.000Z",
   "fetched": "2026-12-01T21:03:12.024Z",
   "fromCloud": "2026-12-01T2103.json"
+ },
+ {
+  "id": "0d05db729f64b274",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "דל מזנקת ב-7%: סוכני ה-AI מגדילים את הביקוש לשרתים יקרים יותר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eERrdFhqckdONE85THR6Y3FvNTZTZnVtOHF1Vi1TMU5TRm0yelBSMUk2bkpnaVZwaU9ZNXZlS0IzSTMzWEVqbVJlRmp5d2ZfMklvaUs5UVRuLUhZTVVDbjE5cDBTQ1oxNVIzSm1yNmI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eERrdFhqckdONE85THR6Y3FvNTZTZnVtOHF1Vi1TMU5TRm0yelBSMUk2bkpnaVZwaU9ZNXZlS0IzSTMzWEVqbVJlRmp5d2ZfMklvaUs5UVRuLUhZTVVDbjE5cDBTQ1oxNVIzSm1yNmI?oc=5\" target=\"_blank\">דל מזנקת ב-7%: סוכני ה-AI מגדילים את הביקוש לשרתים יקרים",
+  "date": "2026-12-01T20:25:00.000Z",
+  "fetched": "2026-12-02T02:33:13.290Z",
+  "fromCloud": "2026-12-02T0233.json"
  },
  {
   "id": "18daae0f41385472",
