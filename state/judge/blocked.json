@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 368
+  "blocked": 369
  },
  "13tv.co.il": {
   "ok": 0,
@@ -1004,6 +1004,10 @@
   "blocked": 1
  },
  "poenta.co.il": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "koreajoongangdaily.com": {
   "ok": 1,
   "blocked": 0
  }
