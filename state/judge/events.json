@@ -1,40 +1,5 @@
 [
  {
-  "key": "ECB | אזהרת יציבות פיננסית — בועת AI ומחויבויות מחוץ למאזן | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794996529884,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סלקום | שיא רווחיות 12 שנה — רווח נקי +35.5% ל-103 מיליון שקל Q3 2026 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794996529884,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "LSE | סגירת מרכז פיתוח בפתח תקווה — 30 עובדים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795000038726,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Perforce Puppet | RCE קריטי מנוצל בפועל — CVE-2026-115731 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795000038726,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דניה סיבוס | הכנסות שיא אבל רווחיות נשחקת — Q3 2026 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795000038726,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | דולר מטפס לשיא שנה מול השקל — ניתוח מזרחי טפחות | נובמבר 2026",
   "level": "yellow",
   "first": 1795003632646,
@@ -2803,6 +2768,27 @@
   "key": "פלייטיקה / פיטורים 15% + AI / דצמבר 2026",
   "level": "yellow",
   "first": 1796205979559,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CISA FBI / הנחיות מתקפות AI על סוכנויות פדרליות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796209663117,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בריטניה / מבחן AI הקשה ביותר / GPT-6 מנצח / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796209663118,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תוכנית לוויינים / עשרות מיליארדים לכיסוי 24 שעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796209663118,
   "sentLive": false,
   "candidate": true
  }
