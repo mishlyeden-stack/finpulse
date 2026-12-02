@@ -1,54 +1,5 @@
 [
  {
-  "key": "MSP ScreenConnect | קמפיין חודש שלם — CVE-2026-84869 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794977371975,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים | אנבידיה מרגיעה — חוזים עולים, אסיה מתאוששת | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794978428512,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "צוותי כספים | אימוץ AI סוכני עלה ל-41% — Zapier 2026 | נובמבר 2026",
-  "level": "learn",
-  "first": 1794978784617,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "N-able | תיקון 17 אפסיות-יום ב-N-central + ביטול API-ים ישנים | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794978784617,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Pure DC | GIC וסעודי טלקום מתחרים על רכישת מיעוט — שווי 8 מיליארד דולר | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794978784617,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "DISA | רפורמת רכש — פתרונות אינטגרטיביים במקום רכש נקודתי | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794978784617,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CRE | הלוואות נדל״ן מסחרי פוגשות קיר מח״מ — עלויות מחזור עולות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1794978784617,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנבידיה | CFO קולט קרס מובילה דוח ראשון כמנכ״לית בפועל | נובמבר 2026",
   "level": "learn",
   "first": 1794979112352,
@@ -2845,6 +2796,55 @@
   "key": "בנט / שליטה על 70 חברות ממשלתיות / דצמבר 2026",
   "level": "yellow",
   "first": 1796186934432,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שיכון ובינוי / מכירת פעילות אנרגיה / נזילות 3 מיליארד / דצמבר 2026",
+  "level": "learn",
+  "first": 1796188058461,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / חששות אנבידיה + ין יפני / בוקר דצמבר 2026",
+  "level": "yellow",
+  "first": 1796188058461,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כנסת / קיצוץ 2.6 מיליארד שקל / תקציב שיקום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796188058462,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הואנג / עדות קונגרס / שבבים לסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796188058462,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גרטנר / קיצוצי כוח אדם לטובת תקציב AI / 2027 / דצמבר 2026",
+  "level": "learn",
+  "first": 1796188252127,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נגיד בנק ישראל / ריבית וגזירות מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796188252127,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI / האקרים אוטונומיים / קיצור מתקפות מחודשים לשעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796188395885,
   "sentLive": false,
   "candidate": true
  }

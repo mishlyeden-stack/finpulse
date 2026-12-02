@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 391,
+  "ok": 394,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 286
+  "blocked": 287
  },
  "en.globes.co.il": {
   "ok": 74,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 514,
+  "ok": 515,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 367
+  "blocked": 368
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 78,
+  "ok": 79,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 15,
+  "ok": 16,
   "blocked": 12
  },
  "datacenterdynamics.com": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 40,
+  "ok": 41,
   "blocked": 1
  },
  "businesswire.com": {
@@ -380,7 +380,7 @@
   "blocked": 0
  },
  "finance.walla.co.il": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "tech-insider.org": {
