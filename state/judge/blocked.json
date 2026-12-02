@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 401,
+  "ok": 402,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -12,7 +12,7 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 516,
+  "ok": 520,
   "blocked": 12
  },
  "news.google.com": {
@@ -64,8 +64,8 @@
   "blocked": 12
  },
  "datacenterdynamics.com": {
-  "ok": 39,
-  "blocked": 92
+  "ok": 41,
+  "blocked": 93
  },
  "funder.co.il": {
   "ok": 0,
@@ -364,7 +364,7 @@
   "blocked": 0
  },
  "247wallst.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "remio.ai": {

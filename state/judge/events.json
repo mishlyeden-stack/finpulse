@@ -1,26 +1,5 @@
 [
  {
-  "key": "ישראל | אקזיטים 2025 — 19.5 מיליארד דולר ב-182 עסקאות | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795007427574,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארית | הזמנה ממשרד הביטחון 27 מיליון שקל — צבר 550 מיליון | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795007427574,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מגדל | דיבידנד קבוע + קרבה ליעדי 2028 | נובמבר 2026",
-  "level": "yellow",
-  "first": 1795007427574,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל | בנק ישראל חושף צמיחה מפתיעה — צריכה, הייטק והשקעות | נובמבר 2026",
   "level": "yellow",
   "first": 1795010968405,
@@ -2824,6 +2803,62 @@
   "key": "ישראל / גירעון 2026 עובר לתקציב 2027 / 20 מיליארד שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1796216791460,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנתרופיק CFO / מכירת מניות 75 מיליון דולר / 8 ימים אחרי IPO / דצמבר 2026",
+  "level": "learn",
+  "first": 1796220408984,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CADMOS-2 / כבל תת-ימי / לבנון-קפריסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220408984,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טלפוניקה / רשת 5G פרטית נאט״ו / סלובקיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220408985,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מערך הדיגיטל / העברה למשרד התקשורת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220408985,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יונט קרדיט / תביעה נגד דירקטור על אי-גילוי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796220530256,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טראמפ / רכישת נתח ממשלתי באנבידיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220530257,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צה״ל / הקמת זרוע רובוטיקה ו-AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220530257,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה האווירית ואלביט / הרחבת שותפות ביטחונית מרוקו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796220530257,
   "sentLive": false,
   "candidate": true
  }
