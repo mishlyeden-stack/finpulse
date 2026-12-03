@@ -5,14 +5,14 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 295
+  "blocked": 297
  },
  "en.globes.co.il": {
-  "ok": 77,
+  "ok": 78,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 529,
+  "ok": 530,
   "blocked": 12
  },
  "news.google.com": {
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 78,
+  "ok": 80,
   "blocked": 2
  },
  "themarker.com": {
@@ -41,22 +41,22 @@
  },
  "pc.co.il": {
   "ok": 52,
-  "blocked": 73
+  "blocked": 74
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 214
+  "blocked": 215
  },
  "ecb.europa.eu": {
   "ok": 7,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 81,
+  "ok": 82,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 111,
+  "ok": 112,
   "blocked": 0
  },
  "ice.co.il": {
@@ -416,7 +416,7 @@
   "blocked": 0
  },
  "cryptobriefing.com": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "news.futunn.com": {
@@ -612,7 +612,7 @@
   "blocked": 0
  },
  "orangeslices.ai": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "thefastmode.com": {
