@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 406,
+  "ok": 407,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -8,7 +8,7 @@
   "blocked": 293
  },
  "en.globes.co.il": {
-  "ok": 75,
+  "ok": 76,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 375
+  "blocked": 377
  },
  "13tv.co.il": {
   "ok": 0,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 51,
-  "blocked": 70
+  "blocked": 71
  },
  "ft.com": {
   "ok": 0,
