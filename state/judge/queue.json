@@ -1,5 +1,104 @@
 [
  {
+  "id": "606e3ac28eed2386",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PIMCO Asset-Based Lending Co LLC (0002073537) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2073537/000119312526486823/0001193125-26-486823-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486823 <b>Size:</b> 179 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T20:01:26.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "d57cf7c167f40248",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CREDITRISKMONITOR COM INC (0000315958) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/315958/000114036126046813/0001140361-26-046813-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001140361-26-046813 <b>Size:</b> 220 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-03T20:00:36.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "f5c3036ee092eb31",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - AMERICAN REBEL HOLDINGS INC (0001648087) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226055231/0001493152-26-055231-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001493152-26-055231 <b>Size:</b> 300 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T19:59:14.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "dc12bd4dfc24b481",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FORTRESS CREDIT REALTY INCOME TRUST (0002026738) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2026738/000119312526486799/0001193125-26-486799-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486799 <b>Size:</b> 274 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-03T19:52:04.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "4e1d2c7ba6183aa8",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Fortress Net Lease REIT (0001966394) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1966394/000119312526486791/0001193125-26-486791-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486791 <b>Size:</b> 216 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-03T19:49:15.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "d229c88e8fa14b15",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "בכיר ב-AWS: \"סוכני ה-AI שאנחנו מתלהבים מהם היום ייראו מיושנים בעוד שנה\" - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9McExsVy1uc1IzVUhHa2liOFVtNGVzTTNqVUpVdGhHYVFJV1NOV3hzdUMtV3o4dTJyZnhWRzdXcnlLZGtfVDFyODhRR3p1X1I0UmpqRTlGOVA2cHU5U2Z6S3c0MF9PWlRpX2lN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9McExsVy1uc1IzVUhHa2liOFVtNGVzTTNqVUpVdGhHYVFJV1NOV3hzdUMtV3o4dTJyZnhWRzdXcnlLZGtfVDFyODhRR3p1X1I0UmpqRTlGOVA2cHU5U2Z6S3c0MF9PWlRpX2lN?oc=5\" target=\"_blank\">בכיר ב-AWS: \"סוכני ה-AI שאנחנו מתלהבים מהם היום ייראו מיושנים ב",
+  "date": "2026-12-03T19:45:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "5c63faa490339913",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Stop Paying the Ad Tax — 5 Ways to Cut Customer Acquisition Cost to Zero - Entrepreneur",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDZaQnNvZ1VsaVV2VnljTFhSSlJOR3FKZllxSEt0dW52QmRkX0gxNTBkYXRRQzE1T0FQMGdJOWRQNkFiV0haM3NZQ3N3U29wSVdNY2MzRW80bThycTVVSkNKVjFaUnN5X0YtLVYtcjJ1MlJEUkhBaFRzcUFLaVJxREF3M2xiWlVWOHUwX3hHUVY1V0l4djlLV1NGVW8xVVJ5SWdyTDRTVUQ4MlFmZXJ5WGV6SUFxLWJQY1hZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDZaQnNvZ1VsaVV2VnljTFhSSlJOR3FKZllxSEt0dW52QmRkX0gxNTBkYXRRQzE1T0FQMGdJOWRQNkFiV0haM3NZQ3N3U29wSVdNY2MzRW80bThycTVVSkNKVjFaUnN5X0YtLVYtcjJ1MlJEUkhBaFRzcUFLaVJxREF3M2xiWlVWOHUwX3hHUVY1V0l4djlLV1NGVW8xVVJ5SWdyTDRTVUQ4Ml",
+  "date": "2026-12-03T19:45:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "07a385a2b25a429e",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Tnuva seeks pre-IPO investor at NIS 13 billion valuation - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SM0NzSy0xazBKbnZiN1JZRmtfd1RqQV96SHF6cHFKTl9razY4ckJwd3c3ZnN5WUo5NWFBSC01QVJaZW45TjhMaTY2QjdiS1hWOUM1MXBwbWhJQi1jYjlFd3dCeHRyR3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SM0NzSy0xazBKbnZiN1JZRmtfd1RqQV96SHF6cHFKTl9razY4ckJwd3c3ZnN5WUo5NWFBSC01QVJaZW45TjhMaTY2QjdiS1hWOUM1MXBwbWhJQi1jYjlFd3dCeHRyR3c?oc=5\" target=\"_blank\">Tnuva seeks pre-IPO investor at NIS 13 billion valuation</a>&nbsp;&n",
+  "date": "2026-12-03T19:43:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "4d33172376cbfe70",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Antidote Health reaches $1.2 billion valuation after $200 million financing - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX2tjbW9NTTdDd1VQR29SN256YTdWRTJER1IwdjdlN19kcTRCVF9fR2pFemhfQmsxMTc1Rk94b3BacFJtMUZVMjZNZDNMUmhsbGMxY3BaWkhnakFUUEZFWGRhZkRKaXM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX2tjbW9NTTdDd1VQR29SN256YTdWRTJER1IwdjdlN19kcTRCVF9fR2pFemhfQmsxMTc1Rk94b3BacFJtMUZVMjZNZDNMUmhsbGMxY3BaWkhnakFUUEZFWGRhZkRKaXM?oc=5\" target=\"_blank\">Antidote Health reaches $1.2 billion valuation after $200 million fi",
+  "date": "2026-12-03T19:34:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
   "id": "9d9904f80abc004f",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -66,6 +165,17 @@
   "fromCloud": "2026-12-03T1933.json"
  },
  {
+  "id": "c6f9e6b350674332",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "ZT Automotive Expands into Northeast with Acquisition of Jack Daniels Motors - Morningstar",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUzNVZmtuN09fcE1ZYS1CYnREYzJIMDZ3Q21KWWFscGY4QUgyNG4zY09CMG1kak5KQlVKaU1tMVhPZ09TeVc0RWNtZjRmM1o5VzlfZWdJMnNjdldaOWxsd1FidkJ3QVZnaGJHaG5BRG5USnoxcnFLMnZuYWo0aWxJRzN3NkhjOG8xMDBZbnYzUTRXQVM2VkhLSWxUZ0dJN1l2ZUROZ18zRkhDalBFZGQxUkpUekh1ZFk0MUs5LS1DYVgwclJKNF9ndTBlWjlteUhaS3ZyNQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUzNVZmtuN09fcE1ZYS1CYnREYzJIMDZ3Q21KWWFscGY4QUgyNG4zY09CMG1kak5KQlVKaU1tMVhPZ09TeVc0RWNtZjRmM1o5VzlfZWdJMnNjdldaOWxsd1FidkJ3QVZnaGJHaG5BRG5USnoxcnFLMnZuYWo0aWxJRzN3NkhjOG8xMDBZbnYzUTRXQVM2VkhLSWxUZ0dJN1l2ZUROZ18zRkhDal",
+  "date": "2026-12-03T19:05:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
   "id": "f8388b7dfe268b79",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -121,6 +231,17 @@
   "fromCloud": "2026-12-03T1933.json"
  },
  {
+  "id": "287a7cf40d45334d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Stephenson Harwood advises management of Dale Underwriting Partners on acquisition by Nationwide - Stephenson Harwood",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmVmUjZFYlY3REhITVJwMTAtaF9oXzBQNktjb0FITXNyak9hM2RJZGJfUGFBTkx6OHVFT05hNkdRYno3QVZ3V1VRMnpsY1gwcF9JbHRPbzRIWmtmUmJKMFp4MmZaQzljSVhiejU3aGcxMnRERmtrMUJrRzFOcFdLUUs5cE5DMG9EQUM0b1g3b3QtRUlLdF9zclI2YjZPR3FGaHh5MHQ1SGpkdkc0SjBqbzR3TlpLRFhxQzBXbjBER3o1TExpRHplZWFwS2dTSkRWelE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmVmUjZFYlY3REhITVJwMTAtaF9oXzBQNktjb0FITXNyak9hM2RJZGJfUGFBTkx6OHVFT05hNkdRYno3QVZ3V1VRMnpsY1gwcF9JbHRPbzRIWmtmUmJKMFp4MmZaQzljSVhiejU3aGcxMnRERmtrMUJrRzFOcFdLUUs5cE5DMG9EQUM0b1g3b3QtRUlLdF9zclI2YjZPR3FGaHh5MHQ1SGpkdk",
+  "date": "2026-12-03T18:55:14.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
   "id": "5c2ebba97ee4e266",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -152,6 +273,17 @@
   "date": "2026-12-03T18:48:00.000Z",
   "fetched": "2026-12-03T19:03:12.625Z",
   "fromCloud": "2026-12-03T1903.json"
+ },
+ {
+  "id": "a5a07478e4130253",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הרשי מהמרת על טרנד החלבון עם רכישה ב-2.8 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eFFzSnZiblEybHRkSVBYN3p3R29rUEFfbWlPc1ZkTktRRF9RRFhXd0xyRXVqRnExWFZCVXE5Y2stc2JqSWprRnNUdkNCR2Fya2c4cm5Fc0Utb3J4U0NSNThjOUhRNWozX3R0dThCbG0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE93eFFzSnZiblEybHRkSVBYN3p3R29rUEFfbWlPc1ZkTktRRF9RRFhXd0xyRXVqRnExWFZCVXE5Y2stc2JqSWprRnNUdkNCR2Fya2c4cm5Fc0Utb3J4U0NSNThjOUhRNWozX3R0dThCbG0?oc=5\" target=\"_blank\">הרשי מהמרת על טרנד החלבון עם רכישה ב-2.8 מיליארד דולר</a",
+  "date": "2026-12-03T18:46:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
  },
  {
   "id": "1f466eae0f4da14f",
@@ -196,6 +328,39 @@
   "date": "2026-12-03T18:17:00.000Z",
   "fetched": "2026-12-03T19:03:12.625Z",
   "fromCloud": "2026-12-03T1903.json"
+ },
+ {
+  "id": "0fdac071048354b0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Circle Energy, Inc. – OTC:CRCE - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUdWYmdlaFBHelFoRlQ0NXVYSW50NDZ2RlhseTZTLXBLYTBmbXFFQ3NuRk16dkZGMXlZNkVFSkYwWEdQWUNNbkVrRHhBNHV2YTF0NTR2UDJkcGpDQnlIRENOOTVVamlnMjY2bm9uWi1YVkRLZTR0aF80UUxLRXd4RDlFZWY3T0ZpNUQ2R29wbnBIQkRwZndXRHJsYlVLM0lLOEZ1MG1n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUdWYmdlaFBHelFoRlQ0NXVYSW50NDZ2RlhseTZTLXBLYTBmbXFFQ3NuRk16dkZGMXlZNkVFSkYwWEdQWUNNbkVrRHhBNHV2YTF0NTR2UDJkcGpDQnlIRENOOTVVamlnMjY2bm9uWi1YVkRLZTR0aF80UUxLRXd4RDlFZWY3T0ZpNUQ2R29wbnBIQkRwZndXRHJsYlVLM0lLOEZ1MG1n?oc=5\"",
+  "date": "2026-12-03T18:16:47.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "7218250d3115f78b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of GOGO AI NETWORK INC. – OTC:GOGAD - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSl91LVQzQW9KcmFZa1NYZWhfVkpiQlFrUzZBbFJMMVpneVV0b3FCVGZTdldKTzlHVnFPRklZcVZIM09nM3NNUTV2WHgyTHVlUHdMODNtbTZXdHpxdzNmYnM4b1MyXy1ZUTJNbHZ5Y0Fva2NrNXE0c1JPVm5VS25uWjBIYjdNeXZmM0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNSl91LVQzQW9KcmFZa1NYZWhfVkpiQlFrUzZBbFJMMVpneVV0b3FCVGZTdldKTzlHVnFPRklZcVZIM09nM3NNUTV2WHgyTHVlUHdMODNtbTZXdHpxdzNmYnM4b1MyXy1ZUTJNbHZ5Y0Fva2NrNXE0c1JPVm5VS25uWjBIYjdNeXZmM0E?oc=5\" target=\"_blank\">Free cash flow of GO",
+  "date": "2026-12-03T18:13:44.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "dbe71490b6ff5fbb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of SIRIOS MINING INC. – OTC:SIRED - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1M4U1NLY2l4VVRrdlZPLVB1cFNFRXBCYUtHN1hfWWJRRUZiVGNQSi1SNnlWeHBMQ24waWZPQzM5NV9vQVJZdE9aUE5SQ1Q3Uk5yMzN4YXFhWlhjazh1LWs2LVE0UkpQZjZTRzdwSDZCTjZyeEtwTThPT0w1VHl5Skx0MmprakQ1UEtaSkJWZGgwZjJSeERXZ3FEdEFfemlpeEdOZFRjZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1M4U1NLY2l4VVRrdlZPLVB1cFNFRXBCYUtHN1hfWWJRRUZiVGNQSi1SNnlWeHBMQ24waWZPQzM5NV9vQVJZdE9aUE5SQ1Q3Uk5yMzN4YXFhWlhjazh1LWs2LVE0UkpQZjZTRzdwSDZCTjZyeEtwTThPT0w1VHl5Skx0MmprakQ1UEtaSkJWZGgwZjJSeERXZ3FEdEFfemlpeEdOZFRjZw?oc=",
+  "date": "2026-12-03T18:11:26.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
  },
  {
   "id": "37fdea246f4ce7d9",
@@ -405,6 +570,17 @@
   "date": "2026-12-03T17:28:03.000Z",
   "fetched": "2026-12-03T18:33:12.455Z",
   "fromCloud": "2026-12-03T1833.json"
+ },
+ {
+  "id": "52cf319cda6b8546",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cayson Acquisition Corp (CAPN) Seasonal returns chart - Yahoo Finance Australia",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ON2FraDJ3UVN4OFZUMXRVcWdxOUZyQVg1T0luQ0JmTk9GSXpWWGZ1NWlPRDhFUTJHelREdVhuSnR4YTh0N0FHbEdJdWQyTmg5QzhJenc0TFhIZ0c2WlJSSVln?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ON2FraDJ3UVN4OFZUMXRVcWdxOUZyQVg1T0luQ0JmTk9GSXpWWGZ1NWlPRDhFUTJHelREdVhuSnR4YTh0N0FHbEdJdWQyTmg5QzhJenc0TFhIZ0c2WlJSSVln?oc=5\" target=\"_blank\">Cayson Acquisition Corp (CAPN) Seasonal returns chart</a>&nbsp;&nbsp;<font ",
+  "date": "2026-12-03T17:27:38.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
  },
  {
   "id": "42dec84407c318f5",
@@ -2358,6 +2534,17 @@
   "fromCloud": "2026-12-03T1703.json"
  },
  {
+  "id": "25981239551f43cd",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הספרייה של Biz - 16 ספרים מקוונים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDVwbExrOS1nV1JGejB4a05hRGZ4eVVPbHRnUXVrSXdwX2Y5UGlySGhBQlRkS2lhNHN0Z3hsbU03WGF3WmZtdVpGRDdiUEdCMHdPUVpFWHFya0dOQ0hfQWcwU0p6dWxpUWNaa1g0UlB4OTFULWp3eE9TOXVoNGJQMg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDVwbExrOS1nV1JGejB4a05hRGZ4eVVPbHRnUXVrSXdwX2Y5UGlySGhBQlRkS2lhNHN0Z3hsbU03WGF3WmZtdVpGRDdiUEdCMHdPUVpFWHFya0dOQ0hfQWcwU0p6dWxpUWNaa1g0UlB4OTFULWp3eE9TOXVoNGJQMg?oc=5\" target=\"_blank\">הספרייה של Biz - 16 ספרים מקוונים",
+  "date": "2026-12-03T13:57:53.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
+ },
+ {
   "id": "03287823d068ef95",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2665,6 +2852,17 @@
   "date": "2026-12-03T12:02:41.000Z",
   "fetched": "2026-12-03T18:33:12.455Z",
   "fromCloud": "2026-12-03T1833.json"
+ },
+ {
+  "id": "91a02032cf8e0466",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "אקטיב ויז'ן: מקום אחד שמרכז את העבודה מול המדיה - TheMasters: זירת המומחים - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmpSM0Q1LXc4MjA4a0ZrRkpTYTQ5Rk9BX1VSZ0hYQ3ljdWdkejZ6ak8tcUpwRWdpRWNxMHl3RTE5NGE2QVQ2ZjVrTDJhYlpOWjlkVXBqQnlPLU9mUnlTNEV3ZThmeGhvUzNtbHNFWTlWeTFabFhfV2t3RTVkcEdZOGIyU1BtZGp2MWJsVkZ3a3d5NWZ5aFlkVUZLRHpxYlEzalNQWlUwWFVRSko5bEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmpSM0Q1LXc4MjA4a0ZrRkpTYTQ5Rk9BX1VSZ0hYQ3ljdWdkejZ6ak8tcUpwRWdpRWNxMHl3RTE5NGE2QVQ2ZjVrTDJhYlpOWjlkVXBqQnlPLU9mUnlTNEV3ZThmeGhvUzNtbHNFWTlWeTFabFhfV2t3RTVkcEdZOGIyU1BtZGp2MWJsVkZ3a3d5NWZ5aFlkVUZLRHpxYlEzalNQWlUwWFVRSk",
+  "date": "2026-12-03T11:52:00.000Z",
+  "fetched": "2026-12-03T20:03:14.262Z",
+  "fromCloud": "2026-12-03T2003.json"
  },
  {
   "source": "Times of Israel",
