@@ -1,5 +1,181 @@
 [
  {
+  "id": "93f77c3c465b80e7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Granite Point Mortgage Trust Inc. (0001703644) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1703644/000170364426000046/0001703644-26-000046-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001703644-26-000046 <b>Size:</b> 195 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+  "date": "2026-12-03T21:32:17.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "d6d97126b363cf71",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - HarbourVest Private Equity Secondaries Fund (TE) L.P. (0002117580) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2117580/000119312526487039/0001193125-26-487039-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487039 <b>Size:</b> 136 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-03T21:32:09.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "55fe7f4dc9d312e0",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Ultragenyx Pharmaceutical Inc. (0001515673) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/0001193125-26-487035-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487035 <b>Size:</b> 149 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-03T21:30:33.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "3dd244eb146527a7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hartford Creative Group, Inc. (0001482554) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226055270/0001493152-26-055270-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001493152-26-055270 <b>Size:</b> 206 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-03T21:30:33.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "0f8481a75028cb34",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Greystone Housing Impact Investors LP (0001059142) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1059142/000119312526487030/0001193125-26-487030-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487030 <b>Size:</b> 207 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-03T21:30:15.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "06949d01b17538a5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126483 <b>Size:</b> 236 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T21:30:14.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "8e6193963821e9f4",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126487 <b>Size:</b> 223 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T21:30:14.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "240a05af6deafa5b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Future FinTech Group Inc. (0001066923) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126486 <b>Size:</b> 190 KB <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T21:30:14.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "2b8142c5dc66d0a6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - HarbourVest Private Equity Secondaries Fund L.P. (0002097887) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2097887/000119312526487032/0001193125-26-487032-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487032 <b>Size:</b> 145 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-03T21:30:13.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "269969032a921c4e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - TRANSCONTINENTAL REALTY INVESTORS INC (0000733590) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/733590/000162828026077125/0001628280-26-077125-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001628280-26-077125 <b>Size:</b> 141 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 3.02: Unregistered Sales of Equity Securities",
+  "date": "2026-12-03T21:29:31.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "08910b7cac0e754c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Service Properties Trust (0000945394) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/945394/000110465926134357/0001104659-26-134357-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001104659-26-134357 <b>Size:</b> 255 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T21:25:59.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "f28b9b7868bea27c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - COOPER COMPANIES, INC. (0000711404) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001628280-26-077124 <b>Size:</b> 487 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-03T21:25:48.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "c77d1193880997ca",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+  "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+  "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+  "date": "2026-12-03T21:25:14.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "41f87ee7c6cb409b",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+  "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+  "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
+  "date": "2026-12-03T21:22:49.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "0a7646957f7436f6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GWRE: Q1 beat outlook as subscription growth lifted revenue and ARR; acquisition effects remain preliminary - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdnhEWm9UNXQ4MVRyazJUMHN4d1paU18xaXFBcEt2aHRyWG40WVMybFpRWEVRSXVqLXVGbUJfSkVVLVB4Z2d5RmdkdVJJdDU0TGdxcW5UbjZyWlJkaDFrdVhJQjE0OTAtTGpVbFZUX1hpdWFJRFlSZ1ZIMWFqVFZFT3lWRV8wXzRIdHVjdFNtazlFcWhLLWQ4bnZFajRkNUZmSklvT01ZejJGc2RWT2h2Q05WeEE0M0dxVl83VzdTTXlMU2lDbWVwSXktaDd1eVdXYWo2T1NleGxxNE1sZkdLeU9HdU1HeXhOd0Vva0xzMW5Kc3Q0Z1JUN2piX01OQnNqZ3JsMHV3QnlXQUkwRTZtWEN1REdnRzQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNdnhEWm9UNXQ4MVRyazJUMHN4d1paU18xaXFBcEt2aHRyWG40WVMybFpRWEVRSXVqLXVGbUJfSkVVLVB4Z2d5RmdkdVJJdDU0TGdxcW5UbjZyWlJkaDFrdVhJQjE0OTAtTGpVbFZUX1hpdWFJRFlSZ1ZIMWFqVFZFT3lWRV8wXzRIdHVjdFNtazlFcWhLLWQ4bnZFajRkNUZmSklvT01ZejJGc2",
+  "date": "2026-12-03T21:12:27.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
+  "id": "be54ec83ee323b6a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Feds sue to block Cintas $5.5B acquisition - Cincinnati Enquirer",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRFYVg3R1hJWDJuMXd6dk5kcllwWlVCLXA3RFZ4UUVJWkRKX0t2OHFXQnRwWXljWG9nRHgtYnBsMzhvRTVPeFI3SWZfNlJvX3g5ZzcwdUUzZjc1OWpkYnhOZ1pRSUNBU0V6QjBvMlNjQXMtREFHQzJLdmRmOEFDTnZXTzFxbWRzeE1FVXNnUVl2T0V6WlhtLVJ1Q1ZRV2pFQlB1WmFPNFAyQlZhajVZV1Zn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRFYVg3R1hJWDJuMXd6dk5kcllwWlVCLXA3RFZ4UUVJWkRKX0t2OHFXQnRwWXljWG9nRHgtYnBsMzhvRTVPeFI3SWZfNlJvX3g5ZzcwdUUzZjc1OWpkYnhOZ1pRSUNBU0V6QjBvMlNjQXMtREFHQzJLdmRmOEFDTnZXTzFxbWRzeE1FVXNnUVl2T0V6WlhtLVJ1Q1ZRV2pFQlB1WmFPNFAyQl",
+  "date": "2026-12-03T21:04:00.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
   "id": "f2e5956620a32f92",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -44,6 +220,17 @@
   "fromCloud": "2026-12-03T2103.json"
  },
  {
+  "id": "33acb47fa69e4d7c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SML: FY26 recovery improved in 2H as refinancing and operational stability support the next phase - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHd6TE1keURMOHRNOHNnbG1jRGVVWTRDMzFhOW0wU1hnTm5LYzJ2bi12Q2Y3UmNMS0ZFSmNrQnhZRTVTV1hvNWNyQ0RvVDctUU1BN2JmMjZIODhTMXdPdzZSQ3daRjBiOUpkZjhGTWQwYy1DWjQ3M25nTDdpOUNCX1daN25nLUU0TUQtTWdld05pTm5qalhXR19QWmJVODdxODZPQ0t4S183TzFsMzM4Yy1iWl9PLThNMzZmc1hydnhnSHlFY0VUSGs5cDhXY19vY1ZSZEZJalBhUHdzUXBuNTZUemh5bkVZcVYwbWgtVjVTenBVV3ZBM1J1WlNVSFFfczVvNDhkUGtJMUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHd6TE1keURMOHRNOHNnbG1jRGVVWTRDMzFhOW0wU1hnTm5LYzJ2bi12Q2Y3UmNMS0ZFSmNrQnhZRTVTV1hvNWNyQ0RvVDctUU1BN2JmMjZIODhTMXdPdzZSQ3daRjBiOUpkZjhGTWQwYy1DWjQ3M25nTDdpOUNCX1daN25nLUU0TUQtTWdld05pTm5qalhXR19QWmJVODdxODZPQ0t4S183Tz",
+  "date": "2026-12-03T20:53:54.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
   "id": "fe7c02f8e9ce52fa",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -64,6 +251,17 @@
   "date": "2026-12-03T20:48:35.000Z",
   "fetched": "2026-12-03T21:03:12.106Z",
   "fromCloud": "2026-12-03T2103.json"
+ },
+ {
+  "id": "e383da82fbe8a333",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bruins summon summer trade acquisition on emergency basis - Yahoo Sports",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRjZDNzNkxSdEFXREF4VXdUV2l1NnVwbHBYNVJrbjhOQy1uSmFiQlpheXU3VHNNV2tnNHh0aTVLWURMb2FxS2JKa0NvZXBoUXloellFZl9LVVBnY1dNNTJqelZyWlRob3ZrTy1YZ3gzNXQwdmlDQTJ6NFl6eC1CckpHLWJHaXlidnhxd2RlQ0VJUHhyQVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRjZDNzNkxSdEFXREF4VXdUV2l1NnVwbHBYNVJrbjhOQy1uSmFiQlpheXU3VHNNV2tnNHh0aTVLWURMb2FxS2JKa0NvZXBoUXloellFZl9LVVBnY1dNNTJqelZyWlRob3ZrTy1YZ3gzNXQwdmlDQTJ6NFl6eC1CckpHLWJHaXlidnhxd2RlQ0VJUHhyQVE?oc=5\" target=\"_blank\">Brui",
+  "date": "2026-12-03T20:44:23.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
  },
  {
   "id": "693f5ef1c6f9236f",
@@ -297,6 +495,17 @@
   "fromCloud": "2026-12-03T2003.json"
  },
  {
+  "id": "326a949d9e9d5869",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Quote of the week: ‘This system is called capitalism’",
+  "link": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/mGx0ma_Vbj39ABJozOOoyn4OsPiRVCBzd6gSgpPm1d0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkxNDIzNDIuanBn.webp\"/></div></figure><p>Warren Buffett, the legendary investor who died on Tuesday",
+  "date": "2026-12-03T19:45:07.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
   "id": "d229c88e8fa14b15",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -350,6 +559,17 @@
   "date": "2026-12-03T19:34:00.000Z",
   "fetched": "2026-12-03T20:03:14.262Z",
   "fromCloud": "2026-12-03T2003.json"
+ },
+ {
+  "id": "718443e84f6d5b91",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RWA M&A head exits following close of acquisition by Wealth Enhancement - Citywire",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVRib2lLUC1pMDJnelRQcEY1eWxRbWZiQnhYSWRpM2taU0ZET2tiWWNUc0VLSmpUblo3UXI1Y0NJb2UzWXFuaVVPZmV3S0I2TnZ3WWtacDU2X0J3WTR3VVJialNtSlIwaE9NaDlPbFhDWkhJa1Q5anI0WWVuVW1pcUNFRFA5MXBfSVgwZkFZeFRKR3k0SVFRbHRwNFJRZmUyTzJUc3Z3Yzk1TkFzY2Q3eXpvRmI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVRib2lLUC1pMDJnelRQcEY1eWxRbWZiQnhYSWRpM2taU0ZET2tiWWNUc0VLSmpUblo3UXI1Y0NJb2UzWXFuaVVPZmV3S0I2TnZ3WWtacDU2X0J3WTR3VVJialNtSlIwaE9NaDlPbFhDWkhJa1Q5anI0WWVuVW1pcUNFRFA5MXBfSVgwZkFZeFRKR3k0SVFRbHRwNFJRZmUyTzJUc3Z3Yzk1Tk",
+  "date": "2026-12-03T19:33:34.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
  },
  {
   "id": "9d9904f80abc004f",
@@ -2075,6 +2295,17 @@
   "fromCloud": "2026-12-03T1533.json"
  },
  {
+  "id": "67d34ad18d270149",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טויוטה מעריכה שמכירות הראב 4 בארה\"ב יקבעו שיא בשנת 2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tbnlNVEtuS2lnR2FUTFYyWFZsNGNoZDBhSTJoYXRzQzk0a19MWmJIVjI5RTR1WGdWdFVJRnVmRTNZR0Y1WVV6aDZzcDlraER4QW1sMkVjTkNJMGJnTVFZVG1EUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tbnlNVEtuS2lnR2FUTFYyWFZsNGNoZDBhSTJoYXRzQzk0a19MWmJIVjI5RTR1WGdWdFVJRnVmRTNZR0Y1WVV6aDZzcDlraER4QW1sMkVjTkNJMGJnTVFZVG1EUQ?oc=5\" target=\"_blank\">טויוטה מעריכה שמכירות הראב 4 בארה\"ב יקבעו שיא בשנת 2027</a>&nbsp;&nbsp;<f",
+  "date": "2026-12-03T15:24:00.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
+ },
+ {
   "id": "4fc43eb5ff277e50",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2106,6 +2337,17 @@
   "date": "2026-12-03T15:22:00.000Z",
   "fetched": "2026-12-03T15:33:12.751Z",
   "fromCloud": "2026-12-03T1533.json"
+ },
+ {
+  "id": "0d3465c14218cc06",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קלאודפלייר עולה 13% במקביל לקריאת שדרוג ההצפנה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERFp5bWNLWEhveVl0bWpNdmxRS1lnemg4V3ZNallEaGh4V0dneHFpc2c0TmlNWXJiMC1LaEFpSUw3LVZyZnRhSEtCdFlnenhmT1lRQVhFMXI0Z3p3cmR4LWJRdGFlQWxmX0Q5Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBERFp5bWNLWEhveVl0bWpNdmxRS1lnemg4V3ZNallEaGh4V0dneHFpc2c0TmlNWXJiMC1LaEFpSUw3LVZyZnRhSEtCdFlnenhmT1lRQVhFMXI0Z3p3cmR4LWJRdGFlQWxmX0Q5Zw?oc=5\" target=\"_blank\">קלאודפלייר עולה 13% במקביל לקריאת שדרוג ההצפנה</a>&nbsp;&nbsp",
+  "date": "2026-12-03T15:22:00.000Z",
+  "fetched": "2026-12-03T21:33:12.419Z",
+  "fromCloud": "2026-12-03T2133.json"
  },
  {
   "id": "d159050d92ea029e",
