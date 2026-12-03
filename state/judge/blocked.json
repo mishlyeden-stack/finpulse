@@ -1,18 +1,18 @@
 {
  "globes.co.il": {
-  "ok": 402,
+  "ok": 404,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 290
+  "blocked": 291
  },
  "en.globes.co.il": {
   "ok": 74,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 520,
+  "ok": 523,
   "blocked": 12
  },
  "news.google.com": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 41,
-  "blocked": 93
+  "blocked": 94
  },
  "funder.co.il": {
   "ok": 0,
@@ -193,7 +193,7 @@
  },
  "wsj.com": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "cfobrew.com": {
   "ok": 5,
@@ -536,7 +536,7 @@
   "blocked": 0
  },
  "pymnts.com": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "wtmj.com": {
@@ -1010,5 +1010,9 @@
  "koreajoongangdaily.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "naw.org": {
+  "ok": 0,
+  "blocked": 1
  }
 }
