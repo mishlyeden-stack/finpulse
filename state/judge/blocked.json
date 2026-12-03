@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 407,
+  "ok": 409,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -8,16 +8,16 @@
   "blocked": 295
  },
  "en.globes.co.il": {
-  "ok": 76,
+  "ok": 77,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 525,
+  "ok": 528,
   "blocked": 12
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 377
+  "blocked": 378
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 77,
+  "ok": 78,
   "blocked": 2
  },
  "themarker.com": {
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 109,
+  "ok": 111,
   "blocked": 0
  },
  "ice.co.il": {
@@ -64,8 +64,8 @@
   "blocked": 12
  },
  "datacenterdynamics.com": {
-  "ok": 41,
-  "blocked": 94
+  "ok": 42,
+  "blocked": 95
  },
  "funder.co.il": {
   "ok": 0,
@@ -153,7 +153,7 @@
  },
  "govconwire.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "news.chemnet.com": {
   "ok": 0,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 9
+  "blocked": 10
  },
  "newsquawk.com": {
   "ok": 1,
@@ -785,7 +785,7 @@
  },
  "c14.co.il": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "thedefiant.io": {
   "ok": 0,
@@ -1014,5 +1014,13 @@
  "naw.org": {
   "ok": 0,
   "blocked": 1
+ },
+ "worldcoffeeportal.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "cosmeticsbusiness.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }
