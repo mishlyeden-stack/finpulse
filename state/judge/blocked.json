@@ -5,14 +5,14 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 293
+  "blocked": 295
  },
  "en.globes.co.il": {
   "ok": 76,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 523,
+  "ok": 525,
   "blocked": 12
  },
  "news.google.com": {
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 51,
-  "blocked": 71
+  "blocked": 72
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 213
+  "blocked": 214
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 14,
+  "ok": 15,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 10
+  "blocked": 12
  },
  "einpresswire.com": {
   "ok": 1,
@@ -556,7 +556,7 @@
   "blocked": 0
  },
  "tikr.com": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "simplywall.st": {
