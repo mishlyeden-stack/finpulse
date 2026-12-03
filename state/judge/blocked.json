@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 404,
+  "ok": 406,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 292
+  "blocked": 293
  },
  "en.globes.co.il": {
   "ok": 75,
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 374
+  "blocked": 375
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 80,
+  "ok": 81,
   "blocked": 1
  },
  "securityweek.com": {
