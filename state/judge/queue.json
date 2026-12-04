@@ -1,5 +1,93 @@
 [
  {
+  "id": "f4c753221286dc7d",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - HPS Net Lease Income REIT (0002107762) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2107762/000119312526488276/0001193125-26-488276-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488276 <b>Size:</b> 237 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-04T20:27:06.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "1d1fe65d25dfa749",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "F5 Plans Zenity Acquisition for AI Agent Security - Security Today",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSERIS0NkUU1GRE9scDRFUHBKYjdQYVJla0ZHNjVpTTdnNDFqYm5Dc1ROMEZPR29uSHhCY01nWWNFWGROMnFWeG05WktULTBxdGp5SFNfZTRKbkN4TlItYmxaQUV1RFpUUmpPN3M1VmRlQlFGOUZ4eFY3SkFQY2NZNzIwelhvWmlKOV9SNDRxdUFRaG5ZYVU0UTJYUGN4bEZ1MFE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQSERIS0NkUU1GRE9scDRFUHBKYjdQYVJla0ZHNjVpTTdnNDFqYm5Dc1ROMEZPR29uSHhCY01nWWNFWGROMnFWeG05WktULTBxdGp5SFNfZTRKbkN4TlItYmxaQUV1RFpUUmpPN3M1VmRlQlFGOUZ4eFY3SkFQY2NZNzIwelhvWmlKOV9SNDRxdUFRaG5ZYVU0UTJYUGN4bEZ1MFE?oc=5\" targ",
+  "date": "2026-12-04T20:19:06.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "2f78e751d79b3d05",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Senior Housing Construction Increases As Prices Rise - Bisnow",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjdnUURHTjlkT25URE5teXc4SGtYSjJrRDVIRV9yc2dQSkUxZC1hTWpJLUt6ZUJyY2VfQTJ6OGRFdWFvRC1jMG1rNHFEaFVoTFhCV3pjeGNaNjF2enI1d3RqUVlwbFJQeDM0RUJzREEzc25SY0xYQmhqUXc4bVU4MjR0ZEsxeERSM1hn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjdnUURHTjlkT25URE5teXc4SGtYSjJrRDVIRV9yc2dQSkUxZC1hTWpJLUt6ZUJyY2VfQTJ6OGRFdWFvRC1jMG1rNHFEaFVoTFhCV3pjeGNaNjF2enI1d3RqUVlwbFJQeDM0RUJzREEzc25SY0xYQmhqUXc4bVU4MjR0ZEsxeERSM1hn?oc=5\" target=\"_blank\">Senior Housing Cons",
+  "date": "2026-12-04T20:14:51.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "fb485b213b0567e2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Hansaloy acquisition gives EDGE foothold in bakery category - Baking Business",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0M2d1NIdU5tc3JTLWhYTzd4aENrT01ZTHJhd1VPOWhsSkVqb1BZOG55UlRkVEtfMEhOV1c0cXJvZm9ZSzBtQV9CZ1EzVVFkY05GZEd3Nmx2cWE0ZS1rOWEybDFvaFNJTFNfcGhqSy04VUtaQVd5U2owRFlOcGtfdWw1RU1YX2lqYnh2M1FMNVlzNjFqMnp2cEt6QWtBV2dFV3g0cUp0S2Y?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0M2d1NIdU5tc3JTLWhYTzd4aENrT01ZTHJhd1VPOWhsSkVqb1BZOG55UlRkVEtfMEhOV1c0cXJvZm9ZSzBtQV9CZ1EzVVFkY05GZEd3Nmx2cWE0ZS1rOWEybDFvaFNJTFNfcGhqSy04VUtaQVd5U2owRFlOcGtfdWw1RU1YX2lqYnh2M1FMNVlzNjFqMnp2cEt6QWtBV2dFV3g0cUp0S2Y?oc",
+  "date": "2026-12-04T20:14:39.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "17a65c924a2837ba",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Kathryn O’Neil is an on-call CFO for designers - Business of Home",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFNLM04wbG9YR0dmcHNLX1JyWG9CckJ2T2VTM3IzZzMtMm80WEtUdnN3NWRrZkZlS2ZKWmNTSDB0SHYtQnBPTXhTOVlIdFlWRmcxNmJHeENsbEhfR20zR1JNTzk5V0M4UDlIZUZRaTJRc051Vm9xRkl4MmdNSXFva215S3k5X19LUlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFNLM04wbG9YR0dmcHNLX1JyWG9CckJ2T2VTM3IzZzMtMm80WEtUdnN3NWRrZkZlS2ZKWmNTSDB0SHYtQnBPTXhTOVlIdFlWRmcxNmJHeENsbEhfR20zR1JNTzk5V0M4UDlIZUZRaTJRc051Vm9xRkl4MmdNSXFva215S3k5X19LUlE?oc=5\" target=\"_blank\">Kathryn O’Neil is an",
+  "date": "2026-12-04T20:11:35.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "25d56df67d7fb4b7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "People Moves: Tidan adds risk officer, M&G sets CFO succession - Alternatives Watch",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODFQSVJDdWdUUFROZ1MxMHJnSlM1WmRyaGRWckJqRGw4QjRPQVFiZlVUekk1anFlaHltck5sUndlUlVPVkhUSkhPbXpyUnNlczFGZnlacWZ1d2o1LTA4NFV4QVNtaDB6VDI0VUxHbEVSS2szN3NsWTJEMU94akNjcWhDR1ZHbDR4SGYxeHBES0thblNYMlFJWUhybHU2OHZWcU90dzQ3eGZ5V0JFNnhzMVA3NnU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOODFQSVJDdWdUUFROZ1MxMHJnSlM1WmRyaGRWckJqRGw4QjRPQVFiZlVUekk1anFlaHltck5sUndlUlVPVkhUSkhPbXpyUnNlczFGZnlacWZ1d2o1LTA4NFV4QVNtaDB6VDI0VUxHbEVSS2szN3NsWTJEMU94akNjcWhDR1ZHbDR4SGYxeHBES0thblNYMlFJWUhybHU2OHZWcU90dzQ3eGZ5V0",
+  "date": "2026-12-04T20:09:06.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "01232b0249ad2b70",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "המפולת בקריפטו מחריפה: הביטקוין נפל מתחת ל-50 אלף דולר - בעולם - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWlkWHA4YWZFaEJjcVZONF9FdnlWdHM2dXhxSjdFN2oySkN6ZGZNQmV1X0xPb20wOUZPTHRub3d4Mm0yT2JLVGtnOXRIOEdEQjdGMDFud2U0dDFxS1NMNHVLVWRWa0VISU1OR3ZycE1ic1o2SkxCN3BjQnQ0dDdzYzZZbkNWVFUxZGdtYjczNDYwbzM1VnI0dmY1Z0FGTkhnQzlEc2xuSQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWlkWHA4YWZFaEJjcVZONF9FdnlWdHM2dXhxSjdFN2oySkN6ZGZNQmV1X0xPb20wOUZPTHRub3d4Mm0yT2JLVGtnOXRIOEdEQjdGMDFud2U0dDFxS1NMNHVLVWRWa0VISU1OR3ZycE1ic1o2SkxCN3BjQnQ0dDdzYzZZbkNWVFUxZGdtYjczNDYwbzM1VnI0dmY1Z0FGTkhnQzlEc2xuSQ?oc=",
+  "date": "2026-12-04T20:09:00.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "8fb62318b7f769f1",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+  "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+  "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+  "date": "2026-12-04T20:00:08.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
   "id": "9b76c3c9f94cc696",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -42,6 +130,17 @@
   "date": "2026-12-04T19:39:36.000Z",
   "fetched": "2026-12-04T20:03:12.759Z",
   "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "5ef4a04f8f623bfd",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מאסק צופה שאופטימוס יניב 80% מהכנסות טסלה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BbnNnNVlaNWlHSlI5ZHNaeGxjc0pSRzVaR0F1MU5xZk5KTEJ6UmxhSHBJUS1fTkE4eTVxdWprbzRla2d2aS1feUI3ZUFsNW00WTRURUtQM0hzaTh4YmxMWHNGZEsyNDJrYnpNdDJUbHU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1BbnNnNVlaNWlHSlI5ZHNaeGxjc0pSRzVaR0F1MU5xZk5KTEJ6UmxhSHBJUS1fTkE4eTVxdWprbzRla2d2aS1feUI3ZUFsNW00WTRURUtQM0hzaTh4YmxMWHNGZEsyNDJrYnpNdDJUbHU?oc=5\" target=\"_blank\">מאסק צופה שאופטימוס יניב 80% מהכנסות טסלה</a>&nbsp;&nbsp",
+  "date": "2026-12-04T19:38:00.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
  },
  {
   "id": "217c92e534ef9ffe",
@@ -251,6 +350,28 @@
   "date": "2026-12-04T18:36:42.000Z",
   "fetched": "2026-12-04T19:03:12.437Z",
   "fromCloud": "2026-12-04T1903.json"
+ },
+ {
+  "id": "d3fe69ec6b3e1b5a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אביעד ריב אגח ב - חדשות האג\"ח - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTjN5ZURfWUhBVFpqak9GOWhXb09Jb2ZoNUdVanZuSVQ2Q0tlU1JaY2t5eVJ6bl91WFRUSGVlRExRMWk0Rm8zUnFtWE1OMlJjWDBwOWQ5MzZNYU96XzJiMEl3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTjN5ZURfWUhBVFpqak9GOWhXb09Jb2ZoNUdVanZuSVQ2Q0tlU1JaY2t5eVJ6bl91WFRUSGVlRExRMWk0Rm8zUnFtWE1OMlJjWDBwOWQ5MzZNYU96XzJiMEl3?oc=5\" target=\"_blank\">אביעד ריב אגח ב - חדשות האג\"ח</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל",
+  "date": "2026-12-04T18:32:10.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "f10275ed86a6ef39",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חדשות - ביזפורטל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43V1BhUmVvcmpWcTlrTmJScXBQd2c2aTg1b3FzajM0aHJlZVNFNk1PNmphVG1iUm1ETFFuRER4QVV0SmMzSlZLbnNHcTlIcEplQ1pEeTJSNjBNZVYxbDhUa1dJVQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE43V1BhUmVvcmpWcTlrTmJScXBQd2c2aTg1b3FzajM0aHJlZVNFNk1PNmphVG1iUm1ETFFuRER4QVV0SmMzSlZLbnNHcTlIcEplQ1pEeTJSNjBNZVYxbDhUa1dJVQ?oc=5\" target=\"_blank\">חדשות - ביזפורטל</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-04T18:30:15.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
  },
  {
   "id": "baac5d05ab80f283",
@@ -1560,6 +1681,17 @@
   "date": "2026-12-04T14:27:00.000Z",
   "fetched": "2026-12-04T14:33:12.549Z",
   "fromCloud": "2026-12-04T1433.json"
+ },
+ {
+  "id": "1e46075a73b1f411",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ה-OECD מעלה את תחזית הצמיחה העולמית ל-3.2%, אבל הכריות נשחקות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IWVN0TTNRclJPZFBheENXbEw1UkI1c2FESFByNVQzMTM3NDY2TkJ6VFY1UnZvVDYyNG03X0s4YmRDWmdFV3JxRmJIRFE0bXNyNWpWaGRxZW12bU9EX0FtcFJSdkF0SUdzWG80OTZYQWo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9IWVN0TTNRclJPZFBheENXbEw1UkI1c2FESFByNVQzMTM3NDY2TkJ6VFY1UnZvVDYyNG03X0s4YmRDWmdFV3JxRmJIRFE0bXNyNWpWaGRxZW12bU9EX0FtcFJSdkF0SUdzWG80OTZYQWo?oc=5\" target=\"_blank\">ה-OECD מעלה את תחזית הצמיחה העולמית ל-3.2%, אבל הכריות נ",
+  "date": "2026-12-04T14:27:00.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
  },
  {
   "id": "9483b01e54d5700a",
@@ -3133,6 +3265,17 @@
   "date": "2026-12-04T10:55:47.000Z",
   "fetched": "2026-12-04T11:33:13.683Z",
   "fromCloud": "2026-12-04T1133.json"
+ },
+ {
+  "id": "7c544aca712fc1e8",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "בזק energy חוסכים חכם בסופ״ש: 25% הנחה, שעות ותנאים - Supermarker",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0xMelVIZUJOaEI1Y0RJVDh4bkZ0VjVxUVZsekJ6Z3VJRTMwRWpfQkVGZVp6MEZqOWlOQ1dET09tenVPVXRUYlEyOWRfWVpmYkNydUVLdE40SWZhNmZVYm1uZlcwODJvaS1pUWpWSl9xSDltb0RDdmJKNlFybnk2NHlkX0tHb2NfS3BsMlpkQThOWjBSck9LRw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0xMelVIZUJOaEI1Y0RJVDh4bkZ0VjVxUVZsekJ6Z3VJRTMwRWpfQkVGZVp6MEZqOWlOQ1dET09tenVPVXRUYlEyOWRfWVpmYkNydUVLdE40SWZhNmZVYm1uZlcwODJvaS1pUWpWSl9xSDltb0RDdmJKNlFybnk2NHlkX0tHb2NfS3BsMlpkQThOWjBSck9LRw?oc=5\" target=\"_blank\">ב",
+  "date": "2026-12-04T10:51:42.000Z",
+  "fetched": "2026-12-04T20:33:12.085Z",
+  "fromCloud": "2026-12-04T2033.json"
  },
  {
   "id": "7af80f27f51e5828",
@@ -7621,192 +7764,5 @@
   "date": "2026-12-03T20:43:00.000Z",
   "fetched": "2026-12-03T21:03:12.106Z",
   "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "3ecb4d06135b7c55",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Former St. Louis Public Schools CFO sues district, alleging firing followed audit complaints - The Business Journals",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY25fQTdOVXMwNkYtZ0lZNzJPYVluVGRhQTF2amN4c0V6V3ZIaDdJNmFzbkdyYjV6cVhUSVBVQ1JUQUJJY1VsWHBDZ1JSSGZMX2RQaDNONDFrZm14T25IaUFMT0FVTVZRc0N0dkQ1eFFUZlp3ZXpGSzJVSDgyLTlZYlJiUDFTUnhXVWwtazBnbmJ4cFE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPY25fQTdOVXMwNkYtZ0lZNzJPYVluVGRhQTF2amN4c0V6V3ZIaDdJNmFzbkdyYjV6cVhUSVBVQ1JUQUJJY1VsWHBDZ1JSSGZMX2RQaDNONDFrZm14T25IaUFMT0FVTVZRc0N0dkQ1eFFUZlp3ZXpGSzJVSDgyLTlZYlJiUDFTUnhXVWwtazBnbmJ4cFE?oc=5\" target=\"_blank\">Former S",
-  "date": "2026-12-03T20:33:00.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "1121313d05a0ef9e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHg1bVhIRm9BdlFjanZadXlYU0FXMzFaX1hKVDlFUnUzRElwZDlkVUIzZ2JYTEZOSHdscy1EVmdmUXdHaWVNQXVXNE52TzJ2TXJqdmhjRXlIQm56ZXZkbThDcEFfZHlheWZRVzlndkp6ZXZaay1NajlHODlQMld5Y2M2bVNyZGhod0ViT3E4N0RxUG5MY055THEzUktaLTIyTzBPMUFn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHg1bVhIRm9BdlFjanZadXlYU0FXMzFaX1hKVDlFUnUzRElwZDlkVUIzZ2JYTEZOSHdscy1EVmdmUXdHaWVNQXVXNE52TzJ2TXJqdmhjRXlIQm56ZXZkbThDcEFfZHlheWZRVzlndkp6ZXZaay1NajlHODlQMld5Y2M2bVNyZGhod0ViT3E4N0RxUG5MY055THEzUktaLTIyTzBPMUFn?oc=5\"",
-  "date": "2026-12-03T20:32:18.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "47fdf1fbcc434981",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Hershey Inks $2.8 Billion Acquisition of Protein Bar Brand - CStore Decisions",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGV6WmtaaExFVlVQelVua2l6MHpqXy1saWJiWHlncmVXNHVqUlUyMFRURjFKS0ZxRGxmY1FEN2tMcHQyVDZjU1RtTHVfQ2R3U3BWNlM2UFdCT2tIdWcybE9CLXJvLWN5REtTNzRGMFFidzdic0cxNFhaZ0xwSC16S1RlWmVhbnpva0JoaW1vVQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGV6WmtaaExFVlVQelVua2l6MHpqXy1saWJiWHlncmVXNHVqUlUyMFRURjFKS0ZxRGxmY1FEN2tMcHQyVDZjU1RtTHVfQ2R3U3BWNlM2UFdCT2tIdWcybE9CLXJvLWN5REtTNzRGMFFidzdic0cxNFhaZ0xwSC16S1RlWmVhbnpva0JoaW1vVQ?oc=5\" target=\"_blank\">Hershey Inks ",
-  "date": "2026-12-03T20:30:37.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "f94b376ba70c97c4",
-  "source": "אנשים ומחשבים",
-  "group": "industry",
-  "title": "הואנג הודה בראשונה: &#034;מחשבים עם שבבים של אנבידיה מוברחים לסין&#034;",
-  "link": "https://www.pc.co.il/featured/462767/",
-  "summary": "מנכ\"ל אנבידיה , ג'נסן הואנג , הודה בפעם הראשונה כי שבבים שלה הגיעו לסין &#8211; אולם לדבריו, החברה לא אחראית לכך. זוהי הכותרת המרכזית שיצאה משימוע שסנאטורים דמוקרטים ורפובליקנים ערכו הערב (ה', שעון ישראל) להואנג בוועדת הבנקאות של הסנאט. \"מחשבים עם שבבים שלנו מוברחים לסין\", אמר. ה",
-  "date": "2026-12-03T20:29:44.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "c3f0d6b78ab8eaf2",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
-  "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-  "summary": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
-  "date": "2026-12-03T20:28:19.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "20b2217eff3e03a0",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Strategy Is A Set Of Choices, And The CFO Owns The Fifth One - Forbes",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVEJLWW0tc3N6WTR3NmtFWDRwS2NxaXF6b1pIWEt6WlFSN0U2V08xRnBSUk42ZDdpS3ZJdnFGWXh0R0JFdDY2MWNnY0FIVWg4TzRJNlppS0NJY09IeU13RDlKVTJTR2JFZUxOd05JeEF3MEVBVjBIekdwUkRuSmpkaktvbkw0RDVZOGhtRUhSbFJGd3VtNnM5aFdKTFhXYVNrOXB6T3N5a3NNSmU1c2kxWnlTaWZSYUxvd0dNdg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOVEJLWW0tc3N6WTR3NmtFWDRwS2NxaXF6b1pIWEt6WlFSN0U2V08xRnBSUk42ZDdpS3ZJdnFGWXh0R0JFdDY2MWNnY0FIVWg4TzRJNlppS0NJY09IeU13RDlKVTJTR2JFZUxOd05JeEF3MEVBVjBIekdwUkRuSmpkaktvbkw0RDVZOGhtRUhSbFJGd3VtNnM5aFdKTFhXYVNrOXB6T3N5a3NNSm",
-  "date": "2026-12-03T20:27:17.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "ea87da93d7554d7f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "האופציות שלי שוות כסף - כמה נשאר לי נטו - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LS3lfWTk3S25sOFVCYmRrLXNRU0RsMjVGS1JIbS1ZMHRuUUhJaEJueUMtbDRhMF8wWjhZWEZ4ZmFjS1FmU29iSG9tbGlHYWg0dmhqTWFXdFBlcl9zRktwU2tPWEt2Nl9SbmM2RQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LS3lfWTk3S25sOFVCYmRrLXNRU0RsMjVGS1JIbS1ZMHRuUUhJaEJueUMtbDRhMF8wWjhZWEZ4ZmFjS1FmU29iSG9tbGlHYWg0dmhqTWFXdFBlcl9zRktwU2tPWEt2Nl9SbmM2RQ?oc=5\" target=\"_blank\">האופציות שלי שוות כסף - כמה נשאר לי נטו</a>&nbsp;&nbsp;<font ",
-  "date": "2026-12-03T20:23:37.000Z",
-  "fetched": "2026-12-04T06:03:22.813Z",
-  "fromCloud": "2026-12-04T0603.json"
- },
- {
-  "id": "13a38ab87888b711",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Merck KGaA completes $11.3-billion acquisition of Bio-Techne - ChemEngOnline",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnhLTnF0Q1J5X2FIN3ZFbWU1eVUwQVlEcE5aZVpGXzNOMHF3aHVCSGluSS1QRjAyY20tSkNlR2pnYUxYbi1xMEhRODVYczVzV2o4UHFiV0UybXRucG1MaEVtQkxKRENGYmtWTmZPdV9nV2hvRExjZWVTU0duUThPcUtPUEJPc3dJN2ZtTExMZ0tTRENv?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnhLTnF0Q1J5X2FIN3ZFbWU1eVUwQVlEcE5aZVpGXzNOMHF3aHVCSGluSS1QRjAyY20tSkNlR2pnYUxYbi1xMEhRODVYczVzV2o4UHFiV0UybXRucG1MaEVtQkxKRENGYmtWTmZPdV9nV2hvRExjZWVTU0duUThPcUtPUEJPc3dJN2ZtTExMZ0tTRENv?oc=5\" target=\"_blank\">Merck K",
-  "date": "2026-12-03T20:22:31.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "aff394ec44bdea4e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Branching Minds buys IEP&Me in first-ever acquisition - Dealroom",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2duMkdwaXNJWU9fMjY2SUxKVE9VbVBYQkJOVDhMRFZmSlhwWVhUVjlra0hMWnlKa2pkazdTd0NudWl2djd4NXV2NmJrR2NueWxVVlhzODlKeDBmX1l5N2NzZHEwWVh3eFdFQWFaUEFkNlVpN1RLa1JWaVFVZnVLaG9EdGEtbF9wSUlVbG5nQlg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2duMkdwaXNJWU9fMjY2SUxKVE9VbVBYQkJOVDhMRFZmSlhwWVhUVjlra0hMWnlKa2pkazdTd0NudWl2djd4NXV2NmJrR2NueWxVVlhzODlKeDBmX1l5N2NzZHEwWVh3eFdFQWFaUEFkNlVpN1RLa1JWaVFVZnVLaG9EdGEtbF9wSUlVbG5nQlg?oc=5\" target=\"_blank\">Branching Mi",
-  "date": "2026-12-03T20:21:39.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "9d53abce72fa782c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "איום ההצפנה של ה-AI עלול לעלות לבנקים בעולם 25 מיליארד דולר - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OY0ZPeUl6a3UwSVFxS1hlQmpKN29zaTJRM0sxaGNSZk1sdkZWZE04UjdaTGxjNDNONmpNZHg2SUE2MmdpemlWWlRZMDVMNXpxYXUxaDBwcjdGRlJKUlhneVFCLU1hSHBxLVZVZ3gwR2w?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1OY0ZPeUl6a3UwSVFxS1hlQmpKN29zaTJRM0sxaGNSZk1sdkZWZE04UjdaTGxjNDNONmpNZHg2SUE2MmdpemlWWlRZMDVMNXpxYXUxaDBwcjdGRlJKUlhneVFCLU1hSHBxLVZVZ3gwR2w?oc=5\" target=\"_blank\">איום ההצפנה של ה-AI עלול לעלות לבנקים בעולם 25 מיליארד ד",
-  "date": "2026-12-03T20:20:00.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "5e91f8aa8948d5c5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "St. Mary Magdalen parishioner John Kurila named CFO for Diocese of Wilmington; replaces retiring leader Joseph P. Corsini - The Dialog",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbnV2SW0yNjRQcXFlWGZsejJ4LWZscGlISnVGS0pnNEJxZHBudzgtVlE3aUZUQkQ5d0N2R2lmai1xWnI1SGl2TXJzU3cxUXctZ0lYVG9ZVmRhYmZGZExBakFNb25uNkdORVNwSjNfQzhRRlBaLVlKdHdqeGZaeXgtWF9sV2hvWkFnZDJTeEVaODBKS3Brc0RIcFJVem0xbm5QbC1Dc1dCQVVzQ3VkWGtRNGJQQmwxckUxdUVCUkJRQlJvdGlXTHVPbHM4RWs3cTlFTk9oSThuZkxzVmtMc240bkkxQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbnV2SW0yNjRQcXFlWGZsejJ4LWZscGlISnVGS0pnNEJxZHBudzgtVlE3aUZUQkQ5d0N2R2lmai1xWnI1SGl2TXJzU3cxUXctZ0lYVG9ZVmRhYmZGZExBakFNb25uNkdORVNwSjNfQzhRRlBaLVlKdHdqeGZaeXgtWF9sV2hvWkFnZDJTeEVaODBKS3Brc0RIcFJVem0xbm5QbC1Dc1dCQVVzQ3",
-  "date": "2026-12-03T20:18:03.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "dfdece80d75c43a8",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "GRHS hires Blessing administrator as CFO - Pen City Current",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVMzcVVHWk9objQ3cEZuakdEWUVWU3pQVTl5ZXRmTEtubERQdy1saXEzWjlZVmFsY2V0NXFsWF9YNkpuNmN1YTJyLTFKTml5b3RDVG1oU3BPVjhQTGQwM1pTbkVjY0pWRGNiRWRaZE10dXQxaHFOcTRINnpQdFoyNEFlSkx5QkxoWktlU29TUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVMzcVVHWk9objQ3cEZuakdEWUVWU3pQVTl5ZXRmTEtubERQdy1saXEzWjlZVmFsY2V0NXFsWF9YNkpuNmN1YTJyLTFKTml5b3RDVG1oU3BPVjhQTGQwM1pTbkVjY0pWRGNiRWRaZE10dXQxaHFOcTRINnpQdFoyNEFlSkx5QkxoWktlU29TUQ?oc=5\" target=\"_blank\">GRHS hires Bl",
-  "date": "2026-12-03T20:15:00.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "8dfd500b1f36f0e3",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "AI-related job cuts resurge in November",
-  "link": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/w2ZIEMceafIf-p5jj15_6GkiSIAqIH2GTZpev9vceQ8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy04MTk0NTE2OC5qcGc=.webp\"/></div></figure><p>Layoffs tied to AI spiked after three relatively quiet mon",
-  "date": "2026-12-03T20:13:22.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "867a26aef2bba892",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "כמה כסף יידרש שר האוצר מרידור לשלם לחרדים? הם כבר יעדכנו אותו - פוליטי - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVENPRlBKUFZFMHRkYmdyNzdSVzAwUUQ0eHp6RVpuOFdqb1Q0VEs5RFdBa0JSWmZldDBHOGtoaUM5UGNBMm1aRklIRExRMGJ1RlAzdzRVc2haYXdHUmhZcW5uYTdTdFp2VU9uSDZGV2RCcUo4TEVlazVIajdsRm01S1dhcVlVZjlMbmtReENVb0RoelVHbjFkYUtURlZXU3Z3VlA3dmtHa1NNZlE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVENPRlBKUFZFMHRkYmdyNzdSVzAwUUQ0eHp6RVpuOFdqb1Q0VEs5RFdBa0JSWmZldDBHOGtoaUM5UGNBMm1aRklIRExRMGJ1RlAzdzRVc2haYXdHUmhZcW5uYTdTdFp2VU9uSDZGV2RCcUo4TEVlazVIajdsRm01S1dhcVlVZjlMbmtReENVb0RoelVHbjFkYUtURlZXU3Z3VlA3dmtHa1NNZl",
-  "date": "2026-12-03T20:11:00.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "f56f8cd8c7fd2c41",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-  "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-  "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-  "date": "2026-12-03T20:07:32.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "c15e0d6e2bb906e6",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הדירה הראשונה - מההון העצמי עד המפתח - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDQzRGVqVDM4ZFRxX0Q2WVNYLXUzX3RocjUwUHpxUTl5UUR4V09mVFNuczFkNVRZSUJUZG9lVmk4NUJHSGl4aFFjYlR6TzBjUEdaMUpfYUxpRVpmY2twWFB2bmtJWWJNYXN4MlZWVG8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDQzRGVqVDM4ZFRxX0Q2WVNYLXUzX3RocjUwUHpxUTl5UUR4V09mVFNuczFkNVRZSUJUZG9lVmk4NUJHSGl4aFFjYlR6TzBjUEdaMUpfYUxpRVpmY2twWFB2bmtJWWJNYXN4MlZWVG8?oc=5\" target=\"_blank\">הדירה הראשונה - מההון העצמי עד המפתח</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-03T20:07:25.000Z",
-  "fetched": "2026-12-04T03:33:12.677Z",
-  "fromCloud": "2026-12-04T0333.json"
- },
- {
-  "id": "af7dc6c768995396",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ski resort acquisition costs lead to budget woes for Colorado town - Bond Buyer",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3JGVWRTdnpLM2RzcEQxSEFPR2dTTlROS0tWZlJ0NXVickZWcHdMSmJHSzZZWDFzSVp1bFc0NnB3Q3hnWk9mVDRRcGtabFVXUDM3SzJjTF9nSVZQWnM2MDA3UDluYzJWMmRydWhtVTNwMkoyZ2Z3X1psQTRVR1pONUF6UlZET19hWndrVDVsTnFpUXBzTFVndjIxT3BJUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPU3JGVWRTdnpLM2RzcEQxSEFPR2dTTlROS0tWZlJ0NXVickZWcHdMSmJHSzZZWDFzSVp1bFc0NnB3Q3hnWk9mVDRRcGtabFVXUDM3SzJjTF9nSVZQWnM2MDA3UDluYzJWMmRydWhtVTNwMkoyZ2Z3X1psQTRVR1pONUF6UlZET19hWndrVDVsTnFpUXBzTFVndjIxT3BJUQ?oc=5\" target=\"_",
-  "date": "2026-12-03T20:06:42.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
  }
 ]
