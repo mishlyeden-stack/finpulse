@@ -1,5 +1,115 @@
 [
  {
+  "id": "580bc8b905ee5351",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling",
+  "link": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
+  "summary": "<p data-block-key=\"wj5rp\">Failed to convince senators he was unaware of chip smuggling accusations leveled against Singapore-based Megaspeed</p>",
+  "date": "2026-12-04T13:00:37.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "65f3d2509e84b1f7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Aimei Health Technology Co., Ltd. (0001979005) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055339/0001493152-26-055339-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055339 <b>Size:</b> 320 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-04T13:00:36.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "752df0d46cdfda67",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ETOILES CAPITAL GROUP CO., LTD (0002058349) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2058349/000121390026126662/0001213900-26-126662-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001213900-26-126662 <b>Size:</b> 230 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhib",
+  "date": "2026-12-04T13:00:23.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "107afbc3ab7a37f1",
+  "source": "ECB",
+  "group": "global-official",
+  "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+  "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+  "summary": "",
+  "date": "2026-12-04T13:00:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "e81a0517f5a9c1db",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Vodafone Group reshuffles executive committee ahead of 2027",
+  "link": "https://www.datacenterdynamics.com/en/news/vodafone-group-reshuffles-executive-committee-ahead-of-2027/",
+  "summary": "<p data-block-key=\"aash0\">Includes departure of former Vodafone UK CEO Ahmed Essam</p>",
+  "date": "2026-12-04T12:55:26.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "9babb813e7b2055d",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "ירידות בוול סטריט לקראת דוח התעסוקה",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566347#utm_source=RSS",
+  "summary": "דיווח בוול סטריט ג'ורנל לפיו OpenAI מתקשה להגדיל את מכירותיה מאז סוף הרבעון השלישי מפיל את נאסד\"ק ב-1.5% &#8226; נתוני התעסוקה של ארה\"ב שיפורסמו אחר הצהריים, צפויים להצביע על האטה בקצב יצירת המשרות",
+  "date": "2026-12-04T12:55:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "3973b15734258a48",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Has the playbook that built Israeli cyber stopped working? - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93cjNpNktnMjBVeThveWdMa19XaW1VME5zanZ4UmpDR0RfeWxROEM3RzlVdW00cU5Gcml4S2REYzNiVXRJa1NmVnN5WUtNU0M4Y05JYWplMFc5MDNxNGc0RTZqX3JTR3M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93cjNpNktnMjBVeThveWdMa19XaW1VME5zanZ4UmpDR0RfeWxROEM3RzlVdW00cU5Gcml4S2REYzNiVXRJa1NmVnN5WUtNU0M4Y05JYWplMFc5MDNxNGc0RTZqX3JTR3M?oc=5\" target=\"_blank\">Has the playbook that built Israeli cyber stopped working?</a>&nbsp;",
+  "date": "2026-12-04T12:52:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "2a04ed75e180f6b4",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor",
+  "link": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
+  "summary": "<p data-block-key=\"ftf58\">Former Metronode facility changes hands again</p>",
+  "date": "2026-12-04T12:46:25.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "a46bb1989e76b8ec",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "“The engineers there are excellent”: Nvidia’s Israeli development center draws praise - www.calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAycmNEb3E4RUhNTU1TcFRDQ2tiWEFLeTN1Zld0REVIQmwxcVlkcVY3WWYyUE1NQ3g2TWs4V01QMTUzalE0TWJFa2g1VkFHUGQzQnFUbVV6MjQzV3QtUjlWanRVVlQzU2s?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAycmNEb3E4RUhNTU1TcFRDQ2tiWEFLeTN1Zld0REVIQmwxcVlkcVY3WWYyUE1NQ3g2TWs4V01QMTUzalE0TWJFa2g1VkFHUGQzQnFUbVV6MjQzV3QtUjlWanRVVlQzU2s?oc=5\" target=\"_blank\">“The engineers there are excellent”: Nvidia’s Israeli development ce",
+  "date": "2026-12-04T12:43:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "97986f1526cb6869",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Alcoa provides update on South32 acquisition - Aluminium International Today",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXk1STBuQ01LZ1ZzOUVJWHRHZmppQV9nYVZmOXlFR0RkV18xNm9RdkhyeE01VVZxb3duTjNSQ0RDaWd2dk84OGpmTWhMZ29nUVdxRHl5b2I1TmRnV1lXalJSQWgxSlc3SktWMi1HcjE3VGFnOGdCOTk5bUtwRTBlMkVR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXk1STBuQ01LZ1ZzOUVJWHRHZmppQV9nYVZmOXlFR0RkV18xNm9RdkhyeE01VVZxb3duTjNSQ0RDaWd2dk84OGpmTWhMZ29nUVdxRHl5b2I1TmRnV1lXalJSQWgxSlc3SktWMi1HcjE3VGFnOGdCOTk5bUtwRTBlMkVR?oc=5\" target=\"_blank\">Alcoa provides update on South3",
+  "date": "2026-12-04T12:41:21.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
   "id": "04257dfcdec133f4",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -33,6 +143,17 @@
   "fromCloud": "2026-12-04T1233.json"
  },
  {
+  "id": "364f8b4797dc69cd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Datadog CFO Sees Cloud Demand Fueling Growth Despite AI Spending Fears - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY1FvejhHVFhqVzRHUUtyMkhKTUhjamtsb1ZhZXFtNXg3WHhjTXJDUmpSaUZXT0t0c3Z5eExYOURHM09rM29CXzFNcFdIVFRld0JVU2ZkbGFmbkYzbVl6WEl5Z1dWR04zUHA2c1lYLXhjUzYyem1nRHJVNnlPbjhLcVJXSlZZN3VFbW84cWtLTWtObm1w?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOY1FvejhHVFhqVzRHUUtyMkhKTUhjamtsb1ZhZXFtNXg3WHhjTXJDUmpSaUZXT0t0c3Z5eExYOURHM09rM29CXzFNcFdIVFRld0JVU2ZkbGFmbkYzbVl6WEl5Z1dWR04zUHA2c1lYLXhjUzYyem1nRHJVNnlPbjhLcVJXSlZZN3VFbW84cWtLTWtObm1w?oc=5\" target=\"_blank\">Datadog",
+  "date": "2026-12-04T12:12:15.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
   "id": "3ce838b5136bbd8f",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -53,6 +174,28 @@
   "date": "2026-12-04T12:05:26.000Z",
   "fetched": "2026-12-04T12:33:11.304Z",
   "fromCloud": "2026-12-04T1233.json"
+ },
+ {
+  "id": "232b5a0edb483863",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+  "link": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
+  "summary": "Authorities say propellant detonated at Soviet-era atomic research facility, but no fissile materials were affected",
+  "date": "2026-12-04T12:05:01.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
+  "id": "252dc6da470edb40",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Silicon Valley Acquisition S-4 Effective, Shareholder Vote Set for Dec. 23 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHpiTEtqMWgxbHh4VU1JUTQ2Z3o4aUpMMkxtdTZjdXVwQVdfSE93WnRneW8xdV9BYldBZkpVY2xhT3hONmNaS1p3NUM4aFZKZ3BuVHRvVXFaaWxlRXlZOTg4V3Vmams1NE1Vc0JwT2VmeHNCZFJhaV94dXdTT2FVSlg0ZjJyc2J6SWgzcE5TMktJd1NZRTQ1cUJNVWk4cWM3aWNvRkhDQTAxc3EyX3J5ZmVSaGxpdmMtUWVfLTVWVjZNaXNTNGQtZmgtb28yMTA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHpiTEtqMWgxbHh4VU1JUTQ2Z3o4aUpMMkxtdTZjdXVwQVdfSE93WnRneW8xdV9BYldBZkpVY2xhT3hONmNaS1p3NUM4aFZKZ3BuVHRvVXFaaWxlRXlZOTg4V3Vmams1NE1Vc0JwT2VmeHNCZFJhaV94dXdTT2FVSlg0ZjJyc2J6SWgzcE5TMktJd1NZRTQ1cUJNVWk4cWM3aWNvRkhDQTAxc3",
+  "date": "2026-12-04T12:03:01.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
  },
  {
   "id": "ed9fb6c014a1e114",
@@ -209,6 +352,17 @@
   "fromCloud": "2026-12-04T1203.json"
  },
  {
+  "id": "a2c3263f41a2931d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "NovaGold Confirms Full Ownership of Donlin Gold Following Completion of Acquisition Transactions - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzFuZm4zUEVtb0dHdlc5RU1abV9JUXh3U3NDUzdBbzRHWGMzZWJTY0VPSW9fUkhvcUtaaFNmUHA3OEpBaXFJZlItM1ZVWUkyeGxBRFZoS2xpcURpQmREcHZhdTB4aTFOdy1IaU9PSVJkQmxxRXdVR2RmRDhSZUtLeEloWVlhdkJEQWtOSEZTM1RkRGEzLTc2YkVvREpwekhxQk45akIyQ1hLMGlBTXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzFuZm4zUEVtb0dHdlc5RU1abV9JUXh3U3NDUzdBbzRHWGMzZWJTY0VPSW9fUkhvcUtaaFNmUHA3OEpBaXFJZlItM1ZVWUkyeGxBRFZoS2xpcURpQmREcHZhdTB4aTFOdy1IaU9PSVJkQmxxRXdVR2RmRDhSZUtLeEloWVlhdkJEQWtOSEZTM1RkRGEzLTc2YkVvREpwekhxQk45akIyQ1hLMG",
+  "date": "2026-12-04T11:43:15.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
   "id": "7d35997ec1ad905a",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -306,6 +460,17 @@
   "date": "2026-12-04T11:25:09.000Z",
   "fetched": "2026-12-04T11:33:13.683Z",
   "fromCloud": "2026-12-04T1133.json"
+ },
+ {
+  "id": "a4e37441d46736fc",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "ה-OECD צופה צמיחה של 5.9% בישראל, אבל חלק ניכר ממנה מגיע מההייטק בחו\"ל",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566346#utm_source=RSS",
+  "summary": "לפי תחזית הארגון, ללא הייצור בחו\"ל המבוסס על טכנולוגיות שפותחו בישראל, הצמיחה השנה תסתכם ב-3.1% בלבד &#8226; ה-OECD מזהיר מפני הגירעון והחוב התופחים, קורא לשמור על ההשקעות בתשתיות ומעריך כי ההתאוששות הכלכלית עשויה לחייב העלאת ריבית מתונה בשנים 2027&ndash;2028",
+  "date": "2026-12-04T11:25:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
  },
  {
   "id": "ea887952bbc4b243",
@@ -1441,6 +1606,17 @@
   "fromCloud": "2026-12-04T0803.json"
  },
  {
+  "id": "94e9b10f54435a36",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "בנט חושף: קרן טרנר ולירן אבישר בן חורין מצטרפות לרשימה - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83NTRuZXg5NWZxdlVrTzZLNkxEcmVyajI0bE8zWWpodC1YcFBsODBCVzNweFdvQVhuUlR1aklBdXAzQXd3OXRSdDlPMUdXWDBSNXp4dkxGYUpUV1pPV0lrWWxnQmpOcWM5Y0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE83NTRuZXg5NWZxdlVrTzZLNkxEcmVyajI0bE8zWWpodC1YcFBsODBCVzNweFdvQVhuUlR1aklBdXAzQXd3OXRSdDlPMUdXWDBSNXp4dkxGYUpUV1pPV0lrWWxnQmpOcWM5Y0E?oc=5\" target=\"_blank\">בנט חושף: קרן טרנר ולירן אבישר בן חורין מצטרפות לרשימה</a>&nbsp;",
+  "date": "2026-12-04T07:27:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
   "id": "de21303286f962d9",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -1650,6 +1826,17 @@
   "fromCloud": "2026-12-04T1003.json"
  },
  {
+  "id": "1299c801e1f58446",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הדולפינים שחיו הכי הרבה שמרו על חיי חברה יציבים לאורך השנים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90Z25nZC1wTGJxR1NjdVpKWHZGQXNYaldyRmEwMUt6VmFPUzV6ZGZoQWNycjI1MFo0RG1veWFxdEZMb2VDbF9WMUhpckhuRTJyUktoTkttNDRZZ0ZfOXlGRkxwZkc1cXQ5?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE90Z25nZC1wTGJxR1NjdVpKWHZGQXNYaldyRmEwMUt6VmFPUzV6ZGZoQWNycjI1MFo0RG1veWFxdEZMb2VDbF9WMUhpckhuRTJyUktoTkttNDRZZ0ZfOXlGRkxwZkc1cXQ5?oc=5\" target=\"_blank\">הדולפינים שחיו הכי הרבה שמרו על חיי חברה יציבים לאורך השנים</a>&nbs",
+  "date": "2026-12-04T06:47:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
+ },
+ {
   "id": "43fb9346ba62d0b1",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -1692,6 +1879,17 @@
   "date": "2026-12-04T06:43:00.000Z",
   "fetched": "2026-12-04T11:03:11.331Z",
   "fromCloud": "2026-12-04T1103.json"
+ },
+ {
+  "id": "8e9c62cabc76fbba",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "למה קוגנישן כמעט לא התייקרה, אף שהשווי שלה קפץ ל-78 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZam9Vd1J3ZDVhVTJMYzlMN21DQzNGT2xrOXpOMVY3ZUVla3piYXZ1anFkeGVNRDIyMkxaeF9zd090bGdnb3pXUE9SN2lFeVpkRGpSS0pYMG9oQU1keTh3MEVPZ2dIRVRG?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZam9Vd1J3ZDVhVTJMYzlMN21DQzNGT2xrOXpOMVY3ZUVla3piYXZ1anFkeGVNRDIyMkxaeF9zd090bGdnb3pXUE9SN2lFeVpkRGpSS0pYMG9oQU1keTh3MEVPZ2dIRVRG?oc=5\" target=\"_blank\">למה קוגנישן כמעט לא התייקרה, אף שהשווי שלה קפץ ל-78 מיליארד דולר</a",
+  "date": "2026-12-04T06:43:00.000Z",
+  "fetched": "2026-12-04T13:03:11.852Z",
+  "fromCloud": "2026-12-04T1303.json"
  },
  {
   "id": "2409da1137c7aa71",
@@ -8325,69 +8523,5 @@
   "date": "2026-12-03T13:04:00.000Z",
   "fetched": "2026-12-03T15:33:12.751Z",
   "fromCloud": "2026-12-03T1533.json"
- },
- {
-  "id": "211b1e9708c04453",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Properties - Multifamily & Affordable Housing Business",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnBZU3hsRUlxNkxSVV80bTlWYkZmbEg3NDl0cllKdjRONUlaZlVlV1JWdlN0V3YxdEd6a0xNaUQ0ZzF0WElCUEFCeldpWUQ5NDlZUE1IVGFveTFBSWFsNTRqMlpZSEpvZ3JEdnRpQnVRYnV0WUstR1ppTHdhYnJiMlJmNmhNRGJVdElad21OcTRQeWl0ajQyOWE1THZfVlJWM3Q3bFp1bTZ4Zkx2ZmtnYnNLZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnBZU3hsRUlxNkxSVV80bTlWYkZmbEg3NDl0cllKdjRONUlaZlVlV1JWdlN0V3YxdEd6a0xNaUQ0ZzF0WElCUEFCeldpWUQ5NDlZUE1IVGFveTFBSWFsNTRqMlpZSEpvZ3JEdnRpQnVRYnV0WUstR1ppTHdhYnJiMlJmNmhNRGJVdElad21OcTRQeWl0ajQyOWE1THZfVlJWM3Q3bFp1bTZ4Zk",
-  "date": "2026-12-03T13:00:00.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
- },
- {
-  "id": "fea168cfc9d54c9b",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מרינה שילין - יותר מייעוץ פיננסי: ליווי עסקי שרואה קדימה - פתרונות לעסקים - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVW5fS1FUQlh3REg1Z3JncDJhcTBwQmVvMkwtdVlNR0E5MGNtdFBmbmpMRzFfSHU2Mmk3LVRXUWo1aFNWeEJYeU1WSVUwbHZqQVpoNnEyeVRZMHJrZmJZcDlaSWg4ZjJodFZiSmxTWjlpNUNsTDgtaHVMVEtBcmdhMkFTMUxDcUVmVFozM1ZTSWlxNTBqaXNBdnFjcXN6M3RRenRGRExzR3Y2ekRjTFV3WHR1ZmFUWUpzdi1vUFN3NjNlS3A2RlE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQVW5fS1FUQlh3REg1Z3JncDJhcTBwQmVvMkwtdVlNR0E5MGNtdFBmbmpMRzFfSHU2Mmk3LVRXUWo1aFNWeEJYeU1WSVUwbHZqQVpoNnEyeVRZMHJrZmJZcDlaSWg4ZjJodFZiSmxTWjlpNUNsTDgtaHVMVEtBcmdhMkFTMUxDcUVmVFozM1ZTSWlxNTBqaXNBdnFjcXN6M3RRenRGRExzR3Y2ek",
-  "date": "2026-12-03T12:58:00.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
- },
- {
-  "source": "Times of Israel",
-  "group": "israel-press",
-  "title": "Is Bennett seriously lecturing Eisenkot, a bereaved father, about &#8216;fighters who do not come home&#8217;?",
-  "link": "https://www.timesofisrael.com/is-bennett-seriously-lecturing-eisenkot-a-bereaved-father-about-fighters-who-do-not-come-home/",
-  "summary": "Without consulting his allies, without the blessing of his faction, without thought or strategy, Bennett delivered a self-sabotaging toddler's tantrum, prompting his own MKs to leave him",
-  "date": "2026-12-03T12:52:08.000Z",
-  "id": "ec05b98fc586e785"
- },
- {
-  "id": "ffd6c2542975d859",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "פול סטאק - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeU8zdGZCQzlQaGRMU01RR1hXdlhldWtqaTR5VWQzXzJfMWYxMWxRVTJQb01UZ2NFYkZ5NHpqeURWeHJEY2ZmZmN2dlEyMVBabi1pbW9CMjljM0x0NEV4elFTR1NSQ3VrdWh5VUJUSUItRXhJaHRidVJCcXhudERMajhR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOeU8zdGZCQzlQaGRMU01RR1hXdlhldWtqaTR5VWQzXzJfMWYxMWxRVTJQb01UZ2NFYkZ5NHpqeURWeHJEY2ZmZmN2dlEyMVBabi1pbW9CMjljM0x0NEV4elFTR1NSQ3VrdWh5VUJUSUItRXhJaHRidVJCcXhudERMajhR?oc=5\" target=\"_blank\">פול סטאק</a>&nbsp;&nbsp;<font c",
-  "date": "2026-12-03T12:50:17.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
- },
- {
-  "id": "949ff9ba4621ed8a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Clifford Chance advises THEON on intended acquisition by Safran - Clifford Chance",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVVnV19BOUxQQ1F0MnRlbEJjSGJzTnlsV3pmSU01OGQ3QkM4SHdOeXQwbnpNaUdjSWRWMm1adVc5U0QxeGRod0dxaHhqdy0zal9OUG44ZmluUHJ1bzhrSkUxYnFqTkdoOVNQYk0tMkZFOHJraHpxVXRRcldNMlhJY2lMOGg0bEJzeU1hX0RyZlh0MjdwVGZabGNhTEItSWxPd3hBZDhPOFdNakJLWHU3dElDX0JaWEFK?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVVnV19BOUxQQ1F0MnRlbEJjSGJzTnlsV3pmSU01OGQ3QkM4SHdOeXQwbnpNaUdjSWRWMm1adVc5U0QxeGRod0dxaHhqdy0zal9OUG44ZmluUHJ1bzhrSkUxYnFqTkdoOVNQYk0tMkZFOHJraHpxVXRRcldNMlhJY2lMOGg0bEJzeU1hX0RyZlh0MjdwVGZabGNhTEItSWxPd3hBZDhPOFdNak",
-  "date": "2026-12-03T12:41:54.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
- },
- {
-  "id": "cdcc603b384e29fb",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Northmarq Real Estate Income Fund – NASDAQ:NREIX - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV050Q3djS0JhLUpGMU1UNktKWE5Mdlk1SXlJUEsyd0JoQ2w1bGNHVDFfRmp6MU5pUmVTMVZQcHcxcFBvQWJ1UXhRcDBKT1RMMTZfdXhYaXFzSm5BeVRPemZzRkppRnRGM241VUNCRUM2c3Ftem9JRklaM1p0RGF1TXhXRUVwQWxqV3NRSWc1V0ZPS2YtS3NGOW4wSXhaOHhKd3FTdlYzWHpIV1k?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV050Q3djS0JhLUpGMU1UNktKWE5Mdlk1SXlJUEsyd0JoQ2w1bGNHVDFfRmp6MU5pUmVTMVZQcHcxcFBvQWJ1UXhRcDBKT1RMMTZfdXhYaXFzSm5BeVRPemZzRkppRnRGM241VUNCRUM2c3Ftem9JRklaM1p0RGF1TXhXRUVwQWxqV3NRSWc1V0ZPS2YtS3NGOW4wSXhaOHhKd3FTdlYzWHpIV1",
-  "date": "2026-12-03T12:34:14.000Z",
-  "fetched": "2026-12-03T16:03:12.889Z",
-  "fromCloud": "2026-12-03T1603.json"
  }
 ]
