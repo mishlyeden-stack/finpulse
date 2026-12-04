@@ -2596,6 +2596,17 @@
   "fromCloud": "2026-12-04T1503.json"
  },
  {
+  "id": "0a95a222436f2b87",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vanguard’s Altruist Acquisition Could Bring a Big Four Custodian Back to the Forefront - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2ZwVjVPZmlTWk5RTHVibTRqYnpKUXZlaDhrUWdELXJiMmFzVDlUeGZrd1JWMTB5UXlvTmtJd1hIQkNpalJtT2w1UGU3ZExpLU1IYlhrcjNXdEIxcm1XMzdtc0JWZzlOdTdmcUdvUEVqT1Yxd1Q5ZXlaTlJ4TnRTQmVua1Y1TmpMVGFQRGtDNjV6SVdFeG96dHVlZnlfOWduckhOSHZTVmk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2ZwVjVPZmlTWk5RTHVibTRqYnpKUXZlaDhrUWdELXJiMmFzVDlUeGZrd1JWMTB5UXlvTmtJd1hIQkNpalJtT2w1UGU3ZExpLU1IYlhrcjNXdEIxcm1XMzdtc0JWZzlOdTdmcUdvUEVqT1Yxd1Q5ZXlaTlJ4TnRTQmVua1Y1TmpMVGFQRGtDNjV6SVdFeG96dHVlZnlfOWduckhOSHZTVmk?oc",
+  "date": "2026-12-04T14:43:52.000Z",
+  "fetched": "2026-12-04T23:33:13.184Z",
+  "fromCloud": "2026-12-04T2333.json"
+ },
+ {
   "id": "6e91eabc03fee09a",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -7643,16 +7654,5 @@
   "date": "2026-12-03T23:34:04.000Z",
   "fetched": "2026-12-04T00:03:12.427Z",
   "fromCloud": "2026-12-04T0003.json"
- },
- {
-  "id": "9e078fc873d84684",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "וול סטריט כתבות נוספות - עמוד 1132 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91d0JKWDBUU0VIeDhUZHdpempBRzE0dHprSHpSbndLeGxvMVVqbVhNR2NFODVsR29UNjhWY0RRRDZBdi1rNEYwNGVrUGFyZDlPaUx5RmZmQXEzM2FfSk53QlJSaw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE91d0JKWDBUU0VIeDhUZHdpempBRzE0dHprSHpSbndLeGxvMVVqbVhNR2NFODVsR29UNjhWY0RRRDZBdi1rNEYwNGVrUGFyZDlPaUx5RmZmQXEzM2FfSk53QlJSaw?oc=5\" target=\"_blank\">וול סטריט כתבות נוספות - עמוד 1132</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ב",
-  "date": "2026-12-03T23:32:49.000Z",
-  "fetched": "2026-12-04T07:25:52.841Z",
-  "fromCloud": "2026-12-04T0725.json"
  }
 ]
