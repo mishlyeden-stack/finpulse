@@ -1,5 +1,126 @@
 [
  {
+  "id": "f6d02c06c4651128",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Peace Acquisition Corp. (0002088626) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055344/0001493152-26-055344-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055344 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-04T14:00:54.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "d6c5c635443b506c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Vulcan Infrastructure & Power Inc. (0001844971) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026077338/0001628280-26-077338-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001628280-26-077338 <b>Size:</b> 241 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-04T13:59:51.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "fa4a8e5c1fbc31ea",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Omega Advisors Advises ZT Automotive on Landmark Acquisition of Five Jack Daniels Dealerships - StreetInsider",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZmt4MmFmN2RvX1hrc1dXczd2M3g2cXN0d1RHNDJBQ1VJcHE0ODRkdVVQNk1CdVBoZEVaN05nT1cxbXMzUWR0ZmJFZEF4V0FBMXphR21JRjZIOVE1UlIwRzBSaUxMdHhfMjI2b1F4NkRuNmctOEhQa3lXYmZ0bGhDeTdxd1JhTmhjNzZEaUJDeVZGdFhHTk9sdFd0ZkdnYjhmMm8wcldwRHdxcDN5Tmd5bVRja3hCUWtJQmVFMmtLSWRnLS1BUjBGRGlPY01IdmcwR1czTEtVR1MwemxqUzJ4dkl3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZmt4MmFmN2RvX1hrc1dXczd2M3g2cXN0d1RHNDJBQ1VJcHE0ODRkdVVQNk1CdVBoZEVaN05nT1cxbXMzUWR0ZmJFZEF4V0FBMXphR21JRjZIOVE1UlIwRzBSaUxMdHhfMjI2b1F4NkRuNmctOEhQa3lXYmZ0bGhDeTdxd1JhTmhjNzZEaUJDeVZGdFhHTk9sdFd0ZkdnYjhmMm8wcldwRHdxcD",
+  "date": "2026-12-04T13:56:27.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "05a9ebd2c8110684",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Sky Constant Century Inc. (0001573766) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1573766/000182912626013121/0001829126-26-013121-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001829126-26-013121 <b>Size:</b> 192 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-04T13:46:07.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "b705b045d5f34328",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Circle Internet Group CFO sells $5.39 million in common stock - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV09iU0dOak9qWGtoZEFITnFZOS1nanVkRllQMlBHU1pJTDdiQUZCVDNGMmxRNFZ6aVhhNEdtclE2dUpLQ01wOWtlQ3NyYktZX19WeW9vbTJiSUZVMXktcTBjOG5wZGRJaXBkMnFlMTQ4b3FQVVZsUXFOMm1qNy01U3BCSFVmLWVheGtlRGc0UmRFWW5QOE9zeVA1S3JmNVl4MUR4UWpCbVRtUGtYVDV5XzB5S3drMWZDdUVWWU93UHpaUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV09iU0dOak9qWGtoZEFITnFZOS1nanVkRllQMlBHU1pJTDdiQUZCVDNGMmxRNFZ6aVhhNEdtclE2dUpLQ01wOWtlQ3NyYktZX19WeW9vbTJiSUZVMXktcTBjOG5wZGRJaXBkMnFlMTQ4b3FQVVZsUXFOMm1qNy01U3BCSFVmLWVheGtlRGc0UmRFWW5QOE9zeVA1S3JmNVl4MUR4UWpCbVRtUG",
+  "date": "2026-12-04T13:42:32.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "307f51e0741b5808",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Air Products names insider Ben Hussa as CFO - marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUM3UlpfNVV5YVpoaWpIaERQNWtzS2ZYc010OHZIdS13ekN6aWsxU25yZW01WXBqaUItdW9wNDhPODd0SDhhQ2xVR2VaaWtrMjJXeDZwbjRGRjNLTHlCWkZlQ2x0MVpLZ0lmRnQzdDJKck9uU3VyeWtHTUxaT2JQQjdkcmRnM3hiVmJORVZGUzBMc2NpbUtjdlBiWlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUM3UlpfNVV5YVpoaWpIaERQNWtzS2ZYc010OHZIdS13ekN6aWsxU25yZW01WXBqaUItdW9wNDhPODd0SDhhQ2xVR2VaaWtrMjJXeDZwbjRGRjNLTHlCWkZlQ2x0MVpLZ0lmRnQzdDJKck9uU3VyeWtHTUxaT2JQQjdkcmRnM3hiVmJORVZGUzBMc2NpbUtjdlBiWlE?oc=5\" target=\"_bla",
+  "date": "2026-12-04T13:39:53.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "ecffa3611bbe60fc",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - JOHNSON OUTDOORS INC (0000788329) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/788329/000117184326007902/0001171843-26-007902-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001171843-26-007902 <b>Size:</b> 224 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-04T13:39:07.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "a7ba231dbfc2afac",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "אכזבה בדוח התעסוקה האמריקאי: ירידה של 6,000 משרות בנובמבר - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MaDFFUHBORFNYX0Z1QXhrbk9mNE41akx4Nl9DNTN0S1A0ZlpvWEo0bGd5cHN2eFI1VUl2VE1zVmhiWjJfOVp5OUJMVkd6VF9lVWxkcEhNbXBIRWF1dWxKUG4zcWVaWW9rRjhPcg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9MaDFFUHBORFNYX0Z1QXhrbk9mNE41akx4Nl9DNTN0S1A0ZlpvWEo0bGd5cHN2eFI1VUl2VE1zVmhiWjJfOVp5OUJMVkd6VF9lVWxkcEhNbXBIRWF1dWxKUG4zcWVaWW9rRjhPcg?oc=5\" target=\"_blank\">אכזבה בדוח התעסוקה האמריקאי: ירידה של 6,000 משרות בנובמבר</a>",
+  "date": "2026-12-04T13:33:00.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "a14957427abfae14",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "COWZ Made Free Cash Flow Famous. Its Small-Cap Sibling CALF Trades at a Lower Price-to-Earnings Ratio - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVRXQmxmUFp1OUJZVC03X2hkcGJRbGNwRmd0aXZPSnpwSkY4d1VHRk9JT2xfRkpydlBTS1I5QUdoVlpGWjA5NHozcHpDbzVleFpBcTVON3pQRlNkbHFmV2ZISEt5SVc5Zm1pajB5NW1hc0RVX29HZlFUbVJvN2E0T29EcUEteWFybWZtWXo1WGdncXRUY2h0bmtzVEJPc3puTEpuTXVOYjhOcjlacVhhMDlidWM0QkVTQ3h5Y0x0Y19JUzFLUlVZR0wwU2ZqR2NleXBHb0NVWC1laHhsMlFZa1pn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVRXQmxmUFp1OUJZVC03X2hkcGJRbGNwRmd0aXZPSnpwSkY4d1VHRk9JT2xfRkpydlBTS1I5QUdoVlpGWjA5NHozcHpDbzVleFpBcTVON3pQRlNkbHFmV2ZISEt5SVc5Zm1pajB5NW1hc0RVX29HZlFUbVJvN2E0T29EcUEteWFybWZtWXo1WGdncXRUY2h0bmtzVEJPc3puTEpuTXVOYjhOcj",
+  "date": "2026-12-04T13:33:00.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "b7a13a2a2e665323",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שוק העבודה האמריקאי נעצר: 6,000 משרות נגרעו בנובמבר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cc0hUc1dBY2JRRm9WMDlnMkxFYUpJRU02MHp2Si0tOU03d2tyVmNzUHZDSDBrZ21ZWDE2NUtzaWNjblc4OEloU0dicWgwRzkyQVNESWotWHBpa182T0tDUXc3Nms2WndFOE9wN01CcEk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cc0hUc1dBY2JRRm9WMDlnMkxFYUpJRU02MHp2Si0tOU03d2tyVmNzUHZDSDBrZ21ZWDE2NUtzaWNjblc4OEloU0dicWgwRzkyQVNESWotWHBpa182T0tDUXc3Nms2WndFOE9wN01CcEk?oc=5\" target=\"_blank\">שוק העבודה האמריקאי נעצר: 6,000 משרות נגרעו בנובמבר</a>&",
+  "date": "2026-12-04T13:32:00.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
+  "id": "b394d7da15ad180d",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US economy unexpectedly loses 6,000 jobs in November",
+  "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+  "summary": "Report comes ahead of Federal Reserve meeting next week",
+  "date": "2026-12-04T13:31:29.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
   "id": "1dbba0427038364a",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -20,6 +141,17 @@
   "date": "2026-12-04T13:30:00.000Z",
   "fetched": "2026-12-04T13:33:11.211Z",
   "fromCloud": "2026-12-04T1333.json"
+ },
+ {
+  "id": "a71370df0b261311",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Valero Completes Previously Announced Acquisition of LyondellBasell’s Former Houston Refinery - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamhyZlk1WDloTDZ0RS0zRTM3dWN2UlFNQkZaZGppVWM2a0FyZDVneHRTcktPRjNoamNBeERqeTlTbGpDMVVFcFdhVlVSZUlnbjF6WGRYV3diZXVnQmFENXlreE5kQTF2bmZvUG1Jcl9uR3RMX3JfeXN6TDZyYVBjempVNVpxNXYxN0c5OW0yeC1fRFB1Sll3QVY2OEJsc2E4Z0swZF9lWjFjZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamhyZlk1WDloTDZ0RS0zRTM3dWN2UlFNQkZaZGppVWM2a0FyZDVneHRTcktPRjNoamNBeERqeTlTbGpDMVVFcFdhVlVSZUlnbjF6WGRYV3diZXVnQmFENXlreE5kQTF2bmZvUG1Jcl9uR3RMX3JfeXN6TDZyYVBjempVNVpxNXYxN0c5OW0yeC1fRFB1Sll3QVY2OEJsc2E4Z0swZF9lWjFjZw",
+  "date": "2026-12-04T13:30:00.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
  },
  {
   "id": "0a362f23300f75ea",
@@ -97,6 +229,17 @@
   "date": "2026-12-04T13:10:55.000Z",
   "fetched": "2026-12-04T13:33:11.211Z",
   "fromCloud": "2026-12-04T1333.json"
+ },
+ {
+  "id": "0995af116bf0449c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Refinancing Deal Might Change The Case For Investing In HighPeak Energy Stock (HPK) - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjAxTTNoTDhYLU5lMlNMYXpuWHVEcWJVR0xuYmY3SGtTbHJTdjljMEVncjdVeUVZWE90d1lRTnZyZjVwT3FvZ29qcE1rYzA3dDFOZFVpN3NaUTBlcXlFNjJMZE1JcDdHd0tEZEV6d042TzhObkNRNkJOQzFrN0xwWlRLVEhCQ3J3RGYyMVZOSlJBNHhpcXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjAxTTNoTDhYLU5lMlNMYXpuWHVEcWJVR0xuYmY3SGtTbHJTdjljMEVncjdVeUVZWE90d1lRTnZyZjVwT3FvZ29qcE1rYzA3dDFOZFVpN3NaUTBlcXlFNjJMZE1JcDdHd0tEZEV6d042TzhObkNRNkJOQzFrN0xwWlRLVEhCQ3J3RGYyMVZOSlJBNHhpcXc?oc=5\" target=\"_blank\">Refi",
+  "date": "2026-12-04T13:10:54.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
  },
  {
   "id": "3a2035e5f81b1055",
@@ -306,6 +449,17 @@
   "date": "2026-12-04T12:24:00.000Z",
   "fetched": "2026-12-04T13:33:11.211Z",
   "fromCloud": "2026-12-04T1333.json"
+ },
+ {
+  "id": "130e767992f5ca68",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "למה מניית C3.ai איבדה שליש מערכה ביום אחד - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjROaVVzZHNrQ0dBRjV5T2NQLU90aEhhSXJaM1B2UVFYS3ZfU3NzSk9oRUtjQWtWZ2NUWVVyb0hDWmpZZ2ZXOW1LZnVORTJyQm1aUW1Ma0xIU3Fjdkt2MWdUQVZBMGRWczNoMg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjROaVVzZHNrQ0dBRjV5T2NQLU90aEhhSXJaM1B2UVFYS3ZfU3NzSk9oRUtjQWtWZ2NUWVVyb0hDWmpZZ2ZXOW1LZnVORTJyQm1aUW1Ma0xIU3Fjdkt2MWdUQVZBMGRWczNoMg?oc=5\" target=\"_blank\">למה מניית C3.ai איבדה שליש מערכה ביום אחד</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-04T12:24:00.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
  },
  {
   "id": "79b57046ff749859",
@@ -6028,6 +6182,17 @@
   "fromCloud": "2026-12-03T2003.json"
  },
  {
+  "id": "dc0022ebff8a1b25",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "נפילתו של נפתלי בנט: מההבטחה נגד נתניהו ועד ההדחה בידי חברי סיעתו - כאן 11",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MQVhPamdXMVg1NmRnVUxGNkVBTDRuRElhU3d6U000dkx2Ulk0ZWVsM2tBcHdLNVptLW5jcF9sc1F2UEk4UE9vcmExVHJoWHhfd1owNnptdW0xV1ptaWZkRjlGNXZsdWxwWHpsN3NBRTBybkxnVUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1MQVhPamdXMVg1NmRnVUxGNkVBTDRuRElhU3d6U000dkx2Ulk0ZWVsM2tBcHdLNVptLW5jcF9sc1F2UEk4UE9vcmExVHJoWHhfd1owNnptdW0xV1ptaWZkRjlGNXZsdWxwWHpsN3NBRTBybkxnVUE?oc=5\" target=\"_blank\">נפילתו של נפתלי בנט: מההבטחה נגד נתניהו ועד ההדח",
+  "date": "2026-12-03T18:15:45.000Z",
+  "fetched": "2026-12-04T14:03:12.145Z",
+  "fromCloud": "2026-12-04T1403.json"
+ },
+ {
   "id": "d417c781e2a673d8",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -8441,157 +8606,5 @@
   "date": "2026-12-03T14:09:45.000Z",
   "fetched": "2026-12-03T16:03:12.889Z",
   "fromCloud": "2026-12-03T1603.json"
- },
- {
-  "id": "692c8b086d8793f4",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "החל מ-1 בינואר: התייקרות במחירי החשמל - כאן 11",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpR3dJSE53UERsWjhNRW4tLUtFaDdJMzdVOFZQWUlsN3ZJbml6dWRaT1JXeEN6NThxdERva0tLME9mZGgzUEhtT3l6WWppVVgwNW5yNXVDUDdSNzhUa1ZGdEY5Qk5xUS1y?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpR3dJSE53UERsWjhNRW4tLUtFaDdJMzdVOFZQWUlsN3ZJbml6dWRaT1JXeEN6NThxdERva0tLME9mZGgzUEhtT3l6WWppVVgwNW5yNXVDUDdSNzhUa1ZGdEY5Qk5xUS1y?oc=5\" target=\"_blank\">החל מ-1 בינואר: התייקרות במחירי החשמל</a>&nbsp;&nbsp;<font color=\"#",
-  "date": "2026-12-03T14:01:32.000Z",
-  "fetched": "2026-12-03T18:03:12.631Z",
-  "fromCloud": "2026-12-03T1803.json"
- },
- {
-  "id": "9e11f70674d076e2",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מה נשאר אחר מותו של AI ההשקעות האנושי? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzWF9BNWpCZnoxWWRCTC1Qelo4WUM0TzUybXY0Q3hOQ0t6TFRnRXVCMXVaVmRGWXM4SEFBQlVCczBVc1phTks4MDVZMm5DZGxyOXdYVDVwaXNPZ25SSl90a19jNjUtN2hIY2EwQmZCaVhyWGp4aXc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzWF9BNWpCZnoxWWRCTC1Qelo4WUM0TzUybXY0Q3hOQ0t6TFRnRXVCMXVaVmRGWXM4SEFBQlVCczBVc1phTks4MDVZMm5DZGxyOXdYVDVwaXNPZ25SSl90a19jNjUtN2hIY2EwQmZCaVhyWGp4aXc?oc=5\" target=\"_blank\">מה נשאר אחר מותו של AI ההשקעות האנושי?</a>&nbsp;",
-  "date": "2026-12-03T14:01:00.000Z",
-  "fetched": "2026-12-03T16:03:12.889Z",
-  "fromCloud": "2026-12-03T1603.json"
- },
- {
-  "source": "Times of Israel",
-  "group": "israel-press",
-  "title": "New project aims to connect older US Jewish adults, addressing gap in communal programs",
-  "link": "https://www.timesofisrael.com/new-project-aims-to-connect-older-jewish-adults-addressing-gap-in-communal-programs/",
-  "summary": "Miish, by OneTable founder Aliza Kline, hopes to help older Jews navigate transitions, arguing that community has largely focused till now on the youth and family life",
-  "date": "2026-12-03T14:00:33.000Z",
-  "id": "d6a083a36e890e88"
- },
- {
-  "id": "03b335b6404b62da",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nationwide to enter Lloyd’s of London marketplace through acquisition, adding to its broad diversification - Nationwide Mutual Insurance Company",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHdjSUQ4UHY5ZTdjUGNMQ3BuZEVET095TVlCYWd4SFhVSU9YUG9kbDlTakdEcGd1S0FnbG50MWE2VXFVM3ZWOG5POGkzWS0xYXFwY3J2dHB1aF8xX01LZ0ZvZElnVEg2Yk9xb3FhQV9UclRsM0pGUDM5UWhheERfQnVGMzRXNTVoMWxzeFRteFRDU0ZSanNGbmZaX0xDRWFhY0l1c2RZTmlvelVubHNIeWk1TEpHQXRReU5TSFBvdmJqeWxELTdVS3NJdDJYdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHdjSUQ4UHY5ZTdjUGNMQ3BuZEVET095TVlCYWd4SFhVSU9YUG9kbDlTakdEcGd1S0FnbG50MWE2VXFVM3ZWOG5POGkzWS0xYXFwY3J2dHB1aF8xX01LZ0ZvZElnVEg2Yk9xb3FhQV9UclRsM0pGUDM5UWhheERfQnVGMzRXNTVoMWxzeFRteFRDU0ZSanNGbmZaX0xDRWFhY0l1c2RZTmlvel",
-  "date": "2026-12-03T14:00:03.000Z",
-  "fetched": "2026-12-03T15:33:12.751Z",
-  "fromCloud": "2026-12-03T1533.json"
- },
- {
-  "id": "cdbd2b7dcc80c31e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TechCXO Publishes CFO Guide to Help Founders Prepare for Institutional Capital and a Successful Exit - EIN Presswire",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjJwRGpYNXZMbUtFOEx4Q0txSy14V0N1NjFmNTZ3VkZzcWxLQmFxUWJ0bzFURkhOTnBSQnY5ODBaVUNXcHB5QWNXRWxQSElxVmdvNThfUlhvMHQ4S1lOckJ1VDlfeDMxQ0JyaFVuNm9FcWlIeFdteDlYNGJaMVRrTmF2MXRmdG5fWXRpazhkZ2tCSnBtUjVYZ0xadVFHd3RzNjRnamY0V0luaFZiNjYtb2JTTkFoam5zQ2VrWGYyTlBFRnRBeEF0M09PeHdrakpnR2NRZzhod0FFMG5pbldoMQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjJwRGpYNXZMbUtFOEx4Q0txSy14V0N1NjFmNTZ3VkZzcWxLQmFxUWJ0bzFURkhOTnBSQnY5ODBaVUNXcHB5QWNXRWxQSElxVmdvNThfUlhvMHQ4S1lOckJ1VDlfeDMxQ0JyaFVuNm9FcWlIeFdteDlYNGJaMVRrTmF2MXRmdG5fWXRpazhkZ2tCSnBtUjVYZ0xadVFHd3RzNjRnamY0V0luaF",
-  "date": "2026-12-03T14:00:00.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
- },
- {
-  "id": "28702daed8ff85bd",
-  "source": "Globes English",
-  "group": "israel-press",
-  "title": "Average wage in Israel up 4.9%",
-  "link": "https://en.globes.co.il/en/article-1001566200#utm_source=RSS",
-  "summary": "The average monthly wage for Israeli employees was NIS 14,197 in October 2026, the Central Bureau of Statistics reported today.",
-  "date": "2026-12-03T13:58:55.000Z",
-  "fetched": "2026-12-03T17:03:13.515Z",
-  "fromCloud": "2026-12-03T1703.json"
- },
- {
-  "id": "25981239551f43cd",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הספרייה של Biz - 16 ספרים מקוונים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDVwbExrOS1nV1JGejB4a05hRGZ4eVVPbHRnUXVrSXdwX2Y5UGlySGhBQlRkS2lhNHN0Z3hsbU03WGF3WmZtdVpGRDdiUEdCMHdPUVpFWHFya0dOQ0hfQWcwU0p6dWxpUWNaa1g0UlB4OTFULWp3eE9TOXVoNGJQMg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDVwbExrOS1nV1JGejB4a05hRGZ4eVVPbHRnUXVrSXdwX2Y5UGlySGhBQlRkS2lhNHN0Z3hsbU03WGF3WmZtdVpGRDdiUEdCMHdPUVpFWHFya0dOQ0hfQWcwU0p6dWxpUWNaa1g0UlB4OTFULWp3eE9TOXVoNGJQMg?oc=5\" target=\"_blank\">הספרייה של Biz - 16 ספרים מקוונים",
-  "date": "2026-12-03T13:57:53.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "03287823d068ef95",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Royal Bank CFO: Higher Staff Related Costs in 4Q, Including C$99M in Severance - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODBBa1BHejVTNzRaWWNwUmFTMzh5MHN1dGhmdW9LUHRiVUVwRUpOVklaNzh3QWlzS0luZFRPS2xKRjJWT0lMcDc4eHF0YmxYYmNuU3B6VnJaX09BSFZZZFBQbWQzZlBTWDZwNE9wdGtZeHJrZ0JlQlBQU3FQVXhqd3hNQVdpQ3JRUHlENW9xc0tlMWk3NUxWVUg2b2VNX2o2eGNr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOODBBa1BHejVTNzRaWWNwUmFTMzh5MHN1dGhmdW9LUHRiVUVwRUpOVklaNzh3QWlzS0luZFRPS2xKRjJWT0lMcDc4eHF0YmxYYmNuU3B6VnJaX09BSFZZZFBQbWQzZlBTWDZwNE9wdGtZeHJrZ0JlQlBQU3FQVXhqd3hNQVdpQ3JRUHlENW9xc0tlMWk3NUxWVUg2b2VNX2o2eGNr?oc=5\" tar",
-  "date": "2026-12-03T13:56:07.000Z",
-  "fetched": "2026-12-03T16:03:12.889Z",
-  "fromCloud": "2026-12-03T1603.json"
- },
- {
-  "id": "a7b7fd24c6a7eda2",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "לראשונה: מדיניות לאומית להטמנת קווי מתח עליון בישראל - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSy16M0o2enZoMTEtWkdvMGw4UFhMal92YkYzNWd6MU1rdEd5aFBVUjdzWUpQTU5QTDRoSnEtMlhNSXhjOUx5bVlPN0plaHZTWldvQnpCOUVVMTc1UlFuS1lGc0RBNHZC?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSy16M0o2enZoMTEtWkdvMGw4UFhMal92YkYzNWd6MU1rdEd5aFBVUjdzWUpQTU5QTDRoSnEtMlhNSXhjOUx5bVlPN0plaHZTWldvQnpCOUVVMTc1UlFuS1lGc0RBNHZC?oc=5\" target=\"_blank\">לראשונה: מדיניות לאומית להטמנת קווי מתח עליון בישראל</a>&nbsp;&nbsp",
-  "date": "2026-12-03T13:55:00.000Z",
-  "fetched": "2026-12-03T16:33:13.164Z",
-  "fromCloud": "2026-12-03T1633.json"
- },
- {
-  "id": "c748943a07f94a85",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אאודי - כל הכתבות והמידע הקשורים לאאודי - עמוד 4 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMTGJTd0dyd2lNVWl2Uk1COUU1aTJ6RkN6bHRvMlYzbmRSWEJzODdiTUNfTktNNktJemFGRW1yUDM5S0stcnBrUXUzODB3Yi1EU2NlN1ZPRElEcjhIZlJF?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMTGJTd0dyd2lNVWl2Uk1COUU1aTJ6RkN6bHRvMlYzbmRSWEJzODdiTUNfTktNNktJemFGRW1yUDM5S0stcnBrUXUzODB3Yi1EU2NlN1ZPRElEcjhIZlJF?oc=5\" target=\"_blank\">אאודי - כל הכתבות והמידע הקשורים לאאודי - עמוד 4</a>&nbsp;&nbsp;<font color=\"#6",
-  "date": "2026-12-03T13:54:55.000Z",
-  "fetched": "2026-12-04T07:33:10.651Z",
-  "fromCloud": "2026-12-04T0733.json"
- },
- {
-  "id": "7cc0fc68a699370b",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "המטרה: לחלץ משפחות מהבור התקציבי - TheMasters: זירת המומחים - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaW5nR3p4bWpMR2xjdnlaN1dUeGx3clZIQzdIQ094QjJmalpfaGhqdzdfX3RJd0t2dHlpcV9ZR2xiSUV3V2g4VG5tQmRZLVJFSFI0eTkycVlOaHNPYy1pRXpNM1AtN29jLWplMzEzQnk0QkVUZ1NvT0wtb0RJUEI4VUI0RjZoaFZvTjVxM3lHQl9fZzkyaDdJRldoMHd4ZUxHZXZrZzdOWDZBYVV3VGc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQaW5nR3p4bWpMR2xjdnlaN1dUeGx3clZIQzdIQ094QjJmalpfaGhqdzdfX3RJd0t2dHlpcV9ZR2xiSUV3V2g4VG5tQmRZLVJFSFI0eTkycVlOaHNPYy1pRXpNM1AtN29jLWplMzEzQnk0QkVUZ1NvT0wtb0RJUEI4VUI0RjZoaFZvTjVxM3lHQl9fZzkyaDdJRldoMHd4ZUxHZXZrZzdOWDZBYV",
-  "date": "2026-12-03T13:51:00.000Z",
-  "fetched": "2026-12-03T15:33:12.751Z",
-  "fromCloud": "2026-12-03T1533.json"
- },
- {
-  "id": "1d11674221dee353",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "החשמל מתייקר מינואר ב-2.17%: כמה נשלם יותר בחודש? - וואלה כסף",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wNG40WGZSMjJlZFJXcGJOSEpEQW42VnVfZXAtdUZxVloyQzZHVWdCajZJMm9Sdlp4UENpbHhZd2Q1X21rUlVWMWVMVExPeFo2WkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wNG40WGZSMjJlZFJXcGJOSEpEQW42VnVfZXAtdUZxVloyQzZHVWdCajZJMm9Sdlp4UENpbHhZd2Q1X21rUlVWMWVMVExPeFo2WkE?oc=5\" target=\"_blank\">החשמל מתייקר מינואר ב-2.17%: כמה נשלם יותר בחודש?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">וואלה כסף",
-  "date": "2026-12-03T13:48:00.000Z",
-  "fetched": "2026-12-03T22:33:13.417Z",
-  "fromCloud": "2026-12-03T2233.json"
- },
- {
-  "id": "88113b0773954982",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "החשמל קפץ: זה התאריך בו הצריכה תעלה לנו יותר - היום",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zYXBfeXhEZ3FpeEhuZ2FYVFFZUG5ZNGRjZnRVRTFkMkdjWGhvTTY4MUxFZGdFY2YxVHhrbXVZcEdFZnVfd0R0dHMxcVdkc055RHpaaVdweVgzQXE2RnRCa3F1M3pLQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zYXBfeXhEZ3FpeEhuZ2FYVFFZUG5ZNGRjZnRVRTFkMkdjWGhvTTY4MUxFZGdFY2YxVHhrbXVZcEdFZnVfd0R0dHMxcVdkc055RHpaaVdweVgzQXE2RnRCa3F1M3pLQQ?oc=5\" target=\"_blank\">החשמל קפץ: זה התאריך בו הצריכה תעלה לנו יותר</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-03T13:46:58.000Z",
-  "fetched": "2026-12-04T10:33:10.838Z",
-  "fromCloud": "2026-12-04T1033.json"
- },
- {
-  "id": "6d7914624e3593db",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "American Express adds ex-ExxonMobil CFO Mikells to its board - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTDVla2d3U0NMTzdzbWhXYmFTRENPV0xxLWN4QUc4TnhuRHd3dDAtOW9mcTFlZ1BVVmZmS1FSSXVMZnQwUjhGSGQ4MUxUeTJVc21rOTc3T2dSUE9SZjlqQldnYkp4VFVieUw4cWFvcTRNMXNERVlRdmV3eWJtd2EwVkw4X2tNRmRKaXNqblFROTRmQWlkLWtUZmRSQnF1dG1sUjZmMWFSUkRxWkZRMllZTlBncXY5UUU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPTDVla2d3U0NMTzdzbWhXYmFTRENPV0xxLWN4QUc4TnhuRHd3dDAtOW9mcTFlZ1BVVmZmS1FSSXVMZnQwUjhGSGQ4MUxUeTJVc21rOTc3T2dSUE9SZjlqQldnYkp4VFVieUw4cWFvcTRNMXNERVlRdmV3eWJtd2EwVkw4X2tNRmRKaXNqblFROTRmQWlkLWtUZmRSQnF1dG1sUjZmMWFSUkRxWk",
-  "date": "2026-12-03T13:42:49.000Z",
-  "fetched": "2026-12-03T15:03:11.804Z",
-  "fromCloud": "2026-12-03T1503.json"
  }
 ]
