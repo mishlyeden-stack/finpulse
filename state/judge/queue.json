@@ -1,5 +1,137 @@
 [
  {
+  "id": "bc3125ca3117f398",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026126904/0001213900-26-126904-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001213900-26-126904 <b>Size:</b> 214 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhib",
+  "date": "2026-12-04T21:30:39.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "81578b9a9c3085b5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Grand Canyon Education, Inc. (0001434588) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1434588/000110465926134822/0001104659-26-134822-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001104659-26-134822 <b>Size:</b> 141 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-04T21:30:31.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "4aae324742d64687",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Shuttle Pharmaceuticals Holdings, Inc. (0001757499) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226055421/0001493152-26-055421-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055421 <b>Size:</b> 227 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhib",
+  "date": "2026-12-04T21:30:30.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "d0ea896f34090d77",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Real REMAX Group Inc. (0002136387) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2136387/000110465926134820/0001104659-26-134820-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001104659-26-134820 <b>Size:</b> 187 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-04T21:30:25.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "d5d960b79f740f05",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - First Guaranty Bancshares, Inc. (0001408534) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1408534/000140853426000086/0001408534-26-000086-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001408534-26-000086 <b>Size:</b> 227 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-04T21:30:21.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "6b92e7493f16f2cb",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Wetouch Technology Inc. (0001826660) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1826660/000121390026126901/0001213900-26-126901-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001213900-26-126901 <b>Size:</b> 194 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+  "date": "2026-12-04T21:30:19.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "95b54cb145bf77e5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Private Bancorp of America, Inc. (0001705284) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1705284/000170528426000019/0001705284-26-000019-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001705284-26-000019 <b>Size:</b> 285 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-04T21:30:15.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "f217fd9b32c70380",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Cantor Fitzgerald Income Trust, Inc. (0001666244) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1666244/000119312526488413/0001193125-26-488413-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488413 <b>Size:</b> 167 KB <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-04T21:30:15.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "b04228fd5491aced",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FRACTYL HEALTH, INC. (0001572616) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/0001193125-26-488409-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488409 <b>Size:</b> 167 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 8.01: Other Events",
+  "date": "2026-12-04T21:30:14.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "5c685d9e5389a86e",
+  "source": "Federal Reserve",
+  "group": "global-official",
+  "title": "Federal Reserve Board announces approval of application by First Bancorp",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+  "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+  "date": "2026-12-04T21:30:00.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "95cde3df6ee37649",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Newest Phillies’ Acquisition Willing To Move Positions - Sports Illustrated",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVVRVG9fQzI3a3RrTnltSS0zN1VZV2Uzb1hIb3hnelowcVlaUnM2eVFMQ3RIcnFBS2hoaGpPVGdVelNkaUR1SFhCX2FYYXJhQmV2Q2cxMm5odDdtTVRDX0tXX2U3RXVlTl9TU1g2a0NkN1RDVEZYdzN2a2otdUFKNmVrLTVlNC1qR3U5VkE4dTUyR3Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVVRVG9fQzI3a3RrTnltSS0zN1VZV2Uzb1hIb3hnelowcVlaUnM2eVFMQ3RIcnFBS2hoaGpPVGdVelNkaUR1SFhCX2FYYXJhQmV2Q2cxMm5odDdtTVRDX0tXX2U3RXVlTl9TU1g2a0NkN1RDVEZYdzN2a2otdUFKNmVrLTVlNC1qR3U5VkE4dTUyR3Zw?oc=5\" target=\"_blank\">Newest ",
+  "date": "2026-12-04T21:15:00.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
+  "id": "9952c6c98244be2d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Samsung Nears $15 Billion Deal for Modexus Solutions - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhaSXdBQWRwLU1aZjYyVGhfdWNrbXgxNFRndmlaWks1NjIzaVhoUTJKYkJXd2lfeEpyVmhZRGxwVzZJVHJGN1lPa09pWWJ2NTFHaE5pOFlDUVRHSGt5dTkyeFB0blhuU2h0RmQwak0wcmpiUkVLRVptYzZFT2QtRzAwRGpybDdqNUs4aWExR2lkMGY4dV9zY24xRGNDdk9SdHprNUtzNkZkMGxrZ1FVV1VR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhaSXdBQWRwLU1aZjYyVGhfdWNrbXgxNFRndmlaWks1NjIzaVhoUTJKYkJXd2lfeEpyVmhZRGxwVzZJVHJGN1lPa09pWWJ2NTFHaE5pOFlDUVRHSGt5dTkyeFB0blhuU2h0RmQwak0wcmpiUkVLRVptYzZFT2QtRzAwRGpybDdqNUs4aWExR2lkMGY4dV9zY24xRGNDdk9SdHprNUtzNkZkMG",
+  "date": "2026-12-04T21:07:06.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "825f9015dc931c23",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -66,6 +198,17 @@
   "fromCloud": "2026-12-04T2103.json"
  },
  {
+  "id": "5b1c4b797d2b74ff",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Don’t leave tax savings on the table: A CFO's year-end checklist - CFO Brew",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Qkl3em1NUXlpN3JtdWxpSmxsRFRwdExLX3RnMHJYQk0yUXg2bmlqWWdLcVRCbEdEY3dEYmlkb1BOQnRKY1ZEbE1qY3BLVmNGaEoyLXNsd0U4MDBYOUVOWHQzNXdOeUtSMGc4RURrbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Qkl3em1NUXlpN3JtdWxpSmxsRFRwdExLX3RnMHJYQk0yUXg2bmlqWWdLcVRCbEdEY3dEYmlkb1BOQnRKY1ZEbE1qY3BLVmNGaEoyLXNsd0U4MDBYOUVOWHQzNXdOeUtSMGc4RURrbw?oc=5\" target=\"_blank\">Don’t leave tax savings on the table: A CFO's year-end ch",
+  "date": "2026-12-04T21:00:14.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "308e77cc4556d405",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -75,6 +218,17 @@
   "date": "2026-12-04T20:57:00.000Z",
   "fetched": "2026-12-04T21:03:13.043Z",
   "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "a871928a0e50af5a",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "US employers unexpectedly shed 6,000 jobs last month as hiring slowed",
+  "link": "https://www.cfodive.com/news/us-employers-unexpectedly-shed-6000-jobs-last-month-hiring-slowed/876496/",
+  "summary": "<p>In a discouraging signal for the pace of holiday shopping, average hourly earnings rose during the 12 months through November by just 3%, lagging inflation.</p>",
+  "date": "2026-12-04T20:51:22.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
  },
  {
   "id": "2411eced1ef9c2f5",
@@ -99,6 +253,17 @@
   "fromCloud": "2026-12-04T2103.json"
  },
  {
+  "id": "6e1aafa23e0fdd90",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Danfoss completes acquisition of Alfagomma - Power Progress",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXFvZ09fNE9Hd3VZNFpVT2VVT0hwLXFmM3JWRTZvTTQ1N3FnbzQzNmlwZGtPNU10TTJkQloyTi1RWGxiVmQ5TUJCRmdsd1VtU01JWFpvSU1uVEFzbi1taVhnV1F0NHhXZ3lXbU13SDlwb29YRkptdUdXbUdVRlQzNGUwQVhBa0hZM2dXTFpxSVdWTnNNRXJBMg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXFvZ09fNE9Hd3VZNFpVT2VVT0hwLXFmM3JWRTZvTTQ1N3FnbzQzNmlwZGtPNU10TTJkQloyTi1RWGxiVmQ5TUJCRmdsd1VtU01JWFpvSU1uVEFzbi1taVhnV1F0NHhXZ3lXbU13SDlwb29YRkptdUdXbUdVRlQzNGUwQVhBa0hZM2dXTFpxSVdWTnNNRXJBMg?oc=5\" target=\"_blank\">D",
+  "date": "2026-12-04T20:41:07.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "f4c753221286dc7d",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -119,6 +284,17 @@
   "date": "2026-12-04T20:19:06.000Z",
   "fetched": "2026-12-04T20:33:12.085Z",
   "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "d4c476626e46fbd3",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Nasdaq to pay $8M to settle SEC charges over microcap IPO reviews",
+  "link": "https://www.cfodive.com/news/nasdaq-agrees-pay-8m-civil-penalty-settle-sec-charges-over-ipo-oversight/876490/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/9AeXHVCF9b6z_1I1gnNTMKyD7lG_Mj0fnC4zK_zgm8I/g:nowe:0:0/c:5427:3066/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTUyMzU2MTYuanBn.webp\"/></div></figure><p>The regulator alleges Nasdaq failed to p",
+  "date": "2026-12-04T20:17:20.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
  },
  {
   "id": "2f78e751d79b3d05",
@@ -242,6 +418,17 @@
   "fromCloud": "2026-12-04T2003.json"
  },
  {
+  "id": "99c1ade64608919d",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "\"פותרים בעיות אמיתיות וגדולות, לא רוכבים על טרנד\": הדרים טים של ניו יורק - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wTkFfWlRHQ2NjenlyU1Zud2FwdWE2bGZLcUhISlpUOE5nLVQ3Vkx5bVAwRHRSZjM2TG5oZ2IxTTBpWVlkeGlxdGVuTmpHNUU4UEhWZnQ1aU5HSHUxTDFsV0FxQk50VTky?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wTkFfWlRHQ2NjenlyU1Zud2FwdWE2bGZLcUhISlpUOE5nLVQ3Vkx5bVAwRHRSZjM2TG5oZ2IxTTBpWVlkeGlxdGVuTmpHNUU4UEhWZnQ1aU5HSHUxTDFsV0FxQk50VTky?oc=5\" target=\"_blank\">\"פותרים בעיות אמיתיות וגדולות, לא רוכבים על טרנד\": הדרים טים של ניו",
+  "date": "2026-12-04T19:40:22.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "cd888e2070b82098",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -275,6 +462,17 @@
   "fromCloud": "2026-12-04T2003.json"
  },
  {
+  "id": "883cc2a3fe7a38ae",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Managing the AI spend ‘soft ceiling’: PEX CFO",
+  "link": "https://www.cfodive.com/news/managing-ai-spend-soft-ceiling-pex-cfo-tech-costs/876472/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/NPtmI_TR4RS5GD-c3Rj07DJvUXWKTaABT4N_D7MTi4s/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDA1NDAzOTExLmpwZw==.webp\"/></div></figure><p>So long as both employees and management see value, AI",
+  "date": "2026-12-04T19:36:18.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "9f212d36a8cb048a",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -306,6 +504,17 @@
   "date": "2026-12-04T19:32:40.000Z",
   "fetched": "2026-12-04T20:03:12.759Z",
   "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "b2717ca29ab9a675",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Mortgage Applications Retreat as Refinancing Slows - Mortgage News Daily",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQ1BfQV9xQVhlSldPOTJtUHJPVUc2d1ZTVWQ4cHF5RXhiem8zUW9TYXh3My1QdlVFRXJNREtkd3dqWXVXaGhGNjNfRjZZM1N6VHFUUGl3RWNmNDRzcVFHVWVxZEZycmN6dy11dEt3aE1udVZlODR2Nk01bjNSQdIBdEFVX3lxTE1weXZYYzVsNXJnajRNbG84UHM0S0phQkFDalBFRWVXd1pGa2lGWTVubHEyclBjOVFtN3p6WHFHX3lzRE9UV1lZU3RqUXA3eVhCQXJhc2VVU3RGc0VQZmYxQ0JMcjNLWERlM2M5TFZKNkhFNmU4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQ1BfQV9xQVhlSldPOTJtUHJPVUc2d1ZTVWQ4cHF5RXhiem8zUW9TYXh3My1QdlVFRXJNREtkd3dqWXVXaGhGNjNfRjZZM1N6VHFUUGl3RWNmNDRzcVFHVWVxZEZycmN6dy11dEt3aE1udVZlODR2Nk01bjNSQdIBdEFVX3lxTE1weXZYYzVsNXJnajRNbG84UHM0S0phQkFDalBFRWVXd1pGa2",
+  "date": "2026-12-04T19:31:33.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
  },
  {
   "id": "60c47f5054eb8cde",
@@ -715,6 +924,17 @@
   "fromCloud": "2026-12-04T1833.json"
  },
  {
+  "id": "7cc8b548fbbbb85c",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "האם יעלה בידו של איזנקוט? - כאן 11",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QW81RDhJc2N4RXQ4c3NQUl9GRU1LVllhb1hMWW90WlVJTUhKNjctSkVUUUpyMHBpQU9sei1ON29mb09fR3cwWFk0TEZ5dmszOGFBTE5mMXFIeUNXZm9xU2I3Wi1YT2ZPTTU0anEzRFpVSkszZHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE91QW81RDhJc2N4RXQ4c3NQUl9GRU1LVllhb1hMWW90WlVJTUhKNjctSkVUUUpyMHBpQU9sei1ON29mb09fR3cwWFk0TEZ5dmszOGFBTE5mMXFIeUNXZm9xU2I3Wi1YT2ZPTTU0anEzRFpVSkszZHc?oc=5\" target=\"_blank\">האם יעלה בידו של איזנקוט?</a>&nbsp;&nbsp;<font c",
+  "date": "2026-12-04T18:12:41.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "a55f98618cd2f1b6",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -823,6 +1043,17 @@
   "date": "2026-12-04T18:00:25.000Z",
   "fetched": "2026-12-04T18:03:11.893Z",
   "fromCloud": "2026-12-04T1803.json"
+ },
+ {
+  "id": "a7dfd67e477f5469",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+  "link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+  "summary": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
+  "date": "2026-12-04T18:00:11.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
  },
  {
   "id": "8b697262351a4afb",
@@ -1527,6 +1758,17 @@
   "date": "2026-12-04T15:37:00.000Z",
   "fetched": "2026-12-04T17:03:12.942Z",
   "fromCloud": "2026-12-04T1703.json"
+ },
+ {
+  "id": "b09db2ce38daa272",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High - Forbes",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMXBjODZiT2pnVkkxVVBQWW9BTDlyNnlnVFZGWF8zeA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMX",
+  "date": "2026-12-04T15:34:39.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
  },
  {
   "id": "bdc9dbdf534a90ca",
@@ -6798,6 +7040,17 @@
   "fromCloud": "2026-12-04T0933.json"
  },
  {
+  "id": "d3c31d771200af34",
+  "source": "McKinsey Insights",
+  "group": "cfo",
+  "title": "Bridging the AI value gap",
+  "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+  "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "fetched": "2026-12-04T21:33:12.507Z",
+  "fromCloud": "2026-12-04T2133.json"
+ },
+ {
   "id": "8e29fcbb8e59d937",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -7588,291 +7841,5 @@
   "date": "2026-12-03T21:35:21.000Z",
   "fetched": "2026-12-03T23:33:12.942Z",
   "fromCloud": "2026-12-03T2333.json"
- },
- {
-  "id": "93f77c3c465b80e7",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Granite Point Mortgage Trust Inc. (0001703644) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1703644/000170364426000046/0001703644-26-000046-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001703644-26-000046 <b>Size:</b> 195 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-  "date": "2026-12-03T21:32:17.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "d6d97126b363cf71",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - HarbourVest Private Equity Secondaries Fund (TE) L.P. (0002117580) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2117580/000119312526487039/0001193125-26-487039-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487039 <b>Size:</b> 136 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-03T21:32:09.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "974c4922c6e0bd23",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "Fanatics Betting hires ex-Peloton CFO",
-  "link": "https://www.cfodive.com/news/fanatics-betting-hires-ex-peloton-cfo-sports/876369/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/XUmtcLMKawHe9E3HozbbpSfA2QKRow8dLIegEf9CgZQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mYW5hdGljcy53ZWJw.webp\"/></div></figure><p>Liz Coddington said she will join New York City-based sports platform Fana",
-  "date": "2026-12-03T21:31:42.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "55fe7f4dc9d312e0",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Ultragenyx Pharmaceutical Inc. (0001515673) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/0001193125-26-487035-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487035 <b>Size:</b> 149 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-03T21:30:33.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "3dd244eb146527a7",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Hartford Creative Group, Inc. (0001482554) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226055270/0001493152-26-055270-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001493152-26-055270 <b>Size:</b> 206 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-03T21:30:33.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "0f8481a75028cb34",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Greystone Housing Impact Investors LP (0001059142) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1059142/000119312526487030/0001193125-26-487030-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487030 <b>Size:</b> 207 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-03T21:30:15.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "06949d01b17538a5",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126483 <b>Size:</b> 236 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:30:14.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "8e6193963821e9f4",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126487 <b>Size:</b> 223 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:30:14.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "240a05af6deafa5b",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Future FinTech Group Inc. (0001066923) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126486 <b>Size:</b> 190 KB <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:30:14.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "2b8142c5dc66d0a6",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - HarbourVest Private Equity Secondaries Fund L.P. (0002097887) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2097887/000119312526487032/0001193125-26-487032-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-487032 <b>Size:</b> 145 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
-  "date": "2026-12-03T21:30:13.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "5a82a891a610e7e2",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Vivmark Residential Executive Vice President and CFO Sold Shares Worth Over $963K - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNHdMaUZWOFVCaWM3V25WWXVVZENqbXR5bmpJRnhlTjRaSTFVYkRHZ2N1emVxdWJFRGVmd01NUnNGRE1td0VRV0JNVkdzazBNTTMtaUI1eGJWQVpjLTdGaW9zRXNSaFA5STM1TVhoTEJqTnBudi1QVm9ORktpT21XYlFYeVBfWjdRMGx1MnlUY0dLdDJrS1lrdDJ5eHhDbC1YVTdQT3pBcTVfdmczOEw4eTBBTWxsTnpaRmFpZ3hzRDdydkI1azBXQkljOGd6RnVaSDV2UktiaHNJQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNHdMaUZWOFVCaWM3V25WWXVVZENqbXR5bmpJRnhlTjRaSTFVYkRHZ2N1emVxdWJFRGVmd01NUnNGRE1td0VRV0JNVkdzazBNTTMtaUI1eGJWQVpjLTdGaW9zRXNSaFA5STM1TVhoTEJqTnBudi1QVm9ORktpT21XYlFYeVBfWjdRMGx1MnlUY0dLdDJrS1lrdDJ5eHhDbC1YVTdQT3pBcTVfdm",
-  "date": "2026-12-03T21:30:07.000Z",
-  "fetched": "2026-12-03T23:03:21.721Z",
-  "fromCloud": "2026-12-03T2303.json"
- },
- {
-  "id": "269969032a921c4e",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - TRANSCONTINENTAL REALTY INVESTORS INC (0000733590) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/733590/000162828026077125/0001628280-26-077125-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001628280-26-077125 <b>Size:</b> 141 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 3.02: Unregistered Sales of Equity Securities",
-  "date": "2026-12-03T21:29:31.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "7ad050a51b5873e1",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "קמפיין - כל הכתבות והמידע הקשורים לקמפיין - עמוד 113 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qNE9Ga2pjNW5XNWV3V2ZDWko5b3oyUGtuTEM4ZmNNejF3RE90VW5IanVHZDBteUtwbDFRSmRyOHh2eXJCQTQzUVg3MDZPVDZ2UXV4U0VxWVhuR1RXNHRsc3F3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qNE9Ga2pjNW5XNWV3V2ZDWko5b3oyUGtuTEM4ZmNNejF3RE90VW5IanVHZDBteUtwbDFRSmRyOHh2eXJCQTQzUVg3MDZPVDZ2UXV4U0VxWVhuR1RXNHRsc3F3?oc=5\" target=\"_blank\">קמפיין - כל הכתבות והמידע הקשורים לקמפיין - עמוד 113</a>&nbsp;&nbsp;<font c",
-  "date": "2026-12-03T21:29:27.000Z",
-  "fetched": "2026-12-04T07:33:10.651Z",
-  "fromCloud": "2026-12-04T0733.json"
- },
- {
-  "id": "08910b7cac0e754c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Service Properties Trust (0000945394) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/945394/000110465926134357/0001104659-26-134357-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001104659-26-134357 <b>Size:</b> 255 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:25:59.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "3516ee623ddc18f9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SWBI: Sales rose 21.8% as Savage acquisition and stronger demand lifted outlook - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONFdaZElOTVo2cmpKYkdlejRsVVFDc3kzdExZU2RIT0ZmSHl1WXdRRHh4WGI0X0lKcG11VlZtaUJmcC1uSVBxYzNXTUhJTGJzYk00ZThTc3VkdUFXZ3JUcUVOaEluUGtkbVZtME8yajJ3dXJ3QWJfN243QzBobk5JZHJsM1VLRUIzbTVpU203Q243Y0c3amRwdUhmeERoU1ZjZVFKbHNfVVIyUUtlUlNJSUpaZ3VMWVZNLVZSdVNoMmtGbjFoa2IweFVIUWdYcUI3aVBRc0FEVnQ4bDRmcGxDNHJtSWJzT0hBWXBIY0Ixb3Zwdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxONFdaZElOTVo2cmpKYkdlejRsVVFDc3kzdExZU2RIT0ZmSHl1WXdRRHh4WGI0X0lKcG11VlZtaUJmcC1uSVBxYzNXTUhJTGJzYk00ZThTc3VkdUFXZ3JUcUVOaEluUGtkbVZtME8yajJ3dXJ3QWJfN243QzBobk5JZHJsM1VLRUIzbTVpU203Q243Y0c3amRwdUhmeERoU1ZjZVFKbHNfVVIyUU",
-  "date": "2026-12-03T21:25:57.000Z",
-  "fetched": "2026-12-03T23:03:21.721Z",
-  "fromCloud": "2026-12-03T2303.json"
- },
- {
-  "id": "f28b9b7868bea27c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - COOPER COMPANIES, INC. (0000711404) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001628280-26-077124 <b>Size:</b> 487 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:25:48.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "c77d1193880997ca",
-  "source": "CNBC Business",
-  "group": "global-press",
-  "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-  "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-  "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-  "date": "2026-12-03T21:25:14.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "f57ac64f81bf81c6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "FACT II Acquisition Received Notice of Noncompliance - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHF0NXZTRFBMRVdVSTVadHdyNXFoSUF1SGdYcnNBa1NHWGRzalFmbXhtXy0yLTFKS3RUbU5OTVpZTlJnek1iVThpWnFFbFJQd29lYjU0NDFFNEJrOFlZWXR4NG1uUkRuQ3VJM1hNOGJJaXR5ZjdvU2tqbEd6ZmJPZ0RiVTlWaDlQWFNBX0VfbkVZTTBQZzd1dzVRNnpLaUJZdW54TmxobDlBTktyUzlrS1h1dnI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHF0NXZTRFBMRVdVSTVadHdyNXFoSUF1SGdYcnNBa1NHWGRzalFmbXhtXy0yLTFKS3RUbU5OTVpZTlJnek1iVThpWnFFbFJQd29lYjU0NDFFNEJrOFlZWXR4NG1uUkRuQ3VJM1hNOGJJaXR5ZjdvU2tqbEd6ZmJPZ0RiVTlWaDlQWFNBX0VfbkVZTTBQZzd1dzVRNnpLaUJZdW54TmxobDlBTk",
-  "date": "2026-12-03T21:23:08.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "41f87ee7c6cb409b",
-  "source": "CNBC Business",
-  "group": "global-press",
-  "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-  "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-  "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
-  "date": "2026-12-03T21:22:49.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "3bf5f2270a0ffe7b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TPCS: Stadco losses drove a Q2 net loss; refinancing eased debt pressure but not going-concern doubt - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeW1aSV83bmY5NXNnWEF1bF9ZU21pZ2hFa3FsZkFpVU9FeGpsdDAzaFlFOE1FUFZZZU5lYzZUbjhfWFdHZjRTSGpWbFpoa25FWVgzTkNCS0lLUzFSRUFiem9qeklpb2tkR3VObWlxd2lJSE5fZXZncmh3QTREUm91VnhtM1BUeWRfVUcxVVkwYlJJaUZvT3h2Q0pJZTlsSV9FYnAwbnVyLVhGejdLcU5XS3NhQkQ1Z2gxQ0x4RUp6TGZaRWM1aVg5S1QweDI5WWxrN1U1MDVjMW5IZC1wTmZpOWFjcF9aQzMySTRzQkhFX2s2SWJ4MnJwMkNhSUVWRDhmQXUxeThxWERKZnplckE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxNeW1aSV83bmY5NXNnWEF1bF9ZU21pZ2hFa3FsZkFpVU9FeGpsdDAzaFlFOE1FUFZZZU5lYzZUbjhfWFdHZjRTSGpWbFpoa25FWVgzTkNCS0lLUzFSRUFiem9qeklpb2tkR3VObWlxd2lJSE5fZXZncmh3QTREUm91VnhtM1BUeWRfVUcxVVkwYlJJaUZvT3h2Q0pJZTlsSV9FYnAwbnVyLVhGej",
-  "date": "2026-12-03T21:21:18.000Z",
-  "fetched": "2026-12-03T22:33:13.417Z",
-  "fromCloud": "2026-12-03T2233.json"
- },
- {
-  "id": "5291106b774bbbbd",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of STRYK Brands Corp. – TRADEGATE:94Q - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDcyX0QxSEpJNHBCLThvZXNjZ1lxTmZrYnZ6MW84blpRZnBzX0xJYkpTckhZbWJob0xqTWkwNEN5d01ZSUlxTF9aVHNVS2tSNmZpQThqa1Job3Q1TWdGSUIxajdiYlZmOXYwS09lYW12SWd3UjF2NlJCakZHSUNKXzNTTGlHZnUyZjl1NjdlVDdwblVaT25FX3Fmcm55Wm9KRVJzUGtDdFpidldk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDcyX0QxSEpJNHBCLThvZXNjZ1lxTmZrYnZ6MW84blpRZnBzX0xJYkpTckhZbWJob0xqTWkwNEN5d01ZSUlxTF9aVHNVS2tSNmZpQThqa1Job3Q1TWdGSUIxajdiYlZmOXYwS09lYW12SWd3UjF2NlJCakZHSUNKXzNTTGlHZnUyZjl1NjdlVDdwblVaT25FX3Fmcm55Wm9KRVJzUGtDdFpidl",
-  "date": "2026-12-03T21:13:03.000Z",
-  "fetched": "2026-12-03T22:33:13.417Z",
-  "fromCloud": "2026-12-03T2233.json"
- },
- {
-  "id": "0a7646957f7436f6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "GWRE: Q1 beat outlook as subscription growth lifted revenue and ARR; acquisition effects remain preliminary - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdnhEWm9UNXQ4MVRyazJUMHN4d1paU18xaXFBcEt2aHRyWG40WVMybFpRWEVRSXVqLXVGbUJfSkVVLVB4Z2d5RmdkdVJJdDU0TGdxcW5UbjZyWlJkaDFrdVhJQjE0OTAtTGpVbFZUX1hpdWFJRFlSZ1ZIMWFqVFZFT3lWRV8wXzRIdHVjdFNtazlFcWhLLWQ4bnZFajRkNUZmSklvT01ZejJGc2RWT2h2Q05WeEE0M0dxVl83VzdTTXlMU2lDbWVwSXktaDd1eVdXYWo2T1NleGxxNE1sZkdLeU9HdU1HeXhOd0Vva0xzMW5Kc3Q0Z1JUN2piX01OQnNqZ3JsMHV3QnlXQUkwRTZtWEN1REdnRzQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNdnhEWm9UNXQ4MVRyazJUMHN4d1paU18xaXFBcEt2aHRyWG40WVMybFpRWEVRSXVqLXVGbUJfSkVVLVB4Z2d5RmdkdVJJdDU0TGdxcW5UbjZyWlJkaDFrdVhJQjE0OTAtTGpVbFZUX1hpdWFJRFlSZ1ZIMWFqVFZFT3lWRV8wXzRIdHVjdFNtazlFcWhLLWQ4bnZFajRkNUZmSklvT01ZejJGc2",
-  "date": "2026-12-03T21:12:27.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "f4f0ec0f1ff06ff3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXBfYVdZUGhYOXA1bmNPOWlrcm12c0dYT1BDMzdsdWtSUHJVUk5fMzlLLUk5REszWVBZd180S2VOVy1BeWM3UGR3Q2hmbkw4b3NEODJRaDJmdlQzZ1BrcF9xNDFHR1RTS2huYXZUSnNFR2VfRzBYLXNLV2pBbzhEdUVHRDh5QTBvbElfZWZB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXBfYVdZUGhYOXA1bmNPOWlrcm12c0dYT1BDMzdsdWtSUHJVUk5fMzlLLUk5REszWVBZd180S2VOVy1BeWM3UGR3Q2hmbkw4b3NEODJRaDJmdlQzZ1BrcF9xNDFHR1RTS2huYXZUSnNFR2VfRzBYLXNLV2pBbzhEdUVHRDh5QTBvbElfZWZB?oc=5\" target=\"_blank\">Merck (MRK) Com",
-  "date": "2026-12-03T21:10:02.000Z",
-  "fetched": "2026-12-03T23:33:12.942Z",
-  "fromCloud": "2026-12-03T2333.json"
- },
- {
-  "id": "7f261cfb97e2b74a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Epique Realty and CFO Janice Delcid Win Seven Honors, including T - The National Law Review",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcmo0NDRCQVl6bXo2ZFU0VzltdXFaWF9nbnVsZnVENzhIUjdvUk4xMk4tS25JaXFmWkl4eGtxRzNlSWR3YVBRWVlsTXpFbVZOUWRua1pqLU5XOHlBUG1VX1VETmg4R1k4MDh5clE5VE5ZcXRFRF9DRG1JNGYtMC1vcWNzajJnSU9MWGVvTElYT2M1OS1FNTJUeE5RYW5QREZtYUF1b1BTQlRPeTVNTm5TZ0k2MA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPcmo0NDRCQVl6bXo2ZFU0VzltdXFaWF9nbnVsZnVENzhIUjdvUk4xMk4tS25JaXFmWkl4eGtxRzNlSWR3YVBRWVlsTXpFbVZOUWRua1pqLU5XOHlBUG1VX1VETmg4R1k4MDh5clE5VE5ZcXRFRF9DRG1JNGYtMC1vcWNzajJnSU9MWGVvTElYT2M1OS1FNTJUeE5RYW5QREZtYUF1b1BTQlRPeT",
-  "date": "2026-12-03T21:07:01.000Z",
-  "fetched": "2026-12-03T22:33:13.417Z",
-  "fromCloud": "2026-12-03T2233.json"
- },
- {
-  "id": "330b23a3eef94dd4",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "Senators say Huang prioritized Nvidia profit over national security",
-  "link": "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ytywNDqqaRndP8ISaYtgHs4Xi4XblnG3nbc1isbkigk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI2NzEwNTAwLmpwZw==.webp\"/></div></figure><p>&ldquo;You have proven over and over again that you ca",
-  "date": "2026-12-03T21:04:37.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "be54ec83ee323b6a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Feds sue to block Cintas $5.5B acquisition - Cincinnati Enquirer",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRFYVg3R1hJWDJuMXd6dk5kcllwWlVCLXA3RFZ4UUVJWkRKX0t2OHFXQnRwWXljWG9nRHgtYnBsMzhvRTVPeFI3SWZfNlJvX3g5ZzcwdUUzZjc1OWpkYnhOZ1pRSUNBU0V6QjBvMlNjQXMtREFHQzJLdmRmOEFDTnZXTzFxbWRzeE1FVXNnUVl2T0V6WlhtLVJ1Q1ZRV2pFQlB1WmFPNFAyQlZhajVZV1Zn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWRFYVg3R1hJWDJuMXd6dk5kcllwWlVCLXA3RFZ4UUVJWkRKX0t2OHFXQnRwWXljWG9nRHgtYnBsMzhvRTVPeFI3SWZfNlJvX3g5ZzcwdUUzZjc1OWpkYnhOZ1pRSUNBU0V6QjBvMlNjQXMtREFHQzJLdmRmOEFDTnZXTzFxbWRzeE1FVXNnUVl2T0V6WlhtLVJ1Q1ZRV2pFQlB1WmFPNFAyQl",
-  "date": "2026-12-03T21:04:00.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
  }
 ]
