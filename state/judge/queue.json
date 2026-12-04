@@ -1,5 +1,104 @@
 [
  {
+  "id": "825f9015dc931c23",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Maison Solutions Inc. (0001892292) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026126865/0001213900-26-126865-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001213900-26-126865 <b>Size:</b> 188 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-04T21:01:58.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "e72ee2a07601b20f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Clywedog Therapeutics Holdings, Inc. (0002094256) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2094256/000110465926134790/0001104659-26-134790-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001104659-26-134790 <b>Size:</b> 308 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-04T21:01:30.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "1c96eb549aacf988",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - LIQTECH INTERNATIONAL INC (0001307579) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1307579/000143774926038923/0001437749-26-038923-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001437749-26-038923 <b>Size:</b> 162 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-04T21:01:27.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "dd4714dd68a4c9f2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FiscalNote Holdings, Inc. (0001823466) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/0001193125-26-488322-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488322 <b>Size:</b> 141 KB <br>Item 2.05: Cost Associated with Exit or Disposal Activities",
+  "date": "2026-12-04T21:00:30.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "1332ea9bd4bad7ab",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BRANDYWINE OPERATING PARTNERSHIP, L.P. (0001060386) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1060386/000079081626000049/0000790816-26-000049-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0000790816-26-000049 <b>Size:</b> 212 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
+  "date": "2026-12-04T21:00:22.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "64d3f94c9b353fcb",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BRANDYWINE REALTY TRUST (0000790816) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/790816/000079081626000049/0000790816-26-000049-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0000790816-26-000049 <b>Size:</b> 212 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
+  "date": "2026-12-04T21:00:22.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "308e77cc4556d405",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "פטור ללומדי תורה, והמשך המעצרים: זה מתווה הגיוס המסתמן, האם יש לו סיכוי בבג\"ץ? - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMmNSb2ctVjV0VUs5Mm5MakFreDl2SWdXSTlXZGwyaUhPYkJadHlPdEF1YzZyb0x6b05rWndUYl9WSmp5RWtwZzEtVDBPMWdFa0dMSHdtc0haaERpU0VkcWcyQl8zNjY4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMmNSb2ctVjV0VUs5Mm5MakFreDl2SWdXSTlXZGwyaUhPYkJadHlPdEF1YzZyb0x6b05rWndUYl9WSmp5RWtwZzEtVDBPMWdFa0dMSHdtc0haaERpU0VkcWcyQl8zNjY4?oc=5\" target=\"_blank\">פטור ללומדי תורה, והמשך המעצרים: זה מתווה הגיוס המסתמן, האם יש לו ס",
+  "date": "2026-12-04T20:57:00.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "2411eced1ef9c2f5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "F5 Targets AI Agent Governance With $700M Zenity Acquisition - GovInfoSecurity",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWltc2NWTVpmblVoU0dJQlg4UWdxcjRLbGwyR1o5b1cyQ3NaY0YwZ2lWcnpTY0RQbVYya2h2TUVDRWhtU01zTTEzSi1yNEw5dGVKSEFlOFpZaWVkbnR1R2E4MnJJZ09iVEJxdkJjb1V6REpwX3Vvb0N2YTd3X0duRlRjeFlHRzBuS3Fia0JabEJiejN5Wk1ZR3Fn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWltc2NWTVpmblVoU0dJQlg4UWdxcjRLbGwyR1o5b1cyQ3NaY0YwZ2lWcnpTY0RQbVYya2h2TUVDRWhtU01zTTEzSi1yNEw5dGVKSEFlOFpZaWVkbnR1R2E4MnJJZ09iVEJxdkJjb1V6REpwX3Vvb0N2YTd3X0duRlRjeFlHRzBuS3Fia0JabEJiejN5Wk1ZR3Fn?oc=5\" target=\"_blank\"",
+  "date": "2026-12-04T20:47:58.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "bf1d2014245d6601",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Warburg Pincus Access Fund, L.P. (0002082826) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2082826/000119312526488296/0001193125-26-488296-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488296 <b>Size:</b> 196 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-04T20:42:30.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "f4c753221286dc7d",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -86,6 +185,28 @@
   "date": "2026-12-04T20:00:08.000Z",
   "fetched": "2026-12-04T20:33:12.085Z",
   "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "7a5d94b41596771e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מרוץ החימוש מגיע לחלל: סין ניסתה ליירט טיל באמצעות לוויין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWUd4Ul85WW84WlppMVg1Ty16RDhqRGJyckpiYi1vSHowNVUyNUpHX1REaGtiU1dBeTFFOXZwVGtHQmVyd3d5aC1ZTHRUalpFTDBkeG1US0J6dlVCN2s2YUgyb2ZBS0ZyMHl0Zm41VzA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SWUd4Ul85WW84WlppMVg1Ty16RDhqRGJyckpiYi1vSHowNVUyNUpHX1REaGtiU1dBeTFFOXZwVGtHQmVyd3d5aC1ZTHRUalpFTDBkeG1US0J6dlVCN2s2YUgyb2ZBS0ZyMHl0Zm41VzA?oc=5\" target=\"_blank\">מרוץ החימוש מגיע לחלל: סין ניסתה ליירט טיל באמצעות לוויי",
+  "date": "2026-12-04T20:00:00.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "ca450d6f4017ed0f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Tidewater Midstream (TWM) Gets Proxy Advisers' Support for Renewables Acquisition - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTUNrZnJDRFppRk1YNTA4M1MwV3JQMC02WFE1YThRLU1fZDc5cENMMjRLRHVxVHhSdVlVTXNoSHh0OG1keVZEcnJEUnlscDNsUGVtZGRqTzc4amt3TkZQdGZKOVBGU0hjQmZ4UXA4X2IwN1NUWGVJQlE1Y3J1Q0V6YzRQaFcyMTRfWlBnOGdFRTVndUhmVloyVlZXUVJtME9qNjItY05rc0VmVVdNS0NKVHQ1OW5sMF9tbWF4RG95TndjcF9BaFk1QjJIQnBUZXhRNndrZ2FYcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTUNrZnJDRFppRk1YNTA4M1MwV3JQMC02WFE1YThRLU1fZDc5cENMMjRLRHVxVHhSdVlVTXNoSHh0OG1keVZEcnJEUnlscDNsUGVtZGRqTzc4amt3TkZQdGZKOVBGU0hjQmZ4UXA4X2IwN1NUWGVJQlE1Y3J1Q0V6YzRQaFcyMTRfWlBnOGdFRTVndUhmVloyVlZXUVJtME9qNjItY05rc0VmVV",
+  "date": "2026-12-04T19:57:00.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "9b76c3c9f94cc696",
@@ -220,6 +341,17 @@
   "fromCloud": "2026-12-04T1933.json"
  },
  {
+  "id": "251fa26c8988e4c1",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+  "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+  "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+  "date": "2026-12-04T19:22:10.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "877efe3a4fa82c93",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -262,6 +394,28 @@
   "date": "2026-12-04T19:11:00.000Z",
   "fetched": "2026-12-04T19:33:12.171Z",
   "fromCloud": "2026-12-04T1933.json"
+ },
+ {
+  "id": "8580dd760a4d4719",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nelson Advisors: Flo Health Enters Telehealth With Elektra Health Acquisition and Hello Alpha Partnership - https://www.healthcare.digital/",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMXFXdk5VU2JLdnMxT1lkM3Y4ZC1XN25VSUxqemxQS2NuZ1dIdklGS2hKM1E0eFgyQms1SjhHUnhhVW1DOVpsQ3JmMVNrTVhaUWhYa2l1NWJMQ25MVmU2cFdnTmxyMnlTaU5aZDhNcFF5TEwzLWRFcS1kM1lwWlAtaFkzcXRhSjRpM1lUM1JjeVdZNmJYb2YyMUoyQ0Q1WHZ1Y3lxZFVma1h4THlmdWo2S3dGeUNSNG9JMHVGT3ZKUUpRakdkeGVOcDFPazZPNE02S2ZMWHE5RVBadw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMXFXdk5VU2JLdnMxT1lkM3Y4ZC1XN25VSUxqemxQS2NuZ1dIdklGS2hKM1E0eFgyQms1SjhHUnhhVW1DOVpsQ3JmMVNrTVhaUWhYa2l1NWJMQ25MVmU2cFdnTmxyMnlTaU5aZDhNcFF5TEwzLWRFcS1kM1lwWlAtaFkzcXRhSjRpM1lUM1JjeVdZNmJYb2YyMUoyQ0Q1WHZ1Y3lxZFVma1h4TH",
+  "date": "2026-12-04T19:10:58.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
+  "id": "545033b8e8107ee4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Granite Point Mortgage Trust Inc. – OTC:GPMT - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2RkTEdPdjQzM3RwYXRNQkI0M0FueUJCZFJzRnQ5ZFV1RjR4SV9OVjhjN2FGdGUzSGJhd3laZ3hqTU5MdzNIZnFmaF9HcVBTQWt0M3hHaUxDdHpUUDNEUTRyRmxXd3lBUEMtbWRyNklIWlVTQy1CNk5qM3hONUk3WnRZR2txcnB0WDlHdkN3dUtvRWdQVmJ4UW1uV1Z0R1dFX3hUMG5B?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2RkTEdPdjQzM3RwYXRNQkI0M0FueUJCZFJzRnQ5ZFV1RjR4SV9OVjhjN2FGdGUzSGJhd3laZ3hqTU5MdzNIZnFmaF9HcVBTQWt0M3hHaUxDdHpUUDNEUTRyRmxXd3lBUEMtbWRyNklIWlVTQy1CNk5qM3hONUk3WnRZR2txcnB0WDlHdkN3dUtvRWdQVmJ4UW1uV1Z0R1dFX3hUMG5B?oc=5\"",
+  "date": "2026-12-04T19:09:15.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "13e7f24e7999caf5",
@@ -363,6 +517,17 @@
   "fromCloud": "2026-12-04T2033.json"
  },
  {
+  "id": "9ea0b7113cf538be",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nvidia Set to Miss SEC 10-Q Deadline as CFO Cites Risk Review - AI Weekly",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHZlRHc5WjlyVENleGZ3dzVYb25acllrMU8xcnBSQWZlOWdPNDZxTjF0dmxSV0FrOGIxVTd5MkFQcndFYklNRHZwMEhzTV9QZk5WZWVHRWZRdzBhR3FzRWRkUnhtSmJDeTN2Rm02YVZWMmFFbDRlXzBLeloweGJZMGRBQm55enNYeUdzNUtOcDlEZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHZlRHc5WjlyVENleGZ3dzVYb25acllrMU8xcnBSQWZlOWdPNDZxTjF0dmxSV0FrOGIxVTd5MkFQcndFYklNRHZwMEhzTV9QZk5WZWVHRWZRdzBhR3FzRWRkUnhtSmJDeTN2Rm02YVZWMmFFbDRlXzBLeloweGJZMGRBQm55enNYeUdzNUtOcDlEZw?oc=5\" target=\"_blank\">Nvidia Se",
+  "date": "2026-12-04T18:30:33.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "f10275ed86a6ef39",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -372,6 +537,17 @@
   "date": "2026-12-04T18:30:15.000Z",
   "fetched": "2026-12-04T20:33:12.085Z",
   "fromCloud": "2026-12-04T2033.json"
+ },
+ {
+  "id": "7d09e19a96d991d7",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הולנדיה - ביצועים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11TjNLZ2tvYmdRckdyM2JDazN6eHd0bS1iTjhSRWw2cDZib2N5WVhhNTdwSkVUc1JjQzdBUzlyZ2daZlRoQ19fNm10cG5wa0FTNDAxWFozbkx6X2lWMXhjLXBPMjdHQy1oZjlaUC1WLXhRcENCTFE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE11TjNLZ2tvYmdRckdyM2JDazN6eHd0bS1iTjhSRWw2cDZib2N5WVhhNTdwSkVUc1JjQzdBUzlyZ2daZlRoQ19fNm10cG5wa0FTNDAxWFozbkx6X2lWMXhjLXBPMjdHQy1oZjlaUC1WLXhRcENCTFE?oc=5\" target=\"_blank\">הולנדיה - ביצועים</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-04T18:30:14.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "baac5d05ab80f283",
@@ -394,6 +570,17 @@
   "date": "2026-12-04T18:30:09.000Z",
   "fetched": "2026-12-04T18:33:11.541Z",
   "fromCloud": "2026-12-04T1833.json"
+ },
+ {
+  "id": "9573adb5e0f64545",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Basic earnings per share (basic EPS) of Kyobo 16 Special Purpose Acquisition Company – KRX:482520 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUC1uVi1Xc29qSER6aVB0ME5va2d3VGJFUF84ejh6dUt4c0E5Zk8zNjUzeWhEckNsMEpnc2VRWTNmN2REbDE2RnZmbzNwX3BLWVh4YXdGZERYcTAtTTdST19ET19vRWI1cW1hdkdJc0JCMU14cUtIQXhwOTg3RlYyZnFHZVZGNWdtc3F3SEE3WU94dXg1MlJXSW4xM2M4ZFM3M2c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOUC1uVi1Xc29qSER6aVB0ME5va2d3VGJFUF84ejh6dUt4c0E5Zk8zNjUzeWhEckNsMEpnc2VRWTNmN2REbDE2RnZmbzNwX3BLWVh4YXdGZERYcTAtTTdST19ET19vRWI1cW1hdkdJc0JCMU14cUtIQXhwOTg3RlYyZnFHZVZGNWdtc3F3SEE3WU94dXg1MlJXSW4xM2M4ZFM3M2c?oc=5\" targ",
+  "date": "2026-12-04T18:28:56.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "ca8f301d98eae235",
@@ -550,6 +737,17 @@
   "fromCloud": "2026-12-04T1903.json"
  },
  {
+  "id": "615b5dbff034d8aa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cenovus completes Athabasca Oil acquisition with C$4.3 billion in cash, 31.7 million shares - World Oil",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUV2dEhNRl9jbHZwWl94aVA2MHhkaFhFVUxfT0gtY21kYkxjVzNrRU9zVE5yQ2JtT3ZpZGtIS054Rk9kbjI1bHFfTGhJRHNsRURZQURaMzktQWR2cW80Z081M3FfZGpVXzBSSGJIdGtYM0R3ZkpZNmpMSnQ4ZXNFaE0xRHRDWDBrT0NfMkZLbWJNZ0RVQnh0MnBaSUxqSHhSb0lWUV9mMjMtTmZKeFhDTENEYXpuNFMwdE5PUVllamlobWRYcFE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUV2dEhNRl9jbHZwWl94aVA2MHhkaFhFVUxfT0gtY21kYkxjVzNrRU9zVE5yQ2JtT3ZpZGtIS054Rk9kbjI1bHFfTGhJRHNsRURZQURaMzktQWR2cW80Z081M3FfZGpVXzBSSGJIdGtYM0R3ZkpZNmpMSnQ4ZXNFaE0xRHRDWDBrT0NfMkZLbWJNZ0RVQnh0MnBaSUxqSHhSb0lWUV9mMjMtTm",
+  "date": "2026-12-04T18:08:55.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "a42fb02c4646211e",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -649,6 +847,17 @@
   "fromCloud": "2026-12-04T1803.json"
  },
  {
+  "id": "38a54f501718e3ce",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Coca-Cola HBC AG Completion of CCBA acquisition - https://www.ccbagroup.com/",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZXVkQnNZdHBJQ1VBLVM2M2V3czJBLTR6dl9wNmYwd0N5N203TTMxdm0xSzBUcmdWRmg3bUdLVlVGNGxFT1NmRUFhQy1TQmxkUjdLUmJzUjJzaGZwS2kzU09hcVpzYjRiNHhHSHJLcW1SZmUzbzU1Q3dCMkZGTms?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZXVkQnNZdHBJQ1VBLVM2M2V3czJBLTR6dl9wNmYwd0N5N203TTMxdm0xSzBUcmdWRmg3bUdLVlVGNGxFT1NmRUFhQy1TQmxkUjdLUmJzUjJzaGZwS2kzU09hcVpzYjRiNHhHSHJLcW1SZmUzbzU1Q3dCMkZGTms?oc=5\" target=\"_blank\">Coca-Cola HBC AG Completion of CCBA ",
+  "date": "2026-12-04T17:52:47.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "bd0c3a365cc9faa7",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -671,6 +880,17 @@
   "fromCloud": "2026-12-04T1803.json"
  },
  {
+  "id": "a3d5fda885ae8195",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Flotek makes 18th acquisition with Sussex communications deal - IT Europa",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVS1uLVV6bVFkRXV3bzEwWFV1a3pFc203M2lYc3dHbVBHZm1YTG85Z1JXMEM4bGhwNndXRVdpcVcwVy13QjBOZ0dLV2VZV1BwTklIa2RITnM3QUN6Szlwb09XbzA4T0JJVmNuWFR6MHBpZnJva0dkMnI2aUptak45S1pVeFQwSWNEVFBZNTN3VQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOVS1uLVV6bVFkRXV3bzEwWFV1a3pFc203M2lYc3dHbVBHZm1YTG85Z1JXMEM4bGhwNndXRVdpcVcwVy13QjBOZ0dLV2VZV1BwTklIa2RITnM3QUN6Szlwb09XbzA4T0JJVmNuWFR6MHBpZnJva0dkMnI2aUptak45S1pVeFQwSWNEVFBZNTN3VQ?oc=5\" target=\"_blank\">Flotek makes ",
+  "date": "2026-12-04T17:49:36.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
+ },
+ {
   "id": "b220fdc88d9bc5f0",
   "source": "Financial Times",
   "group": "global-press",
@@ -691,6 +911,17 @@
   "date": "2026-12-04T17:41:05.000Z",
   "fetched": "2026-12-04T18:03:11.893Z",
   "fromCloud": "2026-12-04T1803.json"
+ },
+ {
+  "id": "857915a7066d1e17",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Pac-Dent Completes Acquisition of DeltaMed GmbH - Dentistry Today",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEpEQXN3RGFRZWQ4TjRtQzExZG43YVU0a2g4T3Y4czlTc0VILUhPQUtld0ZZTHJOdU5mM3MyTzNNbmdWU2tHak43Y1l2ejdiMThkSGs3OU9BcWlWcnkzSzM5bEdrdVJSdnRPbEJrNXpkemVVSmEtclVKSDZqYWIwSUFpQXVXUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEpEQXN3RGFRZWQ4TjRtQzExZG43YVU0a2g4T3Y4czlTc0VILUhPQUtld0ZZTHJOdU5mM3MyTzNNbmdWU2tHak43Y1l2ejdiMThkSGs3OU9BcWlWcnkzSzM5bEdrdVJSdnRPbEJrNXpkemVVSmEtclVKSDZqYWIwSUFpQXVXUQ?oc=5\" target=\"_blank\">Pac-Dent Completes Acquis",
+  "date": "2026-12-04T17:39:55.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "1666ae0057e9da17",
@@ -900,6 +1131,17 @@
   "date": "2026-12-04T16:57:20.000Z",
   "fetched": "2026-12-04T17:03:12.942Z",
   "fromCloud": "2026-12-04T1703.json"
+ },
+ {
+  "id": "674c4cab0dc15251",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Superplanet, Inc. – NASDAQ:SUPA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWxnRmhVd2E5THJNd0RHYl93Q2dQRDZDNEtwcVpCZmh2d0lOVDVvRnVnbFpnazczanJYUy1QZ0tPTGhLSnl2RE4xNGJNNjBfWExITDZFUWJ5Uk1iaFBndDBHLWNoazdVOWZ3Z0MwSXdDNWZkdWw2N0lkMS1YTW9HZXVFTVZ1b1h2ZUVtTw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWxnRmhVd2E5THJNd0RHYl93Q2dQRDZDNEtwcVpCZmh2d0lOVDVvRnVnbFpnazczanJYUy1QZ0tPTGhLSnl2RE4xNGJNNjBfWExITDZFUWJ5Uk1iaFBndDBHLWNoazdVOWZ3Z0MwSXdDNWZkdWw2N0lkMS1YTW9HZXVFTVZ1b1h2ZUVtTw?oc=5\" target=\"_blank\">Free cash flow of",
+  "date": "2026-12-04T16:48:39.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "c98b98f5ac146951",
@@ -1604,6 +1846,17 @@
   "date": "2026-12-04T14:37:13.000Z",
   "fetched": "2026-12-04T17:03:12.942Z",
   "fromCloud": "2026-12-04T1703.json"
+ },
+ {
+  "id": "bd1f4585d45ff3be",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שלוש מודעות על הדלת הספיקו לצו הריסה בעיר העתיקה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JM0hMVzkwZXdoSzd4ZXNkX0hSbzN3LU9CT2RIRUFFVHQ0Rm9YTDRNZEl3dTl5WDlDV3c1cm5WNHg1RmhSeng3UFZpZlp6MFBLY2puaXBvenViVHNGRUQ0TXVVWjNCa0U?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JM0hMVzkwZXdoSzd4ZXNkX0hSbzN3LU9CT2RIRUFFVHQ0Rm9YTDRNZEl3dTl5WDlDV3c1cm5WNHg1RmhSeng3UFZpZlp6MFBLY2puaXBvenViVHNGRUQ0TXVVWjNCa0U?oc=5\" target=\"_blank\">שלוש מודעות על הדלת הספיקו לצו הריסה בעיר העתיקה</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-04T14:36:00.000Z",
+  "fetched": "2026-12-04T21:03:13.043Z",
+  "fromCloud": "2026-12-04T2103.json"
  },
  {
   "id": "9ea36608b0d381eb",
@@ -7621,148 +7874,5 @@
   "date": "2026-12-03T21:04:00.000Z",
   "fetched": "2026-12-03T21:33:12.419Z",
   "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "2407d7e0b13f82fb",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "בנק ישראל - כל הכתבות והמידע הקשורים לבנק ישראל - עמוד 369 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LZTBHb296c1Vub2tnUE1aVDNtemE2SVVta2NjMDZaQmVSaXQtVUt3M0JPVFZibnZyZG1KVHBZT01mR1RQT3BJbFE1STR2WFdUX2doMHktWGEwWVgySmJId3B3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LZTBHb296c1Vub2tnUE1aVDNtemE2SVVta2NjMDZaQmVSaXQtVUt3M0JPVFZibnZyZG1KVHBZT01mR1RQT3BJbFE1STR2WFdUX2doMHktWGEwWVgySmJId3B3?oc=5\" target=\"_blank\">בנק ישראל - כל הכתבות והמידע הקשורים לבנק ישראל - עמוד 369</a>&nbsp;&nbsp;<",
-  "date": "2026-12-03T21:02:01.000Z",
-  "fetched": "2026-12-04T01:33:19.555Z",
-  "fromCloud": "2026-12-04T0133.json"
- },
- {
-  "id": "f2e5956620a32f92",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Iridium Communications Inc. (0001418819) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/0001418819-26-000055-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001418819-26-000055 <b>Size:</b> 136 KB <br>Item 7.01: Regulation FD Disclosure",
-  "date": "2026-12-03T21:01:38.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "1a2594d00b87c2ce",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - INTERLINK ELECTRONICS INC (0000828146) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/828146/000110465926134303/0001104659-26-134303-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001104659-26-134303 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T21:01:25.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "f067444392503561",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - SPECTRAL CAPITAL Corp (0001131903) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1131903/000121390026126424/0001213900-26-126424-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001213900-26-126424 <b>Size:</b> 187 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-03T21:01:14.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "f5897a0ffe4b47d8",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - SHORE BANCSHARES INC (0001035092) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000066/0001035092-26-000066-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001035092-26-000066 <b>Size:</b> 3 MB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and E",
-  "date": "2026-12-03T21:01:00.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "fdff18afbf65c428",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Cenovus Energy Inc. Announces Closing of Athabasca Oil Acquisition - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkV5Yzh6MjViN1BpQ3FqbTFCanFMaTZzaW4wakF0dDNrQlhXWXJoWEJBZ3FzQ0Zhd2N5YlVPZXh6Zjduam9Pejl4WUx1cjlaNkJoX3RtSHpIYTUxb21DOHB0RG51eTVVN0p0d3BfUkd3dWdVQ2htMXhnWnM3ZndyT2FIYTJPMjBHQVp2Umk5d0NVWGxtM3FRSGZn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkV5Yzh6MjViN1BpQ3FqbTFCanFMaTZzaW4wakF0dDNrQlhXWXJoWEJBZ3FzQ0Zhd2N5YlVPZXh6Zjduam9Pejl4WUx1cjlaNkJoX3RtSHpIYTUxb21DOHB0RG51eTVVN0p0d3BfUkd3dWdVQ2htMXhnWnM3ZndyT2FIYTJPMjBHQVp2Umk5d0NVWGxtM3FRSGZn?oc=5\" target=\"_blank\"",
-  "date": "2026-12-03T20:58:00.000Z",
-  "fetched": "2026-12-04T00:03:12.427Z",
-  "fromCloud": "2026-12-04T0003.json"
- },
- {
-  "id": "33acb47fa69e4d7c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SML: FY26 recovery improved in 2H as refinancing and operational stability support the next phase - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHd6TE1keURMOHRNOHNnbG1jRGVVWTRDMzFhOW0wU1hnTm5LYzJ2bi12Q2Y3UmNMS0ZFSmNrQnhZRTVTV1hvNWNyQ0RvVDctUU1BN2JmMjZIODhTMXdPdzZSQ3daRjBiOUpkZjhGTWQwYy1DWjQ3M25nTDdpOUNCX1daN25nLUU0TUQtTWdld05pTm5qalhXR19QWmJVODdxODZPQ0t4S183TzFsMzM4Yy1iWl9PLThNMzZmc1hydnhnSHlFY0VUSGs5cDhXY19vY1ZSZEZJalBhUHdzUXBuNTZUemh5bkVZcVYwbWgtVjVTenBVV3ZBM1J1WlNVSFFfczVvNDhkUGtJMUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHd6TE1keURMOHRNOHNnbG1jRGVVWTRDMzFhOW0wU1hnTm5LYzJ2bi12Q2Y3UmNMS0ZFSmNrQnhZRTVTV1hvNWNyQ0RvVDctUU1BN2JmMjZIODhTMXdPdzZSQ3daRjBiOUpkZjhGTWQwYy1DWjQ3M25nTDdpOUNCX1daN25nLUU0TUQtTWdld05pTm5qalhXR19QWmJVODdxODZPQ0t4S183Tz",
-  "date": "2026-12-03T20:53:54.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "fe7c02f8e9ce52fa",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "UNR clears key hurdle in bid for Walgreens property - Reno Gazette Journal",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFJsbWEwWTJCS0NZU3hmNlZtcUZKb2habWNBUzRGajIyM3o2a2FQQk55UUp3dWF5WHlzeFZXOWlkQWVJdmQ3MmZuWVVZM2JZTXU1ZUt4Z3F2Wk8tRWJqY2dpNk4xRzdhTVFMVUhfeFdvZFc1Mm10cFdkbEwzWDQyN3U4dzc4d1hUeWhwdFBad2Ruanoz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONFJsbWEwWTJCS0NZU3hmNlZtcUZKb2habWNBUzRGajIyM3o2a2FQQk55UUp3dWF5WHlzeFZXOWlkQWVJdmQ3MmZuWVVZM2JZTXU1ZUt4Z3F2Wk8tRWJqY2dpNk4xRzdhTVFMVUhfeFdvZFc1Mm10cFdkbEwzWDQyN3U4dzc4d1hUeWhwdFBad2Ruanoz?oc=5\" target=\"_blank\">UNR cle",
-  "date": "2026-12-03T20:51:00.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "3c857b216c88bb1a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TotalEnergies expands in Germany with acquisition of Enerparc assets - Enerdata",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU21iN0lyQkhhWHNTcHd0bmZWZXJpclVneG1PWDdSdzRuaGF2MGw5T1VOeFNFYVdRejlsb0FUcDdmS2lVQzBfaElNUmViY05ITjl0Q08tNldGU2tLWG80ck53OTVFT0hSdXFMT2d6cWFJbm53MFNYX3IzTVF1OXBRYlhBSV85QWtMT0JMS3MwR2twZTQ1RVRKa2ZQMVF0TEVoLW5jVm9fYlpGbkg1NkdsdEZlYjJJRy1sOUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQU21iN0lyQkhhWHNTcHd0bmZWZXJpclVneG1PWDdSdzRuaGF2MGw5T1VOeFNFYVdRejlsb0FUcDdmS2lVQzBfaElNUmViY05ITjl0Q08tNldGU2tLWG80ck53OTVFT0hSdXFMT2d6cWFJbm53MFNYX3IzTVF1OXBRYlhBSV85QWtMT0JMS3MwR2twZTQ1RVRKa2ZQMVF0TEVoLW5jVm9fYlpGbk",
-  "date": "2026-12-03T20:48:35.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
- },
- {
-  "id": "6dfb7547202b3fbb",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Bitcoin Treasury Corporation – TSXV:BTCT - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0tzdFB4UzNtLUxOQVN5dHhYaUh5eTZlLU04cUNxODNPWU1iWWVqOWtKb1BpVWUybHJBazlYWktoQ0RuUGRBY1FycjJuT1B0QTAwT3R4MDlPWDhBQlF2WjBhdV9CdUtxVEJCeFRDTmpGRXVuVjZZX0h2VHA2U1ZoM29hZUNNdUN1UkJrdWlTcHdEZzVKbEZFR2s2ZklrYkxqSHdaSnljYw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0tzdFB4UzNtLUxOQVN5dHhYaUh5eTZlLU04cUNxODNPWU1iWWVqOWtKb1BpVWUybHJBazlYWktoQ0RuUGRBY1FycjJuT1B0QTAwT3R4MDlPWDhBQlF2WjBhdV9CdUtxVEJCeFRDTmpGRXVuVjZZX0h2VHA2U1ZoM29hZUNNdUN1UkJrdWlTcHdEZzVKbEZFR2s2ZklrYkxqSHdaSnljYw?oc=",
-  "date": "2026-12-03T20:47:13.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "f6935151026bac79",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Rapid Line Inc. – OTC:RPDL - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemtSN21WWThDYVBRLWwwWXhHMEsxWHg5ZmdONDFwVF9fTllWTXBzT1VsVkdlc0haNllCTFZnMXVEQ215NnV3bXRoODVtcDUtd1JhbHJIRjhRa2tMRmg1OUpVcjMxX1h6U0xQcTNEYklJSnc5RWtpUEd5UXhLYU45V3JNTTIwY3Bx?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemtSN21WWThDYVBRLWwwWXhHMEsxWHg5ZmdONDFwVF9fTllWTXBzT1VsVkdlc0haNllCTFZnMXVEQ215NnV3bXRoODVtcDUtd1JhbHJIRjhRa2tMRmg1OUpVcjMxX1h6U0xQcTNEYklJSnc5RWtpUEd5UXhLYU45V3JNTTIwY3Bx?oc=5\" target=\"_blank\">Free cash flow of Rapid",
-  "date": "2026-12-03T20:45:14.000Z",
-  "fetched": "2026-12-03T23:03:21.721Z",
-  "fromCloud": "2026-12-03T2303.json"
- },
- {
-  "id": "e383da82fbe8a333",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Bruins summon summer trade acquisition on emergency basis - Yahoo Sports",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRjZDNzNkxSdEFXREF4VXdUV2l1NnVwbHBYNVJrbjhOQy1uSmFiQlpheXU3VHNNV2tnNHh0aTVLWURMb2FxS2JKa0NvZXBoUXloellFZl9LVVBnY1dNNTJqelZyWlRob3ZrTy1YZ3gzNXQwdmlDQTJ6NFl6eC1CckpHLWJHaXlidnhxd2RlQ0VJUHhyQVE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRjZDNzNkxSdEFXREF4VXdUV2l1NnVwbHBYNVJrbjhOQy1uSmFiQlpheXU3VHNNV2tnNHh0aTVLWURMb2FxS2JKa0NvZXBoUXloellFZl9LVVBnY1dNNTJqelZyWlRob3ZrTy1YZ3gzNXQwdmlDQTJ6NFl6eC1CckpHLWJHaXlidnhxd2RlQ0VJUHhyQVE?oc=5\" target=\"_blank\">Brui",
-  "date": "2026-12-03T20:44:23.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "693f5ef1c6f9236f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "GM CFO Says Funding Costs Kept It Out of Robotaxi Race With Tesla, Waymo - Electric Vehicles",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenR0WWo5WnFVdFMxajdzR2V2SFd0aFI2Y1BIS3FaT09SS05ZUTFZME9zekZSakVHazJtMVdxZTBHSE5Wd3B5R3p3dUFLNk9VRm1TaGN2RlVCOXhUYVVZZThxSGxqSXlEejZGV1VHcERyM2RfV205QjdOZzRGNzk1RDVjOW4wclFaa00tcnNXSUswaVBHdDdRRTJTMGlKU2d1aks4Y3ZBM1M4VE9YeGtYcjVUeTd4UlU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPenR0WWo5WnFVdFMxajdzR2V2SFd0aFI2Y1BIS3FaT09SS05ZUTFZME9zekZSakVHazJtMVdxZTBHSE5Wd3B5R3p3dUFLNk9VRm1TaGN2RlVCOXhUYVVZZThxSGxqSXlEejZGV1VHcERyM2RfV205QjdOZzRGNzk1RDVjOW4wclFaa00tcnNXSUswaVBHdDdRRTJTMGlKU2d1aks4Y3ZBM1M4VE",
-  "date": "2026-12-03T20:43:00.000Z",
-  "fetched": "2026-12-03T21:03:12.106Z",
-  "fromCloud": "2026-12-03T2103.json"
  }
 ]
