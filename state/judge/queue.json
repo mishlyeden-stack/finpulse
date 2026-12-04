@@ -1,5 +1,104 @@
 [
  {
+  "id": "9b76c3c9f94cc696",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nearly $250 Billion in Multifamily Loans Face Refinancing Test - Multifamily Executive",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDM0UnhRUHY1dWEzMDlFdDkxT3l2RDNjYlR6aXFmbzF1SVUwanl3UEQyUXh0NFVyMUU0WUVlTlBpTWZLcUpMell1VHlqbDJUNk1KV19RU3NvendFMzhaWWxsM0JjcFVNcF9Bbkc2MDBOelR0UkQzTHJfcW1acko2Uk02MXUxM1I1N3BObUtoSHBMLWpCTmxOU0l3alpWUUdzUVl3Wkk4OEhyRDA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDM0UnhRUHY1dWEzMDlFdDkxT3l2RDNjYlR6aXFmbzF1SVUwanl3UEQyUXh0NFVyMUU0WUVlTlBpTWZLcUpMell1VHlqbDJUNk1KV19RU3NvendFMzhaWWxsM0JjcFVNcF9Bbkc2MDBOelR0UkQzTHJfcW1acko2Uk02MXUxM1I1N3BObUtoSHBMLWpCTmxOU0l3alpWUUdzUVl3Wkk4OEhyRD",
+  "date": "2026-12-04T19:51:11.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "c45bf373a2e555c4",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Select Notes Trust LT 2004-1 (0001293234) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1293234/000153949726003161/0001539497-26-003161-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001539497-26-003161 <b>Size:</b> 39 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-04T19:50:39.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "ef7b2a1cac3903a1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ajax AC Acquires Homebridge to Launch AI-Powered Alternative Credit Platform - FF News",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeG1peGNSWmR0S2JQUEMxM2VKUUhFZUd1QTROOXBiVzRma0cxYzVrODNHUGQ3NllXemxLY1dzNzJmRkRsTWVKX2ZHRnJMemY5NV9tWU5qQ0RzSlE4S0UwT1pMZnhmT3ZMOXRSckdOUjFHbW5YcXB3S0dKYy1hY0dFa1JZb2liN282T3RvYmlpUTQzSVgzRXlXYWtTZi1HNkdmcE5xRF9kUXBFUy0yUXVUZktwYw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPeG1peGNSWmR0S2JQUEMxM2VKUUhFZUd1QTROOXBiVzRma0cxYzVrODNHUGQ3NllXemxLY1dzNzJmRkRsTWVKX2ZHRnJMemY5NV9tWU5qQ0RzSlE4S0UwT1pMZnhmT3ZMOXRSckdOUjFHbW5YcXB3S0dKYy1hY0dFa1JZb2liN282T3RvYmlpUTQzSVgzRXlXYWtTZi1HNkdmcE5xRF9kUXBFUy",
+  "date": "2026-12-04T19:43:56.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "cd888e2070b82098",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+  "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+  "summary": "<p data-block-key=\"m19ky\">Data center expected to be operational in 2028</p>",
+  "date": "2026-12-04T19:39:36.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "217c92e534ef9ffe",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
+  "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
+  "summary": "<p data-block-key=\"x4c9b\">Company planning five-building campus, leased to unnamed hyperscaler</p>",
+  "date": "2026-12-04T19:37:25.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "9f212d36a8cb048a",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+  "link": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+  "summary": "<p data-block-key=\"525ji\">Project located in Harlingen</p>",
+  "date": "2026-12-04T19:34:42.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "2ba749acad512608",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Brazil's BNDES approves R$19.3m loan for Zamix to expand its mobile and fiber networks in Rio de Janeiro",
+  "link": "https://www.datacenterdynamics.com/en/news/bndes-approves-r193-million-from-fust-for-zamix-to-expand-mobile-and-fiber-networks-in-rio-de-janeiro/",
+  "summary": "<p data-block-key=\"avm4i\">Funds will be used to finance rural towers, 52 4G and 5G cell towers, and fiber-optic networks in six municipalities in Rio de Janeiro state</p>",
+  "date": "2026-12-04T19:33:48.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "5a209aa51bb5275f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Electronic Servitor Publication Network, Inc. (0001709542) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826009303/0001683168-26-009303-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001683168-26-009303 <b>Size:</b> 192 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-04T19:32:40.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
+  "id": "60c47f5054eb8cde",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Frenk appoints inaugural senior vice chancellor for finance and administration - Daily Bruin",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFlnZFREMkV2ajFxQV9ob2lHYTBIbkc3QlFoTXRPdjdHUTVDNDhRWFFBNUMxOW9ZdjcxWlEwdFc5T0JzYnk3U1NFRGRRT1Z4OWQ3emlnNzJOSlQ3TjF6YzJmcHl3QVV6cVNfX0Fra1c0d29SYUZfZjRldzhlOFhzYWxxcTdpNGd1dW9vVTU2YWl5Qk9ob2Zta1BvNHdkMzF3Y3pUbUNRc0ZwNnVMSHU4S1BB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFlnZFREMkV2ajFxQV9ob2lHYTBIbkc3QlFoTXRPdjdHUTVDNDhRWFFBNUMxOW9ZdjcxWlEwdFc5T0JzYnk3U1NFRGRRT1Z4OWQ3emlnNzJOSlQ3TjF6YzJmcHl3QVV6cVNfX0Fra1c0d29SYUZfZjRldzhlOFhzYWxxcTdpNGd1dW9vVTU2YWl5Qk9ob2Zta1BvNHdkMzF3Y3pUbUNRc0ZwNn",
+  "date": "2026-12-04T19:31:00.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
   "id": "2064fd82e76cc710",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -20,6 +119,17 @@
   "date": "2026-12-04T19:22:50.000Z",
   "fetched": "2026-12-04T19:33:12.171Z",
   "fromCloud": "2026-12-04T1933.json"
+ },
+ {
+  "id": "877efe3a4fa82c93",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אבנזו מזנקת ב-18% בעקבות תוצאות ראשוניות של טיפול חדש בסרטן - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4VFZVTlVLT3dSQnd2bHo4ZmFKWjNadGVmQkhxNTVqbnZXRzNsaWFFYzVGZmx2NEJad01CTFp6cndLSjUzdWdZUG51a2N0ZXZoeFdfbndEYkFJRlFCbTMxTWVuZWNLWDlydzFKS2pCSmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA4VFZVTlVLT3dSQnd2bHo4ZmFKWjNadGVmQkhxNTVqbnZXRzNsaWFFYzVGZmx2NEJad01CTFp6cndLSjUzdWdZUG51a2N0ZXZoeFdfbndEYkFJRlFCbTMxTWVuZWNLWDlydzFKS2pCSmc?oc=5\" target=\"_blank\">אבנזו מזנקת ב-18% בעקבות תוצאות ראשוניות של טיפול חדש בס",
+  "date": "2026-12-04T19:14:00.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
  },
  {
   "id": "ab8827b7d2a98d2d",
@@ -55,6 +165,17 @@
   "fromCloud": "2026-12-04T1933.json"
  },
  {
+  "id": "13e7f24e7999caf5",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "דוד לובינסקי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfZS1fOGIxak1rQVFmN0tXS2VZaW9ucVVyX0NmdzBxZ095UDhQSHB5T1RLRW9BbWZvWmxMUV9XdUFsbnR1bTItN3BUdDBzTUhKRkV0Wjdn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfZS1fOGIxak1rQVFmN0tXS2VZaW9ucVVyX0NmdzBxZ095UDhQSHB5T1RLRW9BbWZvWmxMUV9XdUFsbnR1bTItN3BUdDBzTUhKRkV0Wjdn?oc=5\" target=\"_blank\">דוד לובינסקי</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-04T19:08:29.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
+ },
+ {
   "id": "a4e93e8bdd73c260",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -64,6 +185,17 @@
   "date": "2026-12-04T19:06:26.000Z",
   "fetched": "2026-12-04T19:33:12.171Z",
   "fromCloud": "2026-12-04T1933.json"
+ },
+ {
+  "id": "fd26a32860953876",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "זניטי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yaklCVm1BQWh5QVpFVXNSZjI2WldNT21sRUhHZkN6Z05icWV5T09xZWxINk9EcS1WNnZfMUN1N3c2RGNfSnlORkM3bmhBbHZ5d2VEME1B?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yaklCVm1BQWh5QVpFVXNSZjI2WldNT21sRUhHZkN6Z05icWV5T09xZWxINk9EcS1WNnZfMUN1N3c2RGNfSnlORkM3bmhBbHZ5d2VEME1B?oc=5\" target=\"_blank\">זניטי</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-04T19:06:24.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
  },
  {
   "id": "ef3b48dd9822aa84",
@@ -86,6 +218,17 @@
   "date": "2026-12-04T18:58:00.000Z",
   "fetched": "2026-12-04T19:03:12.437Z",
   "fromCloud": "2026-12-04T1903.json"
+ },
+ {
+  "id": "7593212e56970daf",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "לבד בעמדה: ההבטחות וההתחייבות בנטל אל מול המציאות - כאן 11",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuUkZzeHlRV1FzZ1ZlQlpMQklScl8za3RWMkhYam5hbVNSQnBUbUN4eXpyQ0xZTU5DVkxSakZaV0liSDhfR1kxTTV0eEpFUjhlWk55ekZqalg0OUNyaE8yeXJuQ0hjUnp3NGlUcUxqZGRTcGk1Rmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBuUkZzeHlRV1FzZ1ZlQlpMQklScl8za3RWMkhYam5hbVNSQnBUbUN4eXpyQ0xZTU5DVkxSakZaV0liSDhfR1kxTTV0eEpFUjhlWk55ekZqalg0OUNyaE8yeXJuQ0hjUnp3NGlUcUxqZGRTcGk1Rmc?oc=5\" target=\"_blank\">לבד בעמדה: ההבטחות וההתחייבות בנטל אל מול המציאו",
+  "date": "2026-12-04T18:49:42.000Z",
+  "fetched": "2026-12-04T20:03:12.759Z",
+  "fromCloud": "2026-12-04T2003.json"
  },
  {
   "id": "fbcad1d5a6574422",
@@ -7665,181 +7808,5 @@
   "date": "2026-12-03T20:06:42.000Z",
   "fetched": "2026-12-03T20:33:26.046Z",
   "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "1ee22c3b00c548d4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "CreditRiskMonitor appoints Michael Casey interim CFO under 12-month consulting agreement - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbko4Ull4ZFpUSS0zTVRJLXg5N3YwNEFBOGt2eXhfLUlfQzd1VWdzcjQ5QngzbTUweVUtNTZhUzdpbDZyS3d0TFlVd2xHdzNpWWJMWXNIaC1oeGdqUVYxaXdPUFZRSGdvRXVhNHZFV3JXNU8zaFNRamI3c09TQlYzZG9Ba2FhekJYeEh2YURQWURUZlhHUzBSNE9jWUU0U29RX2JHUFdEQXdldFFCNkpKSDJlWjExbUNHN1k2eVE2ajZORWptWGp4Y3VBUjM1REt5anJuMkZuSkN6QnFGc2Z1RDZPVW4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbko4Ull4ZFpUSS0zTVRJLXg5N3YwNEFBOGt2eXhfLUlfQzd1VWdzcjQ5QngzbTUweVUtNTZhUzdpbDZyS3d0TFlVd2xHdzNpWWJMWXNIaC1oeGdqUVYxaXdPUFZRSGdvRXVhNHZFV3JXNU8zaFNRamI3c09TQlYzZG9Ba2FhekJYeEh2YURQWURUZlhHUzBSNE9jWUU0U29RX2JHUFdEQXdldF",
-  "date": "2026-12-03T20:03:00.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "60a9377b50b37348",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Sabadell lends Puig another €100M amid acquisition spree - Dealroom",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDktbVprY2N2aVRRWlZHLW9YcVF0YnU3Z3phV0hub0NWVHdTd2xmM3Z1dC1pM2NRXzliUEd1dFp5RU9xOE1udkU5aVc2d2l5U011bG5yMFRlU1YtR0dLQ1I5aGRzdzBWczBWVWV6YVlvczNzNU14SUFwbDdzakg0Q2NCM0dUd2dsVEpCQWdQZHdkVEE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDktbVprY2N2aVRRWlZHLW9YcVF0YnU3Z3phV0hub0NWVHdTd2xmM3Z1dC1pM2NRXzliUEd1dFp5RU9xOE1udkU5aVc2d2l5U011bG5yMFRlU1YtR0dLQ1I5aGRzdzBWczBWVWV6YVlvczNzNU14SUFwbDdzakg0Q2NCM0dUd2dsVEpCQWdQZHdkVEE?oc=5\" target=\"_blank\">Sabadell",
-  "date": "2026-12-03T20:01:34.000Z",
-  "fetched": "2026-12-03T22:03:12.864Z",
-  "fromCloud": "2026-12-03T2203.json"
- },
- {
-  "id": "606e3ac28eed2386",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - PIMCO Asset-Based Lending Co LLC (0002073537) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2073537/000119312526486823/0001193125-26-486823-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486823 <b>Size:</b> 179 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T20:01:26.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "d57cf7c167f40248",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - CREDITRISKMONITOR COM INC (0000315958) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/315958/000114036126046813/0001140361-26-046813-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001140361-26-046813 <b>Size:</b> 220 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-03T20:00:36.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "f5c3036ee092eb31",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - AMERICAN REBEL HOLDINGS INC (0001648087) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226055231/0001493152-26-055231-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001493152-26-055231 <b>Size:</b> 300 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-03T19:59:14.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "dc12bd4dfc24b481",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - FORTRESS CREDIT REALTY INCOME TRUST (0002026738) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2026738/000119312526486799/0001193125-26-486799-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486799 <b>Size:</b> 274 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
-  "date": "2026-12-03T19:52:04.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "64211d018b1ef637",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Huang hammered by Senators over AI chip smuggling and national security",
-  "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-  "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
-  "date": "2026-12-03T19:51:59.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "f4e5690d74634581",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Harmony Biosciences Names Adam Levy as CFO - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEpmdmtUT1VvaEVIMThFTW14aUR6ckwwQjhkX0hCVnJZNjJ2ckQwTl9Jdkdpa0VQQjJDdXh5OXdqaDNyQWk5MUpLZWtRVGZrYnc2dFp5dFlEM1VxR1pnWUIxOGUyc1RWWHFhTTN2VURBbHVhWnFDSkROMko3bmFPbHVONkVfV294UU0xdXZOOA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEpmdmtUT1VvaEVIMThFTW14aUR6ckwwQjhkX0hCVnJZNjJ2ckQwTl9Jdkdpa0VQQjJDdXh5OXdqaDNyQWk5MUpLZWtRVGZrYnc2dFp5dFlEM1VxR1pnWUIxOGUyc1RWWHFhTTN2VURBbHVhWnFDSkROMko3bmFPbHVONkVfV294UU0xdXZOOA?oc=5\" target=\"_blank\">Harmony Biosc",
-  "date": "2026-12-03T19:51:00.000Z",
-  "fetched": "2026-12-04T01:03:13.758Z",
-  "fromCloud": "2026-12-04T0103.json"
- },
- {
-  "id": "4e1d2c7ba6183aa8",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Fortress Net Lease REIT (0001966394) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1966394/000119312526486791/0001193125-26-486791-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-03 <b>AccNo:</b> 0001193125-26-486791 <b>Size:</b> 216 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
-  "date": "2026-12-03T19:49:15.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "326a949d9e9d5869",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "Quote of the week: ‘This system is called capitalism’",
-  "link": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/mGx0ma_Vbj39ABJozOOoyn4OsPiRVCBzd6gSgpPm1d0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkxNDIzNDIuanBn.webp\"/></div></figure><p>Warren Buffett, the legendary investor who died on Tuesday",
-  "date": "2026-12-03T19:45:07.000Z",
-  "fetched": "2026-12-03T21:33:12.419Z",
-  "fromCloud": "2026-12-03T2133.json"
- },
- {
-  "id": "d229c88e8fa14b15",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "בכיר ב-AWS: \"סוכני ה-AI שאנחנו מתלהבים מהם היום ייראו מיושנים בעוד שנה\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9McExsVy1uc1IzVUhHa2liOFVtNGVzTTNqVUpVdGhHYVFJV1NOV3hzdUMtV3o4dTJyZnhWRzdXcnlLZGtfVDFyODhRR3p1X1I0UmpqRTlGOVA2cHU5U2Z6S3c0MF9PWlRpX2lN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9McExsVy1uc1IzVUhHa2liOFVtNGVzTTNqVUpVdGhHYVFJV1NOV3hzdUMtV3o4dTJyZnhWRzdXcnlLZGtfVDFyODhRR3p1X1I0UmpqRTlGOVA2cHU5U2Z6S3c0MF9PWlRpX2lN?oc=5\" target=\"_blank\">בכיר ב-AWS: \"סוכני ה-AI שאנחנו מתלהבים מהם היום ייראו מיושנים ב",
-  "date": "2026-12-03T19:45:00.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "5c63faa490339913",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Stop Paying the Ad Tax — 5 Ways to Cut Customer Acquisition Cost to Zero - Entrepreneur",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDZaQnNvZ1VsaVV2VnljTFhSSlJOR3FKZllxSEt0dW52QmRkX0gxNTBkYXRRQzE1T0FQMGdJOWRQNkFiV0haM3NZQ3N3U29wSVdNY2MzRW80bThycTVVSkNKVjFaUnN5X0YtLVYtcjJ1MlJEUkhBaFRzcUFLaVJxREF3M2xiWlVWOHUwX3hHUVY1V0l4djlLV1NGVW8xVVJ5SWdyTDRTVUQ4MlFmZXJ5WGV6SUFxLWJQY1hZ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDZaQnNvZ1VsaVV2VnljTFhSSlJOR3FKZllxSEt0dW52QmRkX0gxNTBkYXRRQzE1T0FQMGdJOWRQNkFiV0haM3NZQ3N3U29wSVdNY2MzRW80bThycTVVSkNKVjFaUnN5X0YtLVYtcjJ1MlJEUkhBaFRzcUFLaVJxREF3M2xiWlVWOHUwX3hHUVY1V0l4djlLV1NGVW8xVVJ5SWdyTDRTVUQ4Ml",
-  "date": "2026-12-03T19:45:00.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "cfa6dc48138862b7",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "התוכנית שנועדה להגן על יצרניות הרכב באירופה עלולה לפגוע בהן - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwN2xJTjhzWWNOY1dFblpGVkM2dlBaekFKNmczaGU0d3ZQNUxEOHhKYTNBYVpwZ0RoWGtsZWZETG03MFJxaEF3NkNTN0swUV84Zk50QjhQSEVnSy10Nk5wa3VTaGlGWDZWLXBxR2JJeHg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFAwN2xJTjhzWWNOY1dFblpGVkM2dlBaekFKNmczaGU0d3ZQNUxEOHhKYTNBYVpwZ0RoWGtsZWZETG03MFJxaEF3NkNTN0swUV84Zk50QjhQSEVnSy10Nk5wa3VTaGlGWDZWLXBxR2JJeHg?oc=5\" target=\"_blank\">התוכנית שנועדה להגן על יצרניות הרכב באירופה עלולה לפגוע ",
-  "date": "2026-12-03T19:45:00.000Z",
-  "fetched": "2026-12-03T23:03:21.721Z",
-  "fromCloud": "2026-12-03T2303.json"
- },
- {
-  "id": "07a385a2b25a429e",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "Tnuva seeks pre-IPO investor at NIS 13 billion valuation - CTech",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SM0NzSy0xazBKbnZiN1JZRmtfd1RqQV96SHF6cHFKTl9razY4ckJwd3c3ZnN5WUo5NWFBSC01QVJaZW45TjhMaTY2QjdiS1hWOUM1MXBwbWhJQi1jYjlFd3dCeHRyR3c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SM0NzSy0xazBKbnZiN1JZRmtfd1RqQV96SHF6cHFKTl9razY4ckJwd3c3ZnN5WUo5NWFBSC01QVJaZW45TjhMaTY2QjdiS1hWOUM1MXBwbWhJQi1jYjlFd3dCeHRyR3c?oc=5\" target=\"_blank\">Tnuva seeks pre-IPO investor at NIS 13 billion valuation</a>&nbsp;&n",
-  "date": "2026-12-03T19:43:00.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
- },
- {
-  "id": "e4075ddd80060808",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of ESI S.p.A. – MIL:ESI - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzZ2RGhMbkVnTXRLR1JESzdYT3BOX05OdmFlMUpXdl9ieGU3UWJSTTU1S05GQTNGMGZlb2dSS2l4enpHSWVyUDJ6R0ZWM00wWUxGeWlDY0J4NmFuODFNa0h1Nk1VUmVVNlZ4VWRDU1A2T3prWmk5QnR6OVNYLV9fdWN6eFlZM3FyMHdVWEgycGRIS3RyZDVfc2VoWnMtQnNJNVF6TQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzZ2RGhMbkVnTXRLR1JESzdYT3BOX05OdmFlMUpXdl9ieGU3UWJSTTU1S05GQTNGMGZlb2dSS2l4enpHSWVyUDJ6R0ZWM00wWUxGeWlDY0J4NmFuODFNa0h1Nk1VUmVVNlZ4VWRDU1A2T3prWmk5QnR6OVNYLV9fdWN6eFlZM3FyMHdVWEgycGRIS3RyZDVfc2VoWnMtQnNJNVF6TQ?oc=5\" t",
-  "date": "2026-12-03T19:42:27.000Z",
-  "fetched": "2026-12-03T20:33:26.046Z",
-  "fromCloud": "2026-12-03T2033.json"
- },
- {
-  "id": "4d33172376cbfe70",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "Antidote Health reaches $1.2 billion valuation after $200 million financing - CTech",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX2tjbW9NTTdDd1VQR29SN256YTdWRTJER1IwdjdlN19kcTRCVF9fR2pFemhfQmsxMTc1Rk94b3BacFJtMUZVMjZNZDNMUmhsbGMxY3BaWkhnakFUUEZFWGRhZkRKaXM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX2tjbW9NTTdDd1VQR29SN256YTdWRTJER1IwdjdlN19kcTRCVF9fR2pFemhfQmsxMTc1Rk94b3BacFJtMUZVMjZNZDNMUmhsbGMxY3BaWkhnakFUUEZFWGRhZkRKaXM?oc=5\" target=\"_blank\">Antidote Health reaches $1.2 billion valuation after $200 million fi",
-  "date": "2026-12-03T19:34:00.000Z",
-  "fetched": "2026-12-03T20:03:14.262Z",
-  "fromCloud": "2026-12-03T2003.json"
  }
 ]
