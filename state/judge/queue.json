@@ -1,5 +1,27 @@
 [
  {
+  "id": "056bd101c536d665",
+  "source": "ECB",
+  "group": "global-official",
+  "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+  "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+  "summary": "",
+  "date": "2026-12-04T08:15:00.000Z",
+  "fetched": "2026-12-04T08:33:16.235Z",
+  "fromCloud": "2026-12-04T0833.json"
+ },
+ {
+  "id": "c7c8ad6e4c843101",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Anthropic to join Nasdaq 100 in December",
+  "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+  "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+  "date": "2026-12-04T08:03:12.000Z",
+  "fetched": "2026-12-04T08:33:16.235Z",
+  "fromCloud": "2026-12-04T0833.json"
+ },
+ {
   "id": "1e6bab83f990ca0c",
   "source": "SecurityWeek",
   "group": "industry",
@@ -6782,16 +6804,5 @@
   "date": "2026-12-03T09:07:46.000Z",
   "fetched": "2026-12-04T01:33:19.555Z",
   "fromCloud": "2026-12-04T0133.json"
- },
- {
-  "id": "7300ca3ecc75747d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Scotiabank closes on acquisition of MapleMark Bank - Financial Regulation News",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWJwMEoxdmtQSjdvQ1RmRGpVUVZMbHowbTZDdGgxSEgxX3RGbW1xaWFWc1RidUVoS2c5TW5kZmZvR21IWVJYT1FicHo4bS1qUFpOekpwUEhubWdRbVZjM1hhcHZaWEVvQ3ZHQzZKUkItSUlFU3g2am1WTng2aUtoM01rSWJXYTQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWJwMEoxdmtQSjdvQ1RmRGpVUVZMbHowbTZDdGgxSEgxX3RGbW1xaWFWc1RidUVoS2c5TW5kZmZvR21IWVJYT1FicHo4bS1qUFpOekpwUEhubWdRbVZjM1hhcHZaWEVvQ3ZHQzZKUkItSUlFU3g2am1WTng2aUtoM01rSWJXYTQ?oc=5\" target=\"_blank\">Scotiabank closes on acq",
-  "date": "2026-12-03T08:13:04.000Z",
-  "fetched": "2026-12-03T19:33:14.337Z",
-  "fromCloud": "2026-12-03T1933.json"
  }
 ]
