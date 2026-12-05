@@ -1606,6 +1606,17 @@
   "fromCloud": "2026-12-04T2033.json"
  },
  {
+  "id": "668f38c5f95e85a8",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מניית מור WM (!) אג\"ח - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSV84TWJlTGpXZlpXTXE5Qnc0anFxX2I4Tk4xYlB2M0FlclBrcGhZcU4xb1haMDRmazBkVnZqeG1UR3o0a2E1a25ScW1YeHdyZXBqM2hQelFNbkxvSDNHUmZwY2xNV01yUkRwMTI0U2F3VVU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSV84TWJlTGpXZlpXTXE5Qnc0anFxX2I4Tk4xYlB2M0FlclBrcGhZcU4xb1haMDRmazBkVnZqeG1UR3o0a2E1a25ScW1YeHdyZXBqM2hQelFNbkxvSDNHUmZwY2xNV01yUkRwMTI0U2F3VVU?oc=5\" target=\"_blank\">מניית מור WM (!) אג\"ח</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-04T18:30:15.000Z",
+  "fetched": "2026-12-05T03:03:21.370Z",
+  "fromCloud": "2026-12-05T0303.json"
+ },
+ {
   "id": "7d09e19a96d991d7",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -2198,6 +2209,17 @@
   "date": "2026-12-04T17:03:00.000Z",
   "fetched": "2026-12-04T17:33:13.826Z",
   "fromCloud": "2026-12-04T1733.json"
+ },
+ {
+  "id": "5a6bf91006588098",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "American Drive Acquisition Company (ADAC) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMGZKZ3l3andSQVUyLXQtMVA0amVMZFNGcnpkajV1blVobklIMENKNkU1MnJyS1BuaHFGdFNWUjlvY211TVA1NFdOVkw4TlRubWk2RnNBbHMtME1LdV95TlRYSUNLRjJs?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMGZKZ3l3andSQVUyLXQtMVA0amVMZFNGcnpkajV1blVobklIMENKNkU1MnJyS1BuaHFGdFNWUjlvY211TVA1NFdOVkw4TlRubWk2RnNBbHMtME1LdV95TlRYSUNLRjJs?oc=5\" target=\"_blank\">American Drive Acquisition Company (ADAC) Analyst Insights, Price T",
+  "date": "2026-12-04T17:02:32.000Z",
+  "fetched": "2026-12-05T03:03:21.370Z",
+  "fromCloud": "2026-12-05T0303.json"
  },
  {
   "id": "6be321c792d5d3c9",
@@ -7489,159 +7511,5 @@
   "date": "2026-12-04T03:04:00.000Z",
   "fetched": "2026-12-04T04:33:16.472Z",
   "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "b569065997696824",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "יוסי אלמלם - כל הכתבות והמידע הקשורים ליוסי אלמלם - עמוד 2 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdVFFbVBjMGhMM3JNYURKN1hDem00NjZKWlBDVkpoZllyQkNyeG1Idlc2UDBEOWVWc1hUV1ktSmhsVmJlMVFBaUZRQ1RvT2NPVkoycC1JS1ZZVVluNWpv?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdVFFbVBjMGhMM3JNYURKN1hDem00NjZKWlBDVkpoZllyQkNyeG1Idlc2UDBEOWVWc1hUV1ktSmhsVmJlMVFBaUZRQ1RvT2NPVkoycC1JS1ZZVVluNWpv?oc=5\" target=\"_blank\">יוסי אלמלם - כל הכתבות והמידע הקשורים ליוסי אלמלם - עמוד 2</a>&nbsp;&nbsp;<font",
-  "date": "2026-12-04T03:00:08.000Z",
-  "fetched": "2026-12-04T15:03:12.525Z",
-  "fromCloud": "2026-12-04T1503.json"
- },
- {
-  "id": "334f7cfe97c3c19e",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K12B/A - NovaGold Corp (0001173420) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926134513/0001104659-26-134513-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001104659-26-134513 <b>Size:</b> 1 MB <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T02:53:36.000Z",
-  "fetched": "2026-12-04T11:03:11.331Z",
-  "fromCloud": "2026-12-04T1103.json"
- },
- {
-  "id": "e97d535931f67adb",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "זוהר מימון - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc1RnMWw5UDRkQ2x6alRIYzRNNHR6QU1pVXdzc2EtMFU2cGVzMm9ZVFpQbGk0WTlrWFpKejBZTjg3ZVdFak8zTnRJOGNFdnZqV0hsbWp1Z0hnUmhIUUFSVE9TdTBRUWNfU2ZUZmE4WVdFNGhsV21pZEFPMWJLbmswUmtCQ3J2UUNwdEpldkpBTnU0Zw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOc1RnMWw5UDRkQ2x6alRIYzRNNHR6QU1pVXdzc2EtMFU2cGVzMm9ZVFpQbGk0WTlrWFpKejBZTjg3ZVdFak8zTnRJOGNFdnZqV0hsbWp1Z0hnUmhIUUFSVE9TdTBRUWNfU2ZUZmE4WVdFNGhsV21pZEFPMWJLbmswUmtCQ3J2UUNwdEpldkpBTnU0Zw?oc=5\" target=\"_blank\">זוהר מימו",
-  "date": "2026-12-04T02:53:14.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "27af60c1da46e9c2",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ורד בן דוד - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGVYaFhkWDdtUmx4OXF2TmFaYWluWWFmTUQ4NTRSMklkTTlQaWlqY3I3cTBaNERBZXNqcktXWkxLZUJMSlhROVloblJtVkg1WUU5MzFKU1dhbnpnZHUxbXVENzY2NDVMS0FMV2lFcnE1b3dySmk2ZEM0aFZDYjVsWkhqNy1TRXNZWVFn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGVYaFhkWDdtUmx4OXF2TmFaYWluWWFmTUQ4NTRSMklkTTlQaWlqY3I3cTBaNERBZXNqcktXWkxLZUJMSlhROVloblJtVkg1WUU5MzFKU1dhbnpnZHUxbXVENzY2NDVMS0FMV2lFcnE1b3dySmk2ZEM0aFZDYjVsWkhqNy1TRXNZWVFn?oc=5\" target=\"_blank\">ורד בן דוד</a>&nbsp",
-  "date": "2026-12-04T02:53:14.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "b96fdec2376c4808",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "קבוצת פילת - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGpLNENDUEgzV3dPVWt3cUlmLU82SnVnaVc0UHpJZWlTTkw0MFI4UnJIUXdON1VKNGZiaXNWdWFHZ1o1dWdwSjctanZFSUNRbV9oUWZDeWFhQ201RzVaZF9LWVV6QlJKSUJROUhUVFgxNnpnVFhTVi0yYWtpOVFpS3B6TXVnU0tLbHdkZjk2RzZfZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGpLNENDUEgzV3dPVWt3cUlmLU82SnVnaVc0UHpJZWlTTkw0MFI4UnJIUXdON1VKNGZiaXNWdWFHZ1o1dWdwSjctanZFSUNRbV9oUWZDeWFhQ201RzVaZF9LWVV6QlJKSUJROUhUVFgxNnpnVFhTVi0yYWtpOVFpS3B6TXVnU0tLbHdkZjk2RzZfZw?oc=5\" target=\"_blank\">קבוצת פיל",
-  "date": "2026-12-04T02:53:14.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "580f2e1467dc07fb",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "אלי אנוך - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHNLZDM0RW4weklPTUpETHBVZ2lMSUpDc1J3UXJrMWRvdS1oTTJwY1RuR3hWS2F3SGFncEFOUGo0UFdkcFEwMm9jSjNxTHZ1LTVYWm9VZ2JybWdjT19meUN1MmxDYkVKSlVSVk1ULWFwNDJRcENjZmI3eWR3SW54RjBR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHNLZDM0RW4weklPTUpETHBVZ2lMSUpDc1J3UXJrMWRvdS1oTTJwY1RuR3hWS2F3SGFncEFOUGo0UFdkcFEwMm9jSjNxTHZ1LTVYWm9VZ2JybWdjT19meUN1MmxDYkVKSlVSVk1ULWFwNDJRcENjZmI3eWR3SW54RjBR?oc=5\" target=\"_blank\">אלי אנוך</a>&nbsp;&nbsp;<font c",
-  "date": "2026-12-04T02:53:14.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "226803471d6a9701",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "TBC Wealth Management - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YcGZ6SkVZQXluVE8wNUJPNEhBLWdIa1E2eS01MUt5NS02cTVtQjhxVkZmWGxjZ0NHNkgwcnNuMFZldmxnZi1OOEIzZm1lWjlTRmdTMnVnN3dURUtJS21jS0xpWTc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YcGZ6SkVZQXluVE8wNUJPNEhBLWdIa1E2eS01MUt5NS02cTVtQjhxVkZmWGxjZ0NHNkgwcnNuMFZldmxnZi1OOEIzZm1lWjlTRmdTMnVnN3dURUtJS21jS0xpWTc?oc=5\" target=\"_blank\">TBC Wealth Management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">כלכליסט</font",
-  "date": "2026-12-04T02:53:13.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "6aee8d1f4ea161ba",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "שירה ספטר - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUllqekJpSmlCd18xaFZWd0xld1dGX2tyNXVHcERRSGo2cHlydzhiTmJLQVF0a0lOVTdYd2JFZnVxR29iWmxXU2MwVmpmWGNWQ0FWb0lubXdKbjdFRlBHdC1OVlhjRW5BVzQ3LW5FMWdjZjg1QTVZVWZKd1poMDNZcTFNdENGQjZlbmc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNUllqekJpSmlCd18xaFZWd0xld1dGX2tyNXVHcERRSGo2cHlydzhiTmJLQVF0a0lOVTdYd2JFZnVxR29iWmxXU2MwVmpmWGNWQ0FWb0lubXdKbjdFRlBHdC1OVlhjRW5BVzQ3LW5FMWdjZjg1QTVZVWZKd1poMDNZcTFNdENGQjZlbmc?oc=5\" target=\"_blank\">שירה ספטר</a>&nbsp;&",
-  "date": "2026-12-04T02:53:13.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "a9c58c9eda40e675",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "גיל פלדמן - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQckhZemRiUGJyNDQ1TlRLTjBSaVRrT1l4aGFFSUpkZU95U2tKMVpIamk0czEwRDIxeENIN1BFemdkVWdya0JtZ0ZtUWFWZkV6aXdveXNnTWpaZWVEUWw5VDlxdzBZdnQ1NHpCNUlpZllhRHY3ODh2NUlpeUxScjNBWXdYblk0ZXAybGc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQckhZemRiUGJyNDQ1TlRLTjBSaVRrT1l4aGFFSUpkZU95U2tKMVpIamk0czEwRDIxeENIN1BFemdkVWdya0JtZ0ZtUWFWZkV6aXdveXNnTWpaZWVEUWw5VDlxdzBZdnQ1NHpCNUlpZllhRHY3ODh2NUlpeUxScjNBWXdYblk0ZXAybGc?oc=5\" target=\"_blank\">גיל פלדמן</a>&nbsp;&",
-  "date": "2026-12-04T02:53:12.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "a7a658816c5bbbd2",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "רווה-רביד פמילי אופיס - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaFliNmtLN1ZJbWNoV3dNSEd2TnAwekZha0hUb0JOd1hPdlV6cWdxSy1QOXNyUExQNUMzeEwtTUlWZUxvdVk1eEM2X2xfcWtCbkpxVlEwYXQxZGFXblc0RXZpSnlVc0NsN3l3VGFFUGw3TUo4cDlGWnRQZXdLcHVmdGRpQVg3dnowNVZJTzRET2xnZjhOR3ZCZU13WWYzTTVXMUJQRk5FSXBDOEJuQVlYZ0dzQTNMR0luM2hkMGNWNVg5UGk1dDBlMFFNQm83Y1RJVzJLTnFQbVlQc1Nk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaFliNmtLN1ZJbWNoV3dNSEd2TnAwekZha0hUb0JOd1hPdlV6cWdxSy1QOXNyUExQNUMzeEwtTUlWZUxvdVk1eEM2X2xfcWtCbkpxVlEwYXQxZGFXblc0RXZpSnlVc0NsN3l3VGFFUGw3TUo4cDlGWnRQZXdLcHVmdGRpQVg3dnowNVZJTzRET2xnZjhOR3ZCZU13WWYzTTVXMUJQRk5FSXBDOE",
-  "date": "2026-12-04T02:53:12.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "06a537cd9470fb43",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "עמותת אבני דרך - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdW12T2NrajA3enRRU0JPM0xiNVMtaHI2X0dBOHd6U0E3R25XNUxxeWVwOXdVN0RSUVRsOTF1T3lPTWJfUks0QXRzSmxETF9HNHktVFVONHpJOC1KZkwyX3BHUVRSakZWVTZyRll5cTlDOU9EaXdoclhMSnNuUFpSMF8wZUNVT2NsZDhoQTd5OXZEOXgybjR3UTV0R2tjUy1tNWFIckhvc1FhMG8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdW12T2NrajA3enRRU0JPM0xiNVMtaHI2X0dBOHd6U0E3R25XNUxxeWVwOXdVN0RSUVRsOTF1T3lPTWJfUks0QXRzSmxETF9HNHktVFVONHpJOC1KZkwyX3BHUVRSakZWVTZyRll5cTlDOU9EaXdoclhMSnNuUFpSMF8wZUNVT2NsZDhoQTd5OXZEOXgybjR3UTV0R2tjUy1tNWFIckhvc1FhMG",
-  "date": "2026-12-04T02:51:13.000Z",
-  "fetched": "2026-12-04T04:33:16.472Z",
-  "fromCloud": "2026-12-04T0433.json"
- },
- {
-  "id": "c8713df112f6f0db",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Trump Media: An Expensive Refinancing - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNanNZRHYwSXVJNE1nRkNIQ09NRDN1UnhXdjNfbUMxRTNrbUdGUU8ycFl4bXlHTVZKNlFJVkVKUUxUaGh6YjhjMDJXZ3JwVVVCTGVDdHBFaEFuS256V2VYT0RTWWhndXpMYVdwV2lpTklmRkVnZmZzeHZRY2xJUzlRQlRna0Y4TU0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNanNZRHYwSXVJNE1nRkNIQ09NRDN1UnhXdjNfbUMxRTNrbUdGUU8ycFl4bXlHTVZKNlFJVkVKUUxUaGh6YjhjMDJXZ3JwVVVCTGVDdHBFaEFuS256V2VYT0RTWWhndXpMYVdwV2lpTklmRkVnZmZzeHZRY2xJUzlRQlRna0Y4TU0?oc=5\" target=\"_blank\">Trump Media: An Expensiv",
-  "date": "2026-12-04T02:46:24.000Z",
-  "fetched": "2026-12-04T03:03:11.846Z",
-  "fromCloud": "2026-12-04T0303.json"
- },
- {
-  "id": "1bac6ab902187288",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Cambridge Housing Authority Completes $53.1 Million Acquisition of 91 Apartments from MIT - Boston Real Estate Times",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1hmbzEyZ0RDakZ3ODZCaHlpRTFEYTAzU2ZCTWJyWG1QSU1ldmdrWURReFRob3NqTHd5QVJyZkVucE5yVHNmbnI2c0kzZUR0OG1YRmtoVU5hQWtyWlJOQU1aNDdzSzJTOTJmWmNtNG9rSlI2SWpjN3hnZDR0em5rZWFsbmFCdl9jc0ZTOEswd0FxaWVTVXJtd1pPaVdoaUVnR0owZjdELXY4WnZyZXh2dklKdEYwQS1Ud0ZiZUExb1A?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1hmbzEyZ0RDakZ3ODZCaHlpRTFEYTAzU2ZCTWJyWG1QSU1ldmdrWURReFRob3NqTHd5QVJyZkVucE5yVHNmbnI2c0kzZUR0OG1YRmtoVU5hQWtyWlJOQU1aNDdzSzJTOTJmWmNtNG9rSlI2SWpjN3hnZDR0em5rZWFsbmFCdl9jc0ZTOEswd0FxaWVTVXJtd1pPaVdoaUVnR0owZjdELXY4Wn",
-  "date": "2026-12-04T02:45:29.000Z",
-  "fetched": "2026-12-04T03:03:11.846Z",
-  "fromCloud": "2026-12-04T0303.json"
- },
- {
-  "id": "7c91c2c1448535ce",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Number of shareholders of McKinley Acquisition Corporation – BOATS:MKLY - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdW1VT21IZzZUWlJZODlrdno4VmU1NkNHU20xTHF4Q3Bhb1dvQWZsTFJ3eWtFY1JwLWFxekYyTnF3WWt1QThEcldBZWZrbWt1dUVMMTdtQTc1RXZjbURPZ3lyUU1lRWRxUTNqUjBjNGwwNzdpNlRNSHFFS1pjNGZQZFkxREdlcXEtSWx5QVFlODIzMzJmVTB6RTduNlhvUjVxOGpYVnZB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPdW1VT21IZzZUWlJZODlrdno4VmU1NkNHU20xTHF4Q3Bhb1dvQWZsTFJ3eWtFY1JwLWFxekYyTnF3WWt1QThEcldBZWZrbWt1dUVMMTdtQTc1RXZjbURPZ3lyUU1lRWRxUTNqUjBjNGwwNzdpNlRNSHFFS1pjNGZQZFkxREdlcXEtSWx5QVFlODIzMzJmVTB6RTduNlhvUjVxOGpYVnZB?oc=5\"",
-  "date": "2026-12-04T02:34:04.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
  }
 ]
