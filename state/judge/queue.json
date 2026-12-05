@@ -1,5 +1,16 @@
 [
  {
+  "id": "c0039251164e032c",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "87% שזה מה שיקרה החודש בוול סטריט - ועוד 4 כתבות על המצב בשווקים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566137#utm_source=RSS",
+  "summary": "פילוסופיית ההשקעה שהותיר אחריו וורן באפט, שהלך לעולמו בגיל 96 &bull; מנהל ההשקעות שמשוכנע כי השוק רחוק מירידות בסדר הגודל של התפוצצות בועת הדוט.קום &bull; מה מלמדת ההיסטוריה על ביצועי וול סטריט בחודש דצמבר? &bull; מומחי ההשקעות בוועידת ישראל לעסקים של גלובס סימנו את ההזדמנויות בב",
+  "date": "2026-12-05T13:57:00.000Z",
+  "fetched": "2026-12-05T14:03:11.023Z",
+  "fromCloud": "2026-12-05T1403.json"
+ },
+ {
   "id": "385bf22d7c69e5ff",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -20,6 +31,17 @@
   "date": "2026-12-05T13:49:00.000Z",
   "fetched": "2026-12-05T13:52:08.069Z",
   "fromCloud": "2026-12-05T1352.json"
+ },
+ {
+  "id": "3087c998db659617",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ארמקו הורידה את מחיר הנפט לאסיה לרמה הנמוכה ביותר מאז 2003 לפחות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Nc181RkJ3UlQzd0Q3c0F5dkN2UHVDRElWc3NjeGRLeDlZTHhMWVU4cnhRa3h0M0N3ZG5tQWY3MWpLS0RrYnBrQmxWLTlUSTZvZF9jbFpDRUx2azljX2dzdkZqVUFJQUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Nc181RkJ3UlQzd0Q3c0F5dkN2UHVDRElWc3NjeGRLeDlZTHhMWVU4cnhRa3h0M0N3ZG5tQWY3MWpLS0RrYnBrQmxWLTlUSTZvZF9jbFpDRUx2azljX2dzdkZqVUFJQUE?oc=5\" target=\"_blank\">ארמקו הורידה את מחיר הנפט לאסיה לרמה הנמוכה ביותר מאז 2003 לפחות</a>",
+  "date": "2026-12-05T13:49:00.000Z",
+  "fetched": "2026-12-05T14:03:11.023Z",
+  "fromCloud": "2026-12-05T1403.json"
  },
  {
   "id": "6071fa68ca9434c1",
@@ -64,6 +86,17 @@
   "date": "2026-12-05T12:44:00.000Z",
   "fetched": "2026-12-05T13:33:18.258Z",
   "fromCloud": "2026-12-05T1333.json"
+ },
+ {
+  "id": "4651595416dbe620",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Form 4 Verizon Communications : Anthony T. Skiadas (EVP and CFO) For: 3 December - Investing.com Nigeria",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2VJcUdzLTl6QzhtSXg0RVNmSEZnLWZ0LWNNdlZocjhPbEttV1VyTjZrRzlSRkoxN2M5U1hGUnhReUVDYlNUWENmTW1kdmluM2pucjJ0cXVUaVdyakFqOTVJMWRNbVpvMXBmZTQ5ZmhTbDRCdDgwMW9PeTQ0bkVBNVJFR2sxZV8ydnItWFE2M2NRcnREeVNycGpJTzRxb1hrYTlldUFWODlPZV8yQ0hBVURzMGRFNjRfYlJQZ3M4TE11MnhDdkpSUDBMQVNyMDZCYlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2VJcUdzLTl6QzhtSXg0RVNmSEZnLWZ0LWNNdlZocjhPbEttV1VyTjZrRzlSRkoxN2M5U1hGUnhReUVDYlNUWENmTW1kdmluM2pucjJ0cXVUaVdyakFqOTVJMWRNbVpvMXBmZTQ5ZmhTbDRCdDgwMW9PeTQ0bkVBNVJFR2sxZV8ydnItWFE2M2NRcnREeVNycGpJTzRxb1hrYTlldUFWODlPZV",
+  "date": "2026-12-05T12:35:14.000Z",
+  "fetched": "2026-12-05T14:03:11.023Z",
+  "fromCloud": "2026-12-05T1403.json"
  },
  {
   "id": "968d2e7b88757d52",
@@ -5223,93 +5256,5 @@
   "date": "2026-12-04T14:05:56.000Z",
   "fetched": "2026-12-04T14:33:12.549Z",
   "fromCloud": "2026-12-04T1433.json"
- },
- {
-  "id": "de6fb5e8aca2ad14",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Peace Acquisition to Merge With Lumivance in $315 Million Business Combination - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjltRzJULXpONHhfeGNGZEZZWHMxTk14UjNmN3ZDNlBHZ3h5QzJXb2F6a1dZNHRwRFBEM1RlLWZDdUxnLUk4aU92Y1k1bUh0dF9VVWNnX3BHQ3ljcmpERjJoRTNmcHdGVnY5ZFo4LU82RmJTSDVZYllMRjZSVkE0eXNFS0FkTHFSb09oQ1lCV0s5eEdRcVBqenl5S0ZoclFxaXN4aUV0Z29KLXpmYVNrY2J1ZlkwMm03TW9jS3NZVTVZYTA5LVhYLXUwZzNKUDBvQ05PUnZR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjltRzJULXpONHhfeGNGZEZZWHMxTk14UjNmN3ZDNlBHZ3h5QzJXb2F6a1dZNHRwRFBEM1RlLWZDdUxnLUk4aU92Y1k1bUh0dF9VVWNnX3BHQ3ljcmpERjJoRTNmcHdGVnY5ZFo4LU82RmJTSDVZYllMRjZSVkE0eXNFS0FkTHFSb09oQ1lCV0s5eEdRcVBqenl5S0ZoclFxaXN4aUV0Z29KLX",
-  "date": "2026-12-04T14:03:00.000Z",
-  "fetched": "2026-12-04T14:33:12.549Z",
-  "fromCloud": "2026-12-04T1433.json"
- },
- {
-  "id": "51380f9412992ccc",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "KNOP: Fleet additions and long-term charters strengthen visibility amid refinancing needs - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcl9LY1pjTGlnTF9UNV9qZGstUW14VUZIbEdvSndyR1laSmpPaHhIMzhtWk80ZHVoLXFnLWVZRHBoOEZuTnN0bHZpRndxbWpfM1RoeWFBMXdXT3hSX1dKU0tiM3NTWlhKQW8xWDhxZFVrdGt6NVFNZWU1bzZQbU9aQ3FwamliUW9QbWlQUFM0Z0NPR25OQlhBc3JhczZfYnh2UHpTdGhILWZlVXlIVy1UYWI1ZkdfY2w0UmJockVrdUtNYkNhV2RaYUNmMDIwV3IyRmQ2UzV2VXUxREhydV9LTVQyVmdDS194Q3FTajF1YzdXM2xYZzlzcXEzYTUtZG0y?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQcl9LY1pjTGlnTF9UNV9qZGstUW14VUZIbEdvSndyR1laSmpPaHhIMzhtWk80ZHVoLXFnLWVZRHBoOEZuTnN0bHZpRndxbWpfM1RoeWFBMXdXT3hSX1dKU0tiM3NTWlhKQW8xWDhxZFVrdGt6NVFNZWU1bzZQbU9aQ3FwamliUW9QbWlQUFM0Z0NPR25OQlhBc3JhczZfYnh2UHpTdGhILWZlVX",
-  "date": "2026-12-04T14:02:57.000Z",
-  "fetched": "2026-12-04T15:03:12.525Z",
-  "fromCloud": "2026-12-04T1503.json"
- },
- {
-  "id": "823eff92a49f149e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "IQVIA Announces Acquisition of Quotient Sciences - BioBuzz",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUmh5NFVvSDQtVkNkMWNrbVRzajExT3NCV0NxZmFjbWswNW9oN0lxMm5GZzhKQW1jUmdyUjV2S2U5R1JGcnF1V0UtY3ppb3VPTFE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUmh5NFVvSDQtVkNkMWNrbVRzajExT3NCV0NxZmFjbWswNW9oN0lxMm5GZzhKQW1jUmdyUjV2S2U5R1JGcnF1V0UtY3ppb3VPTFE?oc=5\" target=\"_blank\">IQVIA Announces Acquisition of Quotient Sciences</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BioBuzz</f",
-  "date": "2026-12-04T14:01:16.000Z",
-  "fetched": "2026-12-05T03:33:11.114Z",
-  "fromCloud": "2026-12-05T0333.json"
- },
- {
-  "id": "f6d02c06c4651128",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Peace Acquisition Corp. (0002088626) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055344/0001493152-26-055344-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055344 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T14:00:54.000Z",
-  "fetched": "2026-12-04T14:03:12.145Z",
-  "fromCloud": "2026-12-04T1403.json"
- },
- {
-  "id": "d6c5c635443b506c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Vulcan Infrastructure & Power Inc. (0001844971) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026077338/0001628280-26-077338-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001628280-26-077338 <b>Size:</b> 241 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T13:59:51.000Z",
-  "fetched": "2026-12-04T14:03:12.145Z",
-  "fromCloud": "2026-12-04T1403.json"
- },
- {
-  "id": "72ec6cc4c91ad1f8",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "דוקוסיין מזנקת ב-9% בעקבות העלאת התחזיות והתרחבות פעילות ה-AI - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVEtCQ1BUNy1VQkFoVmNUVjVJR2hGbUp6MXZFT0NXVXRMTHJvdlJyUzlKTzV3WmJrWWY2by1zSGlhT1cycmhDNU9CUWJvSHBtOW1BX00xNm1DV0tTd1ZQSFRpZ1VHZTVmeTBzcHEtTGw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVEtCQ1BUNy1VQkFoVmNUVjVJR2hGbUp6MXZFT0NXVXRMTHJvdlJyUzlKTzV3WmJrWWY2by1zSGlhT1cycmhDNU9CUWJvSHBtOW1BX00xNm1DV0tTd1ZQSFRpZ1VHZTVmeTBzcHEtTGw?oc=5\" target=\"_blank\">דוקוסיין מזנקת ב-9% בעקבות העלאת התחזיות והתרחבות פעילות",
-  "date": "2026-12-04T13:58:00.000Z",
-  "fetched": "2026-12-04T14:33:12.549Z",
-  "fromCloud": "2026-12-04T1433.json"
- },
- {
-  "id": "fa4a8e5c1fbc31ea",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Omega Advisors Advises ZT Automotive on Landmark Acquisition of Five Jack Daniels Dealerships - StreetInsider",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZmt4MmFmN2RvX1hrc1dXczd2M3g2cXN0d1RHNDJBQ1VJcHE0ODRkdVVQNk1CdVBoZEVaN05nT1cxbXMzUWR0ZmJFZEF4V0FBMXphR21JRjZIOVE1UlIwRzBSaUxMdHhfMjI2b1F4NkRuNmctOEhQa3lXYmZ0bGhDeTdxd1JhTmhjNzZEaUJDeVZGdFhHTk9sdFd0ZkdnYjhmMm8wcldwRHdxcDN5Tmd5bVRja3hCUWtJQmVFMmtLSWRnLS1BUjBGRGlPY01IdmcwR1czTEtVR1MwemxqUzJ4dkl3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZmt4MmFmN2RvX1hrc1dXczd2M3g2cXN0d1RHNDJBQ1VJcHE0ODRkdVVQNk1CdVBoZEVaN05nT1cxbXMzUWR0ZmJFZEF4V0FBMXphR21JRjZIOVE1UlIwRzBSaUxMdHhfMjI2b1F4NkRuNmctOEhQa3lXYmZ0bGhDeTdxd1JhTmhjNzZEaUJDeVZGdFhHTk9sdFd0ZkdnYjhmMm8wcldwRHdxcD",
-  "date": "2026-12-04T13:56:27.000Z",
-  "fetched": "2026-12-04T14:03:12.145Z",
-  "fromCloud": "2026-12-04T1403.json"
- },
- {
-  "id": "548be16c79ccd328",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Calviks completes the acquisition of Safe Bemanning AS - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTI5Sm1BN0Y3Z2NMaXJ1dnVVWF90SzBaN3RRN3VFMUNkMS0xNTF6NjJHdHRvU056WEc2N21wMldTMDQzeENWSC05WGxqR0NvVkhtOUZ5RGkzQVo5SG82a1E5clkybGFsTmYzamFPTXhkYjhoZU03b0QxRzdqUFpRNUViVm8tMVZPLXJzR0NiLXVYVmJFU2VsdXlGRjdpOG5laWszTktUcVhTdEQzQ3ZXcUtGWXNiSEp0TFdVNA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTI5Sm1BN0Y3Z2NMaXJ1dnVVWF90SzBaN3RRN3VFMUNkMS0xNTF6NjJHdHRvU056WEc2N21wMldTMDQzeENWSC05WGxqR0NvVkhtOUZ5RGkzQVo5SG82a1E5clkybGFsTmYzamFPTXhkYjhoZU03b0QxRzdqUFpRNUViVm8tMVZPLXJzR0NiLXVYVmJFU2VsdXlGRjdpOG5laWszTktUcVhTdE",
-  "date": "2026-12-04T13:55:00.000Z",
-  "fetched": "2026-12-04T15:33:26.202Z",
-  "fromCloud": "2026-12-04T1533.json"
  }
 ]
