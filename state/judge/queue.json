@@ -22,6 +22,17 @@
   "fromCloud": "2026-12-05T2150.json"
  },
  {
+  "id": "60dc95c6c9dd88c8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vivmark residential CFO sells $963,900 in common shares - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHljeVR1MmV4eHNDa0xDZFVWX3p2ZkVPZGRYQnBWUXdLMHN2ZHMwS21oWEJrX05SUmxwejZSOFd2T2lfVFJBTVNhQUdQZUlzaU0xcUJUQkpKbE9jazFkYTJCRGpBNEdiSUZZZGdYaWlzSm9SQVdPQlFPOHEza09KbkQ1WHVIYTVoc0JidHVuSEdWTzYyS2tLamdHNHdDa1BIM0tFWjBySjRqZkRZeGd6NWRZUG9KLXRjb3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHljeVR1MmV4eHNDa0xDZFVWX3p2ZkVPZGRYQnBWUXdLMHN2ZHMwS21oWEJrX05SUmxwejZSOFd2T2lfVFJBTVNhQUdQZUlzaU0xcUJUQkpKbE9jazFkYTJCRGpBNEdiSUZZZGdYaWlzSm9SQVdPQlFPOHEza09KbkQ1WHVIYTVoc0JidHVuSEdWTzYyS2tLamdHNHdDa1BIM0tFWjBySjRqZk",
+  "date": "2026-12-05T21:44:18.000Z",
+  "fetched": "2026-12-05T22:03:11.847Z",
+  "fromCloud": "2026-12-05T2203.json"
+ },
+ {
   "id": "77c1b0c706eca3f3",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -42,6 +53,17 @@
   "date": "2026-12-05T21:38:00.000Z",
   "fetched": "2026-12-05T21:50:59.604Z",
   "fromCloud": "2026-12-05T2150.json"
+ },
+ {
+  "id": "67a02f4dd1652154",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+  "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+  "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+  "date": "2026-12-05T21:31:08.000Z",
+  "fetched": "2026-12-05T22:03:11.847Z",
+  "fromCloud": "2026-12-05T2203.json"
  },
  {
   "id": "8462e2e1ce4e7e47",
@@ -691,6 +713,17 @@
   "date": "2026-12-05T17:11:40.000Z",
   "fetched": "2026-12-05T21:33:14.788Z",
   "fromCloud": "2026-12-05T2133.json"
+ },
+ {
+  "id": "56ba4f41a0d61bf0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Form 4 Boston Scientific Corp: Jonathan Monson (EVP and CFO) For: 1 December - Investing.com Australia",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUp0aXdaWFhTdm1PLWxOaHNkTHJJa25ackFDSnpGaXZ1WkdSYVJqR2J5Y0xPNTBIUHVjYW1KcDI5cWRybXBULTdWM2Y5VE80OTB2bkVDNTBWUmdpZG9zdWNTbmNBR1B2eVZfcDdlZ0lGakRjV0FmMjRPcVRjSnhobnZ2N1I0Rjg1VXdmeHo3VVhCR1hmeWJ6QU91M0QwWWUxNXYta1Z6ZGxPcGEtOFB6aTlSanpXV1ljSnZRZktuem1MRTQ0X3V5MVdkS1ZiZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUp0aXdaWFhTdm1PLWxOaHNkTHJJa25ackFDSnpGaXZ1WkdSYVJqR2J5Y0xPNTBIUHVjYW1KcDI5cWRybXBULTdWM2Y5VE80OTB2bkVDNTBWUmdpZG9zdWNTbmNBR1B2eVZfcDdlZ0lGakRjV0FmMjRPcVRjSnhobnZ2N1I0Rjg1VXdmeHo3VVhCR1hmeWJ6QU91M0QwWWUxNXYta1Z6ZGxPcG",
+  "date": "2026-12-05T17:11:34.000Z",
+  "fetched": "2026-12-05T22:03:11.847Z",
+  "fromCloud": "2026-12-05T2203.json"
  },
  {
   "id": "e062e5978ec648bf",
@@ -4629,170 +4662,5 @@
   "date": "2026-12-04T22:06:00.000Z",
   "fetched": "2026-12-05T13:33:18.258Z",
   "fromCloud": "2026-12-05T1333.json"
- },
- {
-  "id": "203aeecf0a469653",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - KUSTOM ENTERTAINMENT, INC. (0001342958) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226055441/0001493152-26-055441-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055441 <b>Size:</b> 286 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
-  "date": "2026-12-04T22:03:20.000Z",
-  "fetched": "2026-12-05T07:33:11.317Z",
-  "fromCloud": "2026-12-05T0733.json"
- },
- {
-  "id": "dea82c4873d13256",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "גזית גלוב - כל הכתבות והמידע הקשורים לגזית גלוב - עמוד 55 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSy1FN3IxaUlmSmtQcTROa0d1d2puSVdRRjYtcVo3NEM1bTZhdFNSclc1NmM4cDhHS2NoMmo1MzM3Y1Q2XzJfeGZPVzJyd0I5ZDUxNi14SDF5d01ERlJnNg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSy1FN3IxaUlmSmtQcTROa0d1d2puSVdRRjYtcVo3NEM1bTZhdFNSclc1NmM4cDhHS2NoMmo1MzM3Y1Q2XzJfeGZPVzJyd0I5ZDUxNi14SDF5d01ERlJnNg?oc=5\" target=\"_blank\">גזית גלוב - כל הכתבות והמידע הקשורים לגזית גלוב - עמוד 55</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-04T22:02:27.000Z",
-  "fetched": "2026-12-05T06:33:21.163Z",
-  "fromCloud": "2026-12-05T0633.json"
- },
- {
-  "id": "f197bbf41f2de9e2",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Microbot Medical Inc. (0000883975) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/883975/000149315226055439/0001493152-26-055439-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001493152-26-055439 <b>Size:</b> 201 KB <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T22:02:06.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "a006b20da1a1d9fe",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - SLM Student Loan Trust 2003-7 (0001321755) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1321755/000114036126047048/0001140361-26-047048-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001140361-26-047048 <b>Size:</b> 698 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T22:00:37.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "cf61011abfccad8e",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Microvast Holdings, Inc. (0001760689) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1760689/000094787126001083/0000947871-26-001083-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0000947871-26-001083 <b>Size:</b> 203 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T22:00:33.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "b0d18d36ef038ce8",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Viant Technology Inc. (0001828791) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1828791/000182879126000093/0001828791-26-000093-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001828791-26-000093 <b>Size:</b> 171 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-04T22:00:20.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "f609db3db31af367",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - TuHURA Biosciences, Inc./NV (0001498382) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1498382/000119312526488503/0001193125-26-488503-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001193125-26-488503 <b>Size:</b> 169 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-04T22:00:14.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "9de0db8dc9d426d2",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-  "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-  "summary": "Chip group says it is ‘unable to file’ its 10-Q report for the three-month period ended October 25",
-  "date": "2026-12-04T21:59:59.000Z",
-  "fetched": "2026-12-04T22:33:20.917Z",
-  "fromCloud": "2026-12-04T2233.json"
- },
- {
-  "id": "54b2db1c7f316999",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Bluerock Acquisition Corp. (0002081532) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126937/0001213900-26-126937-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0001213900-26-126937 <b>Size:</b> 311 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibit",
-  "date": "2026-12-04T21:59:44.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "24f58ef351ed44a4",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "רני רהב - כל הכתבות והמידע הקשורים לרני רהב - עמוד 8 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUF9LU2JPb3JGNm4yOXZ4X3dmWUZlZThLRktWLVhlOXBMRE1xeFlHcDFOSWxzY0d1dm1pRDNEbWJudGRpUGUtOXlQcDJYWnNNSS0zblhkSk92YjgyTWM0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUF9LU2JPb3JGNm4yOXZ4X3dmWUZlZThLRktWLVhlOXBMRE1xeFlHcDFOSWxzY0d1dm1pRDNEbWJudGRpUGUtOXlQcDJYWnNNSS0zblhkSk92YjgyTWM0?oc=5\" target=\"_blank\">רני רהב - כל הכתבות והמידע הקשורים לרני רהב - עמוד 8</a>&nbsp;&nbsp;<font color",
-  "date": "2026-12-04T21:59:03.000Z",
-  "fetched": "2026-12-05T03:33:11.114Z",
-  "fromCloud": "2026-12-05T0333.json"
- },
- {
-  "id": "35fe155f20b5f048",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Franklin BSP Real Estate Debt, Inc. (0002035428) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2035428/000203542826000076/0002035428-26-000076-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-04 <b>AccNo:</b> 0002035428-26-000076 <b>Size:</b> 151 KB <br>Item 3.02: Unregistered Sales of Equity Securities",
-  "date": "2026-12-04T21:58:16.000Z",
-  "fetched": "2026-12-04T22:03:12.902Z",
-  "fromCloud": "2026-12-04T2203.json"
- },
- {
-  "id": "fe3346ae8b920829",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Speeders Car Wash opens second Waterbury site after 2026 acquisition - Professional Carwashing & Detailing",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2Q1pLU09hNFRiZTNKZmdSUU1OV21DZVZtdUN2b3pNd2k1RXlfRjRaREhYNTdUVENianFKTy0wU0VERkdFRFlwQWtva3NjNzhaQ2huZElPc3htbDJtTlUzMHhKeHdjZlFsZWJfRG5RYUJvQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA2Q1pLU09hNFRiZTNKZmdSUU1OV21DZVZtdUN2b3pNd2k1RXlfRjRaREhYNTdUVENianFKTy0wU0VERkdFRFlwQWtva3NjNzhaQ2huZElPc3htbDJtTlUzMHhKeHdjZlFsZWJfRG5RYUJvQQ?oc=5\" target=\"_blank\">Speeders Car Wash opens second Waterbury site after 2",
-  "date": "2026-12-04T21:57:18.000Z",
-  "fetched": "2026-12-04T22:33:20.917Z",
-  "fromCloud": "2026-12-04T2233.json"
- },
- {
-  "id": "6dbbdedeee4dedaf",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "MDA Space completes acquisition of Colorado’s Blue Canyon Technologies - ColoradoBiz",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHZhVy1BMDcza2pocHBaNW96QTN1ZTlDUU13MWFGODFaelEwcVlrUHA0MlRRcWZzaUc3dGRHNmVUcHVDRDdJYTZ1eXJteXdlY2l2d0pxbXN0cWVmSmJ5MUFvMFQ5VGRiZjViYzN5Rzl5RzJKQ2FvLUpXZnRSSFBFdTBVaw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHZhVy1BMDcza2pocHBaNW96QTN1ZTlDUU13MWFGODFaelEwcVlrUHA0MlRRcWZzaUc3dGRHNmVUcHVDRDdJYTZ1eXJteXdlY2l2d0pxbXN0cWVmSmJ5MUFvMFQ5VGRiZjViYzN5Rzl5RzJKQ2FvLUpXZnRSSFBFdTBVaw?oc=5\" target=\"_blank\">MDA Space completes acquisiti",
-  "date": "2026-12-04T21:56:15.000Z",
-  "fetched": "2026-12-04T22:33:20.917Z",
-  "fromCloud": "2026-12-04T2233.json"
- },
- {
-  "id": "91912a5723a1b398",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TCGX Acquisition II Reports $100 Million IPO Proceeds Held in Trust - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDFDLXJHMG55THRaaTB0Q3pYWS0teTdObW9RbUFQemtnZGdJNy1DRFQ4NVN1X2IzU3VSME9GMW5vaDA3SU9IcjN3cDJaelRlTjM0OHlnQWYyb092YmFZb1JEUE15ZUlYd2lTamR2QWJhT3BIOHRhVllOWDRXN2FFNHJOeGhUMW1laVZZSGt4T0VqeXY3Y3V6VmVKMENXZElNYkYzV2pOcm85eGhXT2hWTDdxZDlzTGl0dVQ5NFYtOVJnbnNrMjV3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDFDLXJHMG55THRaaTB0Q3pYWS0teTdObW9RbUFQemtnZGdJNy1DRFQ4NVN1X2IzU3VSME9GMW5vaDA3SU9IcjN3cDJaelRlTjM0OHlnQWYyb092YmFZb1JEUE15ZUlYd2lTamR2QWJhT3BIOHRhVllOWDRXN2FFNHJOeGhUMW1laVZZSGt4T0VqeXY3Y3V6VmVKMENXZElNYkYzV2pOcm85eG",
-  "date": "2026-12-04T21:53:00.000Z",
-  "fetched": "2026-12-04T23:30:08.805Z",
-  "fromCloud": "2026-12-04T2330.json"
- },
- {
-  "id": "978e352c1fef47d1",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "רכב חשמלי משומש: הזדמנות עם אותיות קטנות, ירידת ערך, סיכונים, הסוללה ושבע בדיקות לפני קנייה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fa290WVRYSVpyWkswTG9HMmVvYzdLVmM1NkJFbk9MdVhLWVFBd3l0RVNmQUVORUQ2T09mTUJHQnNNYjA0UDVCS0JGakJoRHZpYlloY3JhYVBkZGY5d3dOZDR4TWtpTmE0VHZxY2M4ZkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fa290WVRYSVpyWkswTG9HMmVvYzdLVmM1NkJFbk9MdVhLWVFBd3l0RVNmQUVORUQ2T09mTUJHQnNNYjA0UDVCS0JGakJoRHZpYlloY3JhYVBkZGY5d3dOZDR4TWtpTmE0VHZxY2M4ZkE?oc=5\" target=\"_blank\">רכב חשמלי משומש: הזדמנות עם אותיות קטנות, ירידת ערך, סיכ",
-  "date": "2026-12-04T21:52:48.000Z",
-  "fetched": "2026-12-05T07:03:11.852Z",
-  "fromCloud": "2026-12-05T0703.json"
  }
 ]
