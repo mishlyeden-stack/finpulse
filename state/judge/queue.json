@@ -1,5 +1,16 @@
 [
  {
+  "id": "3a350d24527012a9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bombardier Completes Mitsubishi Factory Acquisition - Aero-News Network",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1VSQ193Wk5GdHM5QXg2dUxlY3g4LTEteW16bEZWV1ZwbDVnYXNSdzMyazVsSlNiazBJSE43N2s5ZDg4YlZ5cFBHNkVvQ1lLb1haVldzbGljSGlfWWxIazZvSktLQjNiS2RRQ21BNFJOR2lyem5iNkNfLTJUcEhTaEg3ejIzZGRkbUZ1TG1VSURpRnBRZVlr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1VSQ193Wk5GdHM5QXg2dUxlY3g4LTEteW16bEZWV1ZwbDVnYXNSdzMyazVsSlNiazBJSE43N2s5ZDg4YlZ5cFBHNkVvQ1lLb1haVldzbGljSGlfWWxIazZvSktLQjNiS2RRQ21BNFJOR2lyem5iNkNfLTJUcEhTaEg3ejIzZGRkbUZ1TG1VSURpRnBRZVlr?oc=5\" target=\"_blank\">Bom",
+  "date": "2026-12-05T05:01:11.000Z",
+  "fetched": "2026-12-05T05:03:11.874Z",
+  "fromCloud": "2026-12-05T0503.json"
+ },
+ {
   "id": "6fafef463a6922d4",
   "source": "Financial Times",
   "group": "global-press",
@@ -31,6 +42,17 @@
   "date": "2026-12-05T03:41:59.000Z",
   "fetched": "2026-12-05T04:33:10.827Z",
   "fromCloud": "2026-12-05T0433.json"
+ },
+ {
+  "id": "c31e72c36ea858ec",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Enterprise value to EBITDA forward of McKinley Acquisition Corporation – NASDAQ:MKLYR - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXdjNktKdjFab0pQZzNGSGl6eVA1T0VBdjZUaWdlZFRLS0t4emtPbUFGQ1NvMEk4STZiN2Z5QVRIZmx4TnNObkNMV2VxclRDcUc1YU54M3dLLUFaRjNpcmpHY3VnZ3hzbU1QdFZvMF94NjBkMVZrcUEwWlNlS1dKQ0dEeG9IS1B4dzlTamlVVFJ3YVR6SGlHci1ub0p3WEY2c241a0tKQThrcEc2eDEw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXdjNktKdjFab0pQZzNGSGl6eVA1T0VBdjZUaWdlZFRLS0t4emtPbUFGQ1NvMEk4STZiN2Z5QVRIZmx4TnNObkNMV2VxclRDcUc1YU54M3dLLUFaRjNpcmpHY3VnZ3hzbU1QdFZvMF94NjBkMVZrcUEwWlNlS1dKQ0dEeG9IS1B4dzlTamlVVFJ3YVR6SGlHci1ub0p3WEY2c241a0tKQThrcE",
+  "date": "2026-12-05T03:30:15.000Z",
+  "fetched": "2026-12-05T05:03:11.874Z",
+  "fromCloud": "2026-12-05T0503.json"
  },
  {
   "id": "92dafbea98b94ac3",
@@ -275,6 +297,17 @@
   "fromCloud": "2026-12-05T0003.json"
  },
  {
+  "id": "5682895419427a49",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Beyond Discovery Limited – ASX:BYD - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRSNUhLVzg5dnFqejNUc093WUFYRTVJaUxETE1RbU5ETzZQNmJnQmoyRnVYSHAzS2Q5OE5zMmp0cHhrSE1pQWY5TVZRaFdtNVhMemk2aEl3Vl9VQlBDeHZvU25jVnpaTk44VjNGQl9rQW12bXZ1czR1LXJhbzJpaUdtemhQeXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRSNUhLVzg5dnFqejNUc093WUFYRTVJaUxETE1RbU5ETzZQNmJnQmoyRnVYSHAzS2Q5OE5zMmp0cHhrSE1pQWY5TVZRaFdtNVhMemk2aEl3Vl9VQlBDeHZvU25jVnpaTk44VjNGQl9rQW12bXZ1czR1LXJhbzJpaUdtemhQeXc?oc=5\" target=\"_blank\">Free cash flow of Beyond",
+  "date": "2026-12-04T23:36:22.000Z",
+  "fetched": "2026-12-05T05:03:11.874Z",
+  "fromCloud": "2026-12-05T0503.json"
+ },
+ {
   "id": "b06890bfd2f4203c",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -328,6 +361,17 @@
   "date": "2026-12-04T22:54:00.000Z",
   "fetched": "2026-12-04T23:03:11.976Z",
   "fromCloud": "2026-12-04T2303.json"
+ },
+ {
+  "id": "bccd0a805b5f85e1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Silver Pegasus Acquisition Corp. (SPEGR) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcmFqRm1JZnJvX0k1UGxfNmZhamc2YkhtMkYtUW1DbHVMSTFJa05KSjF6dFJWaVI2Unh5RjRXZXpNNmRyckthdDhUMEtwUktSNkFadDNzQVF3Z2c5LUhIZzZtd2ZtMEpPTVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcmFqRm1JZnJvX0k1UGxfNmZhamc2YkhtMkYtUW1DbHVMSTFJa05KSjF6dFJWaVI2Unh5RjRXZXpNNmRyckthdDhUMEtwUktSNkFadDNzQVF3Z2c5LUhIZzZtd2ZtMEpPTVE?oc=5\" target=\"_blank\">Silver Pegasus Acquisition Corp. (SPEGR) Analyst insights, Price",
+  "date": "2026-12-04T22:46:31.000Z",
+  "fetched": "2026-12-05T05:03:11.874Z",
+  "fromCloud": "2026-12-05T0503.json"
  },
  {
   "id": "db64eed1ea0c8ce1",
@@ -394,6 +438,17 @@
   "date": "2026-12-04T22:28:13.000Z",
   "fetched": "2026-12-04T22:33:20.917Z",
   "fromCloud": "2026-12-04T2233.json"
+ },
+ {
+  "id": "efc7575bae754b24",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "StoneBridge Acquisition II Corporation (APAC) Seasonal returns chart - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBQmFBcFBKSzhXcnB2cnE1di1NcWRwUDhhalQ5ejBHWTZzZUxfbG1Yajg3WFYybFB6M2xTZHdIMzU1Nm9rZ2hCcnpfdm85WmFqTklKeTlXdlR4Z0hBQXN1LUd3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBQmFBcFBKSzhXcnB2cnE1di1NcWRwUDhhalQ5ejBHWTZzZUxfbG1Yajg3WFYybFB6M2xTZHdIMzU1Nm9rZ2hCcnpfdm85WmFqTklKeTlXdlR4Z0hBQXN1LUd3?oc=5\" target=\"_blank\">StoneBridge Acquisition II Corporation (APAC) Seasonal returns chart</a>&nb",
+  "date": "2026-12-04T22:27:48.000Z",
+  "fetched": "2026-12-05T05:03:11.874Z",
+  "fromCloud": "2026-12-05T0503.json"
  },
  {
   "id": "46c22003e7a8f9b3",
@@ -6752,258 +6807,5 @@
   "date": "2026-12-04T05:04:12.000Z",
   "fetched": "2026-12-04T05:33:21.458Z",
   "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "941496d0e553c51b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Bevi’s CFO Has an ‘Adulting’ Plan for Growth - The Daily Upside",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2l6QjluLTNDX3o0Z3lvck0yYWZka0ROZWF6SzdBT0lGV1ZoZjd1VWozX3ZoNEZONTNwMC1CRzhJS2NfTUhNY2dSZVl3TmZnUkZTSDY0dG9OM0NUWVd3LWJYejJNS3pzS2VQQmtxa2d6SWdVYnJ0WG1hWUp5Y2QxY1N0RnNDdC13X213WFY3SDhnX3JxRUc4QTBzZWM4QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOT2l6QjluLTNDX3o0Z3lvck0yYWZka0ROZWF6SzdBT0lGV1ZoZjd1VWozX3ZoNEZONTNwMC1CRzhJS2NfTUhNY2dSZVl3TmZnUkZTSDY0dG9OM0NUWVd3LWJYejJNS3pzS2VQQmtxa2d6SWdVYnJ0WG1hWUp5Y2QxY1N0RnNDdC13X213WFY3SDhnX3JxRUc4QTBzZWM4QQ?oc=5\" target=\"_",
-  "date": "2026-12-04T05:02:19.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "3f0765d8b45b20a9",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-  "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-  "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-  "date": "2026-12-04T05:00:23.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "9e7ec3132327394a",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Gold has taken a turn for the weird",
-  "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-  "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
-  "date": "2026-12-04T05:00:13.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "0d7388c730df94b7",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
-  "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-  "summary": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
-  "date": "2026-12-04T05:00:13.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "e9620ae6cb883c5d",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Turkey’s double standard on justice",
-  "link": "https://www.ft.com/content/fb83091f-46f0-49b0-b842-47429b89e0d7",
-  "summary": "Erdoğan’s government acts quickly to target its political opponents and slowly when faced with a genuine financial scandal",
-  "date": "2026-12-04T05:00:13.000Z",
-  "fetched": "2026-12-04T11:03:11.331Z",
-  "fromCloud": "2026-12-04T1103.json"
- },
- {
-  "id": "070c4df68d3c6d65",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "US doubles down on threats to major shipping nations over carbon tax",
-  "link": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
-  "summary": "Talks over proposal to cut emissions likely to end inconclusively at International Maritime Organization talks",
-  "date": "2026-12-04T05:00:13.000Z",
-  "fetched": "2026-12-04T11:03:11.331Z",
-  "fromCloud": "2026-12-04T1103.json"
- },
- {
-  "id": "3a1c9d876efa9592",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "The German machinery exporter caught in a Kremlin money laundering scheme",
-  "link": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1",
-  "summary": "A small business near Frankfurt was among hundreds of western groups whose customers used the now-sanctioned Russian payment provider A7",
-  "date": "2026-12-04T05:00:05.000Z",
-  "fetched": "2026-12-04T11:33:13.683Z",
-  "fromCloud": "2026-12-04T1133.json"
- },
- {
-  "id": "9038bb02634dab64",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "The incredible inefficiency of global trade",
-  "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-  "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
-  "date": "2026-12-04T05:00:04.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "e81a3b259b8ed3dc",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Peter Thiel’s Europe defence footprint highlights sovereignty paradox",
-  "link": "https://www.ft.com/content/ded3df21-03d4-413e-a001-82401ae2240b?syn-25a6b1a6=1",
-  "summary": "Entrepreneur has become an important backer of the continent’s ambitions through his direct or indirect investment stakes",
-  "date": "2026-12-04T05:00:04.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "f73334e8ccb9bbb5",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Google data centres in Saudi Arabia buy political violence cover",
-  "link": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
-  "summary": "Insurance prices surge in Gulf countries as repair bills expected to exceed $200bn",
-  "date": "2026-12-04T05:00:04.000Z",
-  "fetched": "2026-12-04T06:03:22.813Z",
-  "fromCloud": "2026-12-04T0603.json"
- },
- {
-  "id": "3f4e3d129f718872",
-  "source": "ynet כלכלה",
-  "group": "israel-press",
-  "title": "״אמרתי לשר את מה שחשבתי. כשהתקשורת חיפשה אותי, כיביתי את הטלפון״",
-  "link": "https://www.ynet.co.il/economy/article/byqupok1qe",
-  "summary": "מילדה בת 4 שעלתה לארץ עם מחברת חלומות, לעורכת דין מוערכת ובולטת, שהקימה משרד מצליח, יצרה תקדימים משפטיים והשמיעה את קולה מול שרים ומקבלי החלטות ביטחוניות. עו״ד ומגשרת אנה פולישוק־קוסא בנתה לעצמה דרך שלא הייתה לה מפה. כעת היא מדברת על מחיר ההצלחה, על הכישרון לזהות את מה שאחרים מחמ",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "001bbcc1f3df8d3f",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "״העובד האנושי הופך לסוג של חותמת גומי״: מקצועות ההייטק של 2027 - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Zd081SUtmR3UyTW5oWFV5SWg3V3BDblZLTlV2aE5aTUpSeFFOSzF3c3l6QmxDTXg3Q2RHOTUtZE9yQU44YXNvVkJ3OFk2ZmNLLVZWb0U3M0hIRnd1dVoxS3RuR19odmw4X2VN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5Zd081SUtmR3UyTW5oWFV5SWg3V3BDblZLTlV2aE5aTUpSeFFOSzF3c3l6QmxDTXg3Q2RHOTUtZE9yQU44YXNvVkJ3OFk2ZmNLLVZWb0U3M0hIRnd1dVoxS3RuR19odmw4X2VN?oc=5\" target=\"_blank\">״העובד האנושי הופך לסוג של חותמת גומי״: מקצועות ההייטק של 2027<",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "cd2bc4e6f5c7335b",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "הנעה כפולה זה לא מספיק: האם רכבי השטח הסיניים עוברים את מבחן הנגב? - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtM3VSSklyQkVPbWNCN2Rmd0pZLUNlaVBMbEZ5dURtcTRqeUtGYlA4MUJRVVVFTWFQdnBFdFpaVlozSW9YOUw1QXhVTEFuZUhoQW5hbmQ5WDlBaXJIdk1HSmE5WkVNd2ZpeU51ZDJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBtM3VSSklyQkVPbWNCN2Rmd0pZLUNlaVBMbEZ5dURtcTRqeUtGYlA4MUJRVVVFTWFQdnBFdFpaVlozSW9YOUw1QXhVTEFuZUhoQW5hbmQ5WDlBaXJIdk1HSmE5WkVNd2ZpeU51ZDJ3?oc=5\" target=\"_blank\">הנעה כפולה זה לא מספיק: האם רכבי השטח הסיניים עוברים את מבח",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "b3a2e2a6e4ad669e",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "כשהמשרד הוא הסוואנה: האנשים שמתפרנסים מאיתור חיות בר - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSnlIYVhzRkRTSjVvT3Q3ZXZSVjNwRF83MWVRSmo3TlZpTzExbmhhN01CRFhZbjM3Q0dPLTh1YTNSc2FXZFJuVE9CWXhwaUxacVh1MUFwMXBNRHBMTjlTU1JObWRNLUd4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSnlIYVhzRkRTSjVvT3Q3ZXZSVjNwRF83MWVRSmo3TlZpTzExbmhhN01CRFhZbjM3Q0dPLTh1YTNSc2FXZFJuVE9CWXhwaUxacVh1MUFwMXBNRHBMTjlTU1JObWRNLUd4?oc=5\" target=\"_blank\">כשהמשרד הוא הסוואנה: האנשים שמתפרנסים מאיתור חיות בר</a>&nbsp;&nbsp",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "5522c42c2dd84339",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "חזרנו לשיחות הראשונות שלנו עם ChatGPT - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0V1lJLUxZWWgtZC04M1ZORFBfQlFJQU1GVERYVmZxNGg4QXpPNGI4Vi1raHdLQnpydzNCZURzQ0FHdVlrMWxMallKUlhaYzhmVjcxRk5LODU0eEdyUGNvQThSX3hlcmx3S21N?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFA0V1lJLUxZWWgtZC04M1ZORFBfQlFJQU1GVERYVmZxNGg4QXpPNGI4Vi1raHdLQnpydzNCZURzQ0FHdVlrMWxMallKUlhaYzhmVjcxRk5LODU0eEdyUGNvQThSX3hlcmx3S21N?oc=5\" target=\"_blank\">חזרנו לשיחות הראשונות שלנו עם ChatGPT</a>&nbsp;&nbsp;<font colo",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "17e9763e1c451c5a",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "האם שרת האוצר הבאה תשאיר את מהרן בתפקידו?\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBseVd4b3J0UXRmMmNMRVEtUF9JYTdvWEl4ZjhHeVJYZWJBbnB0aERIUThoSlhCVC1PV3NPWVo2VnFJbVVtcTJqY3gtSVVlX0VDZDBlOWpSSGdFUzMwenNnSWE0dmxkRUIw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBseVd4b3J0UXRmMmNMRVEtUF9JYTdvWEl4ZjhHeVJYZWJBbnB0aERIUThoSlhCVC1PV3NPWVo2VnFJbVVtcTJqY3gtSVVlX0VDZDBlOWpSSGdFUzMwenNnSWE0dmxkRUIw?oc=5\" target=\"_blank\">האם שרת האוצר הבאה תשאיר את מהרן בתפקידו?\"</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "efcae022293fe6aa",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "סיכום השבוע: חמש הכתבות שהכי אהבתם בכלכליסט - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MWpDMHBZdi1ET2pXa1lhYnpSVWlBQTBQTzdjRFpJN1kwY2NhR1NWaTFwOXZwN2tGQWpqREJBdnBZVFktWDdCbk1uYTYyNjFDY19xTk9ORmVYVXRXSEx6NW1QbUNxeWxT?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MWpDMHBZdi1ET2pXa1lhYnpSVWlBQTBQTzdjRFpJN1kwY2NhR1NWaTFwOXZwN2tGQWpqREJBdnBZVFktWDdCbk1uYTYyNjFDY19xTk9ORmVYVXRXSEx6NW1QbUNxeWxT?oc=5\" target=\"_blank\">סיכום השבוע: חמש הכתבות שהכי אהבתם בכלכליסט</a>&nbsp;&nbsp;<font co",
-  "date": "2026-12-04T05:00:00.000Z",
-  "fetched": "2026-12-04T09:33:11.374Z",
-  "fromCloud": "2026-12-04T0933.json"
- },
- {
-  "id": "09571c42e1bc72b0",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of SIRIOS MINING INC. – OTC:SIRED - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaE1NWDNPeDlfeFM5djN5cVl1dlhjWVQweHYyOVBUTzNVTjNyZzQ2d3V2dWd2SXBvdmVlbEJLUGpUejRFLUYxZ0pPV1U4WExqdjdIV3c5el83dVo2VFQ4ellQN3hJNC1JYjZCQnBfTmVQc3lSX2hnUXBrc3FsUmtocHoyMHg1alF6dXc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQaE1NWDNPeDlfeFM5djN5cVl1dlhjWVQweHYyOVBUTzNVTjNyZzQ2d3V2dWd2SXBvdmVlbEJLUGpUejRFLUYxZ0pPV1U4WExqdjdIV3c5el83dVo2VFQ4ellQN3hJNC1JYjZCQnBfTmVQc3lSX2hnUXBrc3FsUmtocHoyMHg1alF6dXc?oc=5\" target=\"_blank\">Free cash flow of SI",
-  "date": "2026-12-04T04:56:58.000Z",
-  "fetched": "2026-12-04T07:25:52.841Z",
-  "fromCloud": "2026-12-04T0725.json"
- },
- {
-  "id": "f80a28ec74531db5",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Wall Street set to open lower after new AI fears spook investors",
-  "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-  "summary": "Asian markets go into reverse with OpenAI investor SoftBank one of the biggest fallers",
-  "date": "2026-12-04T04:53:58.000Z",
-  "fetched": "2026-12-04T05:33:21.458Z",
-  "fromCloud": "2026-12-04T0533.json"
- },
- {
-  "id": "dbdcce6352494664",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "\"החלטנו לעצור קמפיין טלוויזיה אחרי שבוע, ולהעביר את התקציב לדיגיטל\"",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001566270#utm_source=RSS",
-  "summary": "הפגישה של ניב חורש ויניב פרטוש בגינת המשחקים הולידה מסע משותף לבניית משרד הדיגיטל של קבוצת ראובני פרידן, שכעבור שש שנים מנהל תקציבים בהיקף של 130 מיליון שקל &#8226; בראיון ראשון כמנכ\"לים משותפים הם מספרים איך מתבצעת חלוקת העבודה ביניהם, מה גובה התקציב המינימלי, ואיזו טעות עושים ר",
-  "date": "2026-12-04T04:49:00.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "1aeb916bef94ec7f",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "החל מ-135 אלף שקל: הרכב החדש שיהפוך ללהיט מכירות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001566248#utm_source=RSS",
-  "summary": "הדולפין G החדשה של BYD היא פלאג־אין קטנה אך מרווחת עם טווח של עד 105 ק\"מ על חשמל ומחיר של עירונית בנזין בסיסית &#8226; ככה נראית מכונית סינית שמדירה שינה מהיצרנים האירופים",
-  "date": "2026-12-04T04:48:00.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "bd89327269047781",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "ההימור והמחיר הכלכלי | יהודה שרוני - מעריב",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NWHBQNWFzVFFTNXJPaFBBeW1yTjItbnJ6UFFMaHpWZHdLUVM0alcwQTVNN3EzcEt1bjhTWlRTUDFVRTdYbW5zdXZENmtwTXJVdXNrZk1nRGdrZTNKM2UyTHVUTUc2QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NWHBQNWFzVFFTNXJPaFBBeW1yTjItbnJ6UFFMaHpWZHdLUVM0alcwQTVNN3EzcEt1bjhTWlRTUDFVRTdYbW5zdXZENmtwTXJVdXNrZk1nRGdrZTNKM2UyTHVUTUc2QQ?oc=5\" target=\"_blank\">ההימור והמחיר הכלכלי | יהודה שרוני</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-  "date": "2026-12-04T04:45:02.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
- },
- {
-  "id": "0f33d47902dfdcfd",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "\"ככה לא נראית חברה שמגיעה לבורסה\": איך קרפור הפכה מהבטחה קמעונאית להנפקה מדשדשת?",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001566268#utm_source=RSS",
-  "summary": "לפני שלוש שנים הגיעה לישראל רשת הקמעונאות הגדולה באירופה עם הבטחות גדולות: לשבש את השוק המקומי, לחולל תחרות ולהציף ערך לבעלי המניות &#8226; אלא שבמקום הצלחה נוצצת, קרפור התקשתה להתרומם לאורך השנים. בימים אלו היא בדרך להנפקה בבורסה בשווי צנוע, אך גם המהלך הזה נתקל בקשיים, ובשוק תו",
-  "date": "2026-12-04T04:45:00.000Z",
-  "fetched": "2026-12-04T05:03:13.945Z",
-  "fromCloud": "2026-12-04T0503.json"
  }
 ]
