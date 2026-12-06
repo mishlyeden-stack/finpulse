@@ -11,6 +11,17 @@
   "fromCloud": "2026-12-06T0253.json"
  },
  {
+  "id": "4a6511019bcbe6d1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of ASIA-US Industrial Joint Stock Company – HOSE:AMY - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVNpSzhSV0pmdmI3eWgwZ01rdXRUVkE4eEJvYWwzTVlob1JZWXdfNjdjQmFpMGNqczdJZTBIdjJuWXdmRFVFMXY0UTFjYVpYd18xQ3VMMUJzSm1idHBpZnExcTNld3lMdTFuQlUyZmJHYllrcVdYaGY4VVQybDVRdjVJcDdhWXhu?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVNpSzhSV0pmdmI3eWgwZ01rdXRUVkE4eEJvYWwzTVlob1JZWXdfNjdjQmFpMGNqczdJZTBIdjJuWXdmRFVFMXY0UTFjYVpYd18xQ3VMMUJzSm1idHBpZnExcTNld3lMdTFuQlUyZmJHYllrcVdYaGY4VVQybDVRdjVJcDdhWXhu?oc=5\" target=\"_blank\">Free cash flow of ASIA-",
+  "date": "2026-12-06T01:34:37.000Z",
+  "fetched": "2026-12-06T03:03:11.449Z",
+  "fromCloud": "2026-12-06T0303.json"
+ },
+ {
   "id": "3f24a4249d9b9979",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2574,6 +2585,17 @@
   "fromCloud": "2026-12-05T1703.json"
  },
  {
+  "id": "c4fa844becf7d822",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פסגות - כל הכתבות והמידע הקשורים לפסגות - עמוד 42 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KMUNGR3dLS01oSklXbUNTOTNleUtWZzJzdjdmY1hhQnR0OXk0TEE4Ymw1ZXd5emEtSXlyWnRvZnRGTnlReGpsdG9GRnlyanN0SzRnSTFqeW9vaUFaRW5Fbg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KMUNGR3dLS01oSklXbUNTOTNleUtWZzJzdjdmY1hhQnR0OXk0TEE4Ymw1ZXd5emEtSXlyWnRvZnRGTnlReGpsdG9GRnlyanN0SzRnSTFqeW9vaUFaRW5Fbg?oc=5\" target=\"_blank\">פסגות - כל הכתבות והמידע הקשורים לפסגות - עמוד 42</a>&nbsp;&nbsp;<font color=",
+  "date": "2026-12-05T12:23:07.000Z",
+  "fetched": "2026-12-06T03:03:11.449Z",
+  "fromCloud": "2026-12-06T0303.json"
+ },
+ {
   "id": "a6b71fe7046f5624",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -4761,27 +4783,5 @@
   "date": "2026-12-05T03:07:27.000Z",
   "fetched": "2026-12-05T03:33:11.114Z",
   "fromCloud": "2026-12-05T0333.json"
- },
- {
-  "id": "a04d9550492dd91c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הסרת שיער - כל הכתבות והמידע הקשורים להסרת שיער - עמוד 2 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTlowWUh2d2c3RWZEUjVmZWFXcWJaNEt4LXlqS0pkNldNaVZmaW9IRHJpMldkbVlCMzdMUm9NdVBGaUM3M2FZdFN0blQySWpmYWkwdU9YOThiNlpJNUJJ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTlowWUh2d2c3RWZEUjVmZWFXcWJaNEt4LXlqS0pkNldNaVZmaW9IRHJpMldkbVlCMzdMUm9NdVBGaUM3M2FZdFN0blQySWpmYWkwdU9YOThiNlpJNUJJ?oc=5\" target=\"_blank\">הסרת שיער - כל הכתבות והמידע הקשורים להסרת שיער - עמוד 2</a>&nbsp;&nbsp;<font c",
-  "date": "2026-12-05T02:57:00.000Z",
-  "fetched": "2026-12-05T19:03:12.152Z",
-  "fromCloud": "2026-12-05T1903.json"
- },
- {
-  "id": "b2c83e7e6be4a55a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Samsung Nears Acquisition of U.S. Cooling Firm Modexus - 조선일보",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjFFZHdnRDEzMl9MV2Y3R0w3ME9aaVE1UnA5emdyaFJ2ZzA4X3M2SGFNdTBNQmFOVkdPdUtJMC1zQzdwY3RkdjJsQkFYS0F5RnlvMkRSRE1Lc1JYUGF4M04wMlh5WTl2MmlBem1La2dja1BKRFRFSnVoNUlRb01kcjYtM1VwdXZf?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjFFZHdnRDEzMl9MV2Y3R0w3ME9aaVE1UnA5emdyaFJ2ZzA4X3M2SGFNdTBNQmFOVkdPdUtJMC1zQzdwY3RkdjJsQkFYS0F5RnlvMkRSRE1Lc1JYUGF4M04wMlh5WTl2MmlBem1La2dja1BKRFRFSnVoNUlRb01kcjYtM1VwdXZf?oc=5\" target=\"_blank\">Samsung Nears Acquisiti",
-  "date": "2026-12-05T02:54:15.000Z",
-  "fetched": "2026-12-05T04:33:10.827Z",
-  "fromCloud": "2026-12-05T0433.json"
  }
 ]
