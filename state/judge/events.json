@@ -3400,5 +3400,26 @@
   "first": 1796530754434,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / יבוא ביטחוני מגרמניה / שיא היסטורי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796531914809,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / עיכוב דוח רבעוני + עדות הואנג נחשפת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796532017352,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טידס / פיטורים 17% + חיסכון 60 מיליון דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1796532017352,
+  "sentLive": false,
+  "candidate": true
  }
 ]
