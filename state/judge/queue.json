@@ -1,5 +1,60 @@
 [
  {
+  "id": "e83ea5527d42756c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סיגנט - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZnZjbElVRk82a1NDcFZWd2dwM0d3REhQQy1CZnlfLVFKYW9iSmJHVnYyOWw1c0t2Zy1fQzNWZ051UkhtMU1yMGZqU2tOZEFKek5OSmZR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZnZjbElVRk82a1NDcFZWd2dwM0d3REhQQy1CZnlfLVFKYW9iSmJHVnYyOWw1c0t2Zy1fQzNWZ051UkhtMU1yMGZqU2tOZEFKek5OSmZR?oc=5\" target=\"_blank\">סיגנט</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-06T21:06:09.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
+  "id": "ab16c1a8f59a4e26",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אפולו גלובל מנג'מנט - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10UjJTTUxMcmxXbzU2QUJCcjV2dFNCWkpHWXg1ZlBjbWhkcGZTbUVpVi1SZ2xNR1FTSXhkZHdQRDJPMFJ3aThMblR2WnppX2UtVnBGV29R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE10UjJTTUxMcmxXbzU2QUJCcjV2dFNCWkpHWXg1ZlBjbWhkcGZTbUVpVi1SZ2xNR1FTSXhkZHdQRDJPMFJ3aThMblR2WnppX2UtVnBGV29R?oc=5\" target=\"_blank\">אפולו גלובל מנג'מנט</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-06T21:06:09.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
+  "id": "feea63a687077ff4",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "לירן אבישר בן חורין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83T1RKbHlyZU9GZkp6UnhnWHIyZGczWnQ1UXVhYV8xTUR4VUpJTWZPSHNha0tRbG1NS3pvb25ZUWpmUTI5RHJBNHVoWHBiTXlDc1BSM0xR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE83T1RKbHlyZU9GZkp6UnhnWHIyZGczWnQ1UXVhYV8xTUR4VUpJTWZPSHNha0tRbG1NS3pvb25ZUWpmUTI5RHJBNHVoWHBiTXlDc1BSM0xR?oc=5\" target=\"_blank\">לירן אבישר בן חורין</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-06T21:06:06.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
+  "id": "e609b1f9adb966b1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פאסט ריטיילינג - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XU0l5dVdfb3JXakFDcW0tVHA1M2xhb3JjYTVVXy1YcXNuQjlaZWpraW1ZNHRad0QtLWJDdThkUjQzZjdfMmtnLVI5d3dTbFZNYnA5RVdB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XU0l5dVdfb3JXakFDcW0tVHA1M2xhb3JjYTVVXy1YcXNuQjlaZWpraW1ZNHRad0QtLWJDdThkUjQzZjdfMmtnLVI5d3dTbFZNYnA5RVdB?oc=5\" target=\"_blank\">פאסט ריטיילינג</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-06T21:06:03.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
+  "id": "777ba2eff9dfe3cc",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אינפליי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wVkgxQkJ1bFZzcnRTMjNYa3duVlI5Y21Zam40MUNMVVlOcUU5WjlJWm1kR1M0NkdGRFgzbi04aWV2UzcwWGtOOUhVNFZCdEZEN1J1OWRn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wVkgxQkJ1bFZzcnRTMjNYa3duVlI5Y21Zam40MUNMVVlOcUU5WjlJWm1kR1M0NkdGRFgzbi04aWV2UzcwWGtOOUhVNFZCdEZEN1J1OWRn?oc=5\" target=\"_blank\">אינפליי</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-06T21:06:01.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
   "id": "09a1c5f0b0bad247",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -31,6 +86,28 @@
   "date": "2026-12-06T20:53:00.000Z",
   "fetched": "2026-12-06T21:03:11.656Z",
   "fromCloud": "2026-12-06T2103.json"
+ },
+ {
+  "id": "dfe21f94094fb474",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Six things we learnt from the Man City ruling",
+  "link": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+  "summary": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+  "date": "2026-12-06T20:41:00.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
+  "id": "a7cb43db25b46375",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Stepstone Private Markets Class R Shares – NASDAQ:XPMRX - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDFQcXlZQ3dkVEFaaEZUNUw1R1BoWlRfYVA4WlRxMkc5NGIweWsyZ0czc2Vmay1XaGRwNk4wM1hFMFR4TDFYd3l2MklEb0hZYmhrNTdFWEplUTdrMDkzWDIyZDF0Wk1ndUJWSnAtVmo0c1Zra05Ub1lzZ2RzTmh6LVM5Z3lMMnlibmo1LTdEQ3dib2JjYm5RQzhaVGhBY1VOSnRYN1FXTE9TcVU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDFQcXlZQ3dkVEFaaEZUNUw1R1BoWlRfYVA4WlRxMkc5NGIweWsyZ0czc2Vmay1XaGRwNk4wM1hFMFR4TDFYd3l2MklEb0hZYmhrNTdFWEplUTdrMDkzWDIyZDF0Wk1ndUJWSnAtVmo0c1Zra05Ub1lzZ2RzTmh6LVM5Z3lMMnlibmo1LTdEQ3dib2JjYm5RQzhaVGhBY1VOSnRYN1FXTE9TcV",
+  "date": "2026-12-06T20:23:37.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
  },
  {
   "id": "605f7074d12f1a56",
@@ -99,6 +176,17 @@
   "fromCloud": "2026-12-06T2033.json"
  },
  {
+  "id": "ad1f2485064e4c5f",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "עורך דין שסירב לבדיקת נשיפה בבני ברק לא יישב 21 ימים בכלא - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55elZIUDBKRnZlUVQ4bW1sWU9Lcy1ZQTU4ZHJNaXdTc2k4YzBUX0RGY1ZOTldlWlVicjNEOVRtMGhORG5ndkNrRzh0Z2JaVW05Q3M3VkZOQ1FBaVVUcGUtb09mTktTSW8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55elZIUDBKRnZlUVQ4bW1sWU9Lcy1ZQTU4ZHJNaXdTc2k4YzBUX0RGY1ZOTldlWlVicjNEOVRtMGhORG5ndkNrRzh0Z2JaVW05Q3M3VkZOQ1FBaVVUcGUtb09mTktTSW8?oc=5\" target=\"_blank\">עורך דין שסירב לבדיקת נשיפה בבני ברק לא יישב 21 ימים בכלא</a>&nbsp;&",
+  "date": "2026-12-06T19:58:00.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
   "id": "6ea093a4e6a2e3e1",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -154,6 +242,17 @@
   "fromCloud": "2026-12-06T2003.json"
  },
  {
+  "id": "2152880c8a022117",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איזנקוט הודיע להרצוג שעלה בידו להרכיב את הממשלה ה-38 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NloweTRpSVJLMGFIVXBYUlhkejA1WXNPX3pnWm1PNUdSRDlWR0xvcXgxTVVVallfTmVWZmQzQ2hjQ29PTzF4bWgyWHpFVE92VUlfRjdmM3FlTERmNGNuRXRHZHpQcXZE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NloweTRpSVJLMGFIVXBYUlhkejA1WXNPX3pnWm1PNUdSRDlWR0xvcXgxTVVVallfTmVWZmQzQ2hjQ29PTzF4bWgyWHpFVE92VUlfRjdmM3FlTERmNGNuRXRHZHpQcXZE?oc=5\" target=\"_blank\">איזנקוט הודיע להרצוג שעלה בידו להרכיב את הממשלה ה-38</a>&nbsp;&nbsp",
+  "date": "2026-12-06T19:33:00.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
   "id": "15f0470511d0caa0",
   "source": "Globes English",
   "group": "israel-press",
@@ -207,6 +306,17 @@
   "date": "2026-12-06T19:17:48.000Z",
   "fetched": "2026-12-06T19:31:22.847Z",
   "fromCloud": "2026-12-06T1931.json"
+ },
+ {
+  "id": "8017974ecdc08054",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Price to book forward of Rithm Acquisition Corp. Redeemable – BOATS:RAC/W - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0NqTnMyYUsxQkJYaWdwM29OcjROSkNhUnBfTWdaU1ZXWHpNSmVvWVlCdUtjaWxqZnlBMXFKRlI5YlZyQ1diYVdyWWlQaUthSzBrSUFaeWVBQUdUQVNyRkFicmpiZjF3NkY0d0RHakVZZVZSOXJGQTZUSEQzVnI3Nzl6RHN0RHlOM3hKLUlaVXplSFZsR0tkQ0I1eDg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0NqTnMyYUsxQkJYaWdwM29OcjROSkNhUnBfTWdaU1ZXWHpNSmVvWVlCdUtjaWxqZnlBMXFKRlI5YlZyQ1diYVdyWWlQaUthSzBrSUFaeWVBQUdUQVNyRkFicmpiZjF3NkY0d0RHakVZZVZSOXJGQTZUSEQzVnI3Nzl6RHN0RHlOM3hKLUlaVXplSFZsR0tkQ0I1eDg?oc=5\" target=\"_bla",
+  "date": "2026-12-06T19:16:54.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
  },
  {
   "id": "8b907145d634ff44",
@@ -792,6 +902,17 @@
   "fromCloud": "2026-12-06T1903.json"
  },
  {
+  "id": "8b687c01ddf9a91d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Eugene Investment & Securities Quietly Acquires Daol, Raising Shareholder Fears of a Share Sale - IT조선",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04LTZZRlBCdXRUaVlnb0JwT2ZUalBtWS1JeHFWbHllTE9HSDUxdzhNN0hCSERXMU1ZZmZ0R1ZpaUQ2ZzlPRHJmZWh6SlhOTFlRblBCd25EV2tEMzhpeDREWGFjZWk0WEoweDdKbExNcl_SAXRBVV95cUxNX3VnSFdMOHFNNVpjaEU0TXdJREdKREN6OWdJNTM3QnVnOVVBMElvR0xtS01jOEZCdEpWdkJSa3dqaGlzR0o2QUNBc0NNZWh2el9fa3ZIWkxCb1ViZTg2N2tsOUQzdjkyTTA2a0FjRml3SGQzcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE04LTZZRlBCdXRUaVlnb0JwT2ZUalBtWS1JeHFWbHllTE9HSDUxdzhNN0hCSERXMU1ZZmZ0R1ZpaUQ2ZzlPRHJmZWh6SlhOTFlRblBCd25EV2tEMzhpeDREWGFjZWk0WEoweDdKbExNcl_SAXRBVV95cUxNX3VnSFdMOHFNNVpjaEU0TXdJREdKREN6OWdJNTM3QnVnOVVBMElvR0xtS01jOEZCdE",
+  "date": "2026-12-06T16:04:48.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
   "id": "a60a3211517f889e",
   "source": "Calcalist Tech (Google News)",
   "group": "israel-press",
@@ -1032,6 +1153,17 @@
   "date": "2026-12-06T15:17:00.000Z",
   "fetched": "2026-12-06T16:33:12.957Z",
   "fromCloud": "2026-12-06T1633.json"
+ },
+ {
+  "id": "aca28802e2571427",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הביטוח הסיעודי של 2.7 מיליון חברי כללית עובר לאיילון בעוד פחות מחודש - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IX1lwRXhaYXdUT3dBZWhNNlBqMHNlZmVGUkYxZUFYY1A4anpmNmJSRFpTdnZkdmtjYUxKYWs2dldWOVhRUzZjakJKLUt6SVNXd2hGWU5ZVkFtQWdaVGxXSlp3VEdaY1dEdk5BVDNCQ3FTZDUwMUtjTHZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9IX1lwRXhaYXdUT3dBZWhNNlBqMHNlZmVGUkYxZUFYY1A4anpmNmJSRFpTdnZkdmtjYUxKYWs2dldWOVhRUzZjakJKLUt6SVNXd2hGWU5ZVkFtQWdaVGxXSlp3VEdaY1dEdk5BVDNCQ3FTZDUwMUtjTHZB?oc=5\" target=\"_blank\">הביטוח הסיעודי של 2.7 מיליון חברי כללית עוב",
+  "date": "2026-12-06T15:16:00.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
  },
  {
   "id": "083947722b77444e",
@@ -1386,6 +1518,17 @@
   "fromCloud": "2026-12-06T1833.json"
  },
  {
+  "id": "57e2ded105fd4f89",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הון עצמי - כל הכתבות והמידע הקשורים להון עצמי - עמוד 5 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tVWpsQ1pwZ3VsdnU3dnh5aW13RzF0aGtWTEJ6ZmszVGhMa0Rmd3lqOEFJZ0ZPT21JVC1DMERPcEEteDlzTzh6UE8wOVpTTUdCRUROTmVub3pYdEtXc3pv?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tVWpsQ1pwZ3VsdnU3dnh5aW13RzF0aGtWTEJ6ZmszVGhMa0Rmd3lqOEFJZ0ZPT21JVC1DMERPcEEteDlzTzh6UE8wOVpTTUdCRUROTmVub3pYdEtXc3pv?oc=5\" target=\"_blank\">הון עצמי - כל הכתבות והמידע הקשורים להון עצמי - עמוד 5</a>&nbsp;&nbsp;<font col",
+  "date": "2026-12-06T11:57:13.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
+ },
+ {
   "id": "d774caff9a34526b",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1516,6 +1659,17 @@
   "date": "2026-12-06T07:18:29.000Z",
   "fetched": "2026-12-06T16:33:12.957Z",
   "fromCloud": "2026-12-06T1633.json"
+ },
+ {
+  "id": "616ebfca1c020aad",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קמפיין - כל הכתבות והמידע הקשורים לקמפיין - עמוד 69 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wM3EwYzQ4ZUtVbjdPTS05MXRBSDhxaFVDVnlhbl9qaTBCU2NocC1nNS1jdjUyYTlJa19ic0ZuaXlRMmlZWFY0NlprVzd0OGk5MmJxREcxd1FZV2FTNFRaQg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wM3EwYzQ4ZUtVbjdPTS05MXRBSDhxaFVDVnlhbl9qaTBCU2NocC1nNS1jdjUyYTlJa19ic0ZuaXlRMmlZWFY0NlprVzd0OGk5MmJxREcxd1FZV2FTNFRaQg?oc=5\" target=\"_blank\">קמפיין - כל הכתבות והמידע הקשורים לקמפיין - עמוד 69</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-06T06:53:54.000Z",
+  "fetched": "2026-12-06T21:33:12.231Z",
+  "fromCloud": "2026-12-06T2133.json"
  },
  {
   "id": "a6008ed4dea70d50",
