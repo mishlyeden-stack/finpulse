@@ -132,6 +132,17 @@
   "fromCloud": "2026-12-06T0003.json"
  },
  {
+  "id": "4f63f9d86ea3fbd9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אי.סי.איי - כל הכתבות והמידע הקשורים לאי.סי.איי - עמוד 2 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4SmxDdnFDSWNVTm5Ra09ZNlp6QS1IZlJ5NERfZWs5T2xKN3gwbGNHaU9kRkFwRjNnalk2aHdPUDZHbS15dVdTTUpCQk5mR2JKOUs0Z3FBM1Q4VWpuclRB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4SmxDdnFDSWNVTm5Ra09ZNlp6QS1IZlJ5NERfZWs5T2xKN3gwbGNHaU9kRkFwRjNnalk2aHdPUDZHbS15dVdTTUpCQk5mR2JKOUs0Z3FBM1Q4VWpuclRB?oc=5\" target=\"_blank\">אי.סי.איי - כל הכתבות והמידע הקשורים לאי.סי.איי - עמוד 2</a>&nbsp;&nbsp;<font c",
+  "date": "2026-12-05T23:34:34.000Z",
+  "fetched": "2026-12-06T03:33:11.566Z",
+  "fromCloud": "2026-12-06T0333.json"
+ },
+ {
   "id": "5ae3c2e60657cdf7",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -141,6 +152,17 @@
   "date": "2026-12-05T23:32:25.000Z",
   "fetched": "2026-12-06T02:03:10.860Z",
   "fromCloud": "2026-12-06T0203.json"
+ },
+ {
+  "id": "6b9f0acbf0e89405",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פידליטי - כל הכתבות והמידע הקשורים לפידליטי - עמוד 4 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWTFSWnZrSGhILXo5RlU3eEVUb19qUnFQM3pRUE05amQzS21lY2FmUG1QaE80dXU3b3RTY3l1NVlUVW9LZXdZR093bV9wZ0NVeUpBaWdjYmt4cDR0dUV3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWTFSWnZrSGhILXo5RlU3eEVUb19qUnFQM3pRUE05amQzS21lY2FmUG1QaE80dXU3b3RTY3l1NVlUVW9LZXdZR093bV9wZ0NVeUpBaWdjYmt4cDR0dUV3?oc=5\" target=\"_blank\">פידליטי - כל הכתבות והמידע הקשורים לפידליטי - עמוד 4</a>&nbsp;&nbsp;<font color",
+  "date": "2026-12-05T23:26:19.000Z",
+  "fetched": "2026-12-06T03:33:11.566Z",
+  "fromCloud": "2026-12-06T0333.json"
  },
  {
   "id": "7baaae76ded09925",
@@ -669,6 +691,17 @@
   "date": "2026-12-05T19:33:59.000Z",
   "fetched": "2026-12-05T20:03:10.508Z",
   "fromCloud": "2026-12-05T2003.json"
+ },
+ {
+  "id": "06a7dc5eb3518a02",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "UBS - כל הכתבות והמידע הקשורים לUBS - עמוד 17 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aklPZ1pneGRGMkd6dVZkai1NMy1BSmJtZXVaRlQ3WmxEZngwOG9HdDI4R3ljZlZ6S2dSUmlxSWFWYXNrd2tYd3M0UHBRQmtKZXE0NW12dzY1ZDM1TzdMVQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aklPZ1pneGRGMkd6dVZkai1NMy1BSmJtZXVaRlQ3WmxEZngwOG9HdDI4R3ljZlZ6S2dSUmlxSWFWYXNrd2tYd3M0UHBRQmtKZXE0NW12dzY1ZDM1TzdMVQ?oc=5\" target=\"_blank\">UBS - כל הכתבות והמידע הקשורים לUBS - עמוד 17</a>&nbsp;&nbsp;<font color=\"#6f",
+  "date": "2026-12-05T19:31:02.000Z",
+  "fetched": "2026-12-06T03:33:11.566Z",
+  "fromCloud": "2026-12-06T0333.json"
  },
  {
   "id": "b25721627dc6035e",
@@ -3575,6 +3608,17 @@
   "fromCloud": "2026-12-06T0033.json"
  },
  {
+  "id": "7d2f0f15268d02cc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Alimentation Couche Tard (TSX:ATD) Stock May Be Below Fair Value On Acquisition Talks - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEFpOXlRUXZEZkJTVDc3OHBjcnByR290VE00VG1sRTNJeFQwazh2cEhYNW9zVW5UcHBkMjQ0dXNSeEp2SktHbWxJWmlrVHVYM29BTUJVLUdoTHk2Y1c2eG1iU3cyRERFX3JzWGRkTWZRVzgyeUt6UUlkenN4VmVHSDZrWmtvbWZRU0V0dC1BYXdhY3UyaTBpSm5rRGtlUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQMEFpOXlRUXZEZkJTVDc3OHBjcnByR290VE00VG1sRTNJeFQwazh2cEhYNW9zVW5UcHBkMjQ0dXNSeEp2SktHbWxJWmlrVHVYM29BTUJVLUdoTHk2Y1c2eG1iU3cyRERFX3JzWGRkTWZRVzgyeUt6UUlkenN4VmVHSDZrWmtvbWZRU0V0dC1BYXdhY3UyaTBpSm5rRGtlUQ?oc=5\" target=\"_",
+  "date": "2026-12-05T09:11:23.000Z",
+  "fetched": "2026-12-06T03:33:11.566Z",
+  "fromCloud": "2026-12-06T0333.json"
+ },
+ {
   "id": "128d0b79de206104",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -4684,104 +4728,5 @@
   "date": "2026-12-05T03:35:52.000Z",
   "fetched": "2026-12-05T05:33:11.230Z",
   "fromCloud": "2026-12-05T0533.json"
- },
- {
-  "id": "c31e72c36ea858ec",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Enterprise value to EBITDA forward of McKinley Acquisition Corporation – NASDAQ:MKLYR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXdjNktKdjFab0pQZzNGSGl6eVA1T0VBdjZUaWdlZFRLS0t4emtPbUFGQ1NvMEk4STZiN2Z5QVRIZmx4TnNObkNMV2VxclRDcUc1YU54M3dLLUFaRjNpcmpHY3VnZ3hzbU1QdFZvMF94NjBkMVZrcUEwWlNlS1dKQ0dEeG9IS1B4dzlTamlVVFJ3YVR6SGlHci1ub0p3WEY2c241a0tKQThrcEc2eDEw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXdjNktKdjFab0pQZzNGSGl6eVA1T0VBdjZUaWdlZFRLS0t4emtPbUFGQ1NvMEk4STZiN2Z5QVRIZmx4TnNObkNMV2VxclRDcUc1YU54M3dLLUFaRjNpcmpHY3VnZ3hzbU1QdFZvMF94NjBkMVZrcUEwWlNlS1dKQ0dEeG9IS1B4dzlTamlVVFJ3YVR6SGlHci1ub0p3WEY2c241a0tKQThrcE",
-  "date": "2026-12-05T03:30:15.000Z",
-  "fetched": "2026-12-05T05:03:11.874Z",
-  "fromCloud": "2026-12-05T0503.json"
- },
- {
-  "id": "92dafbea98b94ac3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Enterprise value to revenue forward of McKinley Acquisition Corporation – NASDAQ:MKLYR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEtGSC1qcTZXTWo5UTUza1FZZm5wbTdsMHdreW5Zb3RHRzBTakhpRTRKU3BCdE03WjhWcDd4Wlc0MWhDU2Y4RWVQMmlMUUtjU2hDRTdMWDdRUDNlRUI0OUpVMEtBVDg5Z2F0TGZfN1JfQ2FPbEpucnZ4S1Jucno4QTZtLS1WVjRsbXZLSV9jR3hzUy0xaUlzSktHYlEySGVhUWc4WlByZVp3UE1OOWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEtGSC1qcTZXTWo5UTUza1FZZm5wbTdsMHdreW5Zb3RHRzBTakhpRTRKU3BCdE03WjhWcDd4Wlc0MWhDU2Y4RWVQMmlMUUtjU2hDRTdMWDdRUDNlRUI0OUpVMEtBVDg5Z2F0TGZfN1JfQ2FPbEpucnZ4S1Jucno4QTZtLS1WVjRsbXZLSV9jR3hzUy0xaUlzSktHYlEySGVhUWc4WlByZVp3UE",
-  "date": "2026-12-05T03:26:45.000Z",
-  "fetched": "2026-12-05T04:33:10.827Z",
-  "fromCloud": "2026-12-05T0433.json"
- },
- {
-  "id": "2b4e947e108c5625",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "קריית גת - כל הכתבות והמידע הקשורים לקריית גת - עמוד 9 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUFc5MXJlMmZ1QWs4dEF4WkZxNWxHMHB4dThiZjVNMUEwQ0d0M2dtSDFCQ183dXhCMmc4MVNHMUp6N0FSUmY5dWxNbEtSbVNWWkx0cDRPVUxHZjRUM053?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUFc5MXJlMmZ1QWs4dEF4WkZxNWxHMHB4dThiZjVNMUEwQ0d0M2dtSDFCQ183dXhCMmc4MVNHMUp6N0FSUmY5dWxNbEtSbVNWWkx0cDRPVUxHZjRUM053?oc=5\" target=\"_blank\">קריית גת - כל הכתבות והמידע הקשורים לקריית גת - עמוד 9</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-05T03:22:57.000Z",
-  "fetched": "2026-12-05T06:03:10.821Z",
-  "fromCloud": "2026-12-05T0603.json"
- },
- {
-  "id": "48d5522d2704ce42",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "גיא טל - כל הכתבות והמידע הקשורים לגיא טל - עמוד 246 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kZlE5M2FvbmlxLVBaRzgyMUZSTHQzY05DTnlWbXZiRV9lZFJpRnF4bkc4RmpqWE1laWdDS2x6SDZoV3BlRXB5dXJwQVpyWl9kVllfQmpjdkpuaW5vZGZkVkt2eVp4QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kZlE5M2FvbmlxLVBaRzgyMUZSTHQzY05DTnlWbXZiRV9lZFJpRnF4bkc4RmpqWE1laWdDS2x6SDZoV3BlRXB5dXJwQVpyWl9kVllfQmpjdkpuaW5vZGZkVkt2eVp4QQ?oc=5\" target=\"_blank\">גיא טל - כל הכתבות והמידע הקשורים לגיא טל - עמוד 246</a>&nbsp;&nbsp;<",
-  "date": "2026-12-05T03:22:52.000Z",
-  "fetched": "2026-12-05T07:03:11.852Z",
-  "fromCloud": "2026-12-05T0703.json"
- },
- {
-  "id": "ea2110c5d55ddc20",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Enterprise value to EBIT forward of McKinley Acquisition Corporation – NASDAQ:MKLYR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUdKMXFaLUtObzVpbVF4b1FPcHhkb3dxZTRRRGdVUDFuZjdBbFpTc005Z3VNb0NRSlUtcUlteWhZRGJ1ajJLNXBFX0FwQTM0TWNnemczMXozNkVHVGplTDFpY1ItT1prM1h3emg0Q19BUmFfN3V2R0RFVy04RHhKZFBOYkxqeWdxWHRJS1lhSlhtLTc0X1E2NG8wNUY1amRZNVhmMllhQ3JZTGEt?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUdKMXFaLUtObzVpbVF4b1FPcHhkb3dxZTRRRGdVUDFuZjdBbFpTc005Z3VNb0NRSlUtcUlteWhZRGJ1ajJLNXBFX0FwQTM0TWNnemczMXozNkVHVGplTDFpY1ItT1prM1h3emg0Q19BUmFfN3V2R0RFVy04RHhKZFBOYkxqeWdxWHRJS1lhSlhtLTc0X1E2NG8wNUY1amRZNVhmMllhQ3JZTG",
-  "date": "2026-12-05T03:20:16.000Z",
-  "fetched": "2026-12-05T08:33:10.567Z",
-  "fromCloud": "2026-12-05T0833.json"
- },
- {
-  "id": "f20cd448c849992d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "AA Mission Acquisition Corp. II (YCY) Seasonal returns chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVTA0MmpaTkdxZld4X3pxOFplT3hWb0NHOEZZbm1zRXM5dWExaG1iM05KNWJQYzVLWHVoUkd3UEV1bGxPWWtoeW5IOGx2WjVuYjdRX3pxcjV2aVIxQTFKRA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVTA0MmpaTkdxZld4X3pxOFplT3hWb0NHOEZZbm1zRXM5dWExaG1iM05KNWJQYzVLWHVoUkd3UEV1bGxPWWtoeW5IOGx2WjVuYjdRX3pxcjV2aVIxQTFKRA?oc=5\" target=\"_blank\">AA Mission Acquisition Corp. II (YCY) Seasonal returns chart</a>&nbsp;&nbsp;<",
-  "date": "2026-12-05T03:19:28.000Z",
-  "fetched": "2026-12-05T16:03:11.264Z",
-  "fromCloud": "2026-12-05T1603.json"
- },
- {
-  "id": "2ebd8e2bdec44306",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Enterprise value to revenue forward of BHAV Acquisition Corp – NASDAQ:BHAVU - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQk50MHlhVnpDY0ZjQUwwd2lNRFpEek5lMzNaNEVRVE4xOExfUXJNSnY0NGNyOHhrcWZhMjluVzJodWlHYlE4VWdwWTBqMG9GXy1HbDZHM2Vwc0R4VUZzSEZDcldlbmlObm9QTlkyNV9XMEdSYmk3alloWDFYVDk1YS10N2FRWV95R21LUXpPTG13SG5aa3FXdS00SGVHT3J2WmhwWTZlTUwwWkpzdlE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOQk50MHlhVnpDY0ZjQUwwd2lNRFpEek5lMzNaNEVRVE4xOExfUXJNSnY0NGNyOHhrcWZhMjluVzJodWlHYlE4VWdwWTBqMG9GXy1HbDZHM2Vwc0R4VUZzSEZDcldlbmlObm9QTlkyNV9XMEdSYmk3alloWDFYVDk1YS10N2FRWV95R21LUXpPTG13SG5aa3FXdS00SGVHT3J2WmhwWTZlTUwwWk",
-  "date": "2026-12-05T03:17:54.000Z",
-  "fetched": "2026-12-05T05:33:11.230Z",
-  "fromCloud": "2026-12-05T0533.json"
- },
- {
-  "id": "cdb4ba072bfee44a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Red Violet CFO Daniel MacLachlan sells $1.8M in company stock - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGtEakFfTEJ0S3dhbHEwWlJpbmJRYlJXZ3dsZEVrbmVNR3pVZnFvT1A2R2oySHRySkVheWtIRXM1V1FDY3NBLXM0enZqZWx6Q1RmMWFjZUJxRl9tYVUzX3Y5NEk3YWI5TExPM3VwZ0NtallySmhGd0lJaDMydzE3ajJ1eDVYXzdLNDhiSldvT1MzdjlMZnNwckx3RjdyTnQwc0NHUTV3TDFabm11THpkN2JoTkZZSDlhM1YwMVNfQXVxUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGtEakFfTEJ0S3dhbHEwWlJpbmJRYlJXZ3dsZEVrbmVNR3pVZnFvT1A2R2oySHRySkVheWtIRXM1V1FDY3NBLXM0enZqZWx6Q1RmMWFjZUJxRl9tYVUzX3Y5NEk3YWI5TExPM3VwZ0NtallySmhGd0lJaDMydzE3ajJ1eDVYXzdLNDhiSldvT1MzdjlMZnNwckx3RjdyTnQwc0NHUTV3TDFabm",
-  "date": "2026-12-05T03:09:29.000Z",
-  "fetched": "2026-12-05T03:33:11.114Z",
-  "fromCloud": "2026-12-05T0333.json"
- },
- {
-  "id": "d6a52b929585e2fe",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Cleanspark president and CFO sells $3,197 in company stock - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmRCMUJ3eEpnM0lVWnhEWkU2dTVXaFBIdWplckU0N2pTdWlTU2VjeTMybkxybUQ0cFBGU05GbDY4blU0UncyOU5DNFV5cFlKcjRrMnZNa0hPdktQNVdweVZpRTlTb0VCMDBDZlNQY3RHckltWW5aWjUwcmlZSG5LQ2NwQkVEVjJablR1ZERMMC11X1ZkV0hQR3lQdWp1Qk9xdGZtbjdUY1NrbGZDNGJaSWpiOEdCTUptSWhlUkpn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmRCMUJ3eEpnM0lVWnhEWkU2dTVXaFBIdWplckU0N2pTdWlTU2VjeTMybkxybUQ0cFBGU05GbDY4blU0UncyOU5DNFV5cFlKcjRrMnZNa0hPdktQNVdweVZpRTlTb0VCMDBDZlNQY3RHckltWW5aWjUwcmlZSG5LQ2NwQkVEVjJablR1ZERMMC11X1ZkV0hQR3lQdWp1Qk9xdGZtbjdUY1NrbG",
-  "date": "2026-12-05T03:07:27.000Z",
-  "fetched": "2026-12-05T03:33:11.114Z",
-  "fromCloud": "2026-12-05T0333.json"
  }
 ]
