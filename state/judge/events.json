@@ -3225,5 +3225,180 @@
   "first": 1796308682757,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "JPMorgan / מינוי CFO חדש Bregje De Best / דצמבר 2026",
+  "level": "learn",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סמסונג / רכישת Modexus קירור מרכזי נתונים 15 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביטקוין / קריסה על רקע חולשות הצפנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבישר בן חורין / ניגודי עניינים / שרת אוצר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BOE / סקר CFO / ציפיות אינפלציה + העלאת ריבית דצמבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כלל / רכישת מניות הפניקס 1.1 מיליארד שקל / עסקת בלוק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר / נדל״ן / מחירי דיור מנותקים מדוחות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / תחזיות S&P 500 לשנה חמישית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פלייסטודיוס / קיצוץ 22% כוח אדם / תל אביב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530142549,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פד / העלאת ריבית צפויה + ת״א 35 זינוק 6.3% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530360667,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה האווירית / חוב ממשלתי מיליארדים + תכנון הנפקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530360667,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Teads / קיצוץ 17% כוח אדם + חוב + ירידת הכנסות / דצמבר 2026",
+  "level": "learn",
+  "first": 1796530360667,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נטפים / רכישה 70% / MatHolding ספרד / שווי 1.2 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530360667,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סלברייט / קרן לונדון 5.4% + לחץ לבחון מכירה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530360667,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / נתוני תעסוקה נובמבר שליליים + שינוי תחזיות ריבית / דצמבר 2026",
+  "level": "red",
+  "first": 1796530532701,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "בורסה ת״א / שיא 3.2 טריליון שקל + ציפיות ממשלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530532701,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / מסחר 23 שעות / נאסד״ק + NYSE Arca / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530532702,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Mastercard / מינוי CFO חדש ל-Transfer Solutions / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530532702,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Warner Bros / קיצוצי כוח אדם 2027 / חוב רכישת סקיידנס 87 מיליארד דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דיסני / העלאת דיבידנד 33% אחרי השעיה ב-2020 / דצמבר 2026",
+  "level": "learn",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenAI / מעבר ממדד משתמשים להכנסות לקראת הנפקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנקים בריטניה / דרישה ממטא לשלם על הונאות סוכן AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "IBM / תעשייה לא מוכנה לשדרוג הצפנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארמקו / מחיר נפט אסיה / שפל מאז 2003 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שוק עבודה עולמי / התערערות / דוח תעסוקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796530754434,
+  "sentLive": false,
+  "candidate": true
  }
 ]
