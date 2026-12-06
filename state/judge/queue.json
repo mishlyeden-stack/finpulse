@@ -121,6 +121,17 @@
   "fromCloud": "2026-12-06T0203.json"
  },
  {
+  "id": "7baaae76ded09925",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הרשות הפלסטינית תשלם יותר מ-630 אלף שקל על 911 ימי כליאה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKOFcyRjRwVXJGZE5DY0JCQi1jcG5iMlVSQVVoZVlTQUo3UzJpUFBOWXVmNkhxUmZEdm1iOVpWTEZMUWVFYjYzNjhXYUg0c1cyaWFoYmsxWEtNV0toeUdpZFppekhKUGM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKOFcyRjRwVXJGZE5DY0JCQi1jcG5iMlVSQVVoZVlTQUo3UzJpUFBOWXVmNkhxUmZEdm1iOVpWTEZMUWVFYjYzNjhXYUg0c1cyaWFoYmsxWEtNV0toeUdpZFppekhKUGM?oc=5\" target=\"_blank\">הרשות הפלסטינית תשלם יותר מ-630 אלף שקל על 911 ימי כליאה</a>&nbsp;&n",
+  "date": "2026-12-05T23:11:00.000Z",
+  "fetched": "2026-12-06T02:33:10.859Z",
+  "fromCloud": "2026-12-06T0233.json"
+ },
+ {
   "id": "5d038206abe06d44",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1155,6 +1166,17 @@
   "fromCloud": "2026-12-05T1833.json"
  },
  {
+  "id": "0fb9ad62314e776e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מחירי הדירות - כל הכתבות והמידע הקשורים למחירי הדירות - עמוד 499 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vS3EwVXJ1X2hoN1l3dHVHN3hObDU2Y29DVy1NeE1yekFVMWxxcURBeTZOUVphVmtwSEVaYWhjUzdSSHI1SnJMTEY4S09aZnZwMXc1LXFzNkJQYXpteXFJd1Vn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vS3EwVXJ1X2hoN1l3dHVHN3hObDU2Y29DVy1NeE1yekFVMWxxcURBeTZOUVphVmtwSEVaYWhjUzdSSHI1SnJMTEY4S09aZnZwMXc1LXFzNkJQYXpteXFJd1Vn?oc=5\" target=\"_blank\">מחירי הדירות - כל הכתבות והמידע הקשורים למחירי הדירות - עמוד 499</a>&nbsp;&",
+  "date": "2026-12-05T17:25:23.000Z",
+  "fetched": "2026-12-06T02:33:10.859Z",
+  "fromCloud": "2026-12-06T0233.json"
+ },
+ {
   "id": "8963326b3d77282e",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1549,6 +1571,17 @@
   "date": "2026-12-05T15:37:40.000Z",
   "fetched": "2026-12-05T17:03:11.924Z",
   "fromCloud": "2026-12-05T1703.json"
+ },
+ {
+  "id": "7a818d35a70e543e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הסכם הפצה - כל הכתבות והמידע הקשורים להסכם הפצה - עמוד 10 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DZ0xYUzkwQ2RmbDNmNjVOT3RXcnBBVm9TODhmSTBEZlBSZzhXVnpOaDBrTDVXclFaT1hySFB0Mk5ZTnA0SDROVTJHTGpXY2Y3QWpMMUgxRXFDZHdpSldLVg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DZ0xYUzkwQ2RmbDNmNjVOT3RXcnBBVm9TODhmSTBEZlBSZzhXVnpOaDBrTDVXclFaT1hySFB0Mk5ZTnA0SDROVTJHTGpXY2Y3QWpMMUgxRXFDZHdpSldLVg?oc=5\" target=\"_blank\">הסכם הפצה - כל הכתבות והמידע הקשורים להסכם הפצה - עמוד 10</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-05T15:32:54.000Z",
+  "fetched": "2026-12-06T02:33:10.859Z",
+  "fromCloud": "2026-12-06T0233.json"
  },
  {
   "id": "de150abd61197385",
@@ -4770,28 +4803,6 @@
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXREXzZtTTR0N25PUi15a09HU0NIckx3ZnFlbmwzVGY1X01GYjF3bFh2Y3JQYnZDOUlvLVg0QmlYeUE2cTRscVhDS1d5S1NLQ18yLWluOE55VmExcFd2YW5sVkVwVEpGamFNbFVpaHg1Z0hiV1NkQjFOT1MyWXAtYTNfN2xCZkFsRk5oWk5wcGdQZjJxbkQ2R0x0c3NQZw?oc=5",
   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOUXREXzZtTTR0N25PUi15a09HU0NIckx3ZnFlbmwzVGY1X01GYjF3bFh2Y3JQYnZDOUlvLVg0QmlYeUE2cTRscVhDS1d5S1NLQ18yLWluOE55VmExcFd2YW5sVkVwVEpGamFNbFVpaHg1Z0hiV1NkQjFOT1MyWXAtYTNfN2xCZkFsRk5oWk5wcGdQZjJxbkQ2R0x0c3NQZw?oc=5\" target=\"_",
   "date": "2026-12-05T02:36:19.000Z",
-  "fetched": "2026-12-05T08:03:23.543Z",
-  "fromCloud": "2026-12-05T0803.json"
- },
- {
-  "id": "ffe4c16745dfff4d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Banco Macro S.A. Reports Relevant Event Regarding Share Acquisition - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVV0T2NmTnBaTjBscFJ1WU5MVE5GNlpONUNmZXJyRUtQUEJfUVdLanR5QTA1R3N6ZGNCVjRZUnpqcWNGdzZfUTNHM3EydXpFSDV5d1E4Sk9pekN1ZWNnQ0Y0RllqZXZ4MTJQeFp5aW9EMEhFWHY1R1ltdDBJVDJ2QXJLbTVndmpMUXQxLUxYZTh3ZlRfMmlDVTJBeERTNS1O?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVV0T2NmTnBaTjBscFJ1WU5MVE5GNlpONUNmZXJyRUtQUEJfUVdLanR5QTA1R3N6ZGNCVjRZUnpqcWNGdzZfUTNHM3EydXpFSDV5d1E4Sk9pekN1ZWNnQ0Y0RllqZXZ4MTJQeFp5aW9EMEhFWHY1R1ltdDBJVDJ2QXJLbTVndmpMUXQxLUxYZTh3ZlRfMmlDVTJBeERTNS1O?oc=5\" target=",
-  "date": "2026-12-05T02:18:00.000Z",
-  "fetched": "2026-12-05T02:33:15.108Z",
-  "fromCloud": "2026-12-05T0233.json"
- },
- {
-  "id": "b72ea20b12f0a23c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Price to earnings forward of BHAV Acquisition Corp – NASDAQ:BHAVU - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0psZV8yWDB0RElNRnFacVlSaEU5U0RzcmVVbnU4TGlHN3lPVjFIUEZHVTk5TDI1WWVNZzNackx6ajlWYUJYR1h3cmc1YkVQbXRPSzMxak9CWkJfZ1pGSEJMOXVkREpzRjdTWm41aXJ5eEZ0X0tBZ0NQZFFGTnZuYzYzSGZsNmFyR0RaN2FXNzhHZUFJdDdIM2piblBPNUhxSnZj?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0psZV8yWDB0RElNRnFacVlSaEU5U0RzcmVVbnU4TGlHN3lPVjFIUEZHVTk5TDI1WWVNZzNackx6ajlWYUJYR1h3cmc1YkVQbXRPSzMxak9CWkJfZ1pGSEJMOXVkREpzRjdTWm41aXJ5eEZ0X0tBZ0NQZFFGTnZuYzYzSGZsNmFyR0RaN2FXNzhHZUFJdDdIM2piblBPNUhxSnZj?oc=5\" tar",
-  "date": "2026-12-05T02:15:25.000Z",
   "fetched": "2026-12-05T08:03:23.543Z",
   "fromCloud": "2026-12-05T0803.json"
  }
