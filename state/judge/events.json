@@ -3624,5 +3624,26 @@
   "first": 1796556949462,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / רישום חברות היי-טק / חסמים ומגמות / דצמבר 2026",
+  "level": "learn",
+  "first": 1796560553342,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AV / חוזה חיל אוויר אמריקאי 99.8 מיליון דולר / טכנולוגיות חלל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796560553342,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פנטגון / סייבר למערכות נשק ותשתיות קריטיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796560553343,
+  "sentLive": false,
+  "candidate": true
  }
 ]
