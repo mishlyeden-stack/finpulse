@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 165
+  "blocked": 166
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -69,7 +69,7 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 26
+  "blocked": 27
  },
  "calcalistech.com": {
   "ok": 122,
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 10,
+  "ok": 11,
   "blocked": 17
  },
  "govconwire.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 26
+  "blocked": 27
  },
  "techtarget.com": {
   "ok": 1,
