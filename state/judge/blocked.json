@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 311
+  "blocked": 312
  },
  "en.globes.co.il": {
   "ok": 78,
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 395
+  "blocked": 396
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 85,
+  "ok": 86,
   "blocked": 1
  },
  "securityweek.com": {
@@ -389,7 +389,7 @@
  },
  "sponser.co.il": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "smestreet.in": {
   "ok": 1,
