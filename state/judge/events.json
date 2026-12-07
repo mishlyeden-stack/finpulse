@@ -3659,5 +3659,117 @@
   "first": 1796567722401,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "סלקום / רכישת אייקון גרופ / חצי מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616418156,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / אקזיטים 33 מיליארד דולר / סיכום 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616418156,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "STMicroelectronics / רכישת PICadvanced / אופטיקה למרכזי נתונים AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616418156,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איזנקוט / הרכבת ממשלה 38 / דצמבר 2026",
+  "level": "red",
+  "first": 1796616638033,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "בנק אוף אמריקה / תחזית צמיחה ישראל 6.6% / 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616638033,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קיוקסיה / רכישה עצמית 13.7 מיליארד דולר / רבע מניות / דצמבר 2026",
+  "level": "learn",
+  "first": 1796616638033,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבישר בן חורין / שרת אוצר + מרידור כלכלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616638033,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הוצאה בכרטיסי אשראי 8.6% + אמון שלילי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616638033,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מדד שבבים וול סטריט / צניחה 6.4% / אסיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616638033,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בן חורין / אתגרי אוצר ראשוניים / חובות ביטחוניים + גזירות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968451,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / תוכנית מרכזי נתונים 20 מיליארד דולר בישראל / עומס רשת החשמל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סטארלינק / EBITDA גבוה יחסית / ניתוח פיננסי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בריטניה / השקעה 140 מיליון פאונד / 11 חברות מחשוב קוונטי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מרצדס / הסכם עבודה / מפעלים נשארים פתוחים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / רכישת הגנות ל-2027 / אופציות מגן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סלקום עסקים / סוכני AI + הרשאות אבטחה / כנס Top Summit / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796616968452,
+  "sentLive": false,
+  "candidate": true
  }
 ]
