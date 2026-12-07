@@ -1,5 +1,115 @@
 [
  {
+  "id": "ade99c2da56d1365",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - VIRCO MFG CORPORATION (0000751365) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001628280-26-077670 <b>Size:</b> 350 KB <br>Item 2.02: Results of Operations and Financial Condition <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-07T19:29:11.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "a47bec29e0e6ab2b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Boston Scientific lines up $750M divestiture amid pending $14.5B deal - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRW4wc1M4SDBHbzBDU0x0WndMWFd0Z19qaHpYWkpiZG80akN3VTVkWnZrRjhhQXpUbkFHZzRpQjVJcHItVDhWNmVJYUJINFdqQTVlWG1JSE1xNndTbHBvTkFkazVRRjhYWkRqd0FxZFFpbTVFRlFGTzJfcHcwSjB5Tk9ZTE12SWJ5Q19GdFhNVGZlNmZRMFNOOA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRW4wc1M4SDBHbzBDU0x0WndMWFd0Z19qaHpYWkpiZG80akN3VTVkWnZrRjhhQXpUbkFHZzRpQjVJcHItVDhWNmVJYUJINFdqQTVlWG1JSE1xNndTbHBvTkFkazVRRjhYWkRqd0FxZFFpbTVFRlFGTzJfcHcwSjB5Tk9ZTE12SWJ5Q19GdFhNVGZlNmZRMFNOOA?oc=5\" target=\"_blank\">B",
+  "date": "2026-12-07T19:22:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "fa8ba27bb2638bb5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Armen Living expands Uwharrie’s reach in first year after acquisition - Furniture Today",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ3lTY1NPX2FvS2NYdzlEejZVNDc1VklVVC04M1FYRHp6Nk1Fc0Z1OEZvc01vMkhFbUJpV0dYWTBFVllod3E0MEc5bVh3MUtqQVZzUnQ4VnNGajZkODRReU5KVk1NVDNXZ1c4TldKOWxCUGZVd2xGMDdWR0J4VEg4eV9VeEZ5eEotdFB1ckdNMlI3SDU1RkY0em5EWDNlZ1ZOVFp3TjRDY2w1Rld3X0pzc18yNHA4NVhuQUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ3lTY1NPX2FvS2NYdzlEejZVNDc1VklVVC04M1FYRHp6Nk1Fc0Z1OEZvc01vMkhFbUJpV0dYWTBFVllod3E0MEc5bVh3MUtqQVZzUnQ4VnNGajZkODRReU5KVk1NVDNXZ1c4TldKOWxCUGZVd2xGMDdWR0J4VEg4eV9VeEZ5eEotdFB1ckdNMlI3SDU1RkY0em5EWDNlZ1ZOVFp3TjRDY2w1Rl",
+  "date": "2026-12-07T19:20:34.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "cdcc9039c76b00f7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bank First Completes Acquisition of PSB Holdings to Create $7.5 Billion Community Banking Powerhouse - FF News",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHhyUng2X1RicW9ITGlsQ3dOWGNzZVo4OGt6eWVwMHdraUhNVjBVMUc1QWt6NHZJSDRQWEpFeEhqOHY4NGN5SWowLU9SUUFhRVJrU1p3LXdHVEs1TE5OdENBUG5Cdmx3UmhUZVZfNXZvUm1CSmNLSXJkNDd0cEtrUVNHMnF3c1ZsaGhZaVFyQTJxM0EtUDdHOThBNUJ2YURLTXFsTHpQY3REVW5kYzlibg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHhyUng2X1RicW9ITGlsQ3dOWGNzZVo4OGt6eWVwMHdraUhNVjBVMUc1QWt6NHZJSDRQWEpFeEhqOHY4NGN5SWowLU9SUUFhRVJrU1p3LXdHVEs1TE5OdENBUG5Cdmx3UmhUZVZfNXZvUm1CSmNLSXJkNDd0cEtrUVNHMnF3c1ZsaGhZaVFyQTJxM0EtUDdHOThBNUJ2YURLTXFsTHpQY3REVW",
+  "date": "2026-12-07T19:18:45.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "15dec95ba73ab186",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "What CrowdStrike’s Zscaler acquisition means for MSPs - ChannelE2E",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWZXWEE3bGFXTmF2clFGQ0ltRS1YVWJSd243Zi15c0pfRTlNbFIwNDJKa2J2UlAzMGVMbGstMzJpMVIwMHdLaWRNTEhNbnZoY0NEd3BwNVgzZ19BQ0dzaEVOVEt0X0FlREdmb2lmdjk2U0d5eG56S3lqaC1SSE50cDltYnNscmluTDU0Wg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWZXWEE3bGFXTmF2clFGQ0ltRS1YVWJSd243Zi15c0pfRTlNbFIwNDJKa2J2UlAzMGVMbGstMzJpMVIwMHdLaWRNTEhNbnZoY0NEd3BwNVgzZ19BQ0dzaEVOVEt0X0FlREdmb2lmdjk2U0d5eG56S3lqaC1SSE50cDltYnNscmluTDU0Wg?oc=5\" target=\"_blank\">What CrowdStrike’",
+  "date": "2026-12-07T19:17:18.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "0dd480b9a99d157d",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "ההסכם הסודי של אנבידיה: כך סייעה הטכנולוגיה של מלאנוקס לסין לעקוף את מגבלות השבבים - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQmlYN1VmWGFXeWdrc2UwVDBZbTM0dWVMNWxfWU1lNzFvTDlJOG05R2tVcjVRZXpqWW1YWWltRFd4V1p0Y0ZCLXNnU2pJVk1DRjVYSWFWdzRFOXdZcFM2SFJyeWN5VnRW?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQmlYN1VmWGFXeWdrc2UwVDBZbTM0dWVMNWxfWU1lNzFvTDlJOG05R2tVcjVRZXpqWW1YWWltRFd4V1p0Y0ZCLXNnU2pJVk1DRjVYSWFWdzRFOXdZcFM2SFJyeWN5VnRW?oc=5\" target=\"_blank\">ההסכם הסודי של אנבידיה: כך סייעה הטכנולוגיה של מלאנוקס לסין לעקוף א",
+  "date": "2026-12-07T19:16:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "d0c57708617a552e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Goldman Sachs Real Estate Finance Trust Inc (0002027537) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2027537/000119312526489473/0001193125-26-489473-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001193125-26-489473 <b>Size:</b> 139 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-07T19:10:14.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "af87ddd372793c79",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Irina Berkon: From the Social Sciences at UC Santa Cruz to CFO of Metallicus - UC Santa Cruz - News",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjVfNTJBNFRjVW9DOWotQUE3NGE3MUU1T2Z2cEFqZlc3dGEwcHFleE5Hd0E0ZnJ3M1dXdGpLdUo1RE16cnlHU1gxNTJLcXRzT2NESUlMbHh6T3pKbjdZNW53dmNmcFJfVzhVNHdVX1kyU0ptWDR4VFRrdE02bFpMYUFRaVU3ampwYUI1YkVDOEJ4N082bTdlenNELU0yY2tCTC1OTFVTbU1wdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjVfNTJBNFRjVW9DOWotQUE3NGE3MUU1T2Z2cEFqZlc3dGEwcHFleE5Hd0E0ZnJ3M1dXdGpLdUo1RE16cnlHU1gxNTJLcXRzT2NESUlMbHh6T3pKbjdZNW53dmNmcFJfVzhVNHdVX1kyU0ptWDR4VFRrdE02bFpMYUFRaVU3ampwYUI1YkVDOEJ4N082bTdlenNELU0yY2tCTC1OTFVTbU1wdw",
+  "date": "2026-12-07T19:07:38.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "1b50cdc9fa890261",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מנכ״ל אנתרופיק יתמוך בהקפאת פיתוח ה-AI אם גם סין תשתתף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TTRHbXRKU2FkLWpmTU5Mc3FMM1ZnaUdaQWZrUDBRM3pWcjNjMTl6M2FjY0Q1Y2VHMnMxWGFuV1Qwa0puZUkyYXFid2c2bTllekpvMXNTYS1adTlpWnZrV2lVRzlDdnpZSnRnVDdzd00?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE90TTRHbXRKU2FkLWpmTU5Mc3FMM1ZnaUdaQWZrUDBRM3pWcjNjMTl6M2FjY0Q1Y2VHMnMxWGFuV1Qwa0puZUkyYXFid2c2bTllekpvMXNTYS1adTlpWnZrV2lVRzlDdnpZSnRnVDdzd00?oc=5\" target=\"_blank\">מנכ״ל אנתרופיק יתמוך בהקפאת פיתוח ה-AI אם גם סין תשתתף</",
+  "date": "2026-12-07T19:03:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "d5277bf1b706b923",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "דיווח: אנבידיה התחייבה בפני סין שלא תעביר טכנולוגיית מלאנוקס לארה\"ב - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWpEVWZUU3VjN2Z1c01PQnByUy1sVW5tTnJqUmNBWWFacG1fenJad2puRmowYlU0WHdEY19tYzFTV0Q4bnZ3SzRBQWJ3dG1nTE9hbE1EelR3ZVRKb0FPdWZwdGgtN2RkMzZpWU9SbkN3c2xIQ0xiLXNhbEFuRDgxRml3YWhhOWhQSE9GRWp4TEhOQzFNVEd3VVpubw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWpEVWZUU3VjN2Z1c01PQnByUy1sVW5tTnJqUmNBWWFacG1fenJad2puRmowYlU0WHdEY19tYzFTV0Q4bnZ3SzRBQWJ3dG1nTE9hbE1EelR3ZVRKb0FPdWZwdGgtN2RkMzZpWU9SbkN3c2xIQ0xiLXNhbEFuRDgxRml3YWhhOWhQSE9GRWp4TEhOQzFNVEd3VVpubw?oc=5\" target=\"_blan",
+  "date": "2026-12-07T19:02:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
   "id": "953e9d11930ca353",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -20,6 +130,17 @@
   "date": "2026-12-07T19:00:00.000Z",
   "fetched": "2026-12-07T19:03:21.940Z",
   "fromCloud": "2026-12-07T1903.json"
+ },
+ {
+  "id": "f243a5e88650c931",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "טיקטוק שילמה מאות מיליונים לממשל. הכסף יועד בחשאי לפרויקטים של טראמפ - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUljTS1YNDN1bnV5RUtZcGVnMmlYWVd4ZXplRWJCX0xtQlFnbHE5VThLcVJNMHk2WG92WDFlaHBsQ3BMUU1oRElOUXc4azAwdUhVNTdGYnFOTlpPR3JHTmNVeWI2ZnRyLWpMOWtKU0ZNcWM2ZnEzNmtJdFNTLVBVOGx0YkxrZFZ3amNiYmN2dGtfcTNhaDRGTTFfSFM4N2N0eXdqcUNIbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUljTS1YNDN1bnV5RUtZcGVnMmlYWVd4ZXplRWJCX0xtQlFnbHE5VThLcVJNMHk2WG92WDFlaHBsQ3BMUU1oRElOUXc4azAwdUhVNTdGYnFOTlpPR3JHTmNVeWI2ZnRyLWpMOWtKU0ZNcWM2ZnEzNmtJdFNTLVBVOGx0YkxrZFZ3amNiYmN2dGtfcTNhaDRGTTFfSFM4N2N0eXdqcUNIbw?oc=",
+  "date": "2026-12-07T18:58:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
  },
  {
   "id": "3c4b56f3482f2dbf",
@@ -242,6 +363,28 @@
   "fromCloud": "2026-12-07T1803.json"
  },
  {
+  "id": "c33f273fc50ebf3b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מזכ״ל נאט״ו: כ-700 אלף רוסים נהרגו מאז הפלישה לאוקראינה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZ0d5em1Lckd4ZHpya3FrdlpkMy1wVjdzVTVoczliX3d1RmJ4TXNfZmswQ0pLdDdGT2RDcERjMFo5eTQ1MTlTOFRmamJiNUt6MkwweFQtWHFIb1VzcTRjTU5nU2RGemt2VjZucFRreDk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZ0d5em1Lckd4ZHpya3FrdlpkMy1wVjdzVTVoczliX3d1RmJ4TXNfZmswQ0pLdDdGT2RDcERjMFo5eTQ1MTlTOFRmamJiNUt6MkwweFQtWHFIb1VzcTRjTU5nU2RGemt2VjZucFRreDk?oc=5\" target=\"_blank\">מזכ״ל נאט״ו: כ-700 אלף רוסים נהרגו מאז הפלישה לאוקראינה<",
+  "date": "2026-12-07T17:50:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
+  "id": "24e9e475d04b18dd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Snipp Interactive Inc. – FWB:20N - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXUtNmdtUWd6N1JfUGctUjFUazBVWU5JaVcwdUg5X1NoU3BIMHJPbEgtcDBkR3FaRUUyMDJMeGVWV1VkZzZ4MmJkOTNldGNkbVg4S0hyQ0ROVzBoTFhJZHp6Z1FuVWJhejBON2Q4TGFybzUySFNkdXZMaXNXQjlldmk4SkFwYzQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxONXUtNmdtUWd6N1JfUGctUjFUazBVWU5JaVcwdUg5X1NoU3BIMHJPbEgtcDBkR3FaRUUyMDJMeGVWV1VkZzZ4MmJkOTNldGNkbVg4S0hyQ0ROVzBoTFhJZHp6Z1FuVWJhejBON2Q4TGFybzUySFNkdXZMaXNXQjlldmk4SkFwYzQ?oc=5\" target=\"_blank\">Free cash flow of Snipp ",
+  "date": "2026-12-07T17:43:43.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
   "id": "156915574087822b",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -295,6 +438,17 @@
   "date": "2026-12-07T17:25:46.000Z",
   "fetched": "2026-12-07T17:33:14.749Z",
   "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "3aa2a7072a24ec4b",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "הנגיד מזהיר מה”טרילמה הפיסקלית” ומסנקציות: “הבנקים הם העורקים לעולם” - כאן נעים",
+  "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbkVYNlJFdjB0UHR0VVV6NVR3NUEwWmNOemF1M0ZSMVUxdW5pc3plV1ZSOW42a0hEZU9sTVBtaFk4WEZMS3F4N2FWcUFkT2tJb3VKTTRkc2hPSXBhU1o2dWQ5Wl81aGlKQkNvdTNGMU1ReTZHbkZSTmFvOGdSTmdTLWVHM0xVb0V6ckc3bkdIZzdMWEUtczN3cHBnaV9ZUWNjVmpTLWowQkV1VkZxdml3eXZpZXNmWjdZeWxrZ0ZRUEJFMDFjV2ZUeDdTS2RzZEFvRm5Cem5ib0ZHSW12ZF9ueU5uZ0g4NTFJNjI1cm9IdW5MRHZxY3RYNFlYTkhrRE9wYXAxNFhPR25QZHRFLXRDM1RnNWl0YVowa2pVUDAwcGI3bXItYlNWZi1XcHViUXctZTNkdExXd0xEVG1HTUNfQ2NkZ25OcGFI0gHIAkFVX3lxTE1uRVg2UkV2MHRQdHRVVXo1VHc1QTBaY056YXUzRlIxVTF1bmlzemVXVlI5bjZrSERlT2xNUG1oWThYRkxLcXg3YVZxQWRPa0lvdUpNNGRzaE9JcGFTWjZ1ZDlaXzVoaUpCQ291M0YxTVF5NkduRlJOYW84Z1JOZ1MtZUczTFVvRXpyRzduR0hnN0xYRS1zM3dwcGdpX1lRY2NWalMtajBCRXVWRnF2aXd5dmllc2ZaN1l5bGtnRlFQQkUwMWNXZlR4N1NLZHNkQW9GbkJ6bmJvRkdJbXZkX255Tm5nSDg1MUk2MjVyb0h1bkxEdnFjdFg0WVhOSGtET3BhcDE0WE9HblBkdEUtdEMzVGc1aXRhWjBralVQMDBwYjdtci1iU1ZmLVdwdWJRdy1lM2R0TFd3TERUbUdNQ19DY2Rnbk5wYUg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbkVYNlJFdjB0UHR0VVV6NVR3NUEwWmNOemF1M0ZSMVUxdW5pc3plV1ZSOW42a0hEZU9sTVBtaFk4WEZMS3F4N2FWcUFkT2tJb3VKTTRkc2hPSXBhU1o2dWQ5Wl81aGlKQkNvdTNGMU1ReTZHbkZSTmFvOGdSTmdTLWVHM0xVb0V6ckc3bkdIZzdMWEUtczN3cHBnaV9ZUWNjVmpTLWowQkV1Vk",
+  "date": "2026-12-07T17:25:38.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
  },
  {
   "id": "01bc1d1decd1466c",
@@ -561,6 +715,17 @@
   "fromCloud": "2026-12-07T1703.json"
  },
  {
+  "id": "b70e4ab27eb69aeb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Treasure Global Inc. – NASDAQ:TSGB - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXdEaEZWdFlaa3VncldtOFc5UmNUZVZ3bWJyNVFYUF94VmVMYkdFcU5JVnduc0hrM190Nl9iMjNPeUQ0aHlOem15QlhTaW95alljVHRPRnVVeGFCNGZRSElTNG0xamVNMHNBZzFvRFBqWkhGNE1NSFJLOUEyTGJpcDI2dmpYUkViOWdRQVNMbkMxTkFwYnVfOEl4RGZ5aGtRczhhUEZnUkIwZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXdEaEZWdFlaa3VncldtOFc5UmNUZVZ3bWJyNVFYUF94VmVMYkdFcU5JVnduc0hrM190Nl9iMjNPeUQ0aHlOem15QlhTaW95alljVHRPRnVVeGFCNGZRSElTNG0xamVNMHNBZzFvRFBqWkhGNE1NSFJLOUEyTGJpcDI2dmpYUkViOWdRQVNMbkMxTkFwYnVfOEl4RGZ5aGtRczhhUEZnUkIwZw",
+  "date": "2026-12-07T16:52:44.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
   "id": "b01fdf4b7d2fb352",
   "source": "Globes English",
   "group": "israel-press",
@@ -825,6 +990,17 @@
   "fromCloud": "2026-12-07T1633.json"
  },
  {
+  "id": "1c311036c81ea068",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Air Products Executive Vice President and CFO Sold Shares Worth Over $762K - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkxMMDk3VFRoZW8yS3RyZUhPRF85a3JiVlZRVlYxRDN0RUh4cmx1a3YwYXlFdHpjSlA5cVJLQnVrZzRJbHB4UGx4M2dDWTVwdXlyZkN6ZWtmU3dkaHp3SjRvZ2xjVG93RTlIeksxcUVITHZsaU1SeWFCZ01NSE54UENYUERvcGdrSVRHRTRuSkhhWHc4V2F6X19oSzJqRzlpcnJGbmkxclV2bFZwWkZPbEFkRmZVLUQ1NnNURE1ZS1ZsTEhobkJqV1IzVUZGSkFT?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkxMMDk3VFRoZW8yS3RyZUhPRF85a3JiVlZRVlYxRDN0RUh4cmx1a3YwYXlFdHpjSlA5cVJLQnVrZzRJbHB4UGx4M2dDWTVwdXlyZkN6ZWtmU3dkaHp3SjRvZ2xjVG93RTlIeksxcUVITHZsaU1SeWFCZ01NSE54UENYUERvcGdrSVRHRTRuSkhhWHc4V2F6X19oSzJqRzlpcnJGbmkxclV2bF",
+  "date": "2026-12-07T16:10:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
+ },
+ {
   "id": "1ad53acf7c2c2c9f",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -922,6 +1098,17 @@
   "date": "2026-12-07T15:58:00.000Z",
   "fetched": "2026-12-07T16:33:11.493Z",
   "fromCloud": "2026-12-07T1633.json"
+ },
+ {
+  "id": "7209fae333144d8b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פלורי - בעלי עניין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEhzLThXenI0OVVvY1hsM01RaEJFOTd1UVZwZlJIMXY3LTcyUUZfZEdlNVRIZGx5ZDBCTGwwNk9OYnktLURSVFF2a0hqVmc0QTd4Z25hZ25GM1FhQmhRbW1FSm1PRE83eko5d19MelN1dkt0NTltQUdfeTR4cnNrOVpwZm40U085SHE5REM5ZDc5M0NXX0FudTZ6Mnl5UWM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEhzLThXenI0OVVvY1hsM01RaEJFOTd1UVZwZlJIMXY3LTcyUUZfZEdlNVRIZGx5ZDBCTGwwNk9OYnktLURSVFF2a0hqVmc0QTd4Z25hZ25GM1FhQmhRbW1FSm1PRE83eko5d19MelN1dkt0NTltQUdfeTR4cnNrOVpwZm40U085SHE5REM5ZDc5M0NXX0FudTZ6Mnl5UWM?oc=5\" target=\"",
+  "date": "2026-12-07T15:57:44.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
  },
  {
   "id": "a9f5e06663f96168",
@@ -1131,6 +1318,17 @@
   "date": "2026-12-07T15:36:08.000Z",
   "fetched": "2026-12-07T16:33:11.493Z",
   "fromCloud": "2026-12-07T1633.json"
+ },
+ {
+  "id": "343fbe870d478f93",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "אזהרה מארצות הברית לגדי איזנקוט: יש כבר תאריך לבחירות הבאות בישראל - מעריב",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHc0dZQ01TSWdGVjlfejRvMDlvVGQzNzFmcWpva04wX2tVSnhjV1Q1NlFXV3VzUHd3YWNhTldxdXRibXoycWVCUXNablp2RFFxQjJiZnpHTWQyeDh0cXh5THFrZ1YzQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHc0dZQ01TSWdGVjlfejRvMDlvVGQzNzFmcWpva04wX2tVSnhjV1Q1NlFXV3VzUHd3YWNhTldxdXRibXoycWVCUXNablp2RFFxQjJiZnpHTWQyeDh0cXh5THFrZ1YzQQ?oc=5\" target=\"_blank\">אזהרה מארצות הברית לגדי איזנקוט: יש כבר תאריך לבחירות הבאות בישראל</a",
+  "date": "2026-12-07T15:35:00.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
  },
  {
   "id": "a7b4253fcf80d837",
@@ -2462,6 +2660,17 @@
   "date": "2026-12-07T12:23:39.000Z",
   "fetched": "2026-12-07T14:33:16.572Z",
   "fromCloud": "2026-12-07T1433.json"
+ },
+ {
+  "id": "4a765d11e609dfd2",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "יתרות מטבע החוץ בבנק ישראל לחודש נובמבר 2026 - פאנדר",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qU0htZDNNczZmV2tjN1J5MUdFbFM0ajZZMWVSQ0RGOTJHLW40di1zOTY5ZzRvQThydnBIMHB3Um9CYnMzcExhZmtUOGU3ODlj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qU0htZDNNczZmV2tjN1J5MUdFbFM0ajZZMWVSQ0RGOTJHLW40di1zOTY5ZzRvQThydnBIMHB3Um9CYnMzcExhZmtUOGU3ODlj?oc=5\" target=\"_blank\">יתרות מטבע החוץ בבנק ישראל לחודש נובמבר 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">פאנדר</font>",
+  "date": "2026-12-07T12:02:31.000Z",
+  "fetched": "2026-12-07T19:33:33.776Z",
+  "fromCloud": "2026-12-07T1933.json"
  },
  {
   "id": "5db804f27056dd32",
