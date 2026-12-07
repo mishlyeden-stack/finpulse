@@ -1,5 +1,16 @@
 [
  {
+  "id": "8324b8ac7526a611",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+  "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+  "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
+  "date": "2026-12-07T01:40:27.000Z",
+  "fetched": "2026-12-07T02:03:12.492Z",
+  "fromCloud": "2026-12-07T0203.json"
+ },
+ {
   "id": "9d515cfb9a1715b3",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -31,6 +42,17 @@
   "date": "2026-12-07T01:15:17.000Z",
   "fetched": "2026-12-07T01:28:01.761Z",
   "fromCloud": "2026-12-07T0128.json"
+ },
+ {
+  "id": "e5371012bb645eda",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Armada Acquisition III (AACI) Stock Chart - Stock Titan",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LeWZlNUpjSWx5RWNvTzlFaVF3blh3Njk2TUFxLVQ5LUdQWThYOFJWZHF2RkVFczIzQXkwc1Z1TUFCMEkyV2ZJek1Ddk1KYjFF?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LeWZlNUpjSWx5RWNvTzlFaVF3blh3Njk2TUFxLVQ5LUdQWThYOFJWZHF2RkVFczIzQXkwc1Z1TUFCMEkyV2ZJek1Ddk1KYjFF?oc=5\" target=\"_blank\">Armada Acquisition III (AACI) Stock Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stock Titan</font>",
+  "date": "2026-12-07T00:55:15.000Z",
+  "fetched": "2026-12-07T02:03:12.492Z",
+  "fromCloud": "2026-12-07T0203.json"
  },
  {
   "id": "78c25be703e288c2",
@@ -2649,16 +2671,5 @@
   "date": "2026-12-06T02:30:24.000Z",
   "fetched": "2026-12-06T18:33:10.869Z",
   "fromCloud": "2026-12-06T1833.json"
- },
- {
-  "id": "beb6a0cb173c3d42",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ares Acquisition Corporation III (NYSE: AAC) Share Price, AAC Stock News, AAC Share Price & Updates - kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCZWxZbHRGZG5ZMENxQnA0QzdURU0xc1liX01peElnajVPMEZILXMzcTc0RXZqaEVFZllvWWJRMkVzbnJnRWhDWjM1bnQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCZWxZbHRGZG5ZMENxQnA0QzdURU0xc1liX01peElnajVPMEZILXMzcTc0RXZqaEVFZllvWWJRMkVzbnJnRWhDWjM1bnQ?oc=5\" target=\"_blank\">Ares Acquisition Corporation III (NYSE: AAC) Share Price, AAC Stock News, AAC Share Price & Updates</a>&",
-  "date": "2026-12-06T01:56:44.000Z",
-  "fetched": "2026-12-06T16:33:12.957Z",
-  "fromCloud": "2026-12-06T1633.json"
  }
 ]
