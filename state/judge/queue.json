@@ -1,5 +1,60 @@
 [
  {
+  "id": "398681b29af0ce46",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hudson Pacific Properties, L.P. (0001496264) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1496264/000148251226000095/0001482512-26-000095-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001482512-26-000095 <b>Size:</b> 251 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-07T22:00:24.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
+  "id": "b435807da008c204",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "News | Grand Hotel on Michigan’s Mackinac Island heads for $304 million refinancing - CoStar",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzY0QjZaZklva3o1UHlWX2F5Nkw1VVJtTHVSTzFuNG5kaUQxalV1Z2lMM29sZTRxbHVfRzByYzMzQXVkQ0hLSHd4LXl2NVdUZEliMW9JM0pIMWRGbHNpTjU5N2hnaEdBTVdhRkJ0N3Eycjg2UjhrMVFjek1vNVpTNlc3V1UyUHZnYzg5dkppYWRDZ1ZxeHZjbEFqNkpLbC1ZNGNtOWpnTTdEbVRiYjFBWVdQZ29Yc28?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzY0QjZaZklva3o1UHlWX2F5Nkw1VVJtTHVSTzFuNG5kaUQxalV1Z2lMM29sZTRxbHVfRzByYzMzQXVkQ0hLSHd4LXl2NVdUZEliMW9JM0pIMWRGbHNpTjU5N2hnaEdBTVdhRkJ0N3Eycjg2UjhrMVFjek1vNVpTNlc3V1UyUHZnYzg5dkppYWRDZ1ZxeHZjbEFqNkpLbC1ZNGNtOWpnTTdEbV",
+  "date": "2026-12-07T21:54:16.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
+  "id": "3465a02785838606",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Construction Partners, Inc. (0001718227) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026077737/0001628280-26-077737-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001628280-26-077737 <b>Size:</b> 168 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-07T21:47:11.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
+  "id": "2e4ed62254fe9255",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GD Culture Group Ltd (0001641398) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/0001213900-26-127306-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001213900-26-127306 <b>Size:</b> 217 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhib",
+  "date": "2026-12-07T21:45:14.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
+  "id": "5a10f26a179dc875",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Refinancing holds up broker pipelines as purchase lodgements slide - www.mpamag.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFNPMjhhdlJITDZEVjZiSGFMTXNNd3RpbjlPSjh3UW50azJrMlQ1M204NzBLbEpKOGgxOXJ4bTVHZC16MTN5MTdVVWNWVFB6YmFyQk1xZ2VDdGFybXRBZnRrdFdEQkVWNlZSb3Q0VW5RZFJFSzhNWHlJVXhnUzhjejNzNFVvck5VaGhJb2NoeGVURmRLT1VQeVRFeW5FMWtfRnNuczBPR3ZqblpwcHplTmhR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFNPMjhhdlJITDZEVjZiSGFMTXNNd3RpbjlPSjh3UW50azJrMlQ1M204NzBLbEpKOGgxOXJ4bTVHZC16MTN5MTdVVWNWVFB6YmFyQk1xZ2VDdGFybXRBZnRrdFdEQkVWNlZSb3Q0VW5RZFJFSzhNWHlJVXhnUzhjejNzNFVvck5VaGhJb2NoeGVURmRLT1VQeVRFeW5FMWtfRnNuczBPR3Zqbl",
+  "date": "2026-12-07T21:43:59.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
   "id": "1cd0cee01686139d",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -132,6 +187,17 @@
   "fromCloud": "2026-12-07T2133.json"
  },
  {
+  "id": "86203796aab90c0a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אדיר בן עמי - כל הכתבות והמידע הקשורים לאדיר בן עמי - עמוד 665 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4bjc3bHpxVVFjd0k3NTZac3VuX1l3REdadFdNUXRHamtuQzhyMGNubi1yLXBUbG1aVWM3UTMyVG1kbWpBeXpXZ01vSWszeVFxVk9oWUJ2R1QtOEprRnhvS1ZKQWZOQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4bjc3bHpxVVFjd0k3NTZac3VuX1l3REdadFdNUXRHamtuQzhyMGNubi1yLXBUbG1aVWM3UTMyVG1kbWpBeXpXZ01vSWszeVFxVk9oWUJ2R1QtOEprRnhvS1ZKQWZOQQ?oc=5\" target=\"_blank\">אדיר בן עמי - כל הכתבות והמידע הקשורים לאדיר בן עמי - עמוד 665</a>&nb",
+  "date": "2026-12-07T21:14:37.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
   "id": "fc848833e8d76ffd",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -187,6 +253,17 @@
   "fromCloud": "2026-12-07T2133.json"
  },
  {
+  "id": "243d3f214040f161",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Charter shares jump 6% as CEO touts broadband turnaround, 'free cash flow explosion’ (CHTR:NASDAQ) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlFMTFydnVDYWRTTVVzd3dMNHpueXd6d3EzaE9za092b25faURhWDNYMTJmUzVCaE1LMktmUkZMTXQ2MWcxaEQtNmNabnVSOXBqOU9ZeEJEM2hwRGlsOGlYRjNTb3hBS1lFVVNob0hRVV9tdXRpM2tSMFlGRkFDakxoTzROZ1ktQ3pNT1gySnExMzA4QXl1WGlNY3psS1RtcTRRdXNVZXhYY2hjVnlGVHRqOURYTWQ3ZGNhaURMMWhLSUk2?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlFMTFydnVDYWRTTVVzd3dMNHpueXd6d3EzaE9za092b25faURhWDNYMTJmUzVCaE1LMktmUkZMTXQ2MWcxaEQtNmNabnVSOXBqOU9ZeEJEM2hwRGlsOGlYRjNTb3hBS1lFVVNob0hRVV9tdXRpM2tSMFlGRkFDakxoTzROZ1ktQ3pNT1gySnExMzA4QXl1WGlNY3psS1RtcTRRdXNVZXhYY2",
+  "date": "2026-12-07T21:04:00.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
   "id": "4f18176006bd8c51",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -207,6 +284,17 @@
   "date": "2026-12-07T21:01:36.000Z",
   "fetched": "2026-12-07T21:33:12.071Z",
   "fromCloud": "2026-12-07T2133.json"
+ },
+ {
+  "id": "b8c473b4a5bf2149",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Carney gears up for electoral test as Trump fears fade in Canada",
+  "link": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
+  "summary": "Voters are more concerned about the cost of living than threats from the US president",
+  "date": "2026-12-07T21:00:53.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
  },
  {
   "id": "8db044dccb2cf72d",
@@ -275,6 +363,17 @@
   "fromCloud": "2026-12-07T2133.json"
  },
  {
+  "id": "fac29897a37c2747",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+  "link": "https://www.cfodive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876548/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/fUQIwtDnDPRAfmmXuXwvXbq-7xRHrZc4_i6zlyzFiQs/g:nowe:61:74/c:962:543/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgwMDUzNTkyLmpwZw==.webp\"/></div></figure><p>The &ldquo;low hire, low fire&rdquo;",
+  "date": "2026-12-07T20:40:00.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
   "id": "92e537b8a264efb2",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -328,6 +427,17 @@
   "date": "2026-12-07T20:21:58.000Z",
   "fetched": "2026-12-07T20:33:14.926Z",
   "fromCloud": "2026-12-07T2033.json"
+ },
+ {
+  "id": "cb6c3c7e8db8c4b6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Air India picks Balagopal Kunduvara as next group CFO, pending approvals - Digg",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OdzRYSUFiczJ2VHc2VlBHR1BUU3ZhQ1FGWjNGQlJsOFpabHZGMWtUanQ3azFZWDhPbkdfbXZ5czFfLUxXbmlwS3lJU2xScWhvUHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OdzRYSUFiczJ2VHc2VlBHR1BUU3ZhQ1FGWjNGQlJsOFpabHZGMWtUanQ3azFZWDhPbkdfbXZ5czFfLUxXbmlwS3lJU2xScWhvUHc?oc=5\" target=\"_blank\">Air India picks Balagopal Kunduvara as next group CFO, pending approvals</a>&nbsp;&nbsp;<font co",
+  "date": "2026-12-07T20:21:13.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
  },
  {
   "id": "7cb48afcbe3098cb",
@@ -834,6 +944,17 @@
   "date": "2026-12-07T18:38:47.000Z",
   "fetched": "2026-12-07T19:03:21.940Z",
   "fromCloud": "2026-12-07T1903.json"
+ },
+ {
+  "id": "2068bca79b897d6e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מניית נפרוס (NEPH) - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwQVBfXzJNTm5PWVR2VFFxc2tlbHZDeURrYlQyNm9fNEhNX1d5NDdWbVIxbktveDZJZ3BfY2RzZU51VzRleXZGS1d2WExxMEdReS15NmVVR3NWZkFoLWNDWVVLNi1NSE1FUEZGRk5UTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBwQVBfXzJNTm5PWVR2VFFxc2tlbHZDeURrYlQyNm9fNEhNX1d5NDdWbVIxbktveDZJZ3BfY2RzZU51VzRleXZGS1d2WExxMEdReS15NmVVR3NWZkFoLWNDWVVLNi1NSE1FUEZGRk5UTQ?oc=5\" target=\"_blank\">מניית נפרוס (NEPH)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ב",
+  "date": "2026-12-07T18:37:08.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
  },
  {
   "id": "0c58f559582634c2",
@@ -3388,6 +3509,17 @@
   "fromCloud": "2026-12-07T1633.json"
  },
  {
+  "id": "54fdf09eb3b49a06",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אלכסנדר וינשטיין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDUkNFVC03QWhZM3Q4aU5PRlNMdWlJQXIyQUViN2FTU2NFVWJBN0QtZHR5clczZ0o4QXdhYWQ1VndiTHM1T292M2Nzbk01dEtORFlEU013?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDUkNFVC03QWhZM3Q4aU5PRlNMdWlJQXIyQUViN2FTU2NFVWJBN0QtZHR5clczZ0o4QXdhYWQ1VndiTHM1T292M2Nzbk01dEtORFlEU013?oc=5\" target=\"_blank\">אלכסנדר וינשטיין</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-07T12:33:04.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
+ },
+ {
   "id": "45d74cee6bc079d2",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -3452,6 +3584,17 @@
   "date": "2026-12-07T12:00:00.000Z",
   "fetched": "2026-12-07T18:03:11.349Z",
   "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "2f326e2195ac1b81",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "רציו פטרול אפ 3 - דוחות כתב אופציה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oY09WLTB0ZDBSZ1NRNmZZZDBIZFVCV2hyaVlKa0NkZjFfNFA2OWpaNlNyUzAwMVppM2Y2enh5aF9ibDNOMmNlLWEwZmlKeHpSNFFPbTNaLUFIXzBmN2ROTjJDc0FVb0k?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oY09WLTB0ZDBSZ1NRNmZZZDBIZFVCV2hyaVlKa0NkZjFfNFA2OWpaNlNyUzAwMVppM2Y2enh5aF9ibDNOMmNlLWEwZmlKeHpSNFFPbTNaLUFIXzBmN2ROTjJDc0FVb0k?oc=5\" target=\"_blank\">רציו פטרול אפ 3 - דוחות כתב אופציה</a>&nbsp;&nbsp;<font color=\"#6f6f",
+  "date": "2026-12-07T11:55:44.000Z",
+  "fetched": "2026-12-07T22:03:10.980Z",
+  "fromCloud": "2026-12-07T2203.json"
  },
  {
   "id": "ee11c9c951ecdd05",
@@ -3793,16 +3936,5 @@
   "date": "2026-12-07T00:00:00.000Z",
   "fetched": "2026-12-07T18:03:11.349Z",
   "fromCloud": "2026-12-07T1803.json"
- },
- {
-  "id": "f7c3957ef1eabf02",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "דן נדל\"ן - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaS3A0R1p2WC02YkxwOHZsdGg0M0xRUE1aRU5HanU1aU5uT25FVWJmZWdfTDJWaVBaa2pxVzlyNEZIZ190WUNuUC13SDBpd2dHdmxSVFJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaS3A0R1p2WC02YkxwOHZsdGg0M0xRUE1aRU5HanU1aU5uT25FVWJmZWdfTDJWaVBaa2pxVzlyNEZIZ190WUNuUC13SDBpd2dHdmxSVFJ3?oc=5\" target=\"_blank\">דן נדל\"ן</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
-  "date": "2026-12-06T21:58:23.000Z",
-  "fetched": "2026-12-07T21:33:12.071Z",
-  "fromCloud": "2026-12-07T2133.json"
  }
 ]
