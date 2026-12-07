@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 430,
+  "ok": 431,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 317
+  "blocked": 321
  },
  "en.globes.co.il": {
-  "ok": 80,
+  "ok": 81,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 559,
+  "ok": 560,
   "blocked": 15
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 396
+  "blocked": 397
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 91,
+  "ok": 92,
   "blocked": 2
  },
  "themarker.com": {
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 53,
+  "ok": 54,
   "blocked": 76
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 224
+  "blocked": 225
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 17,
+  "ok": 18,
   "blocked": 12
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 27
  },
  "calcalistech.com": {
-  "ok": 126,
+  "ok": 128,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -1056,6 +1056,14 @@
   "blocked": 0
  },
  "eu.36kr.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "smartkarma.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "saasrise.com": {
   "ok": 1,
   "blocked": 0
  }
