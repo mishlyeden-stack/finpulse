@@ -3974,5 +3974,26 @@
   "first": 1796641581015,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "בנק אוף אמריקה / תחזית דולר 3.15 שקל + ריבית לא תרד שנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796645263491,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AV / אינטגרטורים 2026 / דרישות סייבר בהצעות Pro AV / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796645263491,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CISA / Azure API Management חולשה מנוצלת / KEV / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796645263491,
+  "sentLive": false,
+  "candidate": true
  }
 ]
