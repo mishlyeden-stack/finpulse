@@ -3939,5 +3939,26 @@
   "first": 1796636157622,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "OpenAI + Anthropic / אישור חולשות הצפנה P-256 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796639577128,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / משקיעים זרים מתחילים לנסוג מהייטק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796639577128,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מספנות ישראל / כניסה לשוק נגד-רחפנים / עסקה 11 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796639577128,
+  "sentLive": false,
+  "candidate": true
  }
 ]
