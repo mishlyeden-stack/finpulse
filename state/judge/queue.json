@@ -1,5 +1,82 @@
 [
  {
+  "id": "076c43964c00429f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ESPEY MFG & ELECTRONICS CORP (0000033533) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/33533/000207709626000373/0002077096-26-000373-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0002077096-26-000373 <b>Size:</b> 257 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-07T17:58:02.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "090f12e18630cb78",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "7 משרדי ממשלה ייסגרו או יאוחדו. כמה כסף ייחסך?",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566574#utm_source=RSS",
+  "summary": "הממשלה המסתמנת בראשות איזנקוט צפויה לכלול 24 משרדים בלבד, לעומת 34 בשיאה של הממשלה היוצאת &#8226; בין המשרדים שצפויים להיסגר או להתאחד: המורשת, ההתיישבות והשוויון החברתי &#8226; עיקר החיסכון צפוי להגיע מצמצום עלויות המטה, ובהן כוח אדם ומערכות מחשוב",
+  "date": "2026-12-07T17:54:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "1c1b4de293dcb935",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אדיר בן עמי - כל הכתבות והמידע הקשורים לאדיר בן עמי - עמוד 664 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akx2bHZyckRRdlBhbGEzLUpTd0doQUZEYWNockUyRXdIcHN4VWJVYTlOTUxsUWdhcWFZeWg1UnJuVHM2YS1Rd1g1Y2dISUdwQldIak42YTVlLUxMUXdhcFRObVd0UQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akx2bHZyckRRdlBhbGEzLUpTd0doQUZEYWNockUyRXdIcHN4VWJVYTlOTUxsUWdhcWFZeWg1UnJuVHM2YS1Rd1g1Y2dISUdwQldIak42YTVlLUxMUXdhcFRObVd0UQ?oc=5\" target=\"_blank\">אדיר בן עמי - כל הכתבות והמידע הקשורים לאדיר בן עמי - עמוד 664</a>&nb",
+  "date": "2026-12-07T17:52:17.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "e325f6b319bc2341",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Fifth Tax-Exempt Credit Union Acquisition of Tax-Paying Community Bank in Four Weeks Requires Policy Action - ICBA.org",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOG5Gc25Pa1pJamJEYnp0QmQ4UFhkNzJ6Nks3Ml9LdGcxb19IcG1zdVhqOWlIOWJoUGVIWVZEM1hrN0dlN0JEY2lnaFZuUjdValZKcGthaXRLMUpxMWlscW0wS2NzVjdOc085SU91QzlLSmp6QVQtY1h5cERCRGFXTzh3bTAtM0RVLVZsLWx5a21MM0k0dFIxNkh0b1JPQ2RURmVRX0ZwNjNiTFpSUGN5TDZOWXF0TEl2M2NVZnJxZHlJWXh0c0ljbGZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQOG5Gc25Pa1pJamJEYnp0QmQ4UFhkNzJ6Nks3Ml9LdGcxb19IcG1zdVhqOWlIOWJoUGVIWVZEM1hrN0dlN0JEY2lnaFZuUjdValZKcGthaXRLMUpxMWlscW0wS2NzVjdOc085SU91QzlLSmp6QVQtY1h5cERCRGFXTzh3bTAtM0RVLVZsLWx5a21MM0k0dFIxNkh0b1JPQ2RURmVRX0ZwNjNiTF",
+  "date": "2026-12-07T17:50:03.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "156915574087822b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Tri Star Energy leadership exits following Shell acquisition - CSP Daily News",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXZwa3JfeDBRaGhvdjdZWDRsWkpST2c5SW5PUWxEb1ZPSU9JWXI0bmd0aElWVDg4NTVXLUZTVXRXQ1E4dklPQ3RYTmlNOW91a3BSREM5VHVZTk5zQjQ0a2ZUVENXY1Q2ZnUwbjB1MGM1ZThMWDd3XzNubFpSRVdUNi03T0Y2R0pHMXZxYzBRR3ZkWlZPNk02Z2Q0cmF1WkpiaWFLeEdn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXZwa3JfeDBRaGhvdjdZWDRsWkpST2c5SW5PUWxEb1ZPSU9JWXI0bmd0aElWVDg4NTVXLUZTVXRXQ1E4dklPQ3RYTmlNOW91a3BSREM5VHVZTk5zQjQ0a2ZUVENXY1Q2ZnUwbjB1MGM1ZThMWDd3XzNubFpSRVdUNi03T0Y2R0pHMXZxYzBRR3ZkWlZPNk02Z2Q0cmF1WkpiaWFLeEdn?oc=5\"",
+  "date": "2026-12-07T17:43:12.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "11281f0e29fdcc88",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מה נתניהו באמת עלול לאבד אם איזנקוט יקים ממשלה - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ25RR0RaWE52WVNHbGRiYnlfT3JHdGdlU2R0cjZsWVg0VXplanE3SEJRUVNQVmxKOHotNG5BVUJ4eTdtS0dYdlpQS1I5UDNtVkNILWdJT2VnVVVrZGlVLVZ4c2k3M0h5VW1TaHozOVEwVVVibTF5Z1owQVJQMEQycVNFZUpVY0xnOHIzWFYtQVE4ZE1BZ2VuSldpT0lsTy1JUU5sT245dEhPRWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ25RR0RaWE52WVNHbGRiYnlfT3JHdGdlU2R0cjZsWVg0VXplanE3SEJRUVNQVmxKOHotNG5BVUJ4eTdtS0dYdlpQS1I5UDNtVkNILWdJT2VnVVVrZGlVLVZ4c2k3M0h5VW1TaHozOVEwVVVibTF5Z1owQVJQMEQycVNFZUpVY0xnOHIzWFYtQVE4ZE1BZ2VuSldpT0lsTy1JUU5sT245dEhPRW",
+  "date": "2026-12-07T17:40:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
+  "id": "e79388f9bd571bb2",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "חוק הגיוס הוא אכן מכשול? לא בטוח שהממשלה תאותגר בבג\"ץ",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566576#utm_source=RSS",
+  "summary": "כמעט שלושה עשורים שבג\"ץ דן בסוגיית גיוס החרדים, אך השפעת פסיקותיו על היקף הגיוס בפועל הייתה מוגבלת &#8226; ההיסטוריה המשפטית והאפשרות לעגן את הסדר הגיוס החדש בחוק יסוד מלמדות כי ההכרעה בעניינו עשויה להתקבל רק לאחר תום כהונת הממשלה הנכנסת",
+  "date": "2026-12-07T17:37:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
   "id": "47d5051c14f9928e",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -53,6 +130,17 @@
   "date": "2026-12-07T17:15:39.000Z",
   "fetched": "2026-12-07T17:33:14.749Z",
   "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "6a182d0395467ee6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "NY Times to buy Letterboxd for $330M - The Hill",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hZi0tMmw2NVpvUEtlMG5yQkZ3NEdqQUdQR1JIVUU2a3QyYW92YjN3T1VxYTVkQlhzZ3lnZkpCZUp6dEFEc2VMY1pBVXkwYUltX210WkRQMzhzRk51V3NVbVQyMFBDd0ZPbTEwU3RfNUVXbkxuVUHSAXtBVV95cUxQTHE3cFBTOEJxRk81THRaZEhkU212akZDQTRKUjI0M2I1YTkxM05fOHlELWx1a0huRjZmT0ZuQV9HcnZkNHMwTTAxTkJ1cFROQm1rdms5ZkhrdzhuWGwzOVVGZ05CWjVDdnhQSm81cGJqVEJlcXpuNEFNeHM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9hZi0tMmw2NVpvUEtlMG5yQkZ3NEdqQUdQR1JIVUU2a3QyYW92YjN3T1VxYTVkQlhzZ3lnZkpCZUp6dEFEc2VMY1pBVXkwYUltX210WkRQMzhzRk51V3NVbVQyMFBDd0ZPbTEwU3RfNUVXbkxuVUHSAXtBVV95cUxQTHE3cFBTOEJxRk81THRaZEhkU212akZDQTRKUjI0M2I1YTkxM05fOHlELW",
+  "date": "2026-12-07T17:14:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  },
  {
   "id": "b6e9c070ebdd95d8",
@@ -242,6 +330,17 @@
   "fromCloud": "2026-12-07T1703.json"
  },
  {
+  "id": "f508c8c5e899ba32",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Treasure Global Inc. – NASDAQ:TSGB - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGQxSkw1VHlGdGpkd1JnWDVZQnBGWEMzMkVzNDNxYWs2T1JuLWhaZHdGUEhkYWNDbUZNRjduSFVCSW5qakxFS2paZFNMMjNJbDlFUVpqcGVVaEZPeGRaV19MWGVtdGM4aTJCNk5BVkFkVFhiWVVfRzd6YmtqRktJdThRaWgwQ01tOF91cg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGQxSkw1VHlGdGpkd1JnWDVZQnBGWEMzMkVzNDNxYWs2T1JuLWhaZHdGUEhkYWNDbUZNRjduSFVCSW5qakxFS2paZFNMMjNJbDlFUVpqcGVVaEZPeGRaV19MWGVtdGM4aTJCNk5BVkFkVFhiWVVfRzd6YmtqRktJdThRaWgwQ01tOF91cg?oc=5\" target=\"_blank\">Free cash flow of",
+  "date": "2026-12-07T16:51:14.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
   "id": "74714a6c6f59b952",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -273,6 +372,17 @@
   "date": "2026-12-07T16:45:12.000Z",
   "fetched": "2026-12-07T17:03:16.589Z",
   "fromCloud": "2026-12-07T1703.json"
+ },
+ {
+  "id": "8f7f5681aad0a77b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Brookfield Corporation Limited Class A – MUN:V5T - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDZNTS1zR2szZHBtUGhSMnJHaHcteXZseWJIbmhOMWs2ZjQyNDRVV0c1TURsU2M0cXR1NWQ3U2t0UDdRNHpYUUd1aTJQQ3pkdHA2UDBZYUJiRTNSMDRxeGZlNjFHOHRxU0dVVmdzRzhuNlRsV0VLYVktSDBlbHRRSmlpRFZiWmphUVdVaXpseEhXZFIwb0JHU1VpeW1sMmJDN29KdA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDZNTS1zR2szZHBtUGhSMnJHaHcteXZseWJIbmhOMWs2ZjQyNDRVV0c1TURsU2M0cXR1NWQ3U2t0UDdRNHpYUUd1aTJQQ3pkdHA2UDBZYUJiRTNSMDRxeGZlNjFHOHRxU0dVVmdzRzhuNlRsV0VLYVktSDBlbHRRSmlpRFZiWmphUVdVaXpseEhXZFIwb0JHU1VpeW1sMmJDN29KdA?oc=5\" t",
+  "date": "2026-12-07T16:44:55.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  },
  {
   "id": "eaf8766b0e86d7da",
@@ -493,6 +603,17 @@
   "date": "2026-12-07T16:00:00.000Z",
   "fetched": "2026-12-07T17:03:16.589Z",
   "fromCloud": "2026-12-07T1703.json"
+ },
+ {
+  "id": "afac75d616433e15",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Women’s health app Flo Health expands into telemedicine with Elektra Health acquisition - Fierce Healthcare",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1lUbk41OEZvZDNCUnUwQnd0Q3pySnFJaG5TRUJKZExsSm85RF81N3RhcS03aDVZSW1SZ0gwbkxyYTNDTE05VFNTdkhXYWdyMkh6NVppcGFJTGl1V0lCb3I5akItNS1pQnlSbDh2SU1iWFp1eV8zbFJVdlFWdlZiYnktZzhxT253bXNZRC1ZakdNYzNDbGxwUGsyWjkta2FTdXBJU19uaXBTRnpYSmQ2NW1NNzZGOFk5bHUwcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1lUbk41OEZvZDNCUnUwQnd0Q3pySnFJaG5TRUJKZExsSm85RF81N3RhcS03aDVZSW1SZ0gwbkxyYTNDTE05VFNTdkhXYWdyMkh6NVppcGFJTGl1V0lCb3I5akItNS1pQnlSbDh2SU1iWFp1eV8zbFJVdlFWdlZiYnktZzhxT253bXNZRC1ZakdNYzNDbGxwUGsyWjkta2FTdXBJU19uaXBTRn",
+  "date": "2026-12-07T16:00:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  },
  {
   "id": "35c9bc1a406c3913",
@@ -823,6 +944,17 @@
   "date": "2026-12-07T15:20:51.000Z",
   "fetched": "2026-12-07T15:33:14.399Z",
   "fromCloud": "2026-12-07T1533.json"
+ },
+ {
+  "id": "6b2cfaaf243c0a5b",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "French billionaire Vincent Bolloré slapped inside courthouse",
+  "link": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
+  "summary": "Rightwing media mogul hit by former rival as he arrives for trial on corruption charges",
+  "date": "2026-12-07T15:20:29.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  },
  {
   "id": "404eca16cab66548",
@@ -1804,6 +1936,17 @@
   "fromCloud": "2026-12-07T1433.json"
  },
  {
+  "id": "4dac67806f413ca4",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אקזיט - כל הכתבות והמידע הקשורים לאקזיט - עמוד 17 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjT2RQVW5XZTFINHAxZkVUZDRvLURBd3VicHpVOXZmVi1STi1HeGJPX1FKekdaRTl6ZVVhRm5GSno4RXpjeGtGNmtxWWhmdGdNRUNvRl9rNVZMYlM2R3ZkSQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjT2RQVW5XZTFINHAxZkVUZDRvLURBd3VicHpVOXZmVi1STi1HeGJPX1FKekdaRTl6ZVVhRm5GSno4RXpjeGtGNmtxWWhmdGdNRUNvRl9rNVZMYlM2R3ZkSQ?oc=5\" target=\"_blank\">אקזיט - כל הכתבות והמידע הקשורים לאקזיט - עמוד 17</a>&nbsp;&nbsp;<font color=",
+  "date": "2026-12-07T13:28:20.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
+ },
+ {
   "id": "65c22ec146512f7a",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1967,6 +2110,17 @@
   "date": "2026-12-07T12:00:00.000Z",
   "fetched": "2026-12-07T15:33:14.399Z",
   "fromCloud": "2026-12-07T1533.json"
+ },
+ {
+  "id": "c39e0e609fa06b06",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "White & Case advises lenders to EQT on the financing of Cleanaway Waste Management acquisition - White & Case LLP",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNG9vQ1ZocGRUTnBKZkNDWXdXS0hsR3p0dEpxejFJTlRQbFAxZkp5RmplYU0yMzA1d3dMVXhhUTZMRTB3T0F4T1l3RXpucjBZWkxiamx4X2ItdnFjY0dmVmZSTnFBeFJHZ3laYmVpVGYzNE11SDZBUlNZVWpiRzE0VE4zbFBQdG5xWlFKNk9PbTNkcWhXMDIwQ01XY2tsY2hZbkpxd3dHRy03S3Z3VzROaHNLMHhQcHdnRmpGeTBXTWh4dw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNG9vQ1ZocGRUTnBKZkNDWXdXS0hsR3p0dEpxejFJTlRQbFAxZkp5RmplYU0yMzA1d3dMVXhhUTZMRTB3T0F4T1l3RXpucjBZWkxiamx4X2ItdnFjY0dmVmZSTnFBeFJHZ3laYmVpVGYzNE11SDZBUlNZVWpiRzE0VE4zbFBQdG5xWlFKNk9PbTNkcWhXMDIwQ01XY2tsY2hZbkpxd3dHRy03S3",
+  "date": "2026-12-07T12:00:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  },
  {
   "id": "ee11c9c951ecdd05",
@@ -2264,5 +2418,16 @@
   "date": "2026-12-07T00:00:00.000Z",
   "fetched": "2026-12-07T17:03:16.589Z",
   "fromCloud": "2026-12-07T1703.json"
+ },
+ {
+  "id": "b8a2771818825f43",
+  "source": "McKinsey Insights",
+  "group": "cfo",
+  "title": "‘Guardrails before scale’ key to speed in agentic software development",
+  "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
+  "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
+  "date": "2026-12-07T00:00:00.000Z",
+  "fetched": "2026-12-07T18:03:11.349Z",
+  "fromCloud": "2026-12-07T1803.json"
  }
 ]
