@@ -3890,5 +3890,33 @@
   "first": 1796629016323,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "Microsoft / Exchange Zero-Day מנוצל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796632668944,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נקסט ויז'ן / הזמנה 64 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796632668944,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / סייבר AI / סימני התחממות יתר בהשקעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796632668944,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסה ת״א / תגובה להרכבת ממשלה + ירידות אחר כך / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796632668944,
+  "sentLive": false,
+  "candidate": true
  }
 ]
