@@ -3834,5 +3834,40 @@
   "first": 1796618385921,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "אלטשולר שחם / ווישור / צניחת מניה 25% אחרי הכרזת עסקה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796621807745,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / גל התייקרויות חדש / שקל מתאושש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796621807745,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סלקום / מנכ״ל מכר מניות 16 מיליון שקל / יום הכרזת העסקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796621807745,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אירפורט סיטי / חוות שרתים מבוזרת / עד 40 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796621807745,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / בורסת טייוואן נופלת 4% / מניות שבבים דואליות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796621807746,
+  "sentLive": false,
+  "candidate": true
  }
 ]
