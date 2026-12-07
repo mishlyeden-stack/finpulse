@@ -1,5 +1,137 @@
 [
  {
+  "id": "47d5051c14f9928e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Applied Digital Corp. (0001144879) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/0001493152-26-055548-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001493152-26-055548 <b>Size:</b> 3 MB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-07T17:25:46.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "01bc1d1decd1466c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New Carlyle-backed firm Avenrock expands Alberta presence through Artis acquisition - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2RJRDlMRDJRSlIxWi0wMEFtZnVETkdyaFhzc2d5bElOVXRLVHZFWk9EYnNERnRNSTltZm5CdjROWjBVUko5a0JiMkE0Yk1MVHBHMWhXMUxnY1JCeWo1ZEdOd21GN0hWUk0tM1Z1QklTbXVvLURSbmE5MHk1Q1lLOV9WN0FiOE5xZGtERXR3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2RJRDlMRDJRSlIxWi0wMEFtZnVETkdyaFhzc2d5bElOVXRLVHZFWk9EYnNERnRNSTltZm5CdjROWjBVUko5a0JiMkE0Yk1MVHBHMWhXMUxnY1JCeWo1ZEdOd21GN0hWUk0tM1Z1QklTbXVvLURSbmE5MHk1Q1lLOV9WN0FiOE5xZGtERXR3?oc=5\" target=\"_blank\">New Carlyle-bac",
+  "date": "2026-12-07T17:24:06.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "b766554d20a0e67e",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Building the intelligent data center",
+  "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
+  "summary": "<p data-block-key=\"kteu4\">This report examines how the value of intelligent operations is evolving and how operator priorities are shifting</p>",
+  "date": "2026-12-07T17:19:55.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "5575c39579e2ab15",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "גם בממשלה הנוכחית: רמ\"י תישאר מחוץ לשליטת האוצר",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566572#utm_source=RSS",
+  "summary": "לאחר פרישתו של נפתלי בנט מגוש השינוי, משרד האוצר בראשות לירן אבישר בן חורין צפוי לקבל סמכויות מצומצמות ביחס למתווה המקורי &#8226; רשות החברות הממשלתיות תועבר למשרד הכלכלה בראשות שאול מרידור, ומינהל התכנון צפוי להישאר במשרד הפנים",
+  "date": "2026-12-07T17:19:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "b3f7bcbaf094a19f",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Gen Labs - calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90MjZZQzBEcURwdDdEa3VEZ19oQVFkRTZWVnhOSTRVcmhLV1VXRFJySkRzdUU5VVNNNkxDSWViVGFZRUM2UFN2aktJS1owVnFObVdTUw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE90MjZZQzBEcURwdDdEa3VEZ19oQVFkRTZWVnhOSTRVcmhLV1VXRFJySkRzdUU5VVNNNkxDSWViVGFZRUM2UFN2aktJS1owVnFObVdTUw?oc=5\" target=\"_blank\">Gen Labs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
+  "date": "2026-12-07T17:15:39.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "b6e9c070ebdd95d8",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מהמקפצה: המקורבת גלית והבה־שאשו מונתה לסמנכ\"לית במשרד התחבורה - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDBYQnhEWkUtYndwekZIV1h4NEh0VU02WGZpSklZbWVSNjZ6WldqcHdKSEUzLTE2Y3NJRnM3bFBLTldTZkxpc3NhTVlYSF9HWnkwWkdkOUxpZmlPRV9BbjhINFFJS0hFS0dCemhrNFNITHZUSEtXY3hrWmF3T01IMmlaWEJVa2Vkb09KU3luazZ2YVBUTmJQZlR6VWg3YU9uOWJoWHBXZHlGd1Z1?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDBYQnhEWkUtYndwekZIV1h4NEh0VU02WGZpSklZbWVSNjZ6WldqcHdKSEUzLTE2Y3NJRnM3bFBLTldTZkxpc3NhTVlYSF9HWnkwWkdkOUxpZmlPRV9BbjhINFFJS0hFS0dCemhrNFNITHZUSEtXY3hrWmF3T01IMmlaWEJVa2Vkb09KU3luazZ2YVBUTmJQZlR6VWg3YU9uOWJoWHBXZHlGd1",
+  "date": "2026-12-07T17:13:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "bfbbb43d684ad76f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Saint-Gobain Completes Acquisition Of D.S. Brown In North America - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTExZmU2SkJhT1h2OGlzcDZ0cGFEMFRXdWFXS2JEU09oVFlxZEpYSnUxNUpSY3dDaEJXTTFnSGtxNjNGMmVjbzJvcUd1b09VQ3pRWU1vZ1ZKZUhoQXhvSXdEX2F2SjROenFIeVROZl9fYlVHUE5GRjV3ZFc0RHRYMktOb1E0bzdEc2gweDJPNFk2LWxTQWFqNlJ5OVhrZm53VEJBcG1la2swZS11QUNVYjd6a1hCZl9HbzM4SVcwVDJkSVVrSmpZVlVUNzA0Tzg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTExZmU2SkJhT1h2OGlzcDZ0cGFEMFRXdWFXS2JEU09oVFlxZEpYSnUxNUpSY3dDaEJXTTFnSGtxNjNGMmVjbzJvcUd1b09VQ3pRWU1vZ1ZKZUhoQXhvSXdEX2F2SjROenFIeVROZl9fYlVHUE5GRjV3ZFc0RHRYMktOb1E0bzdEc2gweDJPNFk2LWxTQWFqNlJ5OVhrZm53VEJBcG1la2swZS",
+  "date": "2026-12-07T17:10:35.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "b8107b2f520889c9",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "An introduction to 800VDC in the data center",
+  "link": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+  "summary": "<p data-block-key=\"ydntf\">The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up</p>",
+  "date": "2026-12-07T17:08:41.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "ce76b2fe936af732",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ESTEE LAUDER COMPANIES INC (0001001250) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000073/0001001250-26-000073-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001001250-26-000073 <b>Size:</b> 142 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-07T17:08:14.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "22c86e15c3a5f1d3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אנבידיה, מיקרוסופט ו-OpenAI רוצות להקל על המעבר בין סוכני AI - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUkh5dnZTSGpYUHo2N25WNDNMbnMzeW5aN0MtSG5qZlFtdzIxMGdXdHBOc1lMa0lpdTM4cjlnUEFtZW5XOHRHcUxsVFVzMTdOYlkyRG5KanpxR3RKQzFVek9jX00zVUd1?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUkh5dnZTSGpYUHo2N25WNDNMbnMzeW5aN0MtSG5qZlFtdzIxMGdXdHBOc1lMa0lpdTM4cjlnUEFtZW5XOHRHcUxsVFVzMTdOYlkyRG5KanpxR3RKQzFVek9jX00zVUd1?oc=5\" target=\"_blank\">אנבידיה, מיקרוסופט ו-OpenAI רוצות להקל על המעבר בין סוכני AI</a>&nb",
+  "date": "2026-12-07T17:08:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "1b5f7987aa0803d4",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "כלמוביל חנכה את מפעל מיחזור סוללות הליתיום־יון הגדול במזרח התיכון",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566625#utm_source=RSS",
+  "summary": "בהשקעה של יותר מ־100 מיליון שקל: כלמוביל חנכה בנאות חובב את מפעל מיחזור סוללות הליתיום־יון הגדול במזרח התיכון, שצפוי להגיע לתפוקה של 20 אלף טון בשנה &#8226; אירועים ומינויים",
+  "date": "2026-12-07T17:05:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
+  "id": "69684938e33bfa9b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Amadeus Nears Billion-Dollar Deal to Buy Hotel Revenue Management Leader Ideas - Skift",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUU4tUU15Wno3SEd2WEtWeUVFRk5lUDlLdHp2cmdqVV9QV3N6YVFDTEFGcW5WY0VUbGhLcGhtLU9rNWNqZjBfYmt1LTFHSDhqcXN0eVFiQnpmQXBVQjhCSHNESjVnSnRJeVZFMzRoNU91UVdxV3Uydk5CX25TbjRJdmd5V0FkSWdfaDRaY0lXVmh1U0k0SjR6UVJNVklVSURBXzJzUUpVWFBLSnZa?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOUU4tUU15Wno3SEd2WEtWeUVFRk5lUDlLdHp2cmdqVV9QV3N6YVFDTEFGcW5WY0VUbGhLcGhtLU9rNWNqZjBfYmt1LTFHSDhqcXN0eVFiQnpmQXBVQjhCSHNESjVnSnRJeVZFMzRoNU91UVdxV3Uydk5CX25TbjRJdmd5V0FkSWdfaDRaY0lXVmh1U0k0SjR6UVJNVklVSURBXzJzUUpVWFBLSn",
+  "date": "2026-12-07T17:01:23.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
   "id": "165f87292d502b5a",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -42,6 +174,17 @@
   "date": "2026-12-07T16:59:00.000Z",
   "fetched": "2026-12-07T17:03:16.589Z",
   "fromCloud": "2026-12-07T1703.json"
+ },
+ {
+  "id": "adc0649076d13f10",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vinci Energies finalizes acquisition of U.S.-based Infratech - www.marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ25MWVJ4M3J5RW4xOHZjVjJWTHFSb1Jkc2pzYkJTYV93anR2MzlTX19VTGhnSW5mX0ZXamtuSnhjd3NrZmdwTlB4amdWRndLQmtpTzdFQzdwOGxYMjU0TEpfOE9vajJqQkg4N1lyUGhjTG9mVnhfTnQ4aDBDZl9hRU1HQ0doU2xOeHlOUlNXQkVGUWxUWERzQnAyVHRaZG0yU1lRVzB0NFNYZUN4YWwzMk1n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ25MWVJ4M3J5RW4xOHZjVjJWTHFSb1Jkc2pzYkJTYV93anR2MzlTX19VTGhnSW5mX0ZXamtuSnhjd3NrZmdwTlB4amdWRndLQmtpTzdFQzdwOGxYMjU0TEpfOE9vajJqQkg4N1lyUGhjTG9mVnhfTnQ4aDBDZl9hRU1HQ0doU2xOeHlOUlNXQkVGUWxUWERzQnAyVHRaZG0yU1lRVzB0NFNYZU",
+  "date": "2026-12-07T16:58:21.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "1f2830ae65a16c8e",
@@ -163,6 +306,17 @@
   "date": "2026-12-07T16:36:00.000Z",
   "fetched": "2026-12-07T17:03:16.589Z",
   "fromCloud": "2026-12-07T1703.json"
+ },
+ {
+  "id": "8e500c0e513c00ec",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Kora - calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZU20yT1B5VWFlNE1PNVNZVm5iWWVUWHIzbjlZUFZWa080SDN2OTFqUE1aUmFCZVB6Vy1uNUhWQ196T21nVmRrRVYybXlTNUk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZU20yT1B5VWFlNE1PNVNZVm5iWWVUWHIzbjlZUFZWa080SDN2OTFqUE1aUmFCZVB6Vy1uNUhWQ196T21nVmRrRVYybXlTNUk?oc=5\" target=\"_blank\">Kora</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
+  "date": "2026-12-07T16:35:32.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "0c395f228810da99",
@@ -295,6 +449,17 @@
   "date": "2026-12-07T16:05:43.000Z",
   "fetched": "2026-12-07T16:33:11.493Z",
   "fromCloud": "2026-12-07T1633.json"
+ },
+ {
+  "id": "9643aef096363cb1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of ASHFORD HOSPITALITY TRUST INC 7.5% CUM PREF SHS SERIES I USD25 – OTC:AHTIP - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkdhWEppdFc4LWl3X2xEUjIxZWJFVTRjcUNXakdTV21hWXVndnJ3NHJ3bzF5dUlGR3hUZHZmSGt3aU5zVkIzS0c2NWpOYmRWYlFDS0lvTmVXNXVydmh0alBCdkJacTNwanhHcGxIdHR4YnRKbXlDNjZla1RwejdIM1J2ZzZ4R3pxSVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkdhWEppdFc4LWl3X2xEUjIxZWJFVTRjcUNXakdTV21hWXVndnJ3NHJ3bzF5dUlGR3hUZHZmSGt3aU5zVkIzS0c2NWpOYmRWYlFDS0lvTmVXNXVydmh0alBCdkJacTNwanhHcGxIdHR4YnRKbXlDNjZla1RwejdIM1J2ZzZ4R3pxSVE?oc=5\" target=\"_blank\">Free cash flow of AS",
+  "date": "2026-12-07T16:05:16.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "947d1b8daa484458",
@@ -550,6 +715,17 @@
   "fromCloud": "2026-12-07T1633.json"
  },
  {
+  "id": "c5b116ff3fd3bcf9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "לאומי פרטנרס תרכוש 10% מתנובה לפי שווי של 12 מיליארד שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSDlYVnpmZWFHWE03YmJRNHFPQVhJNHcxQXBlUWY1Qk55TlZYMkg5aXp4QWZTUEhySmFXZEJzOUwtUjdxZXRmRUVZMlFKMlozdWNyMmNLa21iNjNGUTFJOHJFSklOTlU1V0lBNUVITGk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSDlYVnpmZWFHWE03YmJRNHFPQVhJNHcxQXBlUWY1Qk55TlZYMkg5aXp4QWZTUEhySmFXZEJzOUwtUjdxZXRmRUVZMlFKMlozdWNyMmNLa21iNjNGUTFJOHJFSklOTlU1V0lBNUVITGk?oc=5\" target=\"_blank\">לאומי פרטנרס תרכוש 10% מתנובה לפי שווי של 12 מיליארד שקל",
+  "date": "2026-12-07T15:31:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
   "id": "64b63e8def6e0fd7",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -625,6 +801,17 @@
   "date": "2026-12-07T15:25:00.000Z",
   "fetched": "2026-12-07T15:33:14.399Z",
   "fromCloud": "2026-12-07T1533.json"
+ },
+ {
+  "id": "9436f1026f7d7170",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Authentic Brands Group Eyes True Religion Acquisition in $1 Billion Deal - Modaes",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2o0V1dxbjI3WHBMX2gzV0gyQUo0N3ViSmlOX25nbnU3aDlESE4xNjFOc09uUlBUVWVlc2RuM1JHeXZ6X3Zja0J5X0U3Q3Z6ZFlQRU00Q1RRS1pXYVRQQl93czdZaVVkTk9XOG4ydjAtZ0xYVEZqcFd5M3JncEZmUndYaWQ5bktLbi1BcEFlejhHem83QW95VUs3bzF5ZUlhNl9LRXBEc0dxZ2hhNFJGanVZSFdYSUgxM0FTaDVNTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2o0V1dxbjI3WHBMX2gzV0gyQUo0N3ViSmlOX25nbnU3aDlESE4xNjFOc09uUlBUVWVlc2RuM1JHeXZ6X3Zja0J5X0U3Q3Z6ZFlQRU00Q1RRS1pXYVRQQl93czdZaVVkTk9XOG4ydjAtZ0xYVEZqcFd5M3JncEZmUndYaWQ5bktLbi1BcEFlejhHem83QW95VUs3bzF5ZUlhNl9LRXBEc0dxZ2",
+  "date": "2026-12-07T15:22:05.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "088300c75f288d23",
@@ -1067,6 +1254,17 @@
   "fromCloud": "2026-12-07T1633.json"
  },
  {
+  "id": "5ff3d642d23e9b67",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New York Times agrees to acquire film platform Letterboxd for $330m - The Guardian",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0JRRkhUdEVpNEl1dHdrMWstNl9qakVwZzBoX1B3a3p4REQtWXdjSndGQ1RfbFhRdHZPQjNqRlVzLU0xY3hLclFWaFp3am9PQ05FYnR0NWVpTWFRQkpYOXZnZ181aXVYbU5MYlBLdnVvdGVxOFdoTzdQMlFBV3phUjdRaGZBQzg5MTBB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0JRRkhUdEVpNEl1dHdrMWstNl9qakVwZzBoX1B3a3p4REQtWXdjSndGQ1RfbFhRdHZPQjNqRlVzLU0xY3hLclFWaFp3am9PQ05FYnR0NWVpTWFRQkpYOXZnZ181aXVYbU5MYlBLdnVvdGVxOFdoTzdQMlFBV3phUjdRaGZBQzg5MTBB?oc=5\" target=\"_blank\">New York Times agre",
+  "date": "2026-12-07T14:36:00.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
+ },
+ {
   "id": "fbdc8a4f559b35ba",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -1252,6 +1450,17 @@
   "date": "2026-12-07T14:18:52.000Z",
   "fetched": "2026-12-07T15:03:15.273Z",
   "fromCloud": "2026-12-07T1503.json"
+ },
+ {
+  "id": "69f5ac7d1fe2c13b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - EQT Exeter Real Estate Income Trust, Inc. (0001946997) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1946997/000119312526488985/0001193125-26-488985-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-07 <b>AccNo:</b> 0001193125-26-488985 <b>Size:</b> 162 KB <br>Item 3.02: Unregistered Sales of Equity Securities",
+  "date": "2026-12-07T14:18:17.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "3e44447a3c976bf4",
@@ -1615,6 +1824,17 @@
   "date": "2026-12-07T13:21:48.000Z",
   "fetched": "2026-12-07T14:33:16.572Z",
   "fromCloud": "2026-12-07T1433.json"
+ },
+ {
+  "id": "610c990c8130dfa7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ovintiv to buy CSV Midstream in $1.2 billion cash deal - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FxLU9CbGMwdTNReUhnLTZaaVZ2cXdxMTFJT3pKejBPc2QyLU5lLUZ4N3FkLUVpekxjZ0Z4Q2VpcXBvZXUwMEQyY0JoRWNEbVhiRHB6OG5mazdMTjg0TExYYndiWmhnSEVMSjJDejdhUVlqSklVOFA2bm9HS0FwNHVPWDcxaC1tMnJzOUZnWWJCTndqMzM1aERVNFJTUmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FxLU9CbGMwdTNReUhnLTZaaVZ2cXdxMTFJT3pKejBPc2QyLU5lLUZ4N3FkLUVpekxjZ0Z4Q2VpcXBvZXUwMEQyY0JoRWNEbVhiRHB6OG5mazdMTjg0TExYYndiWmhnSEVMSjJDejdhUVlqSklVOFA2bm9HS0FwNHVPWDcxaC1tMnJzOUZnWWJCTndqMzM1aERVNFJTUmc?oc=5\" target=\"",
+  "date": "2026-12-07T13:19:01.000Z",
+  "fetched": "2026-12-07T17:33:14.749Z",
+  "fromCloud": "2026-12-07T1733.json"
  },
  {
   "id": "d25c10dba05937f7",
