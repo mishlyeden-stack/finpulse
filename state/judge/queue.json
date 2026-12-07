@@ -1,5 +1,16 @@
 [
  {
+  "id": "86ca18580f6a219a",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Wall Street begins 23-hour trading",
+  "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+  "summary": "Start of US stock exchange activity moves up to Asia morning",
+  "date": "2026-12-07T03:09:20.000Z",
+  "fetched": "2026-12-07T03:33:10.802Z",
+  "fromCloud": "2026-12-07T0333.json"
+ },
+ {
   "id": "26b4a720ecbfb9e2",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -108,6 +119,17 @@
   "date": "2026-12-07T02:03:54.000Z",
   "fetched": "2026-12-07T02:33:12.035Z",
   "fromCloud": "2026-12-07T0233.json"
+ },
+ {
+  "id": "b2e12c8049b29670",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Yujin Group sues Newstapa for W1.5b over YTN acquisition report - 헤럴드경제",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRUtfRVdFaUZ0bTJ6RlcxM1lCMjhnRzByTjAyQ19qZG1nTnJpVFpFZUpwd0xObUFQcXUyY0h0OHl4NGJKQnpXbXlPNl9mVlpWUHZyc1J3cw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRUtfRVdFaUZ0bTJ6RlcxM1lCMjhnRzByTjAyQ19qZG1nTnJpVFpFZUpwd0xObUFQcXUyY0h0OHl4NGJKQnpXbXlPNl9mVlpWUHZyc1J3cw?oc=5\" target=\"_blank\">Yujin Group sues Newstapa for W1.5b over YTN acquisition report</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-07T01:43:04.000Z",
+  "fetched": "2026-12-07T03:33:10.802Z",
+  "fromCloud": "2026-12-07T0333.json"
  },
  {
   "id": "8324b8ac7526a611",
@@ -594,6 +616,17 @@
   "fromCloud": "2026-12-07T0033.json"
  },
  {
+  "id": "e0e914ea51d78553",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קיוקסיה תקנה בחזרה עד רבע מהמניות שלה ב-13.7 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wNzhwT1dsVDBkWnZXc2JQaUVJZnppTzZYeHBXMjR6ZTRKNmdXcWtJRHQ4WExDaEY1alRmQWtQX3pzWVZ0UnpndG9zMnFURzc5VzhuaXFydDM0aUtXaFEyejktUEhTYkRabGdhcnVDZ1k?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0wNzhwT1dsVDBkWnZXc2JQaUVJZnppTzZYeHBXMjR6ZTRKNmdXcWtJRHQ4WExDaEY1alRmQWtQX3pzWVZ0UnpndG9zMnFURzc5VzhuaXFydDM0aUtXaFEyejktUEhTYkRabGdhcnVDZ1k?oc=5\" target=\"_blank\">קיוקסיה תקנה בחזרה עד רבע מהמניות שלה ב-13.7 מיליארד דול",
+  "date": "2026-12-06T22:50:00.000Z",
+  "fetched": "2026-12-07T03:33:10.802Z",
+  "fromCloud": "2026-12-07T0333.json"
+ },
+ {
   "id": "da9db85c6b67a9ce",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -647,6 +680,17 @@
   "date": "2026-12-06T22:00:00.000Z",
   "fetched": "2026-12-06T22:03:10.408Z",
   "fromCloud": "2026-12-06T2203.json"
+ },
+ {
+  "id": "232d25736738e3f6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Mair puts a price on Eslab acquisition, Dubai Holding takes over TPI, dnata and Lodd double down, another hedgefund in Dubai - EnterpriseAM",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR2ZISmNRbFhyRERmLWZPc09KbkN0dzFuVUxZdUI5QjhSTE9TMFpsajhjQklUcUE3TlBaVU5NVldyeDlGbVc3UFdBLVZRYlI5NmhyWUxSWkZoMzdwMV8zMXJwdjdYR05UbWx4dVhudXFBTmx2a3ZVOW5ubmw0NHhUckhHaDFTNENyUUZwSVQ4S3hpekRUYVNJLUgwVWF5Q1BBcjRwb19jaURPY2o5RFVWdGFESlpIcUtBUEZzZXdQSkZ5OGR4LU9QODZUdnFJRm5Wem96WGpRbVl0LVFhY09kYlRhQko4eTdwWXFQbFVZS3lFbG5W?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR2ZISmNRbFhyRERmLWZPc09KbkN0dzFuVUxZdUI5QjhSTE9TMFpsajhjQklUcUE3TlBaVU5NVldyeDlGbVc3UFdBLVZRYlI5NmhyWUxSWkZoMzdwMV8zMXJwdjdYR05UbWx4dVhudXFBTmx2a3ZVOW5ubmw0NHhUckhHaDFTNENyUUZwSVQ4S3hpekRUYVNJLUgwVWF5Q1BBcjRwb19jaURPY2",
+  "date": "2026-12-06T22:00:00.000Z",
+  "fetched": "2026-12-07T03:33:10.802Z",
+  "fromCloud": "2026-12-07T0333.json"
  },
  {
   "id": "a4384c3a993abfca",
@@ -2913,16 +2957,5 @@
   "date": "2026-12-06T03:55:00.000Z",
   "fetched": "2026-12-06T18:03:14.066Z",
   "fromCloud": "2026-12-06T1803.json"
- },
- {
-  "id": "da951600a58789b2",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Suncor Energy (TSX:SU) Names A New CFO As Its Undervalued Story Holds - Simply Wall St",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnJ1aWtFTktNT05OY3NjeV9fMExGTks3NVpjYU5PZFQyR1JOYTEzMFU4eVE1Y1U0OEs5X1dGemdKWG1TTV84ZlcwNk5xSV9XUFJDUDk1dUFtN3pSWVRYX2s2OXk2VGxjQnNpaG1URFVmLUxhNWFOZjQzN05kZV9jNXVBSHlOUng3WDVqSEh0S3o3THdzRmdtOXlkaDFLYzZFUjdDTHZxSnc2QlZBbWdqdlo2TkIwZ2RscDFHV1BGRHI5OFBHVmlwaF9oRS3SAdIBQVVfeXFMT2NmZ3JyaGwxY19UNlJGZ0NKVFZ3WVk2bHFjc21aV0Q0LW1qY2t1Z19PQVlQOUlScG9fNUgwRFgyNEFCVmxSWEd1NE9BS29ueEcxdWdRMUpXT2hPd2ljRHBaTm5pdlBrdkJEUGI4dm13ZzJ4T05VMGxpWk5jRlVjMjMta2M4RkRpaUUzcUxEY2c3MXV6MHlhSzJPbE9TSkdMY3p5aW5zU0c2LVoxak94ZVdtY1NhQy1mM2dnd2ZEYzVwNlphZkFGckJYc3VCU0RsOVhB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnJ1aWtFTktNT05OY3NjeV9fMExGTks3NVpjYU5PZFQyR1JOYTEzMFU4eVE1Y1U0OEs5X1dGemdKWG1TTV84ZlcwNk5xSV9XUFJDUDk1dUFtN3pSWVRYX2s2OXk2VGxjQnNpaG1URFVmLUxhNWFOZjQzN05kZV9jNXVBSHlOUng3WDVqSEh0S3o3THdzRmdtOXlkaDFLYzZFUjdDTHZxSnc2Ql",
-  "date": "2026-12-06T03:16:22.000Z",
-  "fetched": "2026-12-06T22:33:11.584Z",
-  "fromCloud": "2026-12-06T2233.json"
  }
 ]
