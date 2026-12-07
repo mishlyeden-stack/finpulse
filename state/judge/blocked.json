@@ -12,7 +12,7 @@
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 561,
+  "ok": 563,
   "blocked": 15
  },
  "news.google.com": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 168
+  "blocked": 169
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 54,
-  "blocked": 76
+  "blocked": 77
  },
  "ft.com": {
   "ok": 0,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 20,
+  "ok": 21,
   "blocked": 0
  },
  "visionmonday.com": {
@@ -741,7 +741,7 @@
  },
  "marketscreener.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "keif.co.il": {
   "ok": 2,
