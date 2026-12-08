@@ -4093,5 +4093,110 @@
   "first": 1796703371873,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "נסטלה / מתקפת כופר 80 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704684185,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רכש גומלין ביטחוני / שיא 6.5 מיליארד דולר 2025 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704684186,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה איזנקוט / סגירת 7 משרדים / חיסכון IT וכוח אדם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704684186,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שקל / ממשלה יציבה עלולה להחלישו / מנגנון פרדוקסלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704684186,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תומר בר + פומפאו / קרן VC טכנולוגיה ביטחונית ישראלית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704684186,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Solidigm / ביטול מפעל שבבי זיכרון 45 מיליארד דולר / מגבלות ייצוא לסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / יתרות מטח / ירידה 3 מיליארד דולר / נובמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / חקירת FBI נגד אליס הואנג / ריגול לסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Team8 / סגירת פעילות פינטק + מיקוד בתשתיות תוכנה ו-AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רמ'י / נשארת מחוץ לשליטת האוצר / ממשלה 38 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מומחה / אזהרה על פגיעה אנושה בכלכלה הישראלית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796704894899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הצפנה / הצהרת מומחה על שבירת ההצפנה / השלכות על ענן ואבטחה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796705057023,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "NSA / הגבלת מחקר הצפנה AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796705267174,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צה״ל / אגף התקשוב / AI בתפעול + הגנה על קצוות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796705267174,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Method Security / סבב B 140 מיליון דולר / שווי 1.4 מיליארד / מיקוד פיננסי וביטחוני / דצמבר 2026",
+  "level": "learn",
+  "first": 1796705267174,
+  "sentLive": false,
+  "candidate": true
  }
 ]

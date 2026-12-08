@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 442,
+  "ok": 448,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 331
+  "blocked": 332
  },
  "en.globes.co.il": {
-  "ok": 81,
+  "ok": 83,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 23
+  "blocked": 26
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 405
+  "blocked": 410
  },
  "13tv.co.il": {
   "ok": 0,
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 55,
+  "ok": 58,
   "blocked": 79
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 231
+  "blocked": 232
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 116,
+  "ok": 117,
   "blocked": 0
  },
  "ice.co.il": {
@@ -64,15 +64,15 @@
   "blocked": 12
  },
  "datacenterdynamics.com": {
-  "ok": 45,
-  "blocked": 101
+  "ok": 46,
+  "blocked": 102
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 27
  },
  "calcalistech.com": {
-  "ok": 132,
+  "ok": 133,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -105,7 +105,7 @@
  },
  "seekingalpha.com": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "investing.com": {
   "ok": 0,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 22,
+  "ok": 24,
   "blocked": 0
  },
  "visionmonday.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 29
+  "blocked": 30
  },
  "techtarget.com": {
   "ok": 1,
