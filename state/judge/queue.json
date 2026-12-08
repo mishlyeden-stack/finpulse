@@ -1,5 +1,27 @@
 [
  {
+  "id": "a15ff74a45eb2e18",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump threatens to cut military aid to Ukraine",
+  "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+  "summary": "The Republican-led Congress must pass bills funding the government by the end of the week",
+  "date": "2026-12-08T02:06:05.000Z",
+  "fetched": "2026-12-08T02:33:10.299Z",
+  "fromCloud": "2026-12-08T0233.json"
+ },
+ {
+  "id": "65d283e0226a7ad3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "nLIGHT CFO sells $316,140 in company stock - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX2dFMHFTdDZra3JyZG5zSGx5VjliOWJNQWJ4WHB4QWUxVzA3dG9nVTQtUVlOTUJqZ0J1T2pOajNXYk5KR1YwSVFlVDY3VDhoZ2VQOE1MU08yNFcyWDdWZ2o1MG4yUU5VOS0ycWd3bGdNT2ZCYUdzSXREdGNFWlNaZkFIcVNmNlJydjhpZWo3ckNqdW1mM2t2bWcySlpsVnM3WDBlS0JfQ0s?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX2dFMHFTdDZra3JyZG5zSGx5VjliOWJNQWJ4WHB4QWUxVzA3dG9nVTQtUVlOTUJqZ0J1T2pOajNXYk5KR1YwSVFlVDY3VDhoZ2VQOE1MU08yNFcyWDdWZ2o1MG4yUU5VOS0ycWd3bGdNT2ZCYUdzSXREdGNFWlNaZkFIcVNmNlJydjhpZWo3ckNqdW1mM2t2bWcySlpsVnM3WDBlS0JfQ0s?oc",
+  "date": "2026-12-08T02:05:49.000Z",
+  "fetched": "2026-12-08T02:33:10.299Z",
+  "fromCloud": "2026-12-08T0233.json"
+ },
+ {
   "id": "686846d3ceb67875",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -9,6 +31,17 @@
   "date": "2026-12-08T01:54:00.000Z",
   "fetched": "2026-12-08T02:03:11.920Z",
   "fromCloud": "2026-12-08T0203.json"
+ },
+ {
+  "id": "f6f66471e07438ec",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+  "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+  "summary": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+  "date": "2026-12-08T01:50:45.000Z",
+  "fetched": "2026-12-08T02:33:10.299Z",
+  "fromCloud": "2026-12-08T0233.json"
  },
  {
   "id": "1eea9e92f35612a0",
@@ -1043,6 +1076,17 @@
   "date": "2026-12-07T20:28:49.000Z",
   "fetched": "2026-12-07T20:33:14.926Z",
   "fromCloud": "2026-12-07T2033.json"
+ },
+ {
+  "id": "9e161deae081c597",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ההתאוששות במייקל קורס מתעכבת, ומניית קפרי יורדת בכ־4.3% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZVJNb0RydWp0RjBNdU5xdEVsQ1Z6QzBsWmJ3d01KbTEwV3dxMmdxOEVuVEo2OVFaR0JwdWRwSmdkcjRvZURMRXo0Qjk1OS1lYWEtRXB1dkViWnBmSC0wTkgzQ1k0U3ZqMGRjTkMxeHo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZVJNb0RydWp0RjBNdU5xdEVsQ1Z6QzBsWmJ3d01KbTEwV3dxMmdxOEVuVEo2OVFaR0JwdWRwSmdkcjRvZURMRXo0Qjk1OS1lYWEtRXB1dkViWnBmSC0wTkgzQ1k0U3ZqMGRjTkMxeHo?oc=5\" target=\"_blank\">ההתאוששות במייקל קורס מתעכבת, ומניית קפרי יורדת בכ־4.3%<",
+  "date": "2026-12-07T20:26:00.000Z",
+  "fetched": "2026-12-08T02:33:10.299Z",
+  "fromCloud": "2026-12-08T0233.json"
  },
  {
   "id": "35e6693cdac97b67",
