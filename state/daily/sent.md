@@ -169,3 +169,4 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261203-03 | Alcoa CFO \| רכישת AliGroup (South32) ב-$3.1B, $2.6B חוב, deleveraging כעדיפות 2027 לפני חלוקה \| 2.12.2026 | https://www.sec.gov/Archives/edgar/data/0001675149/000095010326018740/dp258093_425.htm | Daily 03.12 (כדאי לחשוב) | — | 🎓 |
 | S-20261203-04 | Dot Plot \| כדאי להכיר — מפת ריביות הפד ומה היא אומרת לשוק \| — | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm | Daily 03.12 (כדאי להכיר) | — | 📰 |
 | S-20261206-Re430 | ארה״ב / נתוני תעסוקה נובמבר שליליים + שינוי תחזיות ריבית / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001566359#utm_source=RSS | Live RSS 2026-12-06 09:20 | — | 🔴 |
+| S-20261208-Ra8ac | אוצר ורשות מסים / גזירות 30 מיליארד שקל / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001566696#utm_source=RSS | Live RSS 2026-12-08 14:50 | — | 🔴 |
