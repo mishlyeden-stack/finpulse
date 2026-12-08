@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 28
+  "blocked": 29
  },
  "news.google.com": {
   "ok": 0,
@@ -45,18 +45,18 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 234
+  "blocked": 235
  },
  "ecb.europa.eu": {
   "ok": 7,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 90,
+  "ok": 92,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 117,
+  "ok": 118,
   "blocked": 0
  },
  "ice.co.il": {
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 16,
+  "ok": 17,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -173,7 +173,7 @@
  },
  "streetinsider.com": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "cnbc.com": {
   "ok": 24,
@@ -189,7 +189,7 @@
  },
  "mckinsey.com": {
   "ok": 0,
-  "blocked": 8
+  "blocked": 9
  },
  "wsj.com": {
   "ok": 0,
