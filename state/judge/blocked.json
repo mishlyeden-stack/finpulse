@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 26
+  "blocked": 28
  },
  "news.google.com": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 94,
+  "ok": 95,
   "blocked": 2
  },
  "themarker.com": {
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 21,
+  "ok": 22,
   "blocked": 12
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 28
  },
  "calcalistech.com": {
-  "ok": 133,
+  "ok": 134,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 45,
+  "ok": 46,
   "blocked": 1
  },
  "businesswire.com": {
