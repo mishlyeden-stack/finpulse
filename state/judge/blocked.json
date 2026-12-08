@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 453,
+  "ok": 454,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 413
+  "blocked": 414
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,19 +33,19 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 171
+  "blocked": 172
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 60,
+  "ok": 61,
   "blocked": 79
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 236
+  "blocked": 237
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -72,7 +72,7 @@
   "blocked": 28
  },
  "calcalistech.com": {
-  "ok": 135,
+  "ok": 136,
   "blocked": 0
  },
  "ptnow.co.il": {

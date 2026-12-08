@@ -1,12 +1,5 @@
 [
  {
-  "key": "פיקס סולושנז / תוצאות שיא + מיזוג וואן / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795529384781,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוסטרליה / אינפלציה עקשנית / נובמבר 2026",
   "level": "yellow",
   "first": 1795579677370,
@@ -4042,6 +4035,27 @@
   "key": "סייבר ישראלי / 5.1 מיליארד דולר גיוס + 5 יוניקורנים + 29 אקזיטים / סיכום 2026 / דצמבר 2026",
   "level": "yellow",
   "first": 1796736990008,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול הטבות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796740604705,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "TSMC / מחסור שבבים / ASML + Applied Materials / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796740604705,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שכר הייטק / מקום שלישי בעולם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796740779678,
   "sentLive": false,
   "candidate": true
  }
