@@ -4009,5 +4009,89 @@
   "first": 1796648780268,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / פעולות מס לפני סוף שנה / הטבות שפוקעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796702885849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מזרחי טפחות / תחזית מניות סייבר ופארמה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796702885849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BIS / ישראל / ירידת מחירי דיור / צמרת עולמית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796702885849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פסגות / תחזית ריבית פד + השלכות ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796702885849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / רכישת מלאנוקס / התחייבות סודית לסין / טכנולוגיה ישראלית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796703115352,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "C.H. Robinson / גיוס 3 מיליארד דולר באג\"ח לרכישת RXO / דצמבר 2026",
+  "level": "learn",
+  "first": 1796703115352,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Dana Incorporated / גיוס 1.7 מיליארד דולר באג\"ח למימון רה-פיננסינג ורכישה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796703115352,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Charter Communications / מנכ\"ל על פריצת דרך בתזרים חופשי מרשת רחבת פס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796703115352,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Bain / CFO / ניהול סוכני AI כעובדים / דצמבר 2026",
+  "level": "learn",
+  "first": 1796703371872,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר / מניות חברות הצפנה / זינוק 20% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796703371873,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "GAO / רפורמות רכש פנטגון / אזהרת כישלון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796703371873,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שוק עבודה ארה״ב / עובדים שוהים זמן ארוך יותר / low hire low fire / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796703371873,
+  "sentLive": false,
+  "candidate": true
  }
 ]

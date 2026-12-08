@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 437,
+  "ok": 442,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 330
+  "blocked": 331
  },
  "en.globes.co.il": {
   "ok": 81,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 15
+  "blocked": 23
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 401
+  "blocked": 405
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 230
+  "blocked": 231
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 20,
+  "ok": 21,
   "blocked": 12
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 27
  },
  "calcalistech.com": {
-  "ok": 131,
+  "ok": 132,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 41,
+  "ok": 45,
   "blocked": 1
  },
  "businesswire.com": {
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 11,
+  "ok": 14,
   "blocked": 18
  },
  "govconwire.com": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 13
+  "blocked": 14
  },
  "einpresswire.com": {
   "ok": 1,
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 28
+  "blocked": 29
  },
  "techtarget.com": {
   "ok": 1,
@@ -325,7 +325,7 @@
  },
  "benzinga.com": {
   "ok": 0,
-  "blocked": 6
+  "blocked": 7
  },
  "washingtontechnology.com": {
   "ok": 2,
@@ -449,7 +449,7 @@
  },
  "bizjournals.com": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "fibre-systems.com": {
   "ok": 0,
@@ -888,7 +888,7 @@
   "blocked": 0
  },
  "meritalk.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "foley.com": {
@@ -1066,5 +1066,17 @@
  "saasrise.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "lemonde.fr": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "executivegov.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "channele2e.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }
