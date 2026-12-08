@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 448,
+  "ok": 449,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 332
+  "blocked": 333
  },
  "en.globes.co.il": {
   "ok": 83,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 232
+  "blocked": 234
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -69,7 +69,7 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 27
+  "blocked": 28
  },
  "calcalistech.com": {
   "ok": 133,
