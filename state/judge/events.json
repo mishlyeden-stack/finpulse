@@ -1,26 +1,5 @@
 [
  {
-  "key": "וואן טכנולוגיות / רכישת פיקס סולושנז מפימי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795507804008,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / התחזקות לרמת 3.33 שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795507804008,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תומר / גיוס חוב 600 מיליון שקל / נובמבר 2026",
-  "level": "red",
-  "first": 1795511172551,
-  "sentLive": true,
-  "candidate": false
- },
- {
   "key": "נומריוס / גיוס 400 מיליון שקל + חוב 375 מיליון דולר / נובמבר 2026",
   "level": "yellow",
   "first": 1795514777293,
