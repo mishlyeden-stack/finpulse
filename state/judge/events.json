@@ -4002,5 +4002,47 @@
   "first": 1796729845253,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "אוצר ורשות מסים / גזירות 30 מיליארד שקל / דצמבר 2026",
+  "level": "red",
+  "first": 1796733502321,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "QIZ Security / סבב A 19 מיליון דולר / הצפנה ארגונית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר M&A / 31 עסקאות נובמבר 2026 / CrowdStrike + Palo Alto + IBM / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / פריצה למערכת תשלומים של משרד החוץ SHIFTS / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חיל האוויר האמריקאי / תוכנה לתמיכת החלטות ניהול קרב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איראן / שבתון לאומי לחיסכון בדלק / משבר אנרגיה חמור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
  }
 ]

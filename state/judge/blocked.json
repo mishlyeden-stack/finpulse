@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 451,
+  "ok": 453,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 335
+  "blocked": 336
  },
  "en.globes.co.il": {
   "ok": 84,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 29
+  "blocked": 30
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 411
+  "blocked": 413
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 95,
+  "ok": 96,
   "blocked": 2
  },
  "themarker.com": {
@@ -40,7 +40,7 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 58,
+  "ok": 60,
   "blocked": 79
  },
  "ft.com": {
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 118,
+  "ok": 119,
   "blocked": 0
  },
  "ice.co.il": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 46,
-  "blocked": 102
+  "blocked": 103
  },
  "funder.co.il": {
   "ok": 0,
@@ -109,7 +109,7 @@
  },
  "investing.com": {
   "ok": 0,
-  "blocked": 10
+  "blocked": 11
  },
  "sadanews.ps": {
   "ok": 1,
@@ -149,7 +149,7 @@
  },
  "tradingview.com": {
   "ok": 14,
-  "blocked": 18
+  "blocked": 19
  },
  "govconwire.com": {
   "ok": 0,
