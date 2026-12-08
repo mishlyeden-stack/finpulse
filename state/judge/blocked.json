@@ -45,18 +45,18 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 235
+  "blocked": 236
  },
  "ecb.europa.eu": {
   "ok": 7,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 92,
+  "ok": 93,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 119,
+  "ok": 120,
   "blocked": 0
  },
  "ice.co.il": {
@@ -72,7 +72,7 @@
   "blocked": 28
  },
  "calcalistech.com": {
-  "ok": 134,
+  "ok": 135,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -269,7 +269,7 @@
  },
  "timesofisrael.com": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "ravepubs.com": {
   "ok": 0,

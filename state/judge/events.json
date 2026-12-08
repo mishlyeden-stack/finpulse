@@ -1,26 +1,5 @@
 [
  {
-  "key": "אלביט / עסקת לוחמה אלקטרונית ימית גרמניה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795525666143,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חברת הנעת טילים ישראלית / גיוס עד 180 מיליון דולר בבורסה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795525666143,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / שיא שנה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795525812346,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פיקס סולושנז / תוצאות שיא + מיזוג וואן / נובמבר 2026",
   "level": "yellow",
   "first": 1795529384781,
@@ -4042,6 +4021,27 @@
   "key": "איראן / שבתון לאומי לחיסכון בדלק / משבר אנרגיה חמור / דצמבר 2026",
   "level": "yellow",
   "first": 1796733502321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר / ועדת מיסוי הכנסות / המלצות ביטול פטורים ורפורמת מדרגות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796736990008,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "HashiCorp / מתקפת סייבר על חשבונות בוט / גניבת סודות ואישורי חתימה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796736990008,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר ישראלי / 5.1 מיליארד דולר גיוס + 5 יוניקורנים + 29 אקזיטים / סיכום 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796736990008,
   "sentLive": false,
   "candidate": true
  }
