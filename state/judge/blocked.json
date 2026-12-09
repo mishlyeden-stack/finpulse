@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 454,
+  "ok": 456,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 336
+  "blocked": 340
  },
  "en.globes.co.il": {
   "ok": 84,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 30
+  "blocked": 46
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 414
+  "blocked": 424
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,35 +33,35 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 172
+  "blocked": 173
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 61,
+  "ok": 62,
   "blocked": 79
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 237
+  "blocked": 240
  },
  "ecb.europa.eu": {
   "ok": 7,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 93,
+  "ok": 94,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 120,
+  "ok": 121,
   "blocked": 0
  },
  "ice.co.il": {
   "ok": 22,
-  "blocked": 12
+  "blocked": 13
  },
  "datacenterdynamics.com": {
   "ok": 46,
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 46,
+  "ok": 49,
   "blocked": 1
  },
  "businesswire.com": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 14
+  "blocked": 15
  },
  "einpresswire.com": {
   "ok": 1,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 10
+  "blocked": 12
  },
  "newsquawk.com": {
   "ok": 1,
@@ -424,7 +424,7 @@
   "blocked": 1
  },
  "finance.biggo.com": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "inc.com": {
@@ -437,7 +437,7 @@
  },
  "forbes.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "thedesk.net": {
   "ok": 0,
@@ -684,7 +684,7 @@
   "blocked": 2
  },
  "briefs.co": {
-  "ok": 3,
+  "ok": 4,
   "blocked": 0
  },
  "admiralmarkets.com": {
@@ -997,14 +997,14 @@
  },
  "ffnews.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "passportnews.co.il": {
   "ok": 0,
   "blocked": 1
  },
  "poenta.co.il": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "koreajoongangdaily.com": {
@@ -1078,5 +1078,13 @@
  "channele2e.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "marinelog.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "deloitte.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }
