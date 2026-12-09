@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 345
+  "blocked": 346
  },
  "en.globes.co.il": {
   "ok": 85,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 98,
+  "ok": 99,
   "blocked": 2
  },
  "themarker.com": {
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 94,
+  "ok": 95,
   "blocked": 1
  },
  "securityweek.com": {
@@ -1100,6 +1100,10 @@
   "blocked": 0
  },
  "nationaldefensemagazine.org": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "techafricanews.com": {
   "ok": 0,
   "blocked": 1
  }
