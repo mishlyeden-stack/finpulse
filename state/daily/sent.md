@@ -170,3 +170,4 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261203-04 | Dot Plot \| כדאי להכיר — מפת ריביות הפד ומה היא אומרת לשוק \| — | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm | Daily 03.12 (כדאי להכיר) | — | 📰 |
 | S-20261206-Re430 | ארה״ב / נתוני תעסוקה נובמבר שליליים + שינוי תחזיות ריבית / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001566359#utm_source=RSS | Live RSS 2026-12-06 09:20 | — | 🔴 |
 | S-20261208-Ra8ac | אוצר ורשות מסים / גזירות 30 מיליארד שקל / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001566696#utm_source=RSS | Live RSS 2026-12-08 14:50 | — | 🔴 |
+| S-20261209-Rc165 | פד / העלאת ריבית הערב + שווקים נחלשים / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001566734#utm_source=RSS | Live RSS 2026-12-09 08:45 | התפתחות | 🔴 |
