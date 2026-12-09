@@ -1,5 +1,93 @@
 [
  {
+  "id": "35c50caae56aa269",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Oil-Dri Corp of America (0000074046) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/74046/000162828026078223/0001628280-26-078223-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001628280-26-078223 <b>Size:</b> 462 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-09T22:01:38.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "b07842a44732c29f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - EDUCATIONAL DEVELOPMENT CORP (0000031667) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/31667/000118518526005903/0001185185-26-005903-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001185185-26-005903 <b>Size:</b> 196 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-09T22:00:26.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "dc7cd24214ee54da",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Interactive Strength, Inc. (0001785056) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1785056/000119312526492179/0001193125-26-492179-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001193125-26-492179 <b>Size:</b> 300 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.03: Material Modifications to Rights of Security Holders <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change i",
+  "date": "2026-12-09T22:00:20.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "13d04a7e951bd96c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Toppoint Holdings Inc. (0001960847) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1960847/000121390026128077/0001213900-26-128077-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001213900-26-128077 <b>Size:</b> 365 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-09T22:00:15.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "e0ede8ad11df6501",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "The Lottery Corp names Andrew Jennings as CFO - Capital Brief",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTktwbXZHUjNVc3pKdXpZdlYwelRzNjlBWGVDWUxPOVptSkpscmloVzA2cExIcTVCdGxfTHFDdzREQWpwcUJYaWhabUVZNl9ZWEg4T290NGVJYm1XNHRUVWJtUW45Q1J6LWg4VU5Dd1hUM2tLYmhoaHplS290N0NaOGloX2NaSDlBYkpEM1BGMWpsak1zQi1fX292LWcwVTN3X20zZnpXNlB5TDM5Z0tmWDk1T0JYa1Ezd25yQVNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQTktwbXZHUjNVc3pKdXpZdlYwelRzNjlBWGVDWUxPOVptSkpscmloVzA2cExIcTVCdGxfTHFDdzREQWpwcUJYaWhabUVZNl9ZWEg4T290NGVJYm1XNHRUVWJtUW45Q1J6LWg4VU5Dd1hUM2tLYmhoaHplS290N0NaOGloX2NaSDlBYkpEM1BGMWpsak1zQi1fX292LWcwVTN3X20zZnpXNlB5TD",
+  "date": "2026-12-09T21:58:00.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "3f3d27af368cdb84",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Strategic Storage Trust VI, Inc. (0001852575) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1852575/000119312526492169/0001193125-26-492169-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001193125-26-492169 <b>Size:</b> 160 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-09T21:57:46.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "13e168ad7f3f22d2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Strategic Student & Senior Housing Trust, Inc. (0001698538) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1698538/000119312526492167/0001193125-26-492167-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001193125-26-492167 <b>Size:</b> 143 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-09T21:57:08.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
+  "id": "32bf2b1a4863488c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - READING INTERNATIONAL INC (0000716634) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/716634/000071663426000044/0000716634-26-000044-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0000716634-26-000044 <b>Size:</b> 19 MB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-09T21:54:01.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
   "id": "36b234da1ad0f1a2",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -209,6 +297,17 @@
   "fromCloud": "2026-12-09T2133.json"
  },
  {
+  "id": "eab4c582401c7e31",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Controller Malia M. Cohen Launches Inaugural Chief Financial Officer Public Finance Academy (CFO Academy) to Strengthen California's Financial Stewardship and Develop Future Leaders - Morningstar",
+  "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQS0xRV0FWd3BOcUFDTm5fUmhiNGtIY0RvU290b2pVUFhWRmRSSTBuWnhjM3duOGt0WDlkRHQxY0xHaWNQQ0plcFF2SEY1bVFGb0dQTkN3Vm5nNnZBTmltSlNqdld5TGZWSThyRGw1cTlhZEpocU1hRWFhUHVlMHpqSU85blJJUk94Nnk5a2pCbnFkbXdlWi1aUHdxQ1JZbGlXUTV1dElyUVNDM3E2dXo0OFFydWYwUDBSYW1TR1JWZ0lhd2NLOHF2X3d4c1RwdmgxZm4xTDhhWWlEeWR0bHc3UjdYbm50T1VlSGQyTElJQ2dmREFrMlpCeDdHOWFhcS1sZ0d5a2VxNnNaZGVWckNieGlxclJ5T0NMSFY5T2JrcU05cllDLWpCSW95SVh6VFRDc3RqWkxVMXpBclpXMWEzcEgwSThHbnN0ZHUyTWxmaVJTcmc5aG54OHFn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxQS0xRV0FWd3BOcUFDTm5fUmhiNGtIY0RvU290b2pVUFhWRmRSSTBuWnhjM3duOGt0WDlkRHQxY0xHaWNQQ0plcFF2SEY1bVFGb0dQTkN3Vm5nNnZBTmltSlNqdld5TGZWSThyRGw1cTlhZEpocU1hRWFhUHVlMHpqSU85blJJUk94Nnk5a2pCbnFkbXdlWi1aUHdxQ1JZbGlXUTV1dElyUVNDM3",
+  "date": "2026-12-09T21:20:00.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
+ },
+ {
   "id": "fdd13c404666b172",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -372,6 +471,17 @@
   "date": "2026-12-09T20:54:22.000Z",
   "fetched": "2026-12-09T21:54:10.784Z",
   "fromCloud": "2026-12-09T2154.json"
+ },
+ {
+  "id": "3bf9ba25354c5e31",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "$84M refinancing secured for luxury high-rise in Chicago’s River North - JLL",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTE5TUkVjclI1RVNleXpFb0pleWhaWWZXSkNEWWd1UTAzUDhza2tqLWZFdDd5cFZPR2VyVVZKcTRra0xxU0FZUmcwR1d0bWZJV2xyVFV5TGR1bkZsNGpacVZrQ3pScFlib3pOWHl0TWI2WGo0Ui16Y010VDZ3YlVlRkVHbXVPTFFpQUlZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTE5TUkVjclI1RVNleXpFb0pleWhaWWZXSkNEWWd1UTAzUDhza2tqLWZFdDd5cFZPR2VyVVZKcTRra0xxU0FZUmcwR1d0bWZJV2xyVFV5TGR1bkZsNGpacVZrQ3pScFlib3pOWHl0TWI2WGo0Ui16Y010VDZ3YlVlRkVHbXVPTFFpQUlZ?oc=5\" target=\"_blank\">$84M refinancing se",
+  "date": "2026-12-09T20:49:01.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
  },
  {
   "id": "36ecaa3dd15283ed",
@@ -603,6 +713,17 @@
   "date": "2026-12-09T19:49:21.000Z",
   "fetched": "2026-12-09T21:03:13.436Z",
   "fromCloud": "2026-12-09T2103.json"
+ },
+ {
+  "id": "edbca8317e506aa0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "BKV Scraps Equity Offering, Clouding Its $2B Eagle Ford Deal. Now What? - Hart Energy",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmM5bER2dmZzSFhmdHFaZTF1M2gtLVNFV0lYc1ZjdlFrTFRmbHBUcXNWRFZMVmQwVkdhZmMyeG9EN0RKZHBoWmxydXRmQ3EySHVTcWMwRnpaRksyaERyRUYwS1BOQl9UNy0xd2drLVNEdWhMczBLSGlKZFI3X0RsRlF3RGtkZXdfalhadXhHajdsanBhbzRLT1hB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmM5bER2dmZzSFhmdHFaZTF1M2gtLVNFV0lYc1ZjdlFrTFRmbHBUcXNWRFZMVmQwVkdhZmMyeG9EN0RKZHBoWmxydXRmQ3EySHVTcWMwRnpaRksyaERyRUYwS1BOQl9UNy0xd2drLVNEdWhMczBLSGlKZFI3X0RsRlF3RGtkZXdfalhadXhHajdsanBhbzRLT1hB?oc=5\" target=\"_blank\"",
+  "date": "2026-12-09T19:48:45.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
  },
  {
   "id": "5f2fdede777e2c8b",
@@ -1549,6 +1670,17 @@
   "date": "2026-12-09T17:19:00.000Z",
   "fetched": "2026-12-09T17:33:12.343Z",
   "fromCloud": "2026-12-09T1733.json"
+ },
+ {
+  "id": "2ce75df4005b8b4c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Classy Llama makes acquisition - Springfield Business Journal",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0LTBTRnVVY0Q2Q19ILWpYbk9rOEdTY1R6NnZIbHM3LXZ2Vmo5UFJVajd1ZDQ3R3gwbTJSWVk3YndXVDViZjhBVHM3b3p0M3daR1BBTVhlX01qaE1JbVRYblpjTEJyMUlRSHVRR3dB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFA0LTBTRnVVY0Q2Q19ILWpYbk9rOEdTY1R6NnZIbHM3LXZ2Vmo5UFJVajd1ZDQ3R3gwbTJSWVk3YndXVDViZjhBVHM3b3p0M3daR1BBTVhlX01qaE1JbVRYblpjTEJyMUlRSHVRR3dB?oc=5\" target=\"_blank\">Classy Llama makes acquisition</a>&nbsp;&nbsp;<font color=\"",
+  "date": "2026-12-09T17:19:00.000Z",
+  "fetched": "2026-12-09T22:03:12.700Z",
+  "fromCloud": "2026-12-09T2203.json"
  },
  {
   "id": "da56eb4ca34f8d6f",
