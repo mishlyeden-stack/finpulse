@@ -1,26 +1,5 @@
 [
  {
-  "key": "אלקטרה / רווח תפעולי +130% אבל רווח נקי תקוע / נובמבר 2026",
-  "level": "learn",
-  "first": 1795590347454,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פגיעויות סייבר / תיקון לא מספיק / חשיבה חדשה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795590347454,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוקראינה / הכפלת רחפנים ושלישיית מכות עומק / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795590347454,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מארלו / AI חוות שרתים / גיוס 277 מיליון דולר סיד / נובמבר 2026",
   "level": "yellow",
   "first": 1795597662116,
@@ -3951,6 +3930,13 @@
   "key": "Transnet / מתקפת סייבר / נמלי דרום אפריקה / דצמבר 2026",
   "level": "yellow",
   "first": 1796793050012,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רפאל / מיזם משותף עם Centum הודו / מערכות ביטחון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796801740564,
   "sentLive": false,
   "candidate": true
  }
