@@ -1,12 +1,5 @@
 [
  {
-  "key": "דולר / התקרבות ל-3.40 שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795608411494,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רפאל / חוב מדינה 8 מיליארד שקל / משבר תזרים / נובמבר 2026",
   "level": "red",
   "first": 1795612030558,
@@ -3812,7 +3805,7 @@
   "level": "red",
   "first": 1796792929523,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול פטורים / דצמבר 2026",
@@ -3916,6 +3909,55 @@
   "key": "ארה'ב / קונגרס / דחיית הרחבת שיתוף פעולה ביטחוני עם ישראל / דצמבר 2026",
   "level": "yellow",
   "first": 1796814479162,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Nscale / ביטול רכישת Anyscale 1.65 מיליארד דולר / תמיכת אשראי Nvidia נתקעת / דצמבר 2026",
+  "level": "learn",
+  "first": 1796818150886,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ענקיות ענן / תזרים חופשי שלילי + capex שיא / אזהרת BofA / דצמבר 2026",
+  "level": "learn",
+  "first": 1796818150886,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Microsoft / NemesIIS / ניצול פגיעות תוך שעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796818150886,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה 38 / תקציב מותנה בחוק גיוס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796818150886,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CrowdStrike / רכישת Zscaler 44 מיליארד דולר / AI כמנוף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796818150886,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Pro AV / תחזיות 2027 / תמונה לא אחידה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796818150887,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר / רפורמת מס הכנסה / מחשבון השפעה על שכר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796818150887,
   "sentLive": false,
   "candidate": true
  }
