@@ -3953,5 +3953,19 @@
   "first": 1796805304948,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "אוצר / חובות ביטחוניים מחוץ לגירעון / 20 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796807152271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Netskope / אזהרה סיכון הצפנה מואץ AI / ללא קוונטום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796807152271,
+  "sentLive": false,
+  "candidate": true
  }
 ]

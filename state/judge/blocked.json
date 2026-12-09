@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 346
+  "blocked": 348
  },
  "en.globes.co.il": {
   "ok": 85,
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 63,
+  "ok": 64,
   "blocked": 79
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 246
+  "blocked": 247
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -460,7 +460,7 @@
   "blocked": 1
  },
  "emess.co.il": {
-  "ok": 7,
+  "ok": 8,
   "blocked": 0
  },
  "thedailyupside.com": {
