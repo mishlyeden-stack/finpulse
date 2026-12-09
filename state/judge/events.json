@@ -1,68 +1,5 @@
 [
  {
-  "key": "וויז / רשות המסים / שומת מס 20 מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "משרד הביטחון / רפורמת רכש ביטחוני + זוכים מרובים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מנורה מבטחים / קיצוץ דיבידנד + צניחת מניה / נובמבר 2026",
-  "level": "learn",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "עזריאלי / FFO +11% + ירידת תפוסה ארה״ב 52% + אי-עמידה בתנאי הלוואה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אירופה / 45% תעשייה גדולה במצוקה פיננסית / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנלוג דיבייסס / תחזית מאכזבת + צניחה 19% + מחיקת 35 מיליארד דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311147,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Idunno AntiCsrf / פגיעות unpatched בספרייה נטושה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311148,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "האקרים איראניים / תקיפת חברת תעופה קפריסאית עם קשרי ישראל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795601311148,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / עלייה ל-3.38 שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795604794647,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "דולר / התקרבות ל-3.40 שקל / נובמבר 2026",
   "level": "yellow",
   "first": 1795608411494,
@@ -3958,6 +3895,27 @@
   "key": "Patch Tuesday דצמבר 2026 / Adobe, Ivanti, Nvidia, Fortra / דצמבר 2026",
   "level": "yellow",
   "first": 1796810803780,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Munich Re / מתקפת סייבר על כמה חברות בקבוצה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796814479162,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ג'י סיטי / משבר נזילות + אג'ח תשואת זבל + נורסטאר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796814479162,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה'ב / קונגרס / דחיית הרחבת שיתוף פעולה ביטחוני עם ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796814479162,
   "sentLive": false,
   "candidate": true
  }
