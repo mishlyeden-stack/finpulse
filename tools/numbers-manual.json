@@ -1,6 +1,6 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "numbers": [
     {
       "key": "cpi",
@@ -16,34 +16,34 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "4,191",
-      "change": "-0.05%",
-      "note": "נעילת 4 דצמבר 2026",
-      "source": "https://www.investing.com/indices/ta25",
+      "value": "4,154",
+      "change": "-0.9%",
+      "note": "נעילת 8 דצמבר 2026",
+      "source": "https://il.investing.com/indices/ta25",
       "by": "Investing.com",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "maxAgeDays": 5
     },
     {
       "key": "il10y",
       "label": "אג״ח ממשלתי 10ש׳ ישראל",
       "value": "4.03%",
-      "change": "-0.01",
-      "note": "2 דצמבר 2026",
-      "source": "https://www.investing.com/rates-bonds/israel-10-year-bond-yield-historical-data",
-      "by": "Investing.com",
-      "asOf": "2026-12-02",
+      "change": "0",
+      "note": "8 דצמבר 2026",
+      "source": "http://www.worldgovernmentbonds.com/country/israel/",
+      "by": "World Government Bonds",
+      "asOf": "2026-12-08",
       "maxAgeDays": 5
     },
     {
       "key": "us10y",
       "label": "אג״ח 10ש׳ ארה״ב",
-      "value": "5.01%",
-      "change": "-0.06",
-      "note": "4 דצמבר 2026 — אחרי דוח תעסוקה",
-      "source": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "value": "5.02%",
+      "change": "+0.01",
+      "note": "8 דצמבר 2026 — ערב החלטת הפד",
+      "source": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
       "by": "CNBC",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "maxAgeDays": 5
     },
     {
