@@ -1,54 +1,5 @@
 [
  {
-  "key": "קוקה-קולה / החלפת CFO מפארמה / נובמבר 2026",
-  "level": "learn",
-  "first": 1795581488419,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אל-על / רכישה חזרה של מועדון נוסע מתכוף / נובמבר 2026",
-  "level": "learn",
-  "first": 1795581488420,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד / פרוטוקול הנחתת ריבית / אוקטובר 2026",
-  "level": "yellow",
-  "first": 1795581488420,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חברת הנעת טילים ישראלית / גיוס 180 מיליון דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795581488420,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מזרחי-טפחות / פיצול מניה לחמש / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795581488420,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מור השקעות / הכפלת רווח רבעוני + 230 מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795581488420,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AMD / רישום מניות למכירה חוזרת / צניחה 9% / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795581739944,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "דייקום / צניחה 17% למרות דוחות חזקים / האטת לקוחות גדולים / נובמבר 2026",
   "level": "learn",
   "first": 1795582011846,
@@ -4007,6 +3958,83 @@
   "key": "Microsoft / אזהרת בטיחות AI + קריאה לחקיקה דחופה / דצמבר 2026",
   "level": "yellow",
   "first": 1796790040851,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טסלה / SpaceX / מיזוג נקפא / מחלוקת שווי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796791185845,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / לוקהיד / מסוקי בלאק הוק אוטונומיים / רכש ביטחוני / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791185845,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיקרוסופט / הצעת פרישה מרצון / 60,000 עובדים / פחות מ-5% צפויים לקחת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791185845,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תנובה / לאומי פרטנרס 10% / 1.2 מיליארד שקל / הכנה להנפקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791185846,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / חיפוש 100,000 מ״ר משרדים בת״א / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791185846,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "LSEG / רכישת Octus / 3.5 מיליארד דולר / אשראי פרטי / דצמבר 2026",
+  "level": "learn",
+  "first": 1796791610254,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גבסו / הונאת BEC / בנק מזרחי ופועלים / 2.2 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791610255,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Allot / מעבר CFO / דצמבר 2026",
+  "level": "learn",
+  "first": 1796791610255,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / מלאנוקס / התחייבות סודית לסין / טכנולוגיה ישראלית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791610255,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Kora Security / יציאה ממצב סטלת' / 20 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791610255,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SpaceX Starlink / תקשורת אלחוטית / תחייה תעשיית מגדלים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796791610255,
   "sentLive": false,
   "candidate": true
  }
