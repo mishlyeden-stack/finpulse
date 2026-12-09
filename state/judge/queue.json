@@ -1,5 +1,137 @@
 [
  {
+  "id": "0e4510c76a9f801c",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "הפד העלה את הריבית ב-0.25% | מיד: התחזיות להמשך",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566722#utm_source=RSS",
+  "summary": "לנוכח האינפלציה הדביקה ולמרות ההאטה בשוק התעסוקה, הפד החליט שהריבית עדיין לא מרסנת מספיק &#8226; בעוד שההחלטה הייתה צפויה, הנתונים המעניינים יותר הם תחזיות הריבית שיתפרסמו מיד &#8226; בעוד כחצי שעה - מסיבת העיתונאים המסקרנת של יו\"ר הפד",
+  "date": "2026-12-09T19:00:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "df5e436ca74d4a86",
+  "source": "Federal Reserve",
+  "group": "global-official",
+  "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+  "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "date": "2026-12-09T19:00:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "14617fdb72a6d450",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - AB Private Credit Investors Corp (0001634452) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1634452/000119312526491907/0001193125-26-491907-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-09 <b>AccNo:</b> 0001193125-26-491907 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
+  "date": "2026-12-09T18:58:10.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "3b5d920c3210f64a",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "ארגוני הלהט\"ב דורשים מהקואליציה: התחייבו לסכל את החוק שיאפשר להפלות אותנו - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWDFZcDF0M3FlMm5UaDRNVXdBMUV6X0oyRFVCRDZjLTZQd2RESzdWMUhFYnZ5WS05WUZTOXlWY1ltWHI0WUtVZEZvS2xYLVBORU9RZmRqeUg5bzZyLUhyZk5nc1R6TGRK?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWDFZcDF0M3FlMm5UaDRNVXdBMUV6X0oyRFVCRDZjLTZQd2RESzdWMUhFYnZ5WS05WUZTOXlWY1ltWHI0WUtVZEZvS2xYLVBORU9RZmRqeUg5bzZyLUhyZk5nc1R6TGRK?oc=5\" target=\"_blank\">ארגוני הלהט\"ב דורשים מהקואליציה: התחייבו לסכל את החוק שיאפשר להפלות",
+  "date": "2026-12-09T18:55:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "537a147feaea70b1",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "ממשלת איזנקוט תטיל רגולציה על ענקיות הטק ותגבש חוק שידורים חדש - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dXRfX1U1TDhEb29rb2NNLS0zMFoxMHVxWnRHbHV1ZV9tUHhwdTZZdlNtZ0hYWXZEMWlBamhzOFluRkxLc1BJVl9XTjAzbS1YbElYbm1KcGxzNl9keHZJUFg2dGIydXF5?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dXRfX1U1TDhEb29rb2NNLS0zMFoxMHVxWnRHbHV1ZV9tUHhwdTZZdlNtZ0hYWXZEMWlBamhzOFluRkxLc1BJVl9XTjAzbS1YbElYbm1KcGxzNl9keHZJUFg2dGIydXF5?oc=5\" target=\"_blank\">ממשלת איזנקוט תטיל רגולציה על ענקיות הטק ותגבש חוק שידורים חדש</a>&",
+  "date": "2026-12-09T18:50:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "091da8df1e380d0c",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "The Phoenix acquires controlling stake in Israel's largest family office in NIS 200 million deal - www.calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GTU9hbmZyQVJIXzRRelhCa3NSMTl5ZktueFdBek44dHdOUEhjN1dCUThnUWlFTVkxWkRQeHZlNlZObDdRdTZGRVh4Ukt4ZzB3REFYV2lzQ1lDQ0l3MHVXeGI1bGR6OXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GTU9hbmZyQVJIXzRRelhCa3NSMTl5ZktueFdBek44dHdOUEhjN1dCUThnUWlFTVkxWkRQeHZlNlZObDdRdTZGRVh4Ukt4ZzB3REFYV2lzQ1lDQ0l3MHVXeGI1bGR6OXc?oc=5\" target=\"_blank\">The Phoenix acquires controlling stake in Israel's largest family of",
+  "date": "2026-12-09T18:41:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "019847714a6ea28a",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "קרפור העולמית בולמת את ההנפקה בישראל",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566977#utm_source=RSS",
+  "summary": "לגלובס נודע כי קרפור העולמית מתנגדת להנפקת הפעילות הישראלית, שקודמה לפי שווי מוערך של כ־800 מיליון שקל, בשל השינויים הצפויים במבנה השליטה ברשת &#8226; במקביל, קבוצת ספיר, שבבעלות האחים אורן ואבינועם ספיר, מנהלת מו\"מ להשקעה ישירה ברשת, מתוך כוונה לפעול בהמשך למיזוג הפעילויות",
+  "date": "2026-12-09T18:40:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "ba8c2e56bb4ee096",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "185 מיליארד שקל לביטחון, בלי בלמים ובלי מעורבות של האוצר - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xc3R5QW40M2tyTW1LQ1hXd3dNMTFudUNPeF83ZHY0V1Z5RlNHc0xTSnhIa09RQkpqeElpZ2hKXzFER0ViSlhNSTU2enZSWU9VTEJNYTlsamxiWURpQThaT2ZTNzg3THda?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xc3R5QW40M2tyTW1LQ1hXd3dNMTFudUNPeF83ZHY0V1Z5RlNHc0xTSnhIa09RQkpqeElpZ2hKXzFER0ViSlhNSTU2enZSWU9VTEJNYTlsamxiWURpQThaT2ZTNzg3THda?oc=5\" target=\"_blank\">185 מיליארד שקל לביטחון, בלי בלמים ובלי מעורבות של האוצר</a>&nbsp;&",
+  "date": "2026-12-09T18:38:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "552fbac8a785b557",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "ליברמן מכניס את הקריפטו לממשלה: רפורמת 120 מיליארד שקל - אייס",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTVlKUElwUnVmUmIzb3BMZzlpUDFMeEVzUmsySzRzc1BnVl9SOUo1R1BTcWNTc1VmNWRwYy1OQ0RoT3UtdldwTE1sX3h3d1FZU3lBbVlyRTRaZG9pbEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTVlKUElwUnVmUmIzb3BMZzlpUDFMeEVzUmsySzRzc1BnVl9SOUo1R1BTcWNTc1VmNWRwYy1OQ0RoT3UtdldwTE1sX3h3d1FZU3lBbVlyRTRaZG9pbEE?oc=5\" target=\"_blank\">ליברמן מכניס את הקריפטו לממשלה: רפורמת 120 מיליארד שקל</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-09T18:36:10.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "e81fcba7ef787fca",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "הפרדוקס של עגלות הקפה: למה כוס קפה בלב הטבע עולה כמו בתל אביב?",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001566919#utm_source=RSS",
+  "summary": "עגלות הקפה החלו כפתרון יצירתי, גמיש ונגיש בתקופת הקורונה, אך הפכו בשנים האחרונות לתעשייה משומנת - שמתנהלת תחת תמחור המנותק ממבנה העלויות האמיתי שלה &#8226; התוצאה היא מחירים שאינם מותאמים למציאות הצרכנית, ועלולים להוביל לשינוי מגמה",
+  "date": "2026-12-09T18:35:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "dcfef41fc5585637",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "כשאין בן משפחה מתאים: מי ימונה לייפוי כוח מתמשך?",
+  "link": "https://www.ynet.co.il/economy/article/hyrhcmplxx",
+  "summary": "לפני שבוחרים מי ינהל את הכסף וידאג לטיפול, חשוב לבדוק התאמה, להסדיר את שכרו ולהיערך לכך שלא יוכל להמשיך. בכפוף לחוק אפשר לבחור חבר או איש מקצוע",
+  "date": "2026-12-09T18:34:34.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "43cdeaebebfea537",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "ההסכמים הקואליציוניים: הדמוקרטים ויהדות התורה במסלול התנגשות בענייני דת - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RaldzUmUzei16cThxVFYzcUhkNXRnM0RfQkY0NlNSMDcyUmtyYno4cWhzMWFXMnRPRXp0dGZyamJscG5BMjMtWjl0VzR5SDF6OUNQMVE3WGd6eHJsNEQzWmdRSXJtYXhm?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RaldzUmUzei16cThxVFYzcUhkNXRnM0RfQkY0NlNSMDcyUmtyYno4cWhzMWFXMnRPRXp0dGZyamJscG5BMjMtWjl0VzR5SDF6OUNQMVE3WGd6eHJsNEQzWmdRSXJtYXhm?oc=5\" target=\"_blank\">ההסכמים הקואליציוניים: הדמוקרטים ויהדות התורה במסלול התנגשות בעניינ",
+  "date": "2026-12-09T18:32:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
   "id": "a535391671552505",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -20,6 +152,17 @@
   "date": "2026-12-09T18:27:00.000Z",
   "fetched": "2026-12-09T18:33:13.606Z",
   "fromCloud": "2026-12-09T1833.json"
+ },
+ {
+  "id": "70727eeed2fa296c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "IG Completes Underdog Acquisition with 24.1 Million-Share Issue - Finance Magnates",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW14TUlyM0RYN2lCVG1qcEtiZTB0UTk3THhqeDNVVEJyb0pXN2s5cENhaVU3UjU5QkV0OW1Ha1JSXzVQWTMySjhvQ0Vkam1TWk9TbmVqQXBCTENoWDk2bTY2Rl9tNTVOZkNjVkJpc0xudjZfN05JRUJ1SEZfRl8wczEzazZHODE3ZDRaVkgtLUdwWVJhbTJiRDlDNzBxX0EyR2lJZWZCRVFNX0Y0bUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW14TUlyM0RYN2lCVG1qcEtiZTB0UTk3THhqeDNVVEJyb0pXN2s5cENhaVU3UjU5QkV0OW1Ha1JSXzVQWTMySjhvQ0Vkam1TWk9TbmVqQXBCTENoWDk2bTY2Rl9tNTVOZkNjVkJpc0xudjZfN05JRUJ1SEZfRl8wczEzazZHODE3ZDRaVkgtLUdwWVJhbTJiRDlDNzBxX0EyR2lJZWZCRVFNX0",
+  "date": "2026-12-09T18:26:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
  },
  {
   "id": "d613e713719c2102",
@@ -75,6 +218,28 @@
   "date": "2026-12-09T18:17:35.000Z",
   "fetched": "2026-12-09T18:33:13.606Z",
   "fromCloud": "2026-12-09T1833.json"
+ },
+ {
+  "id": "174e2d3cdac06346",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Samsung Electronics (KOSE:A005930) Agrees $14.5 Billion Overseas Acquisition - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTElKMnQ2Q2lkUTNVQzd1cDBzbnRwWVUwV3RYd0hEWUtXVVh4OUYxd2lmU1BUUXlMdnFSQTE1LU5rTk5IOVZSVFVlbTdOZTA3UFVYOGx0cG43emM0a0R5VjVuOG1rOTFXNnM4MmdudnNlU3R5MlNpdWhxN2lpendiaEpaRVZWZjhvbHV2aUlzT19WbmIwSFpyZXdDeDRYRG5Hcm9zU1Nn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNTElKMnQ2Q2lkUTNVQzd1cDBzbnRwWVUwV3RYd0hEWUtXVVh4OUYxd2lmU1BUUXlMdnFSQTE1LU5rTk5IOVZSVFVlbTdOZTA3UFVYOGx0cG43emM0a0R5VjVuOG1rOTFXNnM4MmdudnNlU3R5MlNpdWhxN2lpendiaEpaRVZWZjhvbHV2aUlzT19WbmIwSFpyZXdDeDRYRG5Hcm9zU1Nn?oc=5\"",
+  "date": "2026-12-09T18:16:07.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "404b94bc561c3301",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Weil’s London staff angered over pay deal U-turn",
+  "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+  "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+  "date": "2026-12-09T18:15:24.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
  },
  {
   "id": "929691c110978c13",
@@ -363,6 +528,28 @@
   "fromCloud": "2026-12-09T1733.json"
  },
  {
+  "id": "4143420dbbfeac75",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Samsung announces $14.5 billion acquisition of Modexus, a U.S.-based data center cooling tech company - Fast Company",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmRHc2Y3ZzVuRHd2QXdHR0Ztek1tTngyRW5Cb3VySG1hMzZhcFplSmw2SU14bEkyS1gySTdoU2kzY0hKUHpPV29WRDIxM1BhcnRzYURTeDdOczhOZnlUZDh1Sk0wb29LN0twX1VhODhjRkJlVXZyT2lBMTVzMkVHZnY3b25KSm5ValJXUXBaZDJqOEwyQ1MxRDRMZmZ1ZnNvOUZHNS14QXVWcEtEZVJ6SEg5dWFRV1RQM2I1QlBTODI3TDVPVEhz?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmRHc2Y3ZzVuRHd2QXdHR0Ztek1tTngyRW5Cb3VySG1hMzZhcFplSmw2SU14bEkyS1gySTdoU2kzY0hKUHpPV29WRDIxM1BhcnRzYURTeDdOczhOZnlUZDh1Sk0wb29LN0twX1VhODhjRkJlVXZyT2lBMTVzMkVHZnY3b25KSm5ValJXUXBaZDJqOEwyQ1MxRDRMZmZ1ZnNvOUZHNS14QXVWcE",
+  "date": "2026-12-09T17:21:20.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
+  "id": "dc7c477cb8cc3de5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Deloitte Legal advises Miranza on the acquisition of Novovisión Murcia - Iberian Lawyer",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk9JaFdHYTA0cFNuU1lnMnNVbzhVN29abXZyd3NNSUxMTEVKeHJ3X2tRdnlKVldPb3dmM2lkR21ENWpfUE5VWm9EdVkxWU44alpIZzN5QVdYYU1HaGZTTjR6b1RVZ2RYQk5VYzBFalVldnZ3UWtjdE9tdlVjUlNnc1VTVU50VnJ3bEJXSWpFQ3A?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk9JaFdHYTA0cFNuU1lnMnNVbzhVN29abXZyd3NNSUxMTEVKeHJ3X2tRdnlKVldPb3dmM2lkR21ENWpfUE5VWm9EdVkxWU44alpIZzN5QVdYYU1HaGZTTjR6b1RVZ2RYQk5VYzBFalVldnZ3UWtjdE9tdlVjUlNnc1VTVU50VnJ3bEJXSWpFQ3A?oc=5\" target=\"_blank\">Deloitte Leg",
+  "date": "2026-12-09T17:21:08.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
   "id": "3fd9eecd565c381e",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -528,6 +715,17 @@
   "fromCloud": "2026-12-09T1733.json"
  },
  {
+  "id": "66f23c16f60e52a7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of MarineMax, Inc. – SWB:US5679081084 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzZjbU0tMno4YXJOYUt3ZnlJS1NsTlRoeTBfRGNmeUpjVVJFYXBDNW55S2w4Um5GSFVxVE1lMFlJazJvMEJUZmVuR1R3SnhnN0pnUlN6dEdBXzhmTW5EUXZrLU85eHNVNW1PeDN2RjVweEVaTnJRWkg2SDhMR0Q0Q3ozUnoxNUZDa0QxLWZtYUY4NVNXbGw2ZUdHZl9TRXR4Q0NwMm94SDdmbU9waEVwbA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzZjbU0tMno4YXJOYUt3ZnlJS1NsTlRoeTBfRGNmeUpjVVJFYXBDNW55S2w4Um5GSFVxVE1lMFlJazJvMEJUZmVuR1R3SnhnN0pnUlN6dEdBXzhmTW5EUXZrLU85eHNVNW1PeDN2RjVweEVaTnJRWkg2SDhMR0Q0Q3ozUnoxNUZDa0QxLWZtYUY4NVNXbGw2ZUdHZl9TRXR4Q0NwMm94SDdmbU",
+  "date": "2026-12-09T16:53:46.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
   "id": "60729a0b7267ab49",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -647,6 +845,17 @@
   "date": "2026-12-09T16:41:00.000Z",
   "fetched": "2026-12-09T17:03:14.128Z",
   "fromCloud": "2026-12-09T1703.json"
+ },
+ {
+  "id": "7190d15560a97ef3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "JPMorgan sees growing sense of urgency in M&A activity, CFO says - Columbus Ledger-Enquirer",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtWkEzejBkUnZXLTR0YnRjTmJMM21iR0dPeC0wcVBqZjhYQ3pObWNPQzJOdVlMVXh1Ul9sa3JvZDFna0RoQ21uUXN5S19MV0lYaUZmcXJ5ZGpQS1h0dmgwN29JSWhhX0pXSXpxaHhva0JWRXp0Nmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAtWkEzejBkUnZXLTR0YnRjTmJMM21iR0dPeC0wcVBqZjhYQ3pObWNPQzJOdVlMVXh1Ul9sa3JvZDFna0RoQ21uUXN5S19MV0lYaUZmcXJ5ZGpQS1h0dmgwN29JSWhhX0pXSXpxaHhva0JWRXp0Nmc?oc=5\" target=\"_blank\">JPMorgan sees growing sense of urgency in M&A ac",
+  "date": "2026-12-09T16:39:07.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
  },
  {
   "id": "1fdb2bbc7b3ed9b4",
@@ -2266,6 +2475,17 @@
   "fromCloud": "2026-12-09T1503.json"
  },
  {
+  "id": "f10bbc25eca2a193",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "רשות שוק ההון מרחיבה את סל מטבעות הקריפטו בישראל ומציגה לראשונה הסדרה לסטייקינג - Crypto Jungle",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOF92Vm0zdEV5X3laVGNKZUh5UTg5ZTBldXVXNy0taGJkNzNoZ2duNGVuSTdocUl3RkQ5em1WXzFpSy1WdGQzWkhKMkRvUFBfZHUxNU12ZVNDVzdlZUhxckMzbGtpRmRoSGd4aXlTSE9Nc3BZdDNqTUlEVE9DT0NObnc4cjlwTERaaVpJYU5UTFBQbUk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOOF92Vm0zdEV5X3laVGNKZUh5UTg5ZTBldXVXNy0taGJkNzNoZ2duNGVuSTdocUl3RkQ5em1WXzFpSy1WdGQzWkhKMkRvUFBfZHUxNU12ZVNDVzdlZUhxckMzbGtpRmRoSGd4aXlTSE9Nc3BZdDNqTUlEVE9DT0NObnc4cjlwTERaaVpJYU5UTFBQbUk?oc=5\" target=\"_blank\">רשות שוק",
+  "date": "2026-12-09T12:58:12.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
+ },
+ {
   "id": "89b7cc0a82c015ab",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2352,6 +2572,17 @@
   "date": "2026-12-09T12:26:00.000Z",
   "fetched": "2026-12-09T15:03:14.141Z",
   "fromCloud": "2026-12-09T1503.json"
+ },
+ {
+  "id": "0fbc9ce129630a10",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "התעופה העולמית בדרך לשיא חדש: 10.3 מיליארד נוסעים ב-2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CaFY2QlRRZUdqVnoycV9KbkxRY1BoSXl3YmllUVpfYk1Lc3pxWFBZQWVKZTg3TmczZXdZd0pCSWxUV2JHS0IyTnNUbTJTSDBDbmk1WjRqWldsVGhta1lVaGFONWE2RjBtVGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5CaFY2QlRRZUdqVnoycV9KbkxRY1BoSXl3YmllUVpfYk1Lc3pxWFBZQWVKZTg3TmczZXdZd0pCSWxUV2JHS0IyTnNUbTJTSDBDbmk1WjRqWldsVGhta1lVaGFONWE2RjBtVGc?oc=5\" target=\"_blank\">התעופה העולמית בדרך לשיא חדש: 10.3 מיליארד נוסעים ב-2027</a>&nbs",
+  "date": "2026-12-09T12:18:00.000Z",
+  "fetched": "2026-12-09T19:03:15.512Z",
+  "fromCloud": "2026-12-09T1903.json"
  },
  {
   "id": "b2357ce052c48de8",
