@@ -1,19 +1,19 @@
 {
  "globes.co.il": {
-  "ok": 462,
+  "ok": 464,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 342
+  "blocked": 343
  },
  "en.globes.co.il": {
-  "ok": 84,
+  "ok": 85,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 48
+  "blocked": 50
  },
  "news.google.com": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 241
+  "blocked": 243
  },
  "ecb.europa.eu": {
   "ok": 7,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 122,
+  "ok": 124,
   "blocked": 0
  },
  "ice.co.il": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 46,
-  "blocked": 104
+  "blocked": 105
  },
  "funder.co.il": {
   "ok": 0,
@@ -132,7 +132,7 @@
   "blocked": 0
  },
  "cfo.com": {
-  "ok": 7,
+  "ok": 9,
   "blocked": 0
  },
  "cfodive.com": {

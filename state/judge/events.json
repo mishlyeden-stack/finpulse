@@ -1,117 +1,5 @@
 [
  {
-  "key": "דייקום / צניחה 17% למרות דוחות חזקים / האטת לקוחות גדולים / נובמבר 2026",
-  "level": "learn",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / התקרבות ל-3.35 שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "VMware / פגיעויות קריטיות ESX ו-vCenter / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ממשל ארה״ב / רשימת חסימת ייצוא / Megaspeed סינגפור / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הוט מובייל, ברגר קינג, זאפה / הנפקות קרובות ת״א / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט / פיצויי עזיבה 9 חודשים / אבל לא לישראל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / משקיעי דירות / הפסדים ריאליים במכירות 2025 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795582011846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טראמפ / מכסים עולמיים סיבוב חדש / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583202090,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "שווקים עולמיים / גל מימושים שבבים ו-AI / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583202090,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נציבות אירופית / פרצת נתונים מחקירת סייבר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583202090,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Check Point / שרתי ניהול אבטחה / מתקפת AI / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583447280,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / PCE אינפלציה ליבה / שיא שנה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583447280,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Eon / גיוס 6 מיליארד דולר / גיבוי ענן / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583447280,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרון / רכישה עצמית 35 מיליארד / ירידה 6% / נובמבר 2026",
-  "level": "learn",
-  "first": 1795583447280,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דוראל / משק אנרגיה / עסקאות חשמל עסקי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583447281,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Saab / רכישת Mythos AI / AI ביטחוני / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795583447281,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "איראן / מתקפות סייבר מכליות / נובמבר 2026",
   "level": "yellow",
   "first": 1795583691288,
@@ -4035,6 +3923,48 @@
   "key": "SpaceX Starlink / תקשורת אלחוטית / תחייה תעשיית מגדלים / דצמבר 2026",
   "level": "yellow",
   "first": 1796791610255,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פד / העלאת ריבית הערב + שווקים נחלשים / דצמבר 2026",
+  "level": "red",
+  "first": 1796792929523,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול פטורים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796792929523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFO.com / מלכודת הקפיטליזציה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796792929523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Uncle Nearest / מייסדים נעצרו + CFO לשעבר הודה באשמה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796792929523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SAP / עדכוני אבטחה דצמבר 2026 / 58 פגיעויות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796792929523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Transnet / מתקפת סייבר / נמלי דרום אפריקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796793050012,
   "sentLive": false,
   "candidate": true
  }
