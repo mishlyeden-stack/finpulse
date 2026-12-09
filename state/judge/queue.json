@@ -1,5 +1,16 @@
 [
  {
+  "id": "40dd8333cc92f57f",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סמסונג קונה יצרנית קירור למרכזי נתונים ב-14.5 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNkFJTXRlZWJwYUxidGFlMFlzZ2s1M016Y3RtcV85ZzBFQ2E4akxlSnlXUTlZRTZTSm9qSVRKcTBSQ1FtRVF0d0ZjMzJ5LVZIOTBzYjRpQjVwR29VVzZFQkxHT192UDdycl9xcjNSTEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNkFJTXRlZWJwYUxidGFlMFlzZ2s1M016Y3RtcV85ZzBFQ2E4akxlSnlXUTlZRTZTSm9qSVRKcTBSQ1FtRVF0d0ZjMzJ5LVZIOTBzYjRpQjVwR29VVzZFQkxHT192UDdycl9xcjNSTEU?oc=5\" target=\"_blank\">סמסונג קונה יצרנית קירור למרכזי נתונים ב-14.5 מיליארד דו",
+  "date": "2026-12-09T00:25:00.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
+ },
+ {
   "id": "0502044aba5c8583",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -55,6 +66,17 @@
   "fromCloud": "2026-12-08T2333.json"
  },
  {
+  "id": "bcc47db014c6aea2",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אורמת צפויה לרדת 7% בפתיחה, מיקרוסופט מוחקת חלק מהזינוק במסחר המאוחר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1obS1oNHNnMDBTZ1d2T1pNNHBOY0ZrRlp3WkFHcDBSZldGNXVramVYVGNLc0ZMTm5kX1NTbFhVTzV6MDhESzhVM2NUZV90VExDRU5VSl81LXk1OEZaa2FBb1l2ajgzUFpTUk14V1JFQ24?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1obS1oNHNnMDBTZ1d2T1pNNHBOY0ZrRlp3WkFHcDBSZldGNXVramVYVGNLc0ZMTm5kX1NTbFhVTzV6MDhESzhVM2NUZV90VExDRU5VSl81LXk1OEZaa2FBb1l2ajgzUFpTUk14V1JFQ24?oc=5\" target=\"_blank\">אורמת צפויה לרדת 7% בפתיחה, מיקרוסופט מוחקת חלק מהזינוק ",
+  "date": "2026-12-08T23:03:00.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
+ },
+ {
   "id": "f811aeaf01c4061e",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -86,6 +108,28 @@
   "date": "2026-12-08T22:45:24.000Z",
   "fetched": "2026-12-08T23:33:17.996Z",
   "fromCloud": "2026-12-08T2333.json"
+ },
+ {
+  "id": "1ce0b4ea65c53085",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Total debt of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjV0SDU0WTJFZHpJWkZBbGpTUDJyVk5GbEJaZlA3LThDWUctM1lkMkRkWDFVa29WWnNDVktRUnVWU0N0T0lMVVNxVTM4WkJjdlB2YmlpYXh5UzFIX183NV85NmhRQlVqWTRaNG5yaEF2cDVUamZONGNDUUVFX3E2QVlQQUVQYVVSYWRzUlVB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjV0SDU0WTJFZHpJWkZBbGpTUDJyVk5GbEJaZlA3LThDWUctM1lkMkRkWDFVa29WWnNDVktRUnVWU0N0T0lMVVNxVTM4WkJjdlB2YmlpYXh5UzFIX183NV85NmhRQlVqWTRaNG5yaEF2cDVUamZONGNDUUVFX3E2QVlQQUVQYVVSYWRzUlVB?oc=5\" target=\"_blank\">Total debt of F",
+  "date": "2026-12-08T22:45:07.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
+ },
+ {
+  "id": "9262fb6fd030520c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Total liabilities of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGk3N3c1UW5JSHVEeWNoLUY3bHE5cURpWjBvaDdxaldqbW9mbkNBUHFnNEZ1NTZXVnZ5YUlEdkdsWkwwSXZ6eU1FWldQaVhXMVc0Sk1tcW41YnVMcWlMalpWOFNYOV9FTFF1T0c3SWFkQi1rOVRNWTRfTUtLd055eVJZeS1wOVE3YnJqUG1oakVPdzAxMURB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGk3N3c1UW5JSHVEeWNoLUY3bHE5cURpWjBvaDdxaldqbW9mbkNBUHFnNEZ1NTZXVnZ5YUlEdkdsWkwwSXZ6eU1FWldQaVhXMVc0Sk1tcW41YnVMcWlMalpWOFNYOV9FTFF1T0c3SWFkQi1rOVRNWTRfTUtLd055eVJZeS1wOVE3YnJqUG1oakVPdzAxMURB?oc=5\" target=\"_blank\">Tot",
+  "date": "2026-12-08T22:41:58.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "93cf4f28e2ee844a",
@@ -152,6 +196,17 @@
   "date": "2026-12-08T22:24:00.000Z",
   "fetched": "2026-12-08T22:33:11.368Z",
   "fromCloud": "2026-12-08T2233.json"
+ },
+ {
+  "id": "faa45052d7329237",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bowen Acquisition director Lawrence Leighton resigns for personal reasons - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTUV0c18ySkRvRXlrYmkxVldxcDEzeWV2d0tRTUQwSVo3bEJ2b3laMDlsNG9ieG9YQWV5ZXFaNGRvdUg1TFU4N3dwWEkzNHc3aVdFT2hNN1VyQl82ZS1mRVgySnUxU2dOa0pwckgzSVhkRFV2SkFqNW5CbkZNX3c5Z0NaRTRSVnJ2NklieXN5U19YUTFPLW9pcHluMDRVNFVaNmUwOUhUMUduclhhY0hieU9YbFp6blAyLUhxZVhyckpGNFBVenRGQUFGN05DanFkQXktcUFpdW1uMkRXNDhzRHNLdHg0bU1NUHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTUV0c18ySkRvRXlrYmkxVldxcDEzeWV2d0tRTUQwSVo3bEJ2b3laMDlsNG9ieG9YQWV5ZXFaNGRvdUg1TFU4N3dwWEkzNHc3aVdFT2hNN1VyQl82ZS1mRVgySnUxU2dOa0pwckgzSVhkRFV2SkFqNW5CbkZNX3c5Z0NaRTRSVnJ2NklieXN5U19YUTFPLW9pcHluMDRVNFVaNmUwOUhUMUducl",
+  "date": "2026-12-08T22:23:03.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "fa8c1a8a3b23f3b1",
@@ -231,6 +286,17 @@
   "fromCloud": "2026-12-08T2233.json"
  },
  {
+  "id": "78a0b8f0deef1c8e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Price to book ratio of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUNUZE1TR1hfOXIzNkR2UkdwZUVCYVZNYkdUZHJrbEl1ZzBzSE1XVFJpUDJWZ2pZbm9qN3dOcU1kWDc4Y0pFT1ZPeHhVMzJjUzdheG1paHAteEdSdlFQX1IwZDZJZ1diUWprMHZudzFJU19VaUU1RFhtbURSY3RsV1JBd2ZZYVNDQW1BVktZaU9aa284aVYtaA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUNUZE1TR1hfOXIzNkR2UkdwZUVCYVZNYkdUZHJrbEl1ZzBzSE1XVFJpUDJWZ2pZbm9qN3dOcU1kWDc4Y0pFT1ZPeHhVMzJjUzdheG1paHAteEdSdlFQX1IwZDZJZ1diUWprMHZudzFJU19VaUU1RFhtbURSY3RsV1JBd2ZZYVNDQW1BVktZaU9aa284aVYtaA?oc=5\" target=\"_blank\">P",
+  "date": "2026-12-08T22:17:57.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
+ },
+ {
   "id": "603709451e3b4148",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -273,6 +339,17 @@
   "date": "2026-12-08T22:16:50.000Z",
   "fetched": "2026-12-09T00:03:21.671Z",
   "fromCloud": "2026-12-09T0003.json"
+ },
+ {
+  "id": "417457fe9f5097cf",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Price to cash flow ratio of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHhoLV9NZlFCWkIwMi1vNTRMbFVwd3JtZC1vRWxxOFBHTDBzUGJpMGM5cGVMN1I5TU9XUzUwdFI5bmtvdUIwTXdkNzhOM3dnMHk1c3BYejNWa3E5Z2hvTmNwZWZkR0ZISHdlclRoMHd6Tms5LVIySE45d01HUzVNdkMteV9lRVMzMXN1RUxzOE9BbzcxaGpnNkNtTUJFb1k?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHhoLV9NZlFCWkIwMi1vNTRMbFVwd3JtZC1vRWxxOFBHTDBzUGJpMGM5cGVMN1I5TU9XUzUwdFI5bmtvdUIwTXdkNzhOM3dnMHk1c3BYejNWa3E5Z2hvTmNwZWZkR0ZISHdlclRoMHd6Tms5LVIySE45d01HUzVNdkMteV9lRVMzMXN1RUxzOE9BbzcxaGpnNkNtTUJFb1k?oc=5\" target=\"",
+  "date": "2026-12-08T22:16:29.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "85580674918af6e3",
@@ -319,6 +396,17 @@
   "fromCloud": "2026-12-08T2333.json"
  },
  {
+  "id": "2d3cc9629064c02b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmR6WVdZbTdPZ1dzQXNNS29GSGpnUmJwaWtiS0J1ek1RLUxKMXJ2alcyU3p6Rk03SE9ia21NdUhzNEZPb3V1RzlKY25BcndrY2RXMUM4cEF0TWlxSGxsQmZ1aTB2ekNvYzVjUEVPakxmZ1UtTDBjcW5pQ1VDZ3FaYVp1STYtVTg5Ym9ULUxKUHVGRldSeHpKczQ2b05KZHZmZkJabHgzY0ZNS2s?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmR6WVdZbTdPZ1dzQXNNS29GSGpnUmJwaWtiS0J1ek1RLUxKMXJ2alcyU3p6Rk03SE9ia21NdUhzNEZPb3V1RzlKY25BcndrY2RXMUM4cEF0TWlxSGxsQmZ1aTB2ekNvYzVjUEVPakxmZ1UtTDBjcW5pQ1VDZ3FaYVp1STYtVTg5Ym9ULUxKUHVGRldSeHpKczQ2b05KZHZmZkJabHgzY0ZNS2",
+  "date": "2026-12-08T22:14:58.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
+ },
+ {
   "id": "11bf242e6e3125bc",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -361,6 +449,17 @@
   "date": "2026-12-08T22:12:33.000Z",
   "fetched": "2026-12-09T00:03:21.671Z",
   "fromCloud": "2026-12-09T0003.json"
+ },
+ {
+  "id": "7fa3b7424a4b9e16",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Return on assets % of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU1STlczT3ZRSWhKR2JrUFlhQTR4NHhxUW5tVVpraGJFVjUxdXU3Vmg2aDhVaU1EcW5WNzdKS1h4Wkd1V0hkQkFxVGtpa1ppb0hscTJzOF9FMno0NHJYT1dkSldDUWo2NFpNMUxpZURlRTgzNTZRdkVsT2Y1RkxRcTBzbTczNVo4YTltdU9HQlZlazQ0cUtpdFJJM3dPbGc3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU1STlczT3ZRSWhKR2JrUFlhQTR4NHhxUW5tVVpraGJFVjUxdXU3Vmg2aDhVaU1EcW5WNzdKS1h4Wkd1V0hkQkFxVGtpa1ppb0hscTJzOF9FMno0NHJYT1dkSldDUWo2NFpNMUxpZURlRTgzNTZRdkVsT2Y1RkxRcTBzbTczNVo4YTltdU9HQlZlazQ0cUtpdFJJM3dPbGc3?oc=5\" target=",
+  "date": "2026-12-08T22:12:11.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "231cc11f4562abd6",
@@ -570,6 +669,17 @@
   "date": "2026-12-08T21:53:01.000Z",
   "fetched": "2026-12-08T22:03:11.473Z",
   "fromCloud": "2026-12-08T2203.json"
+ },
+ {
+  "id": "3714fd14d892714b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "PAUL ANTONY ANNOUNCES ACQUISITION OF AUTOCANADA SHARES - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXBlVVhrUGJFT3FvMjRfYWhzZVRHdmtRTEFLOEIwTENlN2RtcnNXYldidU9EQVZudnNwZjA1ZWNVWVBoeDZnOEdHT1pXdGNDUXpGNlRLY0xwcmVPczZpek5YZG0tQW9fSUJiWGN0OUowdEJhckl0Z3g0ZUdabGtOQ0JpN082RUJqN2dCX2xYcjFQRG1nOGJLSA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXBlVVhrUGJFT3FvMjRfYWhzZVRHdmtRTEFLOEIwTENlN2RtcnNXYldidU9EQVZudnNwZjA1ZWNVWVBoeDZnOEdHT1pXdGNDUXpGNlRLY0xwcmVPczZpek5YZG0tQW9fSUJiWGN0OUowdEJhckl0Z3g0ZUdabGtOQ0JpN082RUJqN2dCX2xYcjFQRG1nOGJLSA?oc=5\" target=\"_blank\">P",
+  "date": "2026-12-08T21:53:00.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "53339e0a85137911",
@@ -790,6 +900,17 @@
   "date": "2026-12-08T21:28:22.000Z",
   "fetched": "2026-12-08T22:03:11.473Z",
   "fromCloud": "2026-12-08T2203.json"
+ },
+ {
+  "id": "d30e00300ee51ef6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "VyStar seeks acquisition of credit union to grow East Coast footprint - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkRhTkR3amwyTUpxeHBsYUlMaFdGcVlRTHpGVWdxcU54RV9JR1NBS2FkX05IUlVkMnBLQnE4c0dLMjVpdDc0RkVlVHJFdUFJX21kY3J0UU1mZlAzLUN6MmVqU0NMVUtfUGtpdGJPOHJJSkVVTktMXzBQYlJ6Qy1jVWZLUmZYNGF2ejMzZ3ViOGtSb29OV0U2OWd5YWdOUG9kWUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxONkRhTkR3amwyTUpxeHBsYUlMaFdGcVlRTHpGVWdxcU54RV9JR1NBS2FkX05IUlVkMnBLQnE4c0dLMjVpdDc0RkVlVHJFdUFJX21kY3J0UU1mZlAzLUN6MmVqU0NMVUtfUGtpdGJPOHJJSkVVTktMXzBQYlJ6Qy1jVWZLUmZYNGF2ejMzZ3ViOGtSb29OV0U2OWd5YWdOUG9kWUE?oc=5\" targ",
+  "date": "2026-12-08T21:28:00.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "d7cdf4a17404df72",
@@ -1153,6 +1274,17 @@
   "date": "2026-12-08T20:25:00.000Z",
   "fetched": "2026-12-08T20:33:12.076Z",
   "fromCloud": "2026-12-08T2033.json"
+ },
+ {
+  "id": "4a5babb5e6916331",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הכשרה ביטוח נכנסת לייעוץ משכנתאות במודל של שכר הצלחה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EdERKNm9wTGQwdTFQZmhKUWIwb0ljM1Qyd1lZb0pxRWxfNDFoeGxWSG4tQ3doOUxiVVNoVDlPVjQ4aDBaci1NNUxIVU96UGh0X3k1WVBJTXd6dDlTLV91RkJVbkk4Snl1SEZNdFhn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1EdERKNm9wTGQwdTFQZmhKUWIwb0ljM1Qyd1lZb0pxRWxfNDFoeGxWSG4tQ3doOUxiVVNoVDlPVjQ4aDBaci1NNUxIVU96UGh0X3k1WVBJTXd6dDlTLV91RkJVbkk4Snl1SEZNdFhn?oc=5\" target=\"_blank\">הכשרה ביטוח נכנסת לייעוץ משכנתאות במודל של שכר הצלחה</a>&nb",
+  "date": "2026-12-08T20:24:00.000Z",
+  "fetched": "2026-12-09T00:33:17.990Z",
+  "fromCloud": "2026-12-09T0033.json"
  },
  {
   "id": "b13c264c2500448d",
