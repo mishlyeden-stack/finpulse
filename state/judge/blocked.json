@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 348
+  "blocked": 349
  },
  "en.globes.co.il": {
   "ok": 85,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 52
+  "blocked": 53
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 431
+  "blocked": 432
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,11 +52,11 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 95,
+  "ok": 96,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 124,
+  "ok": 125,
   "blocked": 0
  },
  "ice.co.il": {
@@ -153,7 +153,7 @@
  },
  "govconwire.com": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "news.chemnet.com": {
   "ok": 0,
@@ -325,7 +325,7 @@
  },
  "benzinga.com": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "washingtontechnology.com": {
   "ok": 2,
@@ -741,7 +741,7 @@
  },
  "marketscreener.com": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "keif.co.il": {
   "ok": 2,
@@ -785,7 +785,7 @@
  },
  "c14.co.il": {
   "ok": 0,
-  "blocked": 6
+  "blocked": 7
  },
  "thedefiant.io": {
   "ok": 0,

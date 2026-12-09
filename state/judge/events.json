@@ -1,26 +1,5 @@
 [
  {
-  "key": "מארלו / AI חוות שרתים / גיוס 277 מיליון דולר סיד / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795597662116,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Palo Alto Networks / Fragnesia / פגיעות חירום ב-firewall / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795597662116,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / חשיפת שוק עבודה / רבע מדורשי עבודה בישראל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795597662117,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "וויז / רשות המסים / שומת מס 20 מיליארד שקל / נובמבר 2026",
   "level": "yellow",
   "first": 1795601311147,
@@ -3965,6 +3944,20 @@
   "key": "Netskope / אזהרה סיכון הצפנה מואץ AI / ללא קוונטום / דצמבר 2026",
   "level": "yellow",
   "first": 1796807152271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה האווירית / יו״ר בועז לוי / הנפקה + כלי נשק אוטונומיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796810803779,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Patch Tuesday דצמבר 2026 / Adobe, Ivanti, Nvidia, Fortra / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796810803780,
   "sentLive": false,
   "candidate": true
  }
