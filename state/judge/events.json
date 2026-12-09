@@ -1,12 +1,5 @@
 [
  {
-  "key": "רפאל / חוב מדינה 8 מיליארד שקל / משבר תזרים / נובמבר 2026",
-  "level": "red",
-  "first": 1795612030558,
-  "sentLive": true,
-  "candidate": false
- },
- {
   "key": "צהל / רכש מדף / קיצוץ פיתוח ייעודי / נובמבר 2026",
   "level": "yellow",
   "first": 1795615787915,
@@ -3958,6 +3951,34 @@
   "key": "אוצר / רפורמת מס הכנסה / מחשבון השפעה על שכר / דצמבר 2026",
   "level": "yellow",
   "first": 1796818150887,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה 38 / הסכמים קואליציוניים / רפורמות כלכליות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796821702718,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Fortra / מקרה Cobalt Strike + כלי AI-driven / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796821702718,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Oracle / קיצוצי כוח אדם + גיוס מהנדסי AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796821702718,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ברק בית השקעות / חקירת רשות ניירות ערך / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796821702718,
   "sentLive": false,
   "candidate": true
  }
