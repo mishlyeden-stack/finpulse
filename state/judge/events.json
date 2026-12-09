@@ -3981,5 +3981,33 @@
   "first": 1796821702718,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "CISA / Exchange חולשה חדשה מנוצלת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796825235377,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המסים / שביתת עובדים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796825235377,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ICS Patch Tuesday / Siemens Schneider / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796825235377,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארמיית ארה״ב / XM1223 נגד-רחפנים / פיתוח תחמושת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796825235378,
+  "sentLive": false,
+  "candidate": true
  }
 ]
