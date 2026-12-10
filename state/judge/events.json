@@ -1,54 +1,5 @@
 [
  {
-  "key": "תעשייה האווירית / הנפקה / גדולה בישראל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853777,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "1Password / פרצת אבטחה / קוד מקור ונתוני לקוחות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853777,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דוראל / תוצאות Q3 / צמיחה עם הפסד נקי / נובמבר 2026",
-  "level": "learn",
-  "first": 1795685853777,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / תלות בנבידיה / סיכון ריכוז / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853777,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מרכזי נתונים AI / מעבר לערים ולבתים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853778,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סמארט שוטר / תוצאות שיא + תחזית מוגברת / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853778,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שבבי זיכרון / מחסור / ייקור סמארטפונים 28% / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795685853778,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / תקציב המשכי 2027 / פער 50 מיליארד שקל / נובמבר 2026",
   "level": "yellow",
   "first": 1795689398879,
@@ -3909,6 +3860,20 @@
   "key": "ממשלה 38 / אתגרי יציבות קואליציונית / דצמבר 2026",
   "level": "yellow",
   "first": 1796893570332,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Amdocs / מודל עבודה AI ל-10,000 עובדים / ארגון מחדש כוח אדם / דצמבר 2026",
+  "level": "learn",
+  "first": 1796897317796,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Covenant / גיוס 500 מיליון דולר / טילי שיוט Anthem / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796897317796,
   "sentLive": false,
   "candidate": true
  }
