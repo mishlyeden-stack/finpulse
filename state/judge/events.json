@@ -1,33 +1,5 @@
 [
  {
-  "key": "ישראל / תקציב המשכי 2027 / פער 50 מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795689398879,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארנונה 2027 / 121 רשויות / בקשות ייקור חריג / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795689398880,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ת״א / עליות מניות שבבים + ת״א 35 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795689398880,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בית שמש מנועים / רווח זינק + הרחבת פעילות טילים שיוט / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795691329837,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Mitel MiCollab / זירו-דיי / ניצול פעיל עם AI / נובמבר 2026",
   "level": "yellow",
   "first": 1795694808618,
@@ -3874,6 +3846,41 @@
   "key": "Covenant / גיוס 500 מיליון דולר / טילי שיוט Anthem / דצמבר 2026",
   "level": "yellow",
   "first": 1796897317796,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Salesforce / רכישת Noma Security ישראלית / 1.7 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796900907021,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הסכם ימי חופש מגזר ציבורי / התפוצצות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796900907022,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה 38 / ביקורת כלכלנים על הסכמים קואליציוניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796900907022,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "F5 / חולשות BIG-IP APM מנוצלות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796900907022,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פד / העלאת ריבית + תחזית שתי העלאות 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796901067269,
   "sentLive": false,
   "candidate": true
  }
