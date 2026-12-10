@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 471,
+  "ok": 472,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 350
+  "blocked": 351
  },
  "en.globes.co.il": {
   "ok": 86,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 56
+  "blocked": 61
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 432
+  "blocked": 436
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 247
+  "blocked": 253
  },
  "ecb.europa.eu": {
   "ok": 7,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 97,
+  "ok": 100,
   "blocked": 1
  },
  "securityweek.com": {
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 15,
+  "ok": 16,
   "blocked": 21
  },
  "govconwire.com": {
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 12
+  "blocked": 14
  },
  "newsquawk.com": {
   "ok": 1,
@@ -416,7 +416,7 @@
   "blocked": 0
  },
  "cryptobriefing.com": {
-  "ok": 3,
+  "ok": 4,
   "blocked": 0
  },
  "news.futunn.com": {
@@ -424,7 +424,7 @@
   "blocked": 1
  },
  "finance.biggo.com": {
-  "ok": 10,
+  "ok": 11,
   "blocked": 0
  },
  "inc.com": {
@@ -449,7 +449,7 @@
  },
  "bizjournals.com": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "fibre-systems.com": {
   "ok": 0,

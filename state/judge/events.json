@@ -1,89 +1,5 @@
 [
  {
-  "key": "צהל / רכש מדף / קיצוץ פיתוח ייעודי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "FinCEN / מתקפת סייבר / ניתוק מערכות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אמברלה / צניחה 40% / נאסד״ק / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חוב עולמי / 115 טריליון דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אינדרה / תחזית הכנסות 12 מיליארד אירו / 2030 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סינרג׳י / רכישת ארדן קצנשטיין / 270 מיליון שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795615787915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / זינוק 3% תוך יומיים / שיא שנה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666054914,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / דירקטוריון / תלות במייסד / שיעור ממשל תאגידי / נובמבר 2026",
-  "level": "learn",
-  "first": 1795666054915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / S&P מוריד תחזית לשלילית / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666054915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "JPMorgan / תחזית גיוסי חוב AI 450 מיליארד דולר / 2027 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666054915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שטראוס + טבע + ישראכרט / גל פיטורים לענפים מסורתיים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666054915,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Five9 / רכישת Level AI / AI לשירות לקוחות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666054915,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוצר ישראל / תוכנית מיסוי 40 מיליארד שקל / נובמבר 2026",
   "level": "yellow",
   "first": 1795666261791,
@@ -4007,6 +3923,55 @@
   "key": "ארמיית ארה״ב / XM1223 נגד-רחפנים / פיתוח תחמושת / דצמבר 2026",
   "level": "yellow",
   "first": 1796825235378,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רפורמת מס הכנסה / רק 42% משלמים מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796875663120,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / שכר הואנג קוצץ לדולר + דוח רבעוני מוגש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796875663120,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenAI CFO / סייבר עולה על קוד בשיחות ארגוניות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796875663120,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Abode Parent / גיוס 3.45 מיליארד דולר באג״ח לרכישת ADT / דצמבר 2026",
+  "level": "learn",
+  "first": 1796875663120,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AWS CFO / AI payback תוך 3 שנים + backlog 600 מיליארד / דצמבר 2026",
+  "level": "learn",
+  "first": 1796875852189,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / היעדר הגנה על חוות שרתים / מדיניות AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796875852190,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הסתדרות ואוצר / 4 ימי חופש עובדי ציבור 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796875852190,
   "sentLive": false,
   "candidate": true
  }

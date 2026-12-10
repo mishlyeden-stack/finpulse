@@ -863,3 +863,4 @@ time_local,source,cloud_batches,cloud_items,already_seen,new_to_queue,claude_rou
 2026-12-09 15:33,cloud-judge,1,29,0,29,0,0,0,0,0,0,0,0,29,0,,0,0,0
 2026-12-09 16:08,cloud-judge,1,38,0,38,2,69,0,6,0,50,10,6,0,214,,0,0,0
 2026-12-09 16:34,cloud-judge,1,27,0,27,0,0,0,0,0,0,0,0,27,0,,0,0,0
+2026-12-10 06:16,cloud-judge,1,22,0,22,3,180,0,5,2,91,19,7,353,369,judge timeout,0,0,0
