@@ -3911,5 +3911,12 @@
   "first": 1796886434635,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "Cisco / חולשה קריטית Secure Email Gateway מנוצלת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796889972618,
+  "sentLive": false,
+  "candidate": true
  }
 ]
