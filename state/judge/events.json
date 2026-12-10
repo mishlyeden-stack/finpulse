@@ -3883,5 +3883,26 @@
   "first": 1796904441874,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "AI / מתקפות סייבר ממוחשבות / 17 מדינות ארה״ב / מערכות אבטלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796908051133,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Turntag / נוזקת ICS עשירית / פגיעה ב-2000 בקרים תעשייתיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796908051134,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ZutaCore / הרחבת סבב C ל-125 מיליון דולר / קירור מרכזי נתונים AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796908051134,
+  "sentLive": false,
+  "candidate": true
  }
 ]
