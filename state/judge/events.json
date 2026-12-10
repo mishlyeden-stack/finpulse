@@ -3834,5 +3834,47 @@
   "first": 1796878087253,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "אנת'רופיק / איסור שימוש בקלוד לפריצת הצפנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796879259782,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה 38 / עלות ההסכם לחרדים / 1.4 מיליארד שקל לישיבות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796879259782,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "HII / מינוי CFO חדש Nicolas Schuck / דצמבר 2026",
+  "level": "learn",
+  "first": 1796879468075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / שאלת רכישת מניות אנבידיה על ידי ממשל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796879468075,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFO.com / סקר CFO / חוסר שליטה בעלויות סוכני AI / דצמבר 2026",
+  "level": "learn",
+  "first": 1796879687122,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Ivanti ITSM / ניצול חולשה CVSS 10 / יום לאחר חשיפה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796879687122,
+  "sentLive": false,
+  "candidate": true
  }
 ]

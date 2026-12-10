@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 475,
+  "ok": 476,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 71
+  "blocked": 72
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 439
+  "blocked": 440
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,14 +33,14 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 179
+  "blocked": 180
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 65,
+  "ok": 66,
   "blocked": 80
  },
  "ft.com": {
@@ -52,11 +52,11 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 101,
+  "ok": 102,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 129,
+  "ok": 130,
   "blocked": 0
  },
  "ice.co.il": {
@@ -85,7 +85,7 @@
  },
  "bloomberg.com": {
   "ok": 1,
-  "blocked": 9
+  "blocked": 10
  },
  "fortworthinc.com": {
   "ok": 0,
@@ -132,7 +132,7 @@
   "blocked": 0
  },
  "cfo.com": {
-  "ok": 9,
+  "ok": 10,
   "blocked": 0
  },
  "cfodive.com": {
@@ -1116,6 +1116,18 @@
   "blocked": 1
  },
  "spaceforce.mil": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "oceannews.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "zacks.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "br7news.co.il": {
   "ok": 0,
   "blocked": 1
  }
