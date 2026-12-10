@@ -1,194 +1,5 @@
 [
  {
-  "key": "אוצר ישראל / תוכנית מיסוי 40 מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666261791,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קליל / אלומיניום +23% / הפסד ברבעון שלישי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666261791,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פייטון / רווח -84% וצבר הזמנות כמעט הוכפל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666261791,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "OpenAI / הנפקה / סיכוי 28% עד יוני 2027 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666261791,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "התאחדות קבלנים / תחזית התחלות בנייה 2027 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666261791,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Diversified Energy / רכישת Birch Permian 1.8 מיליארד דולר / מימון סקיוריטיזציה / נובמבר 2026",
-  "level": "learn",
-  "first": 1795666367789,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "American Tower / גיוס חוב 1.2 מיליארד אירו / רפינננסינג / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666367789,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אמזון דקארט / מס ישראלי כמעט 2 מיליארד דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733345,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / סטארטאפים ביטחוניים / יצוא ביטחוני 19 מיליארד דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733345,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נורסטאר / צניחה 61% ביום ההנפקה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733345,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Amplifon / אשראי 1.2 מיליארד אירו / מימון רכישת GN Hearing / נובמבר 2026",
-  "level": "learn",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בתי זיקוק ישראל / רווחים מזנקים עקב מלחמה ברוסיה ואיראן / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וויקס / קרן אקטיביסטית 7% / עלייה 16% / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ספייס אקס / אישור מיליון לוויינים / מחשוב בחלל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הולנדיה / הנפקה בת״א / שווי מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ונצואלה / הסדר חוב 237.5 מיליארד דולר / תוכנית שחזור / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795666733346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / מצוקת נזילות דולרית בבנקים / שיא חדש / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795667908801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט / Code Red / תקלת ענק / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795667908801,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שקל / שיא 15 חודשים / 3.39 / נובמבר 2026",
-  "level": "red",
-  "first": 1795668108886,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "Traeger / CFO עוזב / 8 חודשים אחרי בונוס שימור / נובמבר 2026",
-  "level": "learn",
-  "first": 1795668108886,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וול סטריט / גל ירידות / גולדמן אזהרה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668108886,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אר פי אופטיקל / דוחות מאכזבים + הורדת תחזית / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668108886,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "GeoServer / פגיעויות RCE / ניצול פעיל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668108886,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "יצרניות נשק אירופה / חבלה רוסית / אבטחה מוגברת / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668108886,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דיפייק / זינוק גילויים + AI בהונאות פיננסיות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668252650,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / מכסים חדשים על 14 כלכלות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668425975,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / שכר חוקר אבטחה vs מהנדס RF / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795668425976,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "סלקום / רכישת אייקון גרופ / נובמבר 2026",
   "level": "yellow",
   "first": 1795682184209,
@@ -2978,7 +2789,7 @@
   "key": "פד / העלאת ריבית השבוע + אותות ל-2027 / דצמבר 2026",
   "level": "yellow",
   "first": 1796618241787,
-  "sentLive": false,
+  "sentLive": true,
   "candidate": true
  },
  {
@@ -3972,6 +3783,55 @@
   "key": "ישראל / הסתדרות ואוצר / 4 ימי חופש עובדי ציבור 2027 / דצמבר 2026",
   "level": "yellow",
   "first": 1796875852190,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / CFO קרס 20 מיליון דולר ל-11 ימים כ-CEO זמני + שכר הואנג דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1796877580937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SEC / לקחים מתיק החשבונאות של ADM / דצמבר 2026",
+  "level": "learn",
+  "first": 1796877580937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Meta / מנהל חשבונות ראשי / AI ייצור יותר משרות פיננסים ממה שיבטל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796877580937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קונגרס ארה״ב / שינוי רכש טכנולוגיה ממשלתי עם התרחבות AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796877580937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מון אקטיב / פיטורי 200 עובדים למרות מיליארדי הכנסות / דצמבר 2026",
+  "level": "learn",
+  "first": 1796878087253,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "PepsiCo / הקפאת אינטגרציה שרשרת אספקה + שינוי הנהלה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796878087253,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צ'ק פוינט מנכ״ל / אזהרת הצפנה / רמת איום גבוהה לישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796878087253,
   "sentLive": false,
   "candidate": true
  }

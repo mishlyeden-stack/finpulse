@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 472,
+  "ok": 475,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 351
+  "blocked": 355
  },
  "en.globes.co.il": {
   "ok": 86,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 61
+  "blocked": 71
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 436
+  "blocked": 439
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 178
+  "blocked": 179
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,18 +41,18 @@
  },
  "pc.co.il": {
   "ok": 65,
-  "blocked": 79
+  "blocked": 80
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 253
+  "blocked": 254
  },
  "ecb.europa.eu": {
-  "ok": 7,
+  "ok": 8,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 100,
+  "ok": 101,
   "blocked": 1
  },
  "securityweek.com": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 47,
-  "blocked": 107
+  "blocked": 108
  },
  "funder.co.il": {
   "ok": 0,
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 49,
+  "ok": 52,
   "blocked": 1
  },
  "businesswire.com": {
@@ -149,7 +149,7 @@
  },
  "tradingview.com": {
   "ok": 16,
-  "blocked": 21
+  "blocked": 22
  },
  "govconwire.com": {
   "ok": 0,
@@ -176,7 +176,7 @@
   "blocked": 6
  },
  "cnbc.com": {
-  "ok": 25,
+  "ok": 26,
   "blocked": 3
  },
  "inquirer.com": {
@@ -197,7 +197,7 @@
  },
  "cfobrew.com": {
   "ok": 5,
-  "blocked": 1
+  "blocked": 2
  },
  "federalnewsnetwork.com": {
   "ok": 0,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 14
+  "blocked": 15
  },
  "newsquawk.com": {
   "ok": 1,
@@ -313,7 +313,7 @@
  },
  "washingtonexec.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "businessinsider.com": {
   "ok": 0,
@@ -800,7 +800,7 @@
   "blocked": 0
  },
  "federalreserve.gov": {
-  "ok": 3,
+  "ok": 4,
   "blocked": 0
  },
  "kanisrael.co.il": {
@@ -888,7 +888,7 @@
   "blocked": 0
  },
  "meritalk.com": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "foley.com": {
@@ -1108,6 +1108,14 @@
   "blocked": 1
  },
  "techmonitor.ai": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "fastcompany.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "spaceforce.mil": {
   "ok": 0,
   "blocked": 1
  }

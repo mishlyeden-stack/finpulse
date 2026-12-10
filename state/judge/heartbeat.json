@@ -1,7 +1,7 @@
 {
- "lastResult": "error",
- "lastError": "judge timeout",
- "queue": 353,
- "at": "2026-12-10T04:16:52.298Z",
- "okAt": "2026-12-10T03:33:43.773Z"
+ "lastResult": "ok",
+ "lastError": "",
+ "queue": 199,
+ "at": "2026-12-10T04:48:07.260Z",
+ "okAt": "2026-12-10T04:48:07.260Z"
 }
