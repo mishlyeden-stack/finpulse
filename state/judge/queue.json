@@ -1,5 +1,159 @@
 [
  {
+  "id": "d93be700f025ff44",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ALLIANCEBERNSTEIN L.P. (0001109448) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1109448/000110944826000355/0001109448-26-000355-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001109448-26-000355 <b>Size:</b> 178 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:02:24.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "fd04d3c014391f9a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - UMH PROPERTIES, INC. (0000752642) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/0001493152-26-056226-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001493152-26-056226 <b>Size:</b> 309 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 7.01",
+  "date": "2026-12-10T22:01:34.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "f96fc38923c2a16e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Lineage Cell Therapeutics, Inc. (0000876343) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/876343/000119312526493345/0001193125-26-493345-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-493345 <b>Size:</b> 148 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-10T22:01:15.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "69a8de935e49051f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - OXBRIDGE RE HOLDINGS Ltd (0001584831) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1584831/000149315226056225/0001493152-26-056225-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001493152-26-056225 <b>Size:</b> 254 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+  "date": "2026-12-10T22:00:21.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "85981f6c96d590d8",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013357/0001829126-26-013357-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001829126-26-013357 <b>Size:</b> 261 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:00:20.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "48d98090ac29aca1",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Drilling Tools International Corp (0001884516) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1884516/000121390026128446/0001213900-26-128446-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001213900-26-128446 <b>Size:</b> 429 KB <br>Item 5.05: Amendments to the Registrant's Code of Ethics, or Waiver of a Provision of the Code of Ethics <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:00:15.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "280cf679fad7aa7e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FLEXSTEEL INDUSTRIES INC (0000037472) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/37472/000119312526493339/0001193125-26-493339-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-493339 <b>Size:</b> 151 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-10T21:58:47.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "84d20badfec1f239",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Voya Financial, Inc. (0001535929) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000197/0001535929-26-000197-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001535929-26-000197 <b>Size:</b> 397 KB <br>Item 3.03: Material Modifications to Rights of Security Holders <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year <br>Item 9.01: Financial Statements and Exhi",
+  "date": "2026-12-10T21:57:10.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "815868a8c38f9488",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Burtech Acquisition Corp II (0002098707) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001213900-26-128442 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T21:57:00.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "4d957b465d6c1520",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ALLIANCEBERNSTEIN HOLDING L.P. (0000825313) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000090/0000825313-26-000090-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0000825313-26-000090 <b>Size:</b> 193 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T21:56:32.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "022fa766dc10d555",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K/A - Co-Diagnostics, Inc. (0001692415) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226056217/0001493152-26-056217-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001493152-26-056217 <b>Size:</b> 230 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T21:55:52.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "ecc3fceb824ecead",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Space Force PAEs Reach Initial Operational Capability - ExecutiveGov",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFl0QkpaSzlKUXBEOFRORDFNa2YwMG1NZng1ZzNXMlhsNUdYakVCYW5YV2V6UXcydVdQUm16NWN1VmFYa0VmRkFiMmdlQ2RzYnFSdVFiRmZXMy02QkdyazhKWVNQVXAyU1hEbW5YQ1VoanM4RE1SRUN5S0VCQWxiQ1F3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFl0QkpaSzlKUXBEOFRORDFNa2YwMG1NZng1ZzNXMlhsNUdYakVCYW5YV2V6UXcydVdQUm16NWN1VmFYa0VmRkFiMmdlQ2RzYnFSdVFiRmZXMy02QkdyazhKWVNQVXAyU1hEbW5YQ1VoanM4RE1SRUN5S0VCQWxiQ1F3?oc=5\" target=\"_blank\">Space Force PAEs Reach Initial ",
+  "date": "2026-12-10T21:52:08.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "97ff5b78e8ab76c3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Mercedes-Benz insider to take CFO chair amid board restructuring - CFO Dive",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRThpcDVQbHpXcU9scGVVaWloRkZJYk05VVg2NWhPUkVkcTRQblpfd1V2RE9EVmJxTWZmZ0V4WTZpRDBtVnJyRXRwUVF0TVhSRWpMTldBQlNkMkRZV1ozdV9wWFQ1bXhYNDRKM0ZDcUt1U012T2x1b20yVC1RRXFSdC04VDhQUFNrZWxDTTlPQUNscW0zWWZlTUZDc1YzSUgxY09ZQ0VXeFY?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRThpcDVQbHpXcU9scGVVaWloRkZJYk05VVg2NWhPUkVkcTRQblpfd1V2RE9EVmJxTWZmZ0V4WTZpRDBtVnJyRXRwUVF0TVhSRWpMTldBQlNkMkRZV1ozdV9wWFQ1bXhYNDRKM0ZDcUt1U012T2x1b20yVC1RRXFSdC04VDhQUFNrZWxDTTlPQUNscW0zWWZlTUZDc1YzSUgxY09ZQ0VXeFY?oc",
+  "date": "2026-12-10T21:37:27.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "030d3a93db05c68f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Adentra Completes Acquisition Of Accesssmt - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0h3bXp6akNoZ0EwZTVRMjdHWEZuMkYyaHlDTW9sZ3JaemcwMWJsdGVhM1U0T3dORzlPbUhiSVowQkR6M2FvcEV6ODJ4UnBfWjA5MTY5VEQ1Q0trbDkxVGJrUlhJNnE4QlR0ZlZuS1RCeXVZTWcwR3ZnZU5MZHRmanJkS0RXTU1IdXNTRkdTWU9QMTJROVItTGFUNXhudTI3TjdHZkxhdTJubFlxM3B5Qm5n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0h3bXp6akNoZ0EwZTVRMjdHWEZuMkYyaHlDTW9sZ3JaemcwMWJsdGVhM1U0T3dORzlPbUhiSVowQkR6M2FvcEV6ODJ4UnBfWjA5MTY5VEQ1Q0trbDkxVGJrUlhJNnE4QlR0ZlZuS1RCeXVZTWcwR3ZnZU5MZHRmanJkS0RXTU1IdXNTRkdTWU9QMTJROVItTGFUNXhudTI3TjdHZkxhdTJubF",
+  "date": "2026-12-10T21:37:21.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
   "id": "25450ba3dfa157ea",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -108,6 +262,17 @@
   "date": "2026-12-10T21:30:00.000Z",
   "fetched": "2026-12-10T21:33:12.490Z",
   "fromCloud": "2026-12-10T2133.json"
+ },
+ {
+  "id": "d348a50e3e759b40",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+  "link": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
+  "summary": "Move comes after Cahill has endured a series of partner defections this year in volatile US legal market",
+  "date": "2026-12-10T21:29:46.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
  },
  {
   "id": "bc3b77a6935014cd",
@@ -229,6 +394,17 @@
   "date": "2026-12-10T21:00:01.000Z",
   "fetched": "2026-12-10T21:03:23.830Z",
   "fromCloud": "2026-12-10T2103.json"
+ },
+ {
+  "id": "a34284b34b6a1e06",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TF1's Proposed Acquisition of M6 Would Create Group With €3.5 Billion in Combined 2025 Revenue - Señal News - Senal News",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtpcnNoWVVuOUVmUEU2Z3V6M2lIQ2ZVZ2dTWkw3cWg5VGVFUFdOWjUtYXdZNnREMzFKWWNyZmF3VzBWTlVHaVg1TTJfTHgxOGNUWXFDVHZJaTlWOEpSVWdjQS1iQXU3LWRWVUxaVndZMDl6UWFpanhhemdIXzQwb09wT0dTMmdNMmJMM1JlRVVOTFBOY2VROGxDRjh0TkJwVDdZbHdoYV9GaENUWElWSGg0SThDaHJtLWlPMkRMMzVYTHpaeDZB0gHHAUFVX3lxTE90a2lyc2hZVW45RWZQRTZndXozaUhDZlVnZ1NaTDdxaDlUZUVQV05aNS1hd1k2dEQzMUpZY3JmYXdXMFZOVUdpWDVNMl9MeDE4Y1RZcUNUdklpOVY4SlJVZ2NBLWJBdTctZFZVTFpWd1kwOXpRYWlqeGF6Z0hfNDBvT3BPR1MyZ00yYkwzUmVFVU5MUE5jZVE4bENGOHROQnBUN1lsd2hhX0ZoQ1RYSVZIaDRJOENocm0taU8yREwzNVhMelp4NkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtpcnNoWVVuOUVmUEU2Z3V6M2lIQ2ZVZ2dTWkw3cWg5VGVFUFdOWjUtYXdZNnREMzFKWWNyZmF3VzBWTlVHaVg1TTJfTHgxOGNUWXFDVHZJaTlWOEpSVWdjQS1iQXU3LWRWVUxaVndZMDl6UWFpanhhemdIXzQwb09wT0dTMmdNMmJMM1JlRVVOTFBOY2VROGxDRjh0TkJwVDdZbHdoYV9GaE",
+  "date": "2026-12-10T20:59:59.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
  },
  {
   "id": "9fdbf2e78472762d",
@@ -418,6 +594,17 @@
   "fromCloud": "2026-12-10T2103.json"
  },
  {
+  "id": "147231f4d50d780f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Talawar Tx Inc. – NASDAQ:TLWR - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjJDd3ZZVm9rV001NzlpTFoyZHB3Ui1XRlRFelo5eUptS0s3WDVjUjk3V0xGMUpHUjVEWUM4V2xNQ1lhRWZtNFhoOXEtVmpzcmYySlNFUmhGOS01NTBHTkU3V3hOcW1sbkNoV2hVdVBra2tDcTUtV05nRkF3WTlTcjJJaEd4QnpFZkNXLUViWkFnU2F0WEw0MnNPbDJOR3dSU1NULW1ZTm1uQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjJDd3ZZVm9rV001NzlpTFoyZHB3Ui1XRlRFelo5eUptS0s3WDVjUjk3V0xGMUpHUjVEWUM4V2xNQ1lhRWZtNFhoOXEtVmpzcmYySlNFUmhGOS01NTBHTkU3V3hOcW1sbkNoV2hVdVBra2tDcTUtV05nRkF3WTlTcjJJaEd4QnpFZkNXLUViWkFnU2F0WEw0MnNPbDJOR3dSU1NULW1ZTm1uQQ",
+  "date": "2026-12-10T20:10:20.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
+ },
+ {
   "id": "78014d96fe96a9ee",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -427,6 +614,17 @@
   "date": "2026-12-10T20:06:00.000Z",
   "fetched": "2026-12-10T20:33:10.789Z",
   "fromCloud": "2026-12-10T2033.json"
+ },
+ {
+  "id": "72aae9af6ff7b196",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Talawar Tx Inc. – NASDAQ:TLWR - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjR0OE1yUXBuX0d3ODliemVZUllQaXlqX3djVmNEaXMwYmFMblVwaEZuR3hoUmJyUFY5cGdKd1ZVQWxfTUdqZjhLUnVrcV9jenlqZDJsVVZfLXVmOUQtUUVqV2k1a2NJdjBVUHJmenN5cV9QZkdZNXJCTU9VVk9XLTZ6SE5JQzJLcVFZSA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPdjR0OE1yUXBuX0d3ODliemVZUllQaXlqX3djVmNEaXMwYmFMblVwaEZuR3hoUmJyUFY5cGdKd1ZVQWxfTUdqZjhLUnVrcV9jenlqZDJsVVZfLXVmOUQtUUVqV2k1a2NJdjBVUHJmenN5cV9QZkdZNXJCTU9VVk9XLTZ6SE5JQzJLcVFZSA?oc=5\" target=\"_blank\">Free cash flow of",
+  "date": "2026-12-10T20:05:20.000Z",
+  "fetched": "2026-12-10T22:03:12.116Z",
+  "fromCloud": "2026-12-10T2203.json"
  },
  {
   "id": "7b4cbfcef1c947ac",
@@ -3287,16 +3485,5 @@
   "date": "2026-12-10T00:00:00.000Z",
   "fetched": "2026-12-10T18:03:13.013Z",
   "fromCloud": "2026-12-10T1803.json"
- },
- {
-  "id": "178b3bfe187bb69a",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "\"לא רציתי שיבקשו ממני שוב קציצות פרסה\": דור ההמשך ממציא מחדש את רביבה וסיליה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RVlNTNFNFYXlnZjBsU2M2Rm9od2cwc3Z1TDk1Qk5ZM2hVNE9jS2hLUkN6cWNkSGNLUkc3OTFBNWx4SDJtQUlLVFhsbG9zdlRLVXNqTlE1SjhmeHJpMXU1aTFB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RVlNTNFNFYXlnZjBsU2M2Rm9od2cwc3Z1TDk1Qk5ZM2hVNE9jS2hLUkN6cWNkSGNLUkc3OTFBNWx4SDJtQUlLVFhsbG9zdlRLVXNqTlE1SjhmeHJpMXU1aTFB?oc=5\" target=\"_blank\">\"לא רציתי שיבקשו ממני שוב קציצות פרסה\": דור ההמשך ממציא מחדש את רביבה וסילי",
-  "date": "2026-12-09T21:42:20.000Z",
-  "fetched": "2026-12-10T20:33:10.789Z",
-  "fromCloud": "2026-12-10T2033.json"
  }
 ]
