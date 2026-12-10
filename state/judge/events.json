@@ -3876,5 +3876,26 @@
   "first": 1796879687122,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "דולר שקל / רגיעה אחרי פד + ציפיות שתי העלאות ריבית 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796882824895,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מימון ארגוני / רה-פיננסינג עלול להכביד על צמיחה יותר מריבית גבוהה / דצמבר 2026",
+  "level": "learn",
+  "first": 1796882824895,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מזרחי טפחות / תחזית ריבית ישראל השארה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796882824895,
+  "sentLive": false,
+  "candidate": true
  }
 ]
