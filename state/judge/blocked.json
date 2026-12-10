@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 356
+  "blocked": 357
  },
  "en.globes.co.il": {
   "ok": 86,
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 74
+  "blocked": 78
  },
  "news.google.com": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 182
+  "blocked": 184
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 132,
+  "ok": 133,
   "blocked": 0
  },
  "ice.co.il": {
@@ -64,12 +64,12 @@
   "blocked": 13
  },
  "datacenterdynamics.com": {
-  "ok": 47,
-  "blocked": 108
+  "ok": 48,
+  "blocked": 109
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 28
+  "blocked": 29
  },
  "calcalistech.com": {
   "ok": 143,
@@ -781,7 +781,7 @@
  },
  "datacentremagazine.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "c14.co.il": {
   "ok": 0,

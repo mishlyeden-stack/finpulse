@@ -1,19 +1,5 @@
 [
  {
-  "key": "Mitel MiCollab / זירו-דיי / ניצול פעיל עם AI / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795694808618,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "עשות / חוזה טונגסטן למסוקים / 34 מיליון דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795694808619,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "חברות IT ישראליות / דוחות Q3 2026 / ענן ו-AI מובילים / נובמבר 2026",
   "level": "yellow",
   "first": 1795703224310,
@@ -3881,6 +3867,20 @@
   "key": "פד / העלאת ריבית + תחזית שתי העלאות 2027 / דצמבר 2026",
   "level": "yellow",
   "first": 1796901067269,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פורטינט / FortiManager חולשה מנוצלת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796904441874,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenAI / צריכת חשמל ומים לשאילתת ChatGPT / נתונים רשמיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796904441874,
   "sentLive": false,
   "candidate": true
  }
