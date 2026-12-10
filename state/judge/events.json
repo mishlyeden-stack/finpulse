@@ -1,19 +1,5 @@
 [
  {
-  "key": "סלקום / רכישת אייקון גרופ / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795682184209,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלקטרה / ספק אגירה סיני + פיצוץ הזמנות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795682184209,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "תעשייה האווירית / הנפקה / גדולה בישראל / נובמבר 2026",
   "level": "yellow",
   "first": 1795685853777,
@@ -3916,6 +3902,13 @@
   "key": "Cisco / חולשה קריטית Secure Email Gateway מנוצלת / דצמבר 2026",
   "level": "yellow",
   "first": 1796889972618,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה 38 / אתגרי יציבות קואליציונית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1796893570332,
   "sentLive": false,
   "candidate": true
  }
