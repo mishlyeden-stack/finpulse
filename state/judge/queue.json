@@ -1,5 +1,38 @@
 [
  {
+  "id": "cb7c1e9b9ccbef59",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "JPMorgan Sees 2027 Expenses Reaching Up to ¥18.8 Trillion; CFO Cites \"New Investment Opportunities\" in Budget Process - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaTW93cWtXekNzNDVObFlXaENLdmxBcUpqWERUTTZqYnBYY1Bjd0NEdXplLXFYbnljblJWSk56bnZ6Zkc0M012RHM0QXYyaEhtZ2lKVVFkMzVMczQ3S1dpTUctSm5iRDZDOHRDTm5PUTVySkJ4OHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBaTW93cWtXekNzNDVObFlXaENLdmxBcUpqWERUTTZqYnBYY1Bjd0NEdXplLXFYbnljblJWSk56bnZ6Zkc0M012RHM0QXYyaEhtZ2lKVVFkMzVMczQ3S1dpTUctSm5iRDZDOHRDTm5PUTVySkJ4OHc?oc=5\" target=\"_blank\">JPMorgan Sees 2027 Expenses Reaching Up to ¥18.8",
+  "date": "2026-12-10T01:56:00.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
+ },
+ {
+  "id": "57fe3b1f7d8df018",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Nscale halts construction of $45bn Anthropic data centre",
+  "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+  "summary": "Pause comes as UK start-up races to secure financing for flagship project",
+  "date": "2026-12-10T01:44:48.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
+ },
+ {
+  "id": "6d756923f6cfbc7a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Realpage appoints CFO; GHAR names 2027 president - RealEstateNews.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXIySEZ4NlVvTUNjS0lsOFppbFVoNkhmV3RIcDlaQ0ctcWpEakE2d2J4UV9ncVlFa3ZaWVl6NGdETGM5YXZsTENVOENiQjQ5RFZDVEY5c1E3cDZuSHU3d0pUMFVJcTdvQ0JmM2paNVVzOVFGeGVBcXBoeEVnMWVhY1ppWkY0RWhBaGFIVW5zejBUYms?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXIySEZ4NlVvTUNjS0lsOFppbFVoNkhmV3RIcDlaQ0ctcWpEakE2d2J4UV9ncVlFa3ZaWVl6NGdETGM5YXZsTENVOENiQjQ5RFZDVEY5c1E3cDZuSHU3d0pUMFVJcTdvQ0JmM2paNVVzOVFGeGVBcXBoeEVnMWVhY1ppWkY0RWhBaGFIVW5zejBUYms?oc=5\" target=\"_blank\">Realpage",
+  "date": "2026-12-10T01:39:07.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
+ },
+ {
   "id": "a7de17eb6503dd98",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -31,6 +64,17 @@
   "date": "2026-12-10T00:46:05.000Z",
   "fetched": "2026-12-10T01:03:12.355Z",
   "fromCloud": "2026-12-10T0103.json"
+ },
+ {
+  "id": "fa800d8ec7ff11ac",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות - פואנטה",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5\" target=\"_blank\">הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות<",
+  "date": "2026-12-10T00:43:55.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
  },
  {
   "id": "a3975adbe28a15fb",
@@ -1331,6 +1375,17 @@
   "fromCloud": "2026-12-09T2003.json"
  },
  {
+  "id": "8d4bed905c8a5cd9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מניית סטלנטיס איבדה 68% מתחילת השנה וירדה לשפל של כל הזמנים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcmQyY2t0MUE0N0hkZFhQd3VlYWR0X01pT3pYZnJkRGZtRUZLNDFhZk9zcDVsRWFFLW1qODhKNEFOaTFXUkJxQ1pvWVU4NGtIMW5jczZYT1ItazA3eFJXU0poV3I4ZGZtMW5wWlhwclk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcmQyY2t0MUE0N0hkZFhQd3VlYWR0X01pT3pYZnJkRGZtRUZLNDFhZk9zcDVsRWFFLW1qODhKNEFOaTFXUkJxQ1pvWVU4NGtIMW5jczZYT1ItazA3eFJXU0poV3I4ZGZtMW5wWlhwclk?oc=5\" target=\"_blank\">מניית סטלנטיס איבדה 68% מתחילת השנה וירדה לשפל של כל הזמ",
+  "date": "2026-12-09T19:35:00.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
+ },
+ {
   "id": "c08110b238c9eda6",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1340,6 +1395,17 @@
   "date": "2026-12-09T19:34:00.000Z",
   "fetched": "2026-12-09T20:33:12.678Z",
   "fromCloud": "2026-12-09T2033.json"
+ },
+ {
+  "id": "5cd8d94e1a522587",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מון אקטיב מפטרת כ-200 עובדים בגל הקיצוצים השלישי השנה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV25mRU1Pc0phRVdmZUx0bDNhSkd1UUVPVnpKMVNzdUE2ZkdITFFSZ1V2N3dVajYzLUp3ZGZPbHFZeWhydzV0VU9WYTcyU0tFTEtMYkFMQi1SMzZ5T2xiTktFOUxWZHk4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV25mRU1Pc0phRVdmZUx0bDNhSkd1UUVPVnpKMVNzdUE2ZkdITFFSZ1V2N3dVajYzLUp3ZGZPbHFZeWhydzV0VU9WYTcyU0tFTEtMYkFMQi1SMzZ5T2xiTktFOUxWZHk4?oc=5\" target=\"_blank\">מון אקטיב מפטרת כ-200 עובדים בגל הקיצוצים השלישי השנה</a>&nbsp;&nbs",
+  "date": "2026-12-09T19:33:00.000Z",
+  "fetched": "2026-12-10T02:03:12.381Z",
+  "fromCloud": "2026-12-10T0203.json"
  },
  {
   "id": "e696d470856c793d",
