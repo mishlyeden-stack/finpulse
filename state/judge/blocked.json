@@ -5,10 +5,10 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 358
+  "blocked": 360
  },
  "en.globes.co.il": {
-  "ok": 86,
+  "ok": 87,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 444
+  "blocked": 446
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 101,
+  "ok": 102,
   "blocked": 2
  },
  "themarker.com": {
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 66,
-  "blocked": 81
+  "blocked": 82
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 254
+  "blocked": 255
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 135,
+  "ok": 136,
   "blocked": 0
  },
  "ice.co.il": {
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 15
+  "blocked": 16
  },
  "newsquawk.com": {
   "ok": 1,
@@ -289,7 +289,7 @@
  },
  "citybiz.co": {
   "ok": 2,
-  "blocked": 1
+  "blocked": 2
  },
  "breakingthenews.net": {
   "ok": 0,
@@ -437,7 +437,7 @@
  },
  "forbes.com": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "thedesk.net": {
   "ok": 0,
@@ -556,7 +556,7 @@
   "blocked": 0
  },
  "tikr.com": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "simplywall.st": {
@@ -800,7 +800,7 @@
   "blocked": 0
  },
  "federalreserve.gov": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "kanisrael.co.il": {
