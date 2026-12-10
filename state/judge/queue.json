@@ -1,5 +1,126 @@
 [
  {
+  "id": "a3576d4a5f400439",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hall Chadwick Acquisition Corp (0002079013) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013364/0001829126-26-013364-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001829126-26-013364 <b>Size:</b> 326 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:30:26.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "6792acd08bbf2137",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Planet 13 Holdings Inc. (0001813452) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039398/0001437749-26-039398-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001437749-26-039398 <b>Size:</b> 175 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 8.01: Other Events",
+  "date": "2026-12-10T22:30:20.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "65efc7a02b00a2da",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Flux Power Holdings, Inc. (0001083743) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226056244/0001493152-26-056244-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001493152-26-056244 <b>Size:</b> 204 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-10T22:29:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "0ab55c6b8ee19ccd",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Transportation & Logistics Systems, Inc. (0001463208) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226056243/0001493152-26-056243-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001493152-26-056243 <b>Size:</b> 263 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:27:03.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "7e7b9bb275299bcd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments - Connect CRE",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbE1kOTVmUnBJR1V2V3lLVnR6azNpMzdWVnl6WDFXMGdDdmtVbFRLeElaMHYwZzRHcVJiNlM2YTRZZUE2QV9ZSnNHM2RBVnhENGZKUldVUEh3bXNIazB1UnN2RE1iOTNkcW5Uc3pLcUpKbEdQSmRta0pXM01idXA1MmgyUGdUd09oazBtNlZUZ282SERTaUtjdGJ6TU13YU85RUl1VEM5WmthUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbE1kOTVmUnBJR1V2V3lLVnR6azNpMzdWVnl6WDFXMGdDdmtVbFRLeElaMHYwZzRHcVJiNlM2YTRZZUE2QV9ZSnNHM2RBVnhENGZKUldVUEh3bXNIazB1UnN2RE1iOTNkcW5Uc3pLcUpKbEdQSmRta0pXM01idXA1MmgyUGdUd09oazBtNlZUZ282SERTaUtjdGJ6TU13YU85RUl1VEM5WmthUQ",
+  "date": "2026-12-10T22:25:43.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "4ae9a49f7e02f924",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "עורך דין שרוקן חשבון נאמנות ישלם ללקוח 2.8 מיליון שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mYWFsdDV1VUNuaGc0T2xyYXQ1X1EtVnVQRkpmQmpOWW5DYXczY0kyZEZEb0huXzJwYmxaWk4tOVRiMjItWHBlREFPb2dHbkdTWVc5aXVfYVdiLS1WSEJpQVZuLWZsR1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mYWFsdDV1VUNuaGc0T2xyYXQ1X1EtVnVQRkpmQmpOWW5DYXczY0kyZEZEb0huXzJwYmxaWk4tOVRiMjItWHBlREFPb2dHbkdTWVc5aXVfYVdiLS1WSEJpQVZuLWZsR1E?oc=5\" target=\"_blank\">עורך דין שרוקן חשבון נאמנות ישלם ללקוח 2.8 מיליון שקל</a>&nbsp;&nbsp",
+  "date": "2026-12-10T22:22:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "f33b722d00a3edfe",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Crisis handling advice for CFOs - CFO Brew",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXJHUGw4dFJaN2FtOXNkOHRDTVliM2FNdWxYYU9WVUtFel9BNFdnUjBsSm5EMEU5Z0NPblc4U0FwZmlwLVdWSmRkVUtPTkM2ZkxSb0h5U3lRcGliMTcyQUcxVmJjSnRPNUFYSDQxSGxyamlTb3QzaDYzYV9hZl95NEVR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXJHUGw4dFJaN2FtOXNkOHRDTVliM2FNdWxYYU9WVUtFel9BNFdnUjBsSm5EMEU5Z0NPblc4U0FwZmlwLVdWSmRkVUtPTkM2ZkxSb0h5U3lRcGliMTcyQUcxVmJjSnRPNUFYSDQxSGxyamlTb3QzaDYzYV9hZl95NEVR?oc=5\" target=\"_blank\">Crisis handling advice for CFOs",
+  "date": "2026-12-10T22:16:15.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "58797a2c95bc9dc1",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - IONIS PHARMACEUTICALS INC (0000874015) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/0001140361-26-047707-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001140361-26-047707 <b>Size:</b> 422 KB <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:14:49.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "a5194846c1aad547",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Celldex Therapeutics, Inc. (0000744218) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/744218/000110465926136287/0001104659-26-136287-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001104659-26-136287 <b>Size:</b> 560 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-10T22:10:57.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "70862ad96f9942a5",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "באג בגיטהאב רשם תרומה של 1,000 דולר כעמלה של החברה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mNkQxeHJsRUM3SS0tQjFvUmZLY0ppUXpEdnM1Um9OVWlhMmhWVXFXZUROT2ZTMUxCZm1wWG5ta3hURmpfZF9ydVBxd2UtcUFDaUoyWlNfUkx0eTIyZW9na0dYTzV5VUdu?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mNkQxeHJsRUM3SS0tQjFvUmZLY0ppUXpEdnM1Um9OVWlhMmhWVXFXZUROT2ZTMUxCZm1wWG5ta3hURmpfZF9ydVBxd2UtcUFDaUoyWlNfUkx0eTIyZW9na0dYTzV5VUdu?oc=5\" target=\"_blank\">באג בגיטהאב רשם תרומה של 1,000 דולר כעמלה של החברה</a>&nbsp;&nbsp;<",
+  "date": "2026-12-10T22:07:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "f37f5ee20d6c5270",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Burtech Acquisition Agrees to Buy Lia Invest for $1.56 Billion in Stock - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnRRZUtfZS1KT0FEbTZ6U19ZeHRUbi1MMUU3QTlqWERwSi1nZHFEQ0tkTXR5MG9rcUsxeEFoYzc3N0VaYnlPVldaZ3d3MmxGUC04SElfRlhSckgweUJWbGNicFVNNUNlMnhWbWVVRzdMekwtVWctM0p6Tmd5MXhjMm9Gc2pLRlFGcjBjWmk5dDFiWTJiVk16c1VKalEwV2YycGtydV9WZkhwRUpYeTRjNE5OUGxIUEsxM2N3NDFpNndLUzdOLTRYbWN3cUM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnRRZUtfZS1KT0FEbTZ6U19ZeHRUbi1MMUU3QTlqWERwSi1nZHFEQ0tkTXR5MG9rcUsxeEFoYzc3N0VaYnlPVldaZ3d3MmxGUC04SElfRlhSckgweUJWbGNicFVNNUNlMnhWbWVVRzdMekwtVWctM0p6Tmd5MXhjMm9Gc2pLRlFGcjBjWmk5dDFiWTJiVk16c1VKalEwV2YycGtydV9WZkhwRU",
+  "date": "2026-12-10T22:03:01.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
   "id": "d93be700f025ff44",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -55,6 +176,17 @@
   "fromCloud": "2026-12-10T2203.json"
  },
  {
+  "id": "1744b5c8d9c6786c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Skydance TV Studios Unveil Post-Merger Leadership Structure, WBTV CFO Lisa Griffin Exits - TheWrap",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNCNUlvYXZabUFyNTBtZXYxcjFFdHlELXd0WWItWXhiY3g4eHBiLXNRWkQ2WmlZWHJpR0VKNXdHV0VRLTRxeFU3UU5fcDh2YlVlSzNrcDVXeGFRNzlfMWxWdWRHS3VxaE80VHJ2Rk1CM1lKX2pQUmJOM0FDZDlSOTMwTlliZFZwUzdCc19SanNZOFFDaDFCaVJUcS0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNCNUlvYXZabUFyNTBtZXYxcjFFdHlELXd0WWItWXhiY3g4eHBiLXNRWkQ2WmlZWHJpR0VKNXdHV0VRLTRxeFU3UU5fcDh2YlVlSzNrcDVXeGFRNzlfMWxWdWRHS3VxaE80VHJ2Rk1CM1lKX2pQUmJOM0FDZDlSOTMwTlliZFZwUzdCc19SanNZOFFDaDFCaVJUcS0?oc=5\" target=\"_bla",
+  "date": "2026-12-10T22:00:19.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
   "id": "48d98090ac29aca1",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -64,6 +196,28 @@
   "date": "2026-12-10T22:00:15.000Z",
   "fetched": "2026-12-10T22:03:12.116Z",
   "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "23037d18be7575ef",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "\"לעשות כסף זה לא המטרה\": התוכנית של אסף רפפורט למקדונלד'ס אחרי הרכישה",
+  "link": "https://www.ynet.co.il/economy/article/yokra14971128",
+  "summary": "הכניסה של מייסד Wiz וחבריו לרשת ההמבורגרים מפתיעה את שוק המסעדנות, אבל המתחרים דווקא רואים בה הזדמנות. עם רכישה בכ-500 מיליון שקל פעילות שמגלגלת לפי ההערכות עד 1.8 מיליארד שקל בשנה, רפפורט מתכנן לשלב חדשנות, דאטה ובינה מלאכותית ברשת - ולנסות להפוך את ישראל למעבדת ניסויים עבור מקד",
+  "date": "2026-12-10T22:00:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "962b00a32a322545",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "בדרך לדירה עוצרים אצל ההורים: המשכורת לא מספיקה לקנות בית, והפער מתחיל בדור הקודם",
+  "link": "https://www.ynet.co.il/economy/article/yokra14983439",
+  "summary": "החברה הישראלית מתחלקת לשני מעמדות: אלה שיש להם דירה ואלה שלא. הפערים בתחום הנדל\"ן לא פעם סמויים מהעין וממדידות הלמ\"ס. קחו, למשל, שני חברים לעבודה שמרוויחים שכר זהה: אחד גר בשכירות כי הוא לא יכול להרשות לעצמו משכנתה והשני גר בדירה משלו אחרי שקיבל עזרה מהוריו האמידים. כך נבנים הפער",
+  "date": "2026-12-10T22:00:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
  },
  {
   "id": "280cf679fad7aa7e",
@@ -121,6 +275,17 @@
   "fromCloud": "2026-12-10T2203.json"
  },
  {
+  "id": "faf563437f23d454",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Burtech Acquisition Corp II (BRKH) Agrees to $1.56B Merger With Lia Invest - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUV4S1RtVF9JNkw3TWhVMVNHemUzbjNyZHctR28zYzc5YTBBdkZUYm1hQ3Z4dEtQUXdHY0hGY1Vwa2lHR0VjVGt3ZFp4cWQ3a01iQlVaYXR0SGtBN2RVUUE5Z2hXS2tpcnlabEdKdXZEQzhxb3ZiaUc5NTZpeDlkMkIyakZWT0h2emg3SVY2bnZCd2g4b1A4Y3FXTU94aU9ST2lvUHVKSDlmVnlTVGhDS0lpV0VJdklyWHJJZUxrRW5GQ0ItWTY2ZlRlMC1xZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUV4S1RtVF9JNkw3TWhVMVNHemUzbjNyZHctR28zYzc5YTBBdkZUYm1hQ3Z4dEtQUXdHY0hGY1Vwa2lHR0VjVGt3ZFp4cWQ3a01iQlVaYXR0SGtBN2RVUUE5Z2hXS2tpcnlabEdKdXZEQzhxb3ZiaUc5NTZpeDlkMkIyakZWT0h2emg3SVY2bnZCd2g4b1A4Y3FXTU94aU9ST2lvUHVKSDlmVn",
+  "date": "2026-12-10T21:55:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
   "id": "ecc3fceb824ecead",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -130,6 +295,28 @@
   "date": "2026-12-10T21:52:08.000Z",
   "fetched": "2026-12-10T22:03:12.116Z",
   "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "e14ab974f6ecb73b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GoodVision AI and Calisa Acquisition Corp. Announce Completion of Business Combination - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaHFKaGlGMzFyc2xUZ1lUMFBFYWpwMzg1NUFjN3RQZ21vNVZOZkFCbHY2dXNzMHpPZm5IS3pXdEEwcVhEOU9xSDYyZ21KTEptaXh6TXRzVGdOVEJTVEpkbjdhb2hCSEdldU8zZnUteWEzZ0V3b1R3RE1peG53VDZTdm1wTzV3anhkR254X1dwaHo0cnFnNzd6aTJZbkFseTBXRXBB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNaHFKaGlGMzFyc2xUZ1lUMFBFYWpwMzg1NUFjN3RQZ21vNVZOZkFCbHY2dXNzMHpPZm5IS3pXdEEwcVhEOU9xSDYyZ21KTEptaXh6TXRzVGdOVEJTVEpkbjdhb2hCSEdldU8zZnUteWEzZ0V3b1R3RE1peG53VDZTdm1wTzV3anhkR254X1dwaHo0cnFnNzd6aTJZbkFseTBXRXBB?oc=5\" tar",
+  "date": "2026-12-10T21:45:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
+  "id": "6aa3c9030cc1b367",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הנער שתקף עובר אורח בחולון ישלם 46,700 שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTY0ZKaFV2RDZvME55OVM0N0toNER3eFNlZWFLSWRFalVzSmo4LVZvTmZJRkVOZDdSSTJQVnlpX3JXa1E3a09lYlo5RGJSa2tfOGJmMVpVMF9YbU9ETk5RUFJEa3lGU1U?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTY0ZKaFV2RDZvME55OVM0N0toNER3eFNlZWFLSWRFalVzSmo4LVZvTmZJRkVOZDdSSTJQVnlpX3JXa1E3a09lYlo5RGJSa2tfOGJmMVpVMF9YbU9ETk5RUFJEa3lGU1U?oc=5\" target=\"_blank\">הנער שתקף עובר אורח בחולון ישלם 46,700 שקל</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-10T21:39:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
  },
  {
   "id": "97ff5b78e8ab76c3",
@@ -152,6 +339,17 @@
   "date": "2026-12-10T21:37:21.000Z",
   "fetched": "2026-12-10T22:03:12.116Z",
   "fromCloud": "2026-12-10T2203.json"
+ },
+ {
+  "id": "fe461d5d766bd280",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "ADENTRA (ADEN) Completes AccessSMT Acquisition for C$246.1M - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSkxBRlpGbDFGMXg4cDk2Q0loZlNOR0lIT0FKSGw3TXpwVktnSHJmRmRXcTJUYVZRaGVRb09INktaSEd3cHlOQlJ6ankzT3FEa0gwN2ZRQjkzSlg2VXcyd3VkLUpTT2t3Y3RpaHJfSHpFRm5kM3htMGU3V2NyRDMzcTU1UURYMS1OblRqdTRTWm9rWDBiWlZ0RENWUHpRQWptOGMyZ3A4V0o3MXJNd3hqcmd5V3h4RHF6Rm9v?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSkxBRlpGbDFGMXg4cDk2Q0loZlNOR0lIT0FKSGw3TXpwVktnSHJmRmRXcTJUYVZRaGVRb09INktaSEd3cHlOQlJ6ankzT3FEa0gwN2ZRQjkzSlg2VXcyd3VkLUpTT2t3Y3RpaHJfSHpFRm5kM3htMGU3V2NyRDMzcTU1UURYMS1OblRqdTRTWm9rWDBiWlZ0RENWUHpRQWptOGMyZ3A4V0o3MX",
+  "date": "2026-12-10T21:36:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
  },
  {
   "id": "25450ba3dfa157ea",
@@ -308,6 +506,17 @@
   "fromCloud": "2026-12-10T2133.json"
  },
  {
+  "id": "b26bcbf0c73f5923",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Nvidia CFO gets $20.2M in awards for 11-day interim CEO stint",
+  "link": "https://www.cfodive.com/news/nvidia-cfo-gets-202m-stock-cash-11-day-interim-ceo-stint/877022/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/phg7EBaPF0h_aPMcijbwE4SGCCTdSgga4JRasf84Bj0/g:nowe:0:254/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ESDFMNDQ5NC1IRFItMjAyMjA1MzEtcjQuanBn.webp\"/></div></figure><p>The AI chipmaker also gave its fin",
+  "date": "2026-12-10T21:10:09.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
   "id": "615742fcdea0d9c8",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -462,6 +671,17 @@
   "fromCloud": "2026-12-10T2103.json"
  },
  {
+  "id": "dd32d5bb7889f46d",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נסטלה מאשרת את הפריצה: לתוקפים הייתה גישה לנתוני עובדים וצרכנים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kalJtcHBqeTl0V2VvRldaTFE0NS1IclI1VktZNzJjWHhTR0pkZzNFMUhIXzZ0SzlLR2REWVFUWmxNZEplU1RpUTVlTllUQXhfekJWUWFOeTRscUx4LVFUZ2VIWkxmVWNUVEs3emk4Zms?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1kalJtcHBqeTl0V2VvRldaTFE0NS1IclI1VktZNzJjWHhTR0pkZzNFMUhIXzZ0SzlLR2REWVFUWmxNZEplU1RpUTVlTllUQXhfekJWUWFOeTRscUx4LVFUZ2VIWkxmVWNUVEs3emk4Zms?oc=5\" target=\"_blank\">נסטלה מאשרת את הפריצה: לתוקפים הייתה גישה לנתוני עובדים ",
+  "date": "2026-12-10T20:47:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
+ },
+ {
   "id": "b366fe0e58c2bf43",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -504,6 +724,17 @@
   "date": "2026-12-10T20:30:49.000Z",
   "fetched": "2026-12-10T21:03:23.830Z",
   "fromCloud": "2026-12-10T2103.json"
+ },
+ {
+  "id": "2b1dfdf1b52d6cef",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "Adobe CEO says AI is a ‘headwind’ for parts of its business",
+  "link": "https://www.cfodive.com/news/adobe-ceo-says-ai-headwind-parts-software-earnings/877012/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/_HtYRDTFsa6TowhZbvqVfU_7MzHbdi8cqaPYXF0wOQk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODUzMDI4NDc3X2N0elluYmouanBn.webp\"/></div></figure><p>The software maker expects growth in its Creat",
+  "date": "2026-12-10T20:27:32.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
  },
  {
   "id": "23b35d495ff01ee1",
@@ -922,6 +1153,17 @@
   "date": "2026-12-10T18:53:41.000Z",
   "fetched": "2026-12-10T21:03:23.830Z",
   "fromCloud": "2026-12-10T2103.json"
+ },
+ {
+  "id": "46603cc8758c0600",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "HSBC משדרג ארבע מניות פארמה לקנייה כשהתמחור בענף קרוב לשיא של עשור - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiMWtwbDFLMEg1cTdpeEIwYU9fMjktZXJTbWpWZlk0ckV1YXFYWmtEaDZacWtjenIxLXJ5X1R6OWdOQ2ZLWXlSRTU3bDkwMkozeU1yY3huX0ZOYlhmTzgzX2FNa25QVkxsM3FCUnJBNGM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBiMWtwbDFLMEg1cTdpeEIwYU9fMjktZXJTbWpWZlk0ckV1YXFYWmtEaDZacWtjenIxLXJ5X1R6OWdOQ2ZLWXlSRTU3bDkwMkozeU1yY3huX0ZOYlhmTzgzX2FNa25QVkxsM3FCUnJBNGM?oc=5\" target=\"_blank\">HSBC משדרג ארבע מניות פארמה לקנייה כשהתמחור בענף קרוב לש",
+  "date": "2026-12-10T18:51:00.000Z",
+  "fetched": "2026-12-10T22:33:11.553Z",
+  "fromCloud": "2026-12-10T2233.json"
  },
  {
   "id": "cd7450865464ef22",
