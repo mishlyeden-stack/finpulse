@@ -1,5 +1,126 @@
 [
  {
+  "id": "d0d0930caf4f908a",
+  "source": "Federal Reserve",
+  "group": "global-official",
+  "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+  "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+  "date": "2026-12-11T16:00:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "173b252b3981c5f8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "AGM Financial Closes $4.7 Million Refinancing for Fredericksburg Senior Housing - citybiz",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDJwYjRld21qUVBMZnAteldqcmtXcW1panY4RjhDTGNYQ0VKd2NNcldXcEwzRFFpbC0tVF8xVWlMcmNTZkkzMGFlQkdEYl83LUFtSXNZb0JGV18zUWZoWnE5WDZ6LUVKZXFHTVpzdEZ0dG16LUVsVWNkckc4VGdZNENZUWdjUEp3YWhibXgxRG1iVW1lbVFqZk5uWWstRUtnZE5NZl9maVJZTkoxcUxHQ0g2RHFGeW9n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDJwYjRld21qUVBMZnAteldqcmtXcW1panY4RjhDTGNYQ0VKd2NNcldXcEwzRFFpbC0tVF8xVWlMcmNTZkkzMGFlQkdEYl83LUFtSXNZb0JGV18zUWZoWnE5WDZ6LUVKZXFHTVpzdEZ0dG16LUVsVWNkckc4VGdZNENZUWdjUEp3YWhibXgxRG1iVW1lbVFqZk5uWWstRUtnZE5NZl9maVJZTk",
+  "date": "2026-12-11T15:58:21.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "f6b869cf9ea0e496",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GEODIS completes acquisition of Deret Group - Air Cargo Week",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4NGhtaFNlaHBMaFp3ZFVCaW9Wb1N1ckp2eDNBNG1fSEJxRHZOTWNnNzdMaGtuODRwMmd3dm1Fb25mbzIzMWMxQVhOeEYzZ3ZzNmRYY04yYU0xR2g5ZnRvMjlZXzRBbVJwdjlOYWtDUllMSnNDQ19tVg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB4NGhtaFNlaHBMaFp3ZFVCaW9Wb1N1ckp2eDNBNG1fSEJxRHZOTWNnNzdMaGtuODRwMmd3dm1Fb25mbzIzMWMxQVhOeEYzZ3ZzNmRYY04yYU0xR2g5ZnRvMjlZXzRBbVJwdjlOYWtDUllMSnNDQ19tVg?oc=5\" target=\"_blank\">GEODIS completes acquisition of Deret Group</",
+  "date": "2026-12-11T15:56:45.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "810fea78a2d8d720",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Eutelsat launches 32 next gen OneWeb broadband satellites",
+  "link": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+  "summary": "<p data-block-key=\"vvwjk\">The launch took place on December 7 in California</p>",
+  "date": "2026-12-11T15:53:41.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "454cc6d9998332cd",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Digital Realty breaks ground on Cyberjaya data center",
+  "link": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+  "summary": "<p data-block-key=\"cj54w\">KUL12 to add 14MW of capacity</p>",
+  "date": "2026-12-11T15:51:40.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "138a916801b516b3",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+  "link": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+  "summary": "<p data-block-key=\"0qp7r\">Vantage to continue to operate facility, AIIM eyes further data center investments in SA</p>",
+  "date": "2026-12-11T15:48:44.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "79da208252a08619",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Fiber firm Exa Infrastructure appoints former Vodafone UK chief Ahmed Essam as new CEO",
+  "link": "https://www.datacenterdynamics.com/en/news/fiber-firm-exa-infrastructure-appoints-former-vodafone-uk-chief-ahmed-essam-as-new-ceo/",
+  "summary": "<p data-block-key=\"b07sh\">Ahmed Essam will take over from April 1, 2027</p>",
+  "date": "2026-12-11T15:46:30.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "69976ddcd035ba95",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מביל גייטס ועד הארי ומייגן: פרצת ענק חשפה דרכונים של מיליונים - בעולם - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG56ZUZlWDNvZERXMXVGRGh2Q09sY2dpVjFZMzFWT3VEMkFQSkp4Ml9hVWFYY0dReG5hSS1fU0NaTC0xcFdhOVJSYkZOUmh6bnYzd19xeXdQZ0JadjI4WEwtTzhGdVpaVmFqdS1WOXNIczJaVTVwMG1RS3pjd1NvT1pBbllhUDBwX0NRbnhyckxCQWZXTjM2MmxKV0dmZWNFZ2JDd0lxSQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG56ZUZlWDNvZERXMXVGRGh2Q09sY2dpVjFZMzFWT3VEMkFQSkp4Ml9hVWFYY0dReG5hSS1fU0NaTC0xcFdhOVJSYkZOUmh6bnYzd19xeXdQZ0JadjI4WEwtTzhGdVpaVmFqdS1WOXNIczJaVTVwMG1RS3pjd1NvT1pBbllhUDBwX0NRbnhyckxCQWZXTjM2MmxKV0dmZWNFZ2JDd0lxSQ?oc=",
+  "date": "2026-12-11T15:44:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "c2d14b5221aaaf1a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity- Moneycontrol.com - LinkedIn",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp0YXBrRTNIU1VQWmgwTlVxQzRYZDdvcmUxR2YyNWY5YlBtQ2oxQ1VZeG1RNVRGV2p1dXlMVV9qWENldTVGc3BRNS1fdDVjZldUS2w1N2lfQnlmT1NlVGJ2ZThlYURHZ25xWU9rOF9ReU1NaEgwTGVPNmR2OGxhYUJfQ3ZJWEMtXzdiNHYyalZ5SGVoLXE3LWdpODFsY3NSaktzYzZhTHc1REoxQnJla2NwMnpTZ0NlRVVMVGlNVWszU21q?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp0YXBrRTNIU1VQWmgwTlVxQzRYZDdvcmUxR2YyNWY5YlBtQ2oxQ1VZeG1RNVRGV2p1dXlMVV9qWENldTVGc3BRNS1fdDVjZldUS2w1N2lfQnlmT1NlVGJ2ZThlYURHZ25xWU9rOF9ReU1NaEgwTGVPNmR2OGxhYUJfQ3ZJWEMtXzdiNHYyalZ5SGVoLXE3LWdpODFsY3NSaktzYzZhTHc1RE",
+  "date": "2026-12-11T15:43:56.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "48e874e90a8f648a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Inszone enters Louisiana with acquisition of 70-year-old brokerage - Insurance Business",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPckhIeU1wTWw1YTNGdHNfelBBLWh4ZkI5WXBGYmM5WlRscWVPb0RvdmpTckNYMjdCSnJSOGRvRDVfcm9FazFGN3E4aDlaUDZYZE9UUVJKVFAzUU9kVmJFZFdoM3YxcUFwbkUzUzBib2tlWUN2UGdieUtWTnhUNm1Ca3QwWVNCQ0VfRVd3UVRRTFFuektvS3dxcnFVWDMwTXZDVm1CRzdmc2laRVdIUU5YREdkTllkbjZHd2xzZWU2YXBvQnEwaFVXRFR5OHc5dFVrMXZhTFpaMy1pdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPckhIeU1wTWw1YTNGdHNfelBBLWh4ZkI5WXBGYmM5WlRscWVPb0RvdmpTckNYMjdCSnJSOGRvRDVfcm9FazFGN3E4aDlaUDZYZE9UUVJKVFAzUU9kVmJFZFdoM3YxcUFwbkUzUzBib2tlWUN2UGdieUtWTnhUNm1Ca3QwWVNCQ0VfRVd3UVRRTFFuektvS3dxcnFVWDMwTXZDVm1CRzdmc2laRV",
+  "date": "2026-12-11T15:41:45.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "fbaa0f1c43d38ede",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "נעילה בתל אביב: ת\"א 35 עלה ב-0.86% - חדשות מבזק לייב",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VZnNLQl9CTXd6eGduWXd4Q1lXNjZROWs1Q3JiZDFPRnJwWmFva2ZvbENyQkJQNkhGcmw1bUFFdWRUUFMzRFVBYnVXeFZuemxFTGZDcW5VVHk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VZnNLQl9CTXd6eGduWXd4Q1lXNjZROWs1Q3JiZDFPRnJwWmFva2ZvbENyQkJQNkhGcmw1bUFFdWRUUFMzRFVBYnVXeFZuemxFTGZDcW5VVHk?oc=5\" target=\"_blank\">נעילה בתל אביב: ת\"א 35 עלה ב-0.86%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">חדשות מבזק לייב<",
+  "date": "2026-12-11T15:41:16.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
   "id": "aa6c019c15748b5f",
   "source": "CNBC Business",
   "group": "global-press",
@@ -9,6 +130,17 @@
   "date": "2026-12-11T15:32:34.000Z",
   "fetched": "2026-12-11T15:33:14.707Z",
   "fromCloud": "2026-12-11T1533.json"
+ },
+ {
+  "id": "f45c36e6f3986cc7",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "תחזית קודרת של גייטס: מתקפת סייבר מדי שבוע בשנה הקרובה - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bd0NIaWl0VkJsU2lPNTU5STZyX0RSRm8zNFdzUFVrczdXNEhkOWJDWjVvcWVOUXdNZnpZOGFQM0RPZ3J2SkdqOW14em56VHJFOS00X1RCZDl3VVRkSGxSTzRfZ2Y5YmFISmZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bd0NIaWl0VkJsU2lPNTU5STZyX0RSRm8zNFdzUFVrczdXNEhkOWJDWjVvcWVOUXdNZnpZOGFQM0RPZ3J2SkdqOW14em56VHJFOS00X1RCZDl3VVRkSGxSTzRfZ2Y5YmFISmZB?oc=5\" target=\"_blank\">תחזית קודרת של גייטס: מתקפת סייבר מדי שבוע בשנה הקרובה</a>&nbsp",
+  "date": "2026-12-11T15:32:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
  },
  {
   "id": "d8db4da74a0e0beb",
@@ -22,6 +154,17 @@
   "fromCloud": "2026-12-11T1533.json"
  },
  {
+  "id": "8264d559bc7499be",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Microsoft CFO Delivers Statement On The Future Of Xbox At Annual Shareholders Meeting - Pure Xbox",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcU80bWRLSnJxOHZtZHUyaUtWbEJ5ZUdxeE5zbkN4X2hxN1pvTkVnazVWV1d1NzZRS0NfM1hZTlhkUlo5WndtQ3dyaGIzeVU1eUdSZ2V1MEhFSkRyUklDaW9nbWJ2eFFOZ21YcDFzVXhqbURPa3N1UVFuLURYNXg0cGJsejR0OVBEeXZqYWpxaHlqNWw0ZWlmMTBOVHk4Um9hVGp2V0F6dExrSnBnZnlBLVNqWF9aRE8tX2h0b3BQbHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcU80bWRLSnJxOHZtZHUyaUtWbEJ5ZUdxeE5zbkN4X2hxN1pvTkVnazVWV1d1NzZRS0NfM1hZTlhkUlo5WndtQ3dyaGIzeVU1eUdSZ2V1MEhFSkRyUklDaW9nbWJ2eFFOZ21YcDFzVXhqbURPa3N1UVFuLURYNXg0cGJsejR0OVBEeXZqYWpxaHlqNWw0ZWlmMTBOVHk4Um9hVGp2V0F6dExrSn",
+  "date": "2026-12-11T15:30:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
   "id": "c3fb829d815baedb",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -31,6 +174,17 @@
   "date": "2026-12-11T15:29:30.000Z",
   "fetched": "2026-12-11T15:33:14.707Z",
   "fromCloud": "2026-12-11T1533.json"
+ },
+ {
+  "id": "05d0b90bab356d97",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EnerSyn Global Inc. Completes Acquisition of Hearty Nova Limited and Reports Joint Venture Plans - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTR0Vi12UjdQWEdtRHJhQjlMOTY4S2lXTXBVYS15U1hiemExMURRczZqX3FSaFh6UWFDMWI2dVc1QnUwVG55NHh6a0N1djQzT01EWVAtM2g2LVpGTDQxWmctYVMwcEM4cm9jbkN6Y0VNaG5rSGhXUWprc2F0WGV3a1ExX1kwUXhlTmxvT0d0LWszWmpSTmphYTJkQTA4Yzl0aEYyc0h3bk5LZ1k4X2FpYUdtZ2x2cTkyYVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTR0Vi12UjdQWEdtRHJhQjlMOTY4S2lXTXBVYS15U1hiemExMURRczZqX3FSaFh6UWFDMWI2dVc1QnUwVG55NHh6a0N1djQzT01EWVAtM2g2LVpGTDQxWmctYVMwcEM4cm9jbkN6Y0VNaG5rSGhXUWprc2F0WGV3a1ExX1kwUXhlTmxvT0d0LWszWmpSTmphYTJkQTA4Yzl0aEYyc0h3bk5LZ1",
+  "date": "2026-12-11T15:29:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
  },
  {
   "id": "1b751d1f2f78366b",
@@ -471,6 +625,17 @@
   "date": "2026-12-11T13:55:37.000Z",
   "fetched": "2026-12-11T14:03:11.891Z",
   "fromCloud": "2026-12-11T1403.json"
+ },
+ {
+  "id": "6d587fbfffded017",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "וול סטריט כתבות נוספות - עמוד 1139 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02MHhDN3NmOVljY2RHMXJNUlhoallwUFpGcUlmWmJ3S1M2OTVKNHhlbmZseWs3c1Bza091N2kyZWo5VEQxd3p2YzBzNjFPZHlQWlRRSUp5TXRZTTl1Szc3YktfYw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE02MHhDN3NmOVljY2RHMXJNUlhoallwUFpGcUlmWmJ3S1M2OTVKNHhlbmZseWs3c1Bza091N2kyZWo5VEQxd3p2YzBzNjFPZHlQWlRRSUp5TXRZTTl1Szc3YktfYw?oc=5\" target=\"_blank\">וול סטריט כתבות נוספות - עמוד 1139</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ב",
+  "date": "2026-12-11T13:53:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
  },
  {
   "id": "9aa968bdaf762d3e",
@@ -4125,6 +4290,17 @@
   "fromCloud": "2026-12-11T0803.json"
  },
  {
+  "id": "146b65c936a89c9f",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "רואי חשבון - כל הכתבות והמידע הקשורים לרואי חשבון - עמוד 8 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Q2VTMTZNTHhtb3ZvZzl6dk9hZWJMb1IyaHJLNV9pOVRPMTFZS2hJM0NWazludnUtREdsQ2gyZ09LbWw2UHVNeVdTZU1PaXNxdU9qaVFodkZFUEdXd0F3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Q2VTMTZNTHhtb3ZvZzl6dk9hZWJMb1IyaHJLNV9pOVRPMTFZS2hJM0NWazludnUtREdsQ2gyZ09LbWw2UHVNeVdTZU1PaXNxdU9qaVFodkZFUEdXd0F3?oc=5\" target=\"_blank\">רואי חשבון - כל הכתבות והמידע הקשורים לרואי חשבון - עמוד 8</a>&nbsp;&nbsp;<font",
+  "date": "2026-12-11T01:09:19.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
+ },
+ {
   "id": "cbc611ddac04b9cf",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -4310,6 +4486,17 @@
   "date": "2026-12-11T00:00:00.000Z",
   "fetched": "2026-12-11T07:33:11.655Z",
   "fromCloud": "2026-12-11T0733.json"
+ },
+ {
+  "id": "1ae9c6693116e2fa",
+  "source": "McKinsey Insights",
+  "group": "cfo",
+  "title": "Supply chain resilience in a semiconductor-powered world",
+  "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
+  "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
+  "date": "2026-12-11T00:00:00.000Z",
+  "fetched": "2026-12-11T16:03:12.751Z",
+  "fromCloud": "2026-12-11T1603.json"
  },
  {
   "id": "ce210faf84633c84",
@@ -7280,214 +7467,5 @@
   "date": "2026-12-10T16:04:25.000Z",
   "fetched": "2026-12-10T16:33:18.034Z",
   "fromCloud": "2026-12-10T1633.json"
- },
- {
-  "id": "6a99c63e46334d9f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Red Sun Farms expands in Canada with greenhouse acquisition - Organic Produce Network",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2QyUFdlMU1GTzhjZ2RWVm1waFF6ZUd4VlEzZDEtMTNwVFFwRTlDaS1wbHNxeTlhQW43YnNfaWFlTWZxSTdmQk1aYVdxb3daYTUwUXluVmo1d1VHT2k0VjZWQmpyckJUMTRRWEp5emd3bzVDay1QdFUwVXZjRG9BMUxtR2stdG5OaFRhdWpaQnVDY2dIcmVkUEpiUEhNYVROZWRTVkhpc28tODVOVHpxeExRTk14SlZnaGZabTBCWUtLcXdLMDByX0tMTnQwdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2QyUFdlMU1GTzhjZ2RWVm1waFF6ZUd4VlEzZDEtMTNwVFFwRTlDaS1wbHNxeTlhQW43YnNfaWFlTWZxSTdmQk1aYVdxb3daYTUwUXluVmo1d1VHT2k0VjZWQmpyckJUMTRRWEp5emd3bzVDay1QdFUwVXZjRG9BMUxtR2stdG5OaFRhdWpaQnVDY2dIcmVkUEpiUEhNYVROZWRTVkhpc28tOD",
-  "date": "2026-12-10T16:00:57.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "520d4fb8ac0b7175",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP - PR Newswire",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1J0N2IwOHJNbVRfSmRBOVVtb2ZCQm5LczZ0ZVhOeXlHek9IUFNoaXZDU2oyT2NXT29jbTZWYkZmbkZLWHB3bXR4SWFjWl9XNUw5U2c0eFJOemhNdEVCR1NFLU9BbkRfaF9zcFBNMVI1OUpSdkJINW1UY0FYUjdLRkR4RF85WE1ReWFHb05NTHA1dFptM044QmlmSV82a1RoUG5rajg4VkVrZm5BZ0hzNE41M1pMSzl2OFRHb3RyNV9uRk4wVWJmMDZzcENBRllkazhN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1J0N2IwOHJNbVRfSmRBOVVtb2ZCQm5LczZ0ZVhOeXlHek9IUFNoaXZDU2oyT2NXT29jbTZWYkZmbkZLWHB3bXR4SWFjWl9XNUw5U2c0eFJOemhNdEVCR1NFLU9BbkRfaF9zcFBNMVI1OUpSdkJINW1UY0FYUjdLRkR4RF85WE1ReWFHb05NTHA1dFptM044QmlmSV82a1RoUG5rajg4VkVrZm",
-  "date": "2026-12-10T15:55:00.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "6d34111c5bdec24e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Mercedes revamps top management with CFO Wilhelm leaving - Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5id2RYQXZXTkY3ZWloSWlwWUNzelFrcF9lek5sMnlTRmVlTUJZeWtTZXgtUDg0NkUtcGtkT2RIV3F2ZGNLWVJ3V2hpTjFPSTdGd0Exb1l0YlNaQzF0bnkxWURJQ3VvdUFmdExIag?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5id2RYQXZXTkY3ZWloSWlwWUNzelFrcF9lek5sMnlTRmVlTUJZeWtTZXgtUDg0NkUtcGtkT2RIV3F2ZGNLWVJ3V2hpTjFPSTdGd0Exb1l0YlNaQzF0bnkxWURJQ3VvdUFmdExIag?oc=5\" target=\"_blank\">Mercedes revamps top management with CFO Wilhelm leaving</a>&",
-  "date": "2026-12-10T15:54:14.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "1041bcb50e81bc81",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Equity in earnings of JATT II Acquisition Corp – BOATS:TLWR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkpkelNBcVd2Mkp4dVNta21rRFJ6TDdkakJEdDZoaHRPcDBFWnJQclJuWG1oM0pLQlJRVDhTcXlYVHlCc2hjQTROSVA1M2M2NnlLY2xub29qRnRjaklMa1o1X1lMbHQyWWg1UFBPSFI1VHlGZ3R3UVVidjdEay04UzZVdzZpUmQwWnBPclh4bm9VLUpUak1VMWJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkpkelNBcVd2Mkp4dVNta21rRFJ6TDdkakJEdDZoaHRPcDBFWnJQclJuWG1oM0pLQlJRVDhTcXlYVHlCc2hjQTROSVA1M2M2NnlLY2xub29qRnRjaklMa1o1X1lMbHQyWWg1UFBPSFI1VHlGZ3R3UVVidjdEay04UzZVdzZpUmQwWnBPclh4bm9VLUpUak1VMWJ3?oc=5\" target=\"_blank\"",
-  "date": "2026-12-10T15:53:52.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "b7635f75c4e07345",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Arm EVP & CFO Jason Child Joins Spring 2027 CFO Leadership Conference as Keynote - The Detroit News",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUpSUlEtUXpYOTJ0azd2WHBGb3VQcklGQ1RORUFDMFJvVGV3cTFkNkJhUjNFZTJrT1dnWk5ScW5ESWpNLWh1LWxVTGNHU2E3QTZ0Vk93dmJweElrcmFPTjJjbVdTREw0Q3c5UzltaU1tSldQc19PRzFLY1U1UHBnaE52SGhhVE4tWU5yaWhiRW95TDRUM19zYUlFdXAxTG9QcXl6Wk81b25jOUd2bU55WndSdldJcTRmVlpERnlkQkVWZnIwbXZsYWxFWGJBbnc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUpSUlEtUXpYOTJ0azd2WHBGb3VQcklGQ1RORUFDMFJvVGV3cTFkNkJhUjNFZTJrT1dnWk5ScW5ESWpNLWh1LWxVTGNHU2E3QTZ0Vk93dmJweElrcmFPTjJjbVdTREw0Q3c5UzltaU1tSldQc19PRzFLY1U1UHBnaE52SGhhVE4tWU5yaWhiRW95TDRUM19zYUlFdXAxTG9QcXl6Wk81b25jOU",
-  "date": "2026-12-10T15:53:40.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "b03514aca7b416e6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health - PR Newswire",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOWxRd0pUanNXWkRqVElzQUl4ZXRmT1o4VzJTUGgyUURxamprNk40THhvaFppV2phbTRZbmFBZjRsSTJPenpsalQwbVFTQ2JfOVRSWnlpUGQxd2lfdU10ZEk4TGxzWXRFNXg5SlJ6NHl1S0t4eTQ0cFB2MXRvdjFaN2h0cG9NNjNMX0ZjVnZyaDEtTmMyOFotQWstRUhYbjBsZG5PdWRodHo3bXl6aW5xbC11Zk9XYWFmdFp0eGx5S0I4LUJyNlJGOHdkdExGLS1MRmlz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOWxRd0pUanNXWkRqVElzQUl4ZXRmT1o4VzJTUGgyUURxamprNk40THhvaFppV2phbTRZbmFBZjRsSTJPenpsalQwbVFTQ2JfOVRSWnlpUGQxd2lfdU10ZEk4TGxzWXRFNXg5SlJ6NHl1S0t4eTQ0cFB2MXRvdjFaN2h0cG9NNjNMX0ZjVnZyaDEtTmMyOFotQWstRUhYbjBsZG5PdWRodHo3bX",
-  "date": "2026-12-10T15:51:00.000Z",
-  "fetched": "2026-12-10T16:33:18.034Z",
-  "fromCloud": "2026-12-10T1633.json"
- },
- {
-  "id": "6f26882c9e410d18",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "לקראת מהפכה בתחנת סבידור: מרכז תחבורה ענק עם מטרו, רכבות וקירוי מעל איילון - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Rm5LUmp2aFFrcTN2OF9Yb1AwamFyWFl0ZFN5LS1xbkhOeW11TXhrcUR5WXBwbDdvUDdSd3h4QUxSWWUzU2hLbzdlazFiRi1hSEFKTkFla3BMakMzN0xFS1pPX0lLcU16?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Rm5LUmp2aFFrcTN2OF9Yb1AwamFyWFl0ZFN5LS1xbkhOeW11TXhrcUR5WXBwbDdvUDdSd3h4QUxSWWUzU2hLbzdlazFiRi1hSEFKTkFla3BMakMzN0xFS1pPX0lLcU16?oc=5\" target=\"_blank\">לקראת מהפכה בתחנת סבידור: מרכז תחבורה ענק עם מטרו, רכבות וקירוי מעל",
-  "date": "2026-12-10T15:51:00.000Z",
-  "fetched": "2026-12-11T11:03:22.130Z",
-  "fromCloud": "2026-12-11T1103.json"
- },
- {
-  "id": "8de0d571bfd4bc30",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of First Business Financial Services, Inc. – DUS:45D - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUJyclJxN2VOUDZfclpjLVNFbkFORzZkdlJFUUkyd2Y1VHRaU0Rqel9nUzAzMzl0UG5TU0owV3ZRTXJka0R0T1RSdTMwaWxkOXEtNEZpckVzX28zNEZZOTlHS0xuN2VuMW9FWjJMby1YdVNZb3AzaXJlMHBNcWpDMFV0T29jMGQ5a01CLU1ZZWlEOFlOa0FXc1RCTnRSbUVLRjhqeA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUJyclJxN2VOUDZfclpjLVNFbkFORzZkdlJFUUkyd2Y1VHRaU0Rqel9nUzAzMzl0UG5TU0owV3ZRTXJka0R0T1RSdTMwaWxkOXEtNEZpckVzX28zNEZZOTlHS0xuN2VuMW9FWjJMby1YdVNZb3AzaXJlMHBNcWpDMFV0T29jMGQ5a01CLU1ZZWlEOFlOa0FXc1RCTnRSbUVLRjhqeA?oc=5\" t",
-  "date": "2026-12-10T15:49:57.000Z",
-  "fetched": "2026-12-10T18:03:13.013Z",
-  "fromCloud": "2026-12-10T1803.json"
- },
- {
-  "id": "4e796b636fa590e4",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מכירות הדירות החדשות צנחו באוגוסט־אוקטובר ב–55% לעומת הרבעון הקודם - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEQ5bGRGbmUyOEVmZXZJYV9IZnBuTUZWV25RY09GMDR0VlhuUG1SSTdoeEJwMXNZT3lVU25EY0ZqejBucHpGdlROUUc0aVhKZm5mVU1JM0pybHZJa0lPNjlKdDV0d2NFN09iZVpBbWhtbDRzVXFsRzVtZWw2TGJrZUhzMl91NFpILVhuUlAwM3NGRV83djdjTTlpdDNwWE5TcFlIcGF5WQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEQ5bGRGbmUyOEVmZXZJYV9IZnBuTUZWV25RY09GMDR0VlhuUG1SSTdoeEJwMXNZT3lVU25EY0ZqejBucHpGdlROUUc0aVhKZm5mVU1JM0pybHZJa0lPNjlKdDV0d2NFN09iZVpBbWhtbDRzVXFsRzVtZWw2TGJrZUhzMl91NFpILVhuUlAwM3NGRV83djdjTTlpdDNwWE5TcFlIcGF5WQ?oc=",
-  "date": "2026-12-10T15:49:00.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "e99fe498e0c01bbe",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Cash flow from operating activities of JATT II Acquisition Corp – BOATS:TLWR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOC03elVTa0UtQ3FXNU5YS2J0UXVsVG13WHFpUGF0T09ZQVZ4dUppQnR0Z3haRHJKM0ZpdjB5bXV3NXl2WTdianU1WlNfRTJtNmJ1TU1SbEdVVzVQUnRNUE1OT1IwMXhJT005b3R1QjV3dXprb1Z6b19nckZLOHk4ZlB3TFdHTHRxVU01NzF3NmJLWnY1SmVVZXE3X1o?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOOC03elVTa0UtQ3FXNU5YS2J0UXVsVG13WHFpUGF0T09ZQVZ4dUppQnR0Z3haRHJKM0ZpdjB5bXV3NXl2WTdianU1WlNfRTJtNmJ1TU1SbEdVVzVQUnRNUE1OT1IwMXhJT005b3R1QjV3dXprb1Z6b19nckZLOHk4ZlB3TFdHTHRxVU01NzF3NmJLWnY1SmVVZXE3X1o?oc=5\" target=\"_bla",
-  "date": "2026-12-10T15:48:09.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "02eabf2e07a5237a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Taxes of JATT II Acquisition Corp – BOATS:TLWR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQkFEUGRCbFVZazVTMUwyVUdXbDhZZnlhOGtQLXNPWGFCXzVWekpEMk9LbEUtR3QtdzVfYXZFREt6dEtpazhfM3Zyd0paUVR3T1ZzZzJYY0NTUEEzN2ZWR1FHSXhSeTV0S002Zk5vemNveF9MUDZiNmdKc3NtdVZNSUprT0RPbFBLVDM3NVA5aw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQkFEUGRCbFVZazVTMUwyVUdXbDhZZnlhOGtQLXNPWGFCXzVWekpEMk9LbEUtR3QtdzVfYXZFREt6dEtpazhfM3Zyd0paUVR3T1ZzZzJYY0NTUEEzN2ZWR1FHSXhSeTV0S002Zk5vemNveF9MUDZiNmdKc3NtdVZNSUprT0RPbFBLVDM3NVA5aw?oc=5\" target=\"_blank\">Taxes of JATT",
-  "date": "2026-12-10T15:47:58.000Z",
-  "fetched": "2026-12-10T17:03:12.891Z",
-  "fromCloud": "2026-12-10T1703.json"
- },
- {
-  "id": "d25670b2f48090aa",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of ALOROS CORPORATION – OTC:ALRO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa3hIVUNBNURZQ1Z4aGtEZU1tTmVxNGY2d2xWUzlobXdKX2tpMlZEX0FGbkxSc0dTVER0d3BxMkJFTUZ5VWpHQlBjM1lab2tBV3I2bHliNDM4OFZlZFAyQkNnM2pocWVYVW15LUw3WWsyajlibld4Tmhadkw5UWppSmFPbzBYb1ZK?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa3hIVUNBNURZQ1Z4aGtEZU1tTmVxNGY2d2xWUzlobXdKX2tpMlZEX0FGbkxSc0dTVER0d3BxMkJFTUZ5VWpHQlBjM1lab2tBV3I2bHliNDM4OFZlZFAyQkNnM2pocWVYVW15LUw3WWsyajlibld4Tmhadkw5UWppSmFPbzBYb1ZK?oc=5\" target=\"_blank\">Free cash flow of ALORO",
-  "date": "2026-12-10T15:43:26.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "d2fa1cd971d3d620",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "AWS CFO Says AI Server and Chip Investments Recouped in Under Three Years - 조선일보",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU3ZOT1VMSmREb0VrbVU4Zld3VXhFOHFwSDJmUlRQUk4yckNERGN2eUVQWERRcWg0anZBUF9vOXpTMThFV2dyc01aRUtmX1pTQU5NTmZGenhlRG1hNjdOcjZsM1ZfM182Y2lRWVlQMHo2N2xkMTlKN3hhM3RYQ19Oc1dXbG1kSlBw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU3ZOT1VMSmREb0VrbVU4Zld3VXhFOHFwSDJmUlRQUk4yckNERGN2eUVQWERRcWg0anZBUF9vOXpTMThFV2dyc01aRUtmX1pTQU5NTmZGenhlRG1hNjdOcjZsM1ZfM182Y2lRWVlQMHo2N2xkMTlKN3hhM3RYQ19Oc1dXbG1kSlBw?oc=5\" target=\"_blank\">AWS CFO Says AI Server ",
-  "date": "2026-12-10T15:41:28.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "c85e643503a7be54",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "נעילה בתל אביב: ירידות קלות בת\"א 35 ובת\"א 125 - חדשות מבזק לייב",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xYl82bjhaT2l5WnNUaThJUTlCT3hzMXJVU3ZfaUZSRk53NmlTQWx0b2E3b1dXVDBpR0xycjZPRkVkS1pVdHZ5SU1OTXJWU3dKSjdab000b3A?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xYl82bjhaT2l5WnNUaThJUTlCT3hzMXJVU3ZfaUZSRk53NmlTQWx0b2E3b1dXVDBpR0xycjZPRkVkS1pVdHZ5SU1OTXJWU3dKSjdab000b3A?oc=5\" target=\"_blank\">נעילה בתל אביב: ירידות קלות בת\"א 35 ובת\"א 125</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">חדשות",
-  "date": "2026-12-10T15:41:00.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "8d4bb333a814bdd6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Charter Communications Sees Exploding Free Cash Flow Ahead (NASDAQ:CHTR) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVZVQzNmazU3dEgyUVpBazNpX3FDckxkUk5fallaZF9OakxDVVNHTk5URF9ZNkttTEN6ZG9UOHZHQTBYU3lYekdTSzVRY0E1UnNaREhseGRnOTBnSEVReXpkY3VFYVEwVElEd2xuR3UycG1RbFNnQUE4YnY5VzRJVUFzRlZJcUNiOURHVGlsT0QwWldZLWhCbWhVVGdJeDJD?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVZVQzNmazU3dEgyUVpBazNpX3FDckxkUk5fallaZF9OakxDVVNHTk5URF9ZNkttTEN6ZG9UOHZHQTBYU3lYekdTSzVRY0E1UnNaREhseGRnOTBnSEVReXpkY3VFYVEwVElEd2xuR3UycG1RbFNnQUE4YnY5VzRJVUFzRlZJcUNiOURHVGlsT0QwWldZLWhCbWhVVGdJeDJD?oc=5\" target=",
-  "date": "2026-12-10T15:38:41.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "cfddafdc1a18a831",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "נחתם הסכם לרכישת השליטה בארקיע: קבוצת משקיעים תזרים עשרות מיליוני דולרים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxLTdCZkZhYmJRYURnb05PbjdzTnk4QmRtb0VyM2JZdFZCUFJsUGVKVWwtdnhrQnVJSzBlaEloNFB2TlVWZ0JQTWpMNU1XVk4zSURpczlKd3VzV2t6T3p3UGtGM2loYzBDUlE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBxLTdCZkZhYmJRYURnb05PbjdzTnk4QmRtb0VyM2JZdFZCUFJsUGVKVWwtdnhrQnVJSzBlaEloNFB2TlVWZ0JQTWpMNU1XVk4zSURpczlKd3VzV2t6T3p3UGtGM2loYzBDUlE?oc=5\" target=\"_blank\">נחתם הסכם לרכישת השליטה בארקיע: קבוצת משקיעים תזרים עשרות מיליונ",
-  "date": "2026-12-10T15:36:52.000Z",
-  "fetched": "2026-12-10T19:03:16.506Z",
-  "fromCloud": "2026-12-10T1903.json"
- },
- {
-  "id": "63d55664a028b13a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Bulgarian parl ratifies acquisition of 57 new CAESAR howitzers - report - SeeNews",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0xlY3NVT01rRHJaeV9DYWFwY2p4djI4TE1BN1dVaHRwSW9maEpCN1BEVTZkNmZvYWFfWlVFSE9wS0VjdzdjbkdwSmYxbzJucm1YZnYzNUdYZ1N1Q3FIVzBnd2VfcTNpRGU5Undvd0NiZEVEV21xMERuYlpzYmVRVC1CRzFnVVZKT3B6N2tQUVlndW1IR2IwWFBrWGp4cFdLTnYxMw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0xlY3NVT01rRHJaeV9DYWFwY2p4djI4TE1BN1dVaHRwSW9maEpCN1BEVTZkNmZvYWFfWlVFSE9wS0VjdzdjbkdwSmYxbzJucm1YZnYzNUdYZ1N1Q3FIVzBnd2VfcTNpRGU5Undvd0NiZEVEV21xMERuYlpzYmVRVC1CRzFnVVZKT3B6N2tQUVlndW1IR2IwWFBrWGp4cFdLTnYxMw?oc=5\" t",
-  "date": "2026-12-10T15:35:47.000Z",
-  "fetched": "2026-12-10T16:03:14.192Z",
-  "fromCloud": "2026-12-10T1603.json"
- },
- {
-  "id": "a023794972a0384b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "למה ענקית השוקולד האמריקאית מוכנה לשלם מיליארדים על חטיפי חלבון? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORWZXbGNrcENTdE9fbHNFUmpfU3RJWDVVU3R4OVRmNVdRX2dmUi1wMnBReWFhcXB5WHNSd0pIMzFHQzhKMEtMSGJBQUhTdzduMVZkZDFydnpLUnRTa3pFdTBUU1A4YmxJTDJyakg2MXRDdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ORWZXbGNrcENTdE9fbHNFUmpfU3RJWDVVU3R4OVRmNVdRX2dmUi1wMnBReWFhcXB5WHNSd0pIMzFHQzhKMEtMSGJBQUhTdzduMVZkZDFydnpLUnRTa3pFdTBUU1A4YmxJTDJyakg2MXRDdw?oc=5\" target=\"_blank\">למה ענקית השוקולד האמריקאית מוכנה לשלם מיליארדים על ח",
-  "date": "2026-12-10T15:34:00.000Z",
-  "fetched": "2026-12-10T17:03:12.891Z",
-  "fromCloud": "2026-12-10T1703.json"
- },
- {
-  "id": "75102945176c2ead",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ענקית השבבים על פרשת דרכים: זה מה שעומד על הפרק - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NHdtcjVZUUZXNThMWmtCUHZuRUtFdzBkV1FpdW5pXzNzaE5UbTFXN0JaYzhpblptSUZYSHJVcDdQVjFaYWZFcEJXZS1FYzZjdWhSVzVxMFlGNjJjVU82am9jRWVTMDdfVTA4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NHdtcjVZUUZXNThMWmtCUHZuRUtFdzBkV1FpdW5pXzNzaE5UbTFXN0JaYzhpblptSUZYSHJVcDdQVjFaYWZFcEJXZS1FYzZjdWhSVzVxMFlGNjJjVU82am9jRWVTMDdfVTA4?oc=5\" target=\"_blank\">ענקית השבבים על פרשת דרכים: זה מה שעומד על הפרק</a>&nbsp;&nbsp;",
-  "date": "2026-12-10T15:33:39.000Z",
-  "fetched": "2026-12-10T19:03:16.506Z",
-  "fromCloud": "2026-12-10T1903.json"
  }
 ]
