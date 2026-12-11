@@ -1,5 +1,49 @@
 [
  {
+  "id": "c3b49819bd0b95ce",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Sea gets approval for 40MW data center in Singapore",
+  "link": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+  "summary": "<p data-block-key=\"balvi\">Will be located in Jurong Island Data Center Park</p>",
+  "date": "2026-12-11T17:23:37.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
+  "id": "8b436d2f8571b24c",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+  "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+  "summary": "US president claims Russia’s leader agreed to pause fighting after a ‘productive’ phone call",
+  "date": "2026-12-11T17:19:01.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
+  "id": "1ca53abaaf38c617",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פייפר סנדלר הורידה את נטפליקס לניטרלית ערב קרב פיורי-ג'ושוע - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00S2diaHQ5cUJpVUQxdUVHWllqX09MdHVQSGFaOWdFejhnaWFuZ3VUZEJYbzBFYXFIUnNPRU9lcmZSU2JIM0ozelg1RzNvMzR6OXhVNHpKY2JMQm4xNFJqdVU0dDl0WXdkQ2I3SzhWY1o?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE00S2diaHQ5cUJpVUQxdUVHWllqX09MdHVQSGFaOWdFejhnaWFuZ3VUZEJYbzBFYXFIUnNPRU9lcmZSU2JIM0ozelg1RzNvMzR6OXhVNHpKY2JMQm4xNFJqdVU0dDl0WXdkQ2I3SzhWY1o?oc=5\" target=\"_blank\">פייפר סנדלר הורידה את נטפליקס לניטרלית ערב קרב פיורי-ג'ו",
+  "date": "2026-12-11T17:16:00.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
+  "id": "fee37341bebba558",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "עוד בכיר הייטק תורם לחשבון ההשקעה לילדים שייסד טראמפ - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZDFzMzBEbGVZelVFNzRTcHl1MUlSX0NxdjQ4dnU1cVRtR2I5RUFGQllaRGF2ZmRoUDBGRktPdFJIdHVrTVpHNk53VzlySC1hMnNJdVkxeFRZa3hmRFdWNGUwMA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZDFzMzBEbGVZelVFNzRTcHl1MUlSX0NxdjQ4dnU1cVRtR2I5RUFGQllaRGF2ZmRoUDBGRktPdFJIdHVrTVpHNk53VzlySC1hMnNJdVkxeFRZa3hmRFdWNGUwMA?oc=5\" target=\"_blank\">עוד בכיר הייטק תורם לחשבון ההשקעה לילדים שייסד טראמפ</a>&nbsp;&nbsp;<font",
+  "date": "2026-12-11T17:01:00.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
   "id": "f92c8cdb559360a5",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -22,6 +66,17 @@
   "fromCloud": "2026-12-11T1703.json"
  },
  {
+  "id": "bfa7b9f449aeb40f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Sun Pharma Completes Acquisition Of Organon In An All-Cash Txn - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWR1Z1dGcXhXNTdsSlBQWWxXLXAtYmM1cmM5V0ZONjhSeHVQbkVCRExUUzQ3ckJacmZpVGx6MXFZdUxPUmdrU2lVbjd2N0ZBZnJsS29hb2pVa2ZCeHdoVzE0ZjVlcnhWbXBEc2NVTkFWdHdtLW1GTF9WN0hySVpHSXYtMko3V2ZkSmx5QkF3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWR1Z1dGcXhXNTdsSlBQWWxXLXAtYmM1cmM5V0ZONjhSeHVQbkVCRExUUzQ3ckJacmZpVGx6MXFZdUxPUmdrU2lVbjd2N0ZBZnJsS29hb2pVa2ZCeHdoVzE0ZjVlcnhWbXBEc2NVTkFWdHdtLW1GTF9WN0hySVpHSXYtMko3V2ZkSmx5QkF3?oc=5\" target=\"_blank\">Sun Pharma Comp",
+  "date": "2026-12-11T16:51:00.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
   "id": "ce54a2fbd2b99162",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -31,6 +86,17 @@
   "date": "2026-12-11T16:50:30.000Z",
   "fetched": "2026-12-11T17:03:12.908Z",
   "fromCloud": "2026-12-11T1703.json"
+ },
+ {
+  "id": "a90a1bfded05ac82",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Helios Gets More Backing For Acquisition Despite Resistance - Law360",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlRhRkdTR0Rzek9hV0RSSUFTSFcxaHBFQ1pwdnBpVzVfbUpPQk9EajJudzVaZ2s2Q0MtNGs2VjJLN1NPMWNnYjctR2ZNa1ZpRmJheWRrMk5oT282RklNclBOaGlselVINjJSQjhjb0d5M0dJWjlVaGJRMlk5bTFiaGVkZ2l2SGJucTBNeWNoUVdGN1pqeXdGcWJZUVJEZ00x0gFWQVVfeXFMUGhDRERvdW5WOEY2YUJGSW9TSnVpQmI2cGIxa1VHdHJGZEp1emZYN0FZNmZkVGRYOXdPM0hJNnM1bVIxWkVKS0JVUElxc0E0VW1DTGV5V3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlRhRkdTR0Rzek9hV0RSSUFTSFcxaHBFQ1pwdnBpVzVfbUpPQk9EajJudzVaZ2s2Q0MtNGs2VjJLN1NPMWNnYjctR2ZNa1ZpRmJheWRrMk5oT282RklNclBOaGlselVINjJSQjhjb0d5M0dJWjlVaGJRMlk5bTFiaGVkZ2l2SGJucTBNeWNoUVdGN1pqeXdGcWJZUVJEZ00x0gFWQVVfeXFMUG",
+  "date": "2026-12-11T16:49:29.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
  },
  {
   "id": "286df0b80089e19f",
@@ -143,6 +209,17 @@
   "fromCloud": "2026-12-11T1703.json"
  },
  {
+  "id": "4c3d1092f263842c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Price to cash flow ratio of SPACCircle Acquisition Corp. – BOATS:SCQC - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTVicEphcm4zNUpESGV0WHVUZDlELVdxVVNDMEloOTBxdGw0Y0VHSmFkZW5SZlI3U0VGd1pQOUxDdW1hWDVzc2hMSFJscEFEVld2VlI5VUlHVWxnTGdaTjJZaFo2cVllVU5mNHh3R1lOQzBPUW5IdXRRa1BJMDBXRGdjSDZlQ25wNGU3UlZ3RlB2MC1CRTJEZUt2SkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTVicEphcm4zNUpESGV0WHVUZDlELVdxVVNDMEloOTBxdGw0Y0VHSmFkZW5SZlI3U0VGd1pQOUxDdW1hWDVzc2hMSFJscEFEVld2VlI5VUlHVWxnTGdaTjJZaFo2cVllVU5mNHh3R1lOQzBPUW5IdXRRa1BJMDBXRGdjSDZlQ25wNGU3UlZ3RlB2MC1CRTJEZUt2SkE?oc=5\" target=\"_bla",
+  "date": "2026-12-11T16:18:55.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
   "id": "ba3bebbb159d56bf",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -196,6 +273,17 @@
   "date": "2026-12-11T16:15:29.000Z",
   "fetched": "2026-12-11T16:33:11.819Z",
   "fromCloud": "2026-12-11T1633.json"
+ },
+ {
+  "id": "1994d0a433c53e16",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Return on equity % of SPACCircle Acquisition Corp. – BOATS:SCQC - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEpwN2J2UkFEUE9obTRoTWlzVzVVbVFkVnAyaFFSWkNEdWR4T3UyU1RFdkhWY2dNa2I4aXRiTTBlU293WEtjUF9RR1o4WHotQWlBVUo4NUZaYldUUEdpb2poZkMwRjl6Qm1Mek9PU1p3dVVma1BIYTFEeFJVUmNXU1h4U0ljMTBvS3l6M2o0M0UwUmhrckxyUlBPVHhTQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQOEpwN2J2UkFEUE9obTRoTWlzVzVVbVFkVnAyaFFSWkNEdWR4T3UyU1RFdkhWY2dNa2I4aXRiTTBlU293WEtjUF9RR1o4WHotQWlBVUo4NUZaYldUUEdpb2poZkMwRjl6Qm1Mek9PU1p3dVVma1BIYTFEeFJVUmNXU1h4U0ljMTBvS3l6M2o0M0UwUmhrckxyUlBPVHhTQQ?oc=5\" target=\"_",
+  "date": "2026-12-11T16:15:07.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
  },
  {
   "id": "cd12550b104e6e32",
@@ -374,6 +462,17 @@
   "fromCloud": "2026-12-11T1603.json"
  },
  {
+  "id": "67580c8a1c2fd1ae",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Equity in earnings of SPACCircle Acquisition Corp. – BOATS:SCQC - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTZUNzZZbWZZanBFYlJiejNTbVNYcTdrWTBSaC1oMUlrR0IxMkpfZml6RnNFRmkyVFB1b2tpN3RFNUdCaUxzSUt6VXJOWkRVbXUyMXhPU1QzSEE0OTNzaGJXelFFaWVxNGRpMTN4V25pc09IT2d2eGtuMkdzN1lJSHNSUmVOOU40czlDU2I5V3NnUEtEaWxRb25n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTZUNzZZbWZZanBFYlJiejNTbVNYcTdrWTBSaC1oMUlrR0IxMkpfZml6RnNFRmkyVFB1b2tpN3RFNUdCaUxzSUt6VXJOWkRVbXUyMXhPU1QzSEE0OTNzaGJXelFFaWVxNGRpMTN4V25pc09IT2d2eGtuMkdzN1lJSHNSUmVOOU40czlDU2I5V3NnUEtEaWxRb25n?oc=5\" target=\"_blank\"",
+  "date": "2026-12-11T15:41:47.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
+ },
+ {
   "id": "48e874e90a8f648a",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -394,6 +493,17 @@
   "date": "2026-12-11T15:41:16.000Z",
   "fetched": "2026-12-11T16:03:12.751Z",
   "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "b5b8f9d002684174",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vilomix strengthens its position in Paraguay through acquisition and investment in new factory - 3tres3.com",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jZmFpVUlVc3JReUhnRVl5VVB5RWx6X29uTzhYNlk0ZmpOWlpEekZ6TTZKc24teTRwNlA1ZUtxOGk4d2hBdXVpZWhzMmtUR3U5ZnphNGJtellXcFFrM056S0FIU2RDRW0wcWV6WUpiWVBYUXo4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5jZmFpVUlVc3JReUhnRVl5VVB5RWx6X29uTzhYNlk0ZmpOWlpEekZ6TTZKc24teTRwNlA1ZUtxOGk4d2hBdXVpZWhzMmtUR3U5ZnphNGJtellXcFFrM056S0FIU2RDRW0wcWV6WUpiWVBYUXo4?oc=5\" target=\"_blank\">Vilomix strengthens its position in Paraguay throug",
+  "date": "2026-12-11T15:40:24.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
  },
  {
   "id": "da7262d834d7fd43",
@@ -504,6 +614,17 @@
   "date": "2026-12-11T15:24:23.000Z",
   "fetched": "2026-12-11T16:33:11.819Z",
   "fromCloud": "2026-12-11T1633.json"
+ },
+ {
+  "id": "f25d00638fcc81ba",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TRWD Successfully Completes Acquisition of Cybersecurity Firm Amid Growing Global Cyber Threats - TMCnet",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa2VlUW1kUFE0QnBrYVNVNHVkTkJldWl5dWpnaEtBaFhkaFJudUFuY1BzZkVMY3hjSUk1TjdoUlVucW92cU9YeXVSenR5SWI2Q05vcFNEZ3IwQk5ZU2JuYmcyeEQ5YnJ4RVRpVWZqVUE3NVg4SlpiWC1GM01WVGlvN2RaNndSSEc4MHoxNGtxSzQteWhpcFdxazRvZHo0bHhGY21ydGNfWXljNEpqUkp2LW9xdVJJbVlPamV3S2Uzd1lfQmE1NHIw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNa2VlUW1kUFE0QnBrYVNVNHVkTkJldWl5dWpnaEtBaFhkaFJudUFuY1BzZkVMY3hjSUk1TjdoUlVucW92cU9YeXVSenR5SWI2Q05vcFNEZ3IwQk5ZU2JuYmcyeEQ5YnJ4RVRpVWZqVUE3NVg4SlpiWC1GM01WVGlvN2RaNndSSEc4MHoxNGtxSzQteWhpcFdxazRvZHo0bHhGY21ydGNfWXljNE",
+  "date": "2026-12-11T15:23:52.000Z",
+  "fetched": "2026-12-11T17:33:12.919Z",
+  "fromCloud": "2026-12-11T1733.json"
  },
  {
   "id": "0dad239f68766f01",
@@ -7247,181 +7368,5 @@
   "date": "2026-12-10T17:35:33.000Z",
   "fetched": "2026-12-10T18:03:13.013Z",
   "fromCloud": "2026-12-10T1803.json"
- },
- {
-  "id": "64ac55a0842e41a4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of STAK Inc. – NASDAQ:STAK - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDRJNmhIbFRWendDMGRVOGJlV0duMlhTZmRDNWRJbms0N0k1RmRQQUhKSXNLSzF1eENMSWdKeU03bm1oNlZCUkVxWVdKSW41amVKUnczdU10YUgtcTB2b0NEeTFJZk1LekowR3d3eXZTYWV2OWlCRTZYZ0E2YjF3QXJDMERPTlpRSkJyMDdfS1BRdWc0bDdtTEt1d3pOSDhGTF9QRG1pZ2REdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDRJNmhIbFRWendDMGRVOGJlV0duMlhTZmRDNWRJbms0N0k1RmRQQUhKSXNLSzF1eENMSWdKeU03bm1oNlZCUkVxWVdKSW41amVKUnczdU10YUgtcTB2b0NEeTFJZk1LekowR3d3eXZTYWV2OWlCRTZYZ0E2YjF3QXJDMERPTlpRSkJyMDdfS1BRdWc0bDdtTEt1d3pOSDhGTF9QRG1pZ2REdw",
-  "date": "2026-12-10T17:29:11.000Z",
-  "fetched": "2026-12-10T19:03:16.506Z",
-  "fromCloud": "2026-12-10T1903.json"
- },
- {
-  "id": "1c1ab82db8d84dd3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "3 CFO Payment Strategies to Offset the Fed’s Rate Hike - PYMNTS.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ012OGFraENoMEVYbW9JdWpfUnJJZU9jOHZabU5NZlVoUnVXelBPQ1htUUthd2NnMGZVOFVSM3dONWdBS1ZlMnNmSnFFd3hvTHdITTRrb2t6anM0OFBuNmNwbFE5bjQwMGV4dndQbWl0SnRwYWxXajBhZ3ZfYmhhUTJFUVNRajhWMWdoYTdGalN0TFdrWVo0WTYta2d2U05zM2c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ012OGFraENoMEVYbW9JdWpfUnJJZU9jOHZabU5NZlVoUnVXelBPQ1htUUthd2NnMGZVOFVSM3dONWdBS1ZlMnNmSnFFd3hvTHdITTRrb2t6anM0OFBuNmNwbFE5bjQwMGV4dndQbWl0SnRwYWxXajBhZ3ZfYmhhUTJFUVNRajhWMWdoYTdGalN0TFdrWVo0WTYta2d2U05zM2c?oc=5\" targ",
-  "date": "2026-12-10T17:21:35.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "1ec7aff83683da82",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nscale cancels Anyscale acquisition, halts data center build as Nvidia credit guarantee stalls - digitimes",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2s5emktc3d2SlZ4WnVyRFo0Y3BPSElHTUk4OE50VW1pRi1weWQ0cjNoUGprVXUxejF2c0RUZFlzWWZFZzRZQ3c1TDl5M1h4MW4wVnRxSjdQNVZfMmtLRG13aXdsWGNKMjIycTN3c3RhRldqUzN2aXZTQ25Wa1R6Vm0tdW42TUNTOTdIOU13NThvU1NqT0lIRA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2s5emktc3d2SlZ4WnVyRFo0Y3BPSElHTUk4OE50VW1pRi1weWQ0cjNoUGprVXUxejF2c0RUZFlzWWZFZzRZQ3c1TDl5M1h4MW4wVnRxSjdQNVZfMmtLRG13aXdsWGNKMjIycTN3c3RhRldqUzN2aXZTQ25Wa1R6Vm0tdW42TUNTOTdIOU13NThvU1NqT0lIRA?oc=5\" target=\"_blank\">N",
-  "date": "2026-12-10T17:20:00.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "57f6a8ddbab6799e",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Jensen Huang to face intelligence committee grilling",
-  "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-  "summary": "Lawmakers will demand answers from Nvidia boss after 15 hours of questioning last week",
-  "date": "2026-12-10T17:19:08.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "f7794bc7a7c25780",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Contact Marketers LLC introduces five-part framework connecting customer acquisition and workforce capacity - The Tennessean",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaGJmenJLU01aZkdZbDBHNW5RdlVNemZyUDlsaGZCR25PYzBXNHk2WHdydkExZFlxUnhONlcyMGMwRzdoS3NWcmlnaWROaGpMNzM4djQ2TzVWRG5VWXREWWZTZngzWGVzQWhlY0QtLWE1bzJtSnZyeThYSzBFcHl6VFpBQmRHaWZTUWt1ajJRT0lPN0lHY2RuUnA5amh0dzgtNUNhQ25UYk1faWN4eEJlYVZTV1VPc2I2X3pFRHFqbnJ5anBpczdpS1VIRmM0VDRjbXY1NEoyQ3ZDdHllNm9FUVhidTgwdFp6SEhPeVF5WGxsMTRr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaGJmenJLU01aZkdZbDBHNW5RdlVNemZyUDlsaGZCR25PYzBXNHk2WHdydkExZFlxUnhONlcyMGMwRzdoS3NWcmlnaWROaGpMNzM4djQ2TzVWRG5VWXREWWZTZngzWGVzQWhlY0QtLWE1bzJtSnZyeThYSzBFcHl6VFpBQmRHaWZTUWt1ajJRT0lPN0lHY2RuUnA5amh0dzgtNUNhQ25UYk1faW",
-  "date": "2026-12-10T17:18:54.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "e177106727267e18",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nvidia CFO Colette Kress gets eye-popping payout for 11-day stint filling in for CEO Jensen Huang - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWVhdjJYcFA2UXRoRkl3RTlWc3hnWjB1OU5yZHF4ck1Gc1hZeXR4SV9qWUF2dFh2ZnRudWRoZ3RwWHdfUGs1dEQ5ZlNwUlVtSjQxVmRScEp0OUFQVHgyaTlYRUs3SkdTazc1WkllOFk1Q3ZzYUxHZ1lRZll3bjJCUERNc09ETUcyMktXaGJGQTZQMGludnV1NWpTLTNoWHRFd2xuYk9sTTV1TGpGTDgxWHA2RVRFQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWVhdjJYcFA2UXRoRkl3RTlWc3hnWjB1OU5yZHF4ck1Gc1hZeXR4SV9qWUF2dFh2ZnRudWRoZ3RwWHdfUGs1dEQ5ZlNwUlVtSjQxVmRScEp0OUFQVHgyaTlYRUs3SkdTazc1WkllOFk1Q3ZzYUxHZ1lRZll3bjJCUERNc09ETUcyMktXaGJGQTZQMGludnV1NWpTLTNoWHRFd2xuYk9sTTV1TG",
-  "date": "2026-12-10T17:17:00.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "e3a9c357d84bf632",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "GridAI Power’s (NASDAQ: GRDX) Pronghorn Acquisition Opens a New Route Into the AI Data Center Energy Market - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYy1pMHhmUVpZSkpXbHliY3JTTTM0cVJBZGpiNU9oQXpoZWtRU2doMFViYXlLNnlsRFM0b3ZjZUdEWkVmZk5QdTZjdXF0Y3BQOTQwSTd4WC1CdTZyUS1WT1N3aU5TcVNZbW9NQXdaWENrdnpDWUowNVFPMms3M0pVdG1BaEFrN0QyOFJ5TzB0S3dMamlxMTJXbGVadzRGUkkzMjBUaGppWlY5S1lTSnN2bTBfTklHcU9hdGhLWU9Ed1hTb29iZ1JPb3k1cG0yamdXV3pzWjBxUVhKeE8tZ1NkaWlOaTBmaHktUVBXX1JtdnRTbEJMNUJVYlVR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYy1pMHhmUVpZSkpXbHliY3JTTTM0cVJBZGpiNU9oQXpoZWtRU2doMFViYXlLNnlsRFM0b3ZjZUdEWkVmZk5QdTZjdXF0Y3BQOTQwSTd4WC1CdTZyUS1WT1N3aU5TcVNZbW9NQXdaWENrdnpDWUowNVFPMms3M0pVdG1BaEFrN0QyOFJ5TzB0S3dMamlxMTJXbGVadzRGUkkzMjBUaGppWlY5S1",
-  "date": "2026-12-10T17:16:22.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "ed9126577a51b810",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "GridAI Power Corp. (GRDX) Completes Pronghorn Acquisition - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFdOcjRpc1laN255bnBEaGM3c2dDUGwwWVpBQzZDTERnQjh5Yl9COUl4YzhJbzB5dlNjN3F3RHphYm5GWVZpZnl3M2RDMWxWR1YxZk9kREdqQXNtdURleDFXQjhTRkVDMElpTG5uZzFDYmlGT19Xd0tqNTAtcnF6d0l0NG13YkVpSVp3ZmpIcHRCZXYwTllhOGFpc0stLUtHWXRHc0VNQ0Rwd0FkazdaTnkxek9BcHM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxONFdOcjRpc1laN255bnBEaGM3c2dDUGwwWVpBQzZDTERnQjh5Yl9COUl4YzhJbzB5dlNjN3F3RHphYm5GWVZpZnl3M2RDMWxWR1YxZk9kREdqQXNtdURleDFXQjhTRkVDMElpTG5uZzFDYmlGT19Xd0tqNTAtcnF6d0l0NG13YkVpSVp3ZmpIcHRCZXYwTllhOGFpc0stLUtHWXRHc0VNQ0Rwd0",
-  "date": "2026-12-10T17:16:22.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "1441498e4e847c5d",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "כנרת סמיט חג'ג' - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUc0LXQ5U0ZwbkU5SC1YcTVaTGVUUGRZY1FvekhSbHZ1N0N5YzZUNzZwWDVTTXBOZUsyaXhhZXNld1gweGxsYlR3aENkSWhXNkx4ZG1ST1NteHQ2MTNrTXFHWXZVXzg4eVA0TmlHSmFaS1lvcEQ5T0lJcklIRnJBZ0lqN3pPV2tPSnEzcWJhV0VDLXdSTjd2RHBOVkdBS1Rxckl1RVRB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUc0LXQ5U0ZwbkU5SC1YcTVaTGVUUGRZY1FvekhSbHZ1N0N5YzZUNzZwWDVTTXBOZUsyaXhhZXNld1gweGxsYlR3aENkSWhXNkx4ZG1ST1NteHQ2MTNrTXFHWXZVXzg4eVA0TmlHSmFaS1lvcEQ5T0lJcklIRnJBZ0lqN3pPV2tPSnEzcWJhV0VDLXdSTjd2RHBOVkdBS1Rxckl1RVRB?oc=5\"",
-  "date": "2026-12-10T17:13:55.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "aec53f63400ce19b",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "משה דהן - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05X29hYmNUMDk2WWNFMElJS1ZjamJhZk9NQ3hPYndnZ2NpTGFEZHlKSWpCZmxBemdIcUltUE5KdkpZYU42Vy1MOTZOMWxZdC1fXzQ1RDY3WmRBMF9Ya0RlRFRPVjF1NzJhU3U2Q2QyeEVXaTlsSHlaWk9R?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE05X29hYmNUMDk2WWNFMElJS1ZjamJhZk9NQ3hPYndnZ2NpTGFEZHlKSWpCZmxBemdIcUltUE5KdkpZYU42Vy1MOTZOMWxZdC1fXzQ1RDY3WmRBMF9Ya0RlRFRPVjF1NzJhU3U2Q2QyeEVXaTlsSHlaWk9R?oc=5\" target=\"_blank\">משה דהן</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
-  "date": "2026-12-10T17:13:55.000Z",
-  "fetched": "2026-12-10T19:33:12.015Z",
-  "fromCloud": "2026-12-10T1933.json"
- },
- {
-  "id": "46f845e50af18cc0",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "ההבדל בין ממשלת נתניהו לממשלה החדשה מתמצה במילה אחת: אחריות - פוליטי - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVElFbEtGQzlDM2ZSMWN5enl2Z01IZmVnNkdONFhNeFRWNW5Rc2NkTy1IZkZEQllMbXhtNkw5R1VDSk9STFQ5bVNERXBERkgyQlMzTnBtbHlhdTF2UldpZ3BzWmwxc1g4T2Qxb05tb1hqNW1fU0NQUWVJSjVEblljUTctdnQ4WHZ3X2stcGtnRloyc2dPOURldk5YbTdLZlMyVUVhLVlIcGpiWkU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVElFbEtGQzlDM2ZSMWN5enl2Z01IZmVnNkdONFhNeFRWNW5Rc2NkTy1IZkZEQllMbXhtNkw5R1VDSk9STFQ5bVNERXBERkgyQlMzTnBtbHlhdTF2UldpZ3BzWmwxc1g4T2Qxb05tb1hqNW1fU0NQUWVJSjVEblljUTctdnQ4WHZ3X2stcGtnRloyc2dPOURldk5YbTdLZlMyVUVhLVlIcGpiWk",
-  "date": "2026-12-10T17:13:00.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "893a7992230790df",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - CoastalSouth Bancshares, Inc. (0001297107) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526492920/0001193125-26-492920-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-492920 <b>Size:</b> 236 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-10T17:12:14.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "04affa26c6215d04",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt? - TIKR.com",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnpTX3hwaVFGNjA0aXJGQzk0Z1IzZEtPYXhfWjhQRkQ1OXRLSzA1SmlyWkZaUGMybVc3TUxHNjNPRmNMSzdKY19WYXN4MU5TZ2ZFYjAwR3RCZEg2U2hGaklYbFlfXzV2VWo1cU1EM09SX0RiVGNrZ1RsVUVIWmVCZjZtajhTY0lUdlBIeFFONlFFNnN2Wnc0ZThWMXhxNlljUXUtVHJyVTh4dVJ3bndhTS03RDREVE1iTFp2X3gtTEROV00?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnpTX3hwaVFGNjA0aXJGQzk0Z1IzZEtPYXhfWjhQRkQ1OXRLSzA1SmlyWkZaUGMybVc3TUxHNjNPRmNMSzdKY19WYXN4MU5TZ2ZFYjAwR3RCZEg2U2hGaklYbFlfXzV2VWo1cU1EM09SX0RiVGNrZ1RsVUVIWmVCZjZtajhTY0lUdlBIeFFONlFFNnN2Wnc0ZThWMXhxNlljUXUtVHJyVTh4dV",
-  "date": "2026-12-10T17:10:25.000Z",
-  "fetched": "2026-12-10T18:33:19.730Z",
-  "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "d964f56a0aa351a0",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "עם פרסומת שנשלפה מהבוידעם, ביטוח 9 שוב קוטפת את הפרסומת האהובה ביותר",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567054#utm_source=RSS",
-  "summary": "הפרסומת הזכורה ביותר שייכת, שבוע שלישי ברציפות, לבנק הפועלים, למרות שירדה מהאוויר כבר ביום ב' שעבר, כך עולה מדירוג הפרסומות הזכורות והאהובות של גלובס וגיאוקרטוגרפיה &#8226; על רקע הצפת הברייק בפרסומות לרכב שאינן נכנסות לדירוג, בולטת ההצלחה של BYD",
-  "date": "2026-12-10T17:09:00.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "4d019922bf4569c1",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "בדיקה: הריבית שהבנקים לוקחים לכם על הפלוס והמינוס - והבנק שמנצח - אייס",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01cVcwSkdJanE0dUpYT2F6RGlkaHhTLS1MRE80SXM3U3Jidkw2YW9FTHRBVFRINHJsbjNVNmNYNnJVc3NCNlJGM2l0cmtsaUJ4dUlYbGtqUW5vNWpFWVdr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE01cVcwSkdJanE0dUpYT2F6RGlkaHhTLS1MRE80SXM3U3Jidkw2YW9FTHRBVFRINHJsbjNVNmNYNnJVc3NCNlJGM2l0cmtsaUJ4dUlYbGtqUW5vNWpFWVdr?oc=5\" target=\"_blank\">בדיקה: הריבית שהבנקים לוקחים לכם על הפלוס והמינוס - והבנק שמנצח</a>&nbsp;&nbsp;",
-  "date": "2026-12-10T17:08:27.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
- },
- {
-  "id": "300563749842ead6",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ביטוח סיעודי, קריפטו, פרוטקשן ובירוקרטיה ללהט\"ב: ההבטחות הפיננסיות בהסכמים הקואליציוניים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNTBfbE55VUJ3bUhWX3FkMWV6V0RDUURBZ2dIR1ctbjR6X1MyakNPdDJ6S2ZnTTJwQXNFbU1xbnNWNkpzY3Bybk1VbXlSS0xic1J0N19uY3kyaWdJOTFEQ2RFWm5wTFRo?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNTBfbE55VUJ3bUhWX3FkMWV6V0RDUURBZ2dIR1ctbjR6X1MyakNPdDJ6S2ZnTTJwQXNFbU1xbnNWNkpzY3Bybk1VbXlSS0xic1J0N19uY3kyaWdJOTFEQ2RFWm5wTFRo?oc=5\" target=\"_blank\">ביטוח סיעודי, קריפטו, פרוטקשן ובירוקרטיה ללהט\"ב: ההבטחות הפיננסיות ",
-  "date": "2026-12-10T17:04:00.000Z",
-  "fetched": "2026-12-10T17:33:19.230Z",
-  "fromCloud": "2026-12-10T1733.json"
  }
 ]
