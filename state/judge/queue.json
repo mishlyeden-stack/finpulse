@@ -1,5 +1,93 @@
 [
  {
+  "id": "1b833bf68fcb40ab",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FRANKLIN ELECTRIC CO INC (0000038725) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/38725/000003872526000078/0000038725-26-000078-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0000038725-26-000078 <b>Size:</b> 171 KB <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-11T13:00:53.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "eedf9107a4fb8a33",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - TRIO-TECH INTERNATIONAL (0000732026) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/732026/000143774926039431/0001437749-26-039431-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001437749-26-039431 <b>Size:</b> 210 KB <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhib",
+  "date": "2026-12-11T12:54:48.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "9ee74e3366f18e84",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "150 ימים של חסד: המועד האחרון לאישור התקציב - 9 במאי - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uVXFZX01JOE9CcDUyUHctZWluaEFJVXJNNFNhQmlmYkhBWE1ZaHgxSjRUM0txT1Baa3h2ZUZQemRmOFUzUkppWXg3R2hWdmUteWFuaHJGalhhQ19EdzZNWnNJTVdRVmZq?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uVXFZX01JOE9CcDUyUHctZWluaEFJVXJNNFNhQmlmYkhBWE1ZaHgxSjRUM0txT1Baa3h2ZUZQemRmOFUzUkppWXg3R2hWdmUteWFuaHJGalhhQ19EdzZNWnNJTVdRVmZq?oc=5\" target=\"_blank\">150 ימים של חסד: המועד האחרון לאישור התקציב - 9 במאי</a>&nbsp;&nbsp",
+  "date": "2026-12-11T12:42:00.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "3b9b1310ff263838",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+  "link": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+  "summary": "<p data-block-key=\"7hylm\">Signed a PPA with Google last year</p>",
+  "date": "2026-12-11T12:41:01.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "477ea8c21e995799",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Guy Pearce and Danny Boyle talk new film ‘Ink’ about acquisition of ‘The Sun’ newspaper - WIVB News 4",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFFYX3VILXVlNzhOSWs2M0hkaTJrdk5Bbm43WmRWOG9zYnE0TEltMUZCR3VlaFNkYk5MX3ctNUQyS1JOcF9EamJpS0s4b1M2eWRKNFRSZU9EWUV3MTJ1ZFZNYVJ6YXRGdXZOaWpRS3pKNGdoVEN1b0d5NUJ4X3hZaElTRTVjN0JFdWwyam9nb2dTb3lnR0xkQkFXQ0dUUkR1SU1TZGRjam0tNS1GWXJFajEtb0FrZlU5RFFiRnAyQnBHUdIBxwFBVV95cUxQSmhJbWwzYjJZNnNJSFY0a3BmMDJRdjV0ZlVHaE96XzlLeXZNQTNEU0NWUDQ3UXVkT2F0OXc1YVFzVnBoR3REUU9fNHdXOVJWRzFad0Q4RWpUQW43a0lrTkZ1dmIxTGxZMExka3dvVHRicXNoa1lFbmJCUGJlWkdCTmZNR1VCVG9tOXNVRE9TNGtzMFF1UFVvUzAzdC1xei12Smdrbi1rMXRUZnptR01RT1ljdFdlT0ZKcXYwX0EyaWIzUkNVdkw4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFFYX3VILXVlNzhOSWs2M0hkaTJrdk5Bbm43WmRWOG9zYnE0TEltMUZCR3VlaFNkYk5MX3ctNUQyS1JOcF9EamJpS0s4b1M2eWRKNFRSZU9EWUV3MTJ1ZFZNYVJ6YXRGdXZOaWpRS3pKNGdoVEN1b0d5NUJ4X3hZaElTRTVjN0JFdWwyam9nb2dTb3lnR0xkQkFXQ0dUUkR1SU1TZGRjam0tNS",
+  "date": "2026-12-11T12:38:58.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "e6aafe1501998e65",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+  "link": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+  "summary": "<p data-block-key=\"6c637\">Will apply to facilities with a capacity of 15MW or more</p>",
+  "date": "2026-12-11T12:37:45.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "dba891579c2cbd25",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Jack in the Box names Tom Houdek as CFO, effective Jan. 11, 2027 - StreetInsider",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlpJcEM2S0FMTXRJWGlFazJyRW15NV8xcmRsdVdGNUxSdWJidUs4LVVHNTVxMVBWUmlrTFBqZGhrd2plblVnbnhMTF9VME0wMUQtYk1OdF8xQzVucmZVc2dwa2htUW4tZ2lnYUJhQmdHMENuX0pkTDRnVFNRcmtHWVF2dHlneTJGcXlqa1QwTHN2ZU9XNk43ZlZHcTk4UlJOczlsQXNMTGdGRXVpS2ZCOEdqYTZwMGptYWNKb3E5X0hLYWNwUUQ2MVZidw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlpJcEM2S0FMTXRJWGlFazJyRW15NV8xcmRsdVdGNUxSdWJidUs4LVVHNTVxMVBWUmlrTFBqZGhrd2plblVnbnhMTF9VME0wMUQtYk1OdF8xQzVucmZVc2dwa2htUW4tZ2lnYUJhQmdHMENuX0pkTDRnVFNRcmtHWVF2dHlneTJGcXlqa1QwTHN2ZU9XNk43ZlZHcTk4UlJOczlsQXNMTGdGRX",
+  "date": "2026-12-11T12:32:19.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
+  "id": "b2788acb7ad1ac4d",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "צפי לעליות בפתיחת המסחר בוול סטריט; הנפט בשפל של 4 חודשים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567145#utm_source=RSS",
+  "summary": "החוזים העתידיים נסחרים בעליות &#8226; זאת לאחר שאתמול וול סטריט ננעלה בירידות חדות בשל חששות המימון של תשתיות ה-AI ונתוני האינפלציה בארה\"ב &#8226; הנפט נסחר מתחת ל-85 דולר &#8226; הביטקוין יורד מתחת ל-50 אלף דולר &#8226; המסחר באסיה ננעל בירידות",
+  "date": "2026-12-11T12:31:00.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
   "id": "effe2ce9de17d640",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -22,6 +110,17 @@
   "fromCloud": "2026-12-11T1233.json"
  },
  {
+  "id": "3444c11c6060081a",
+  "source": "AV Network",
+  "group": "industry",
+  "title": "No Code Required: Neat Brings Agentic App Creation Across Its Device Fleet",
+  "link": "https://www.avnetwork.com/news/no-code-required-neat-brings-agentic-app-creation-across-its-device-fleet",
+  "summary": "Neat Studio combines agentic AI, Neat’s intelligent hardware capabilities, and centralized deployment through Neat Pulse.",
+  "date": "2026-12-11T12:30:00.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
   "id": "a9abec43bac28a1d",
   "source": "Calcalist Tech (Google News)",
   "group": "israel-press",
@@ -42,6 +141,17 @@
   "date": "2026-12-11T12:15:28.000Z",
   "fetched": "2026-12-11T12:33:12.168Z",
   "fromCloud": "2026-12-11T1233.json"
+ },
+ {
+  "id": "044d7d7d003add96",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Higher rates threaten $107B US private credit refinancing, default risk rises - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0lCNzFQSGQzdm9UNmp6bHlmQWZFM2pueGpZUjZKbllvekJmRzhxUkVGQzU4WU5jelMtYmhDdUVCbjFfdzJEX1lveXhQSDk0anQ3SHRzajJOLWRaMGpvRXlWN0JpTEVZRC1IU2g5emVwLU9GdnpXNG1FQUUtTjNSMktUZ29KSmhvTmstTWw1Mk1BLVJGX3Y5clRjYS1FaEF6SU5zbmZB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0lCNzFQSGQzdm9UNmp6bHlmQWZFM2pueGpZUjZKbllvekJmRzhxUkVGQzU4WU5jelMtYmhDdUVCbjFfdzJEX1lveXhQSDk0anQ3SHRzajJOLWRaMGpvRXlWN0JpTEVZRC1IU2g5emVwLU9GdnpXNG1FQUUtTjNSMktUZ29KSmhvTmstTWw1Mk1BLVJGX3Y5clRjYS1FaEF6SU5zbmZB?oc=5\"",
+  "date": "2026-12-11T12:14:04.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
  },
  {
   "id": "11547e8cb1c1f3e2",
@@ -152,6 +262,17 @@
   "date": "2026-12-11T12:03:29.000Z",
   "fetched": "2026-12-11T12:33:12.168Z",
   "fromCloud": "2026-12-11T1233.json"
+ },
+ {
+  "id": "48db8d27b2361bcc",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "What are your top investment tips for 2027?",
+  "link": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
+  "summary": "You flooded my inbox with great ideas — here are my favourites",
+  "date": "2026-12-11T12:00:02.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
  },
  {
   "id": "be12528e47e8d337",
@@ -396,6 +517,17 @@
   "fromCloud": "2026-12-11T1133.json"
  },
  {
+  "id": "79af396773561eea",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Virgin Hotels Collection names CCO and CFO - Boutique Hotel News",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1FtYjFPOUY0UC1VcndnOWxSVkRmQXhKNzQxRDdjVEY0ME9NZzRfMzN0dGdmV1Q4UkFaNEtUemR5ZzZqdGdZME5OSzJrMEVGandCMjlCNmM0YVB6SlNhSWMwaDJfSzB0RjZDTkRNaEhNeDJobzl4YVBJTVdlRlVad1Rn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1FtYjFPOUY0UC1VcndnOWxSVkRmQXhKNzQxRDdjVEY0ME9NZzRfMzN0dGdmV1Q4UkFaNEtUemR5ZzZqdGdZME5OSzJrMEVGandCMjlCNmM0YVB6SlNhSWMwaDJfSzB0RjZDTkRNaEhNeDJobzl4YVBJTVdlRlVad1Rn?oc=5\" target=\"_blank\">Virgin Hotels Collection names ",
+  "date": "2026-12-11T11:19:24.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
   "id": "59b2c1093db80c37",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -427,6 +559,17 @@
   "date": "2026-12-11T11:16:36.000Z",
   "fetched": "2026-12-11T11:33:11.372Z",
   "fromCloud": "2026-12-11T1133.json"
+ },
+ {
+  "id": "9e21e51b1e3bf1a3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "DCC Energy (LSE:DCC) Draws In Depth Ireland Probe Over Subsidiary Acquisition - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWtaaUZ3VUpJbUctbmhUOEZRN3EyZTlHTUk5OGtCaVpRaERjOC1WLTVzSFVNVlpxclhPb1I4THl4WEJkUW03VVg4dlB4YnVOSXFiUlNNUFpoOUdtUWFOb1paWXd5Z3l0bS01NC0xOFQ5ZkJ1ZE1ha1JiRlpmbjRsTVpoYkVJQmpI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWtaaUZ3VUpJbUctbmhUOEZRN3EyZTlHTUk5OGtCaVpRaERjOC1WLTVzSFVNVlpxclhPb1I4THl4WEJkUW03VVg4dlB4YnVOSXFiUlNNUFpoOUdtUWFOb1paWXd5Z3l0bS01NC0xOFQ5ZkJ1ZE1ha1JiRlpmbjRsTVpoYkVJQmpI?oc=5\" target=\"_blank\">DCC Energy (LSE:DCC) Dr",
+  "date": "2026-12-11T11:11:50.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
  },
  {
   "id": "671c97f5f5f67dc4",
@@ -2079,6 +2222,17 @@
   "fromCloud": "2026-12-11T0533.json"
  },
  {
+  "id": "1bbb0027d51b3827",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Majority of proposed data centres in Texas do not have customers",
+  "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+  "summary": "Revelation by state grid operator casts doubt over financial viability of projects at heart of AI boom",
+  "date": "2026-12-11T05:01:59.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
+ },
+ {
   "id": "084b5c5f93c9b2f6",
   "source": "Financial Times",
   "group": "global-press",
@@ -2528,6 +2682,17 @@
   "date": "2026-12-11T04:00:00.000Z",
   "fetched": "2026-12-11T09:03:12.904Z",
   "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "7d5d3ad3551be3d4",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "המחירים עולים, האינפלציה עשויה לרדת: ההפתעה שמחכה לישראלים ביום ראשון | אריאל פייגלין - מעריב",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z3NaMUktY2stdG1nT0dVYzJGa0w0V0xZVFZRQkRBQTVzWWU2aFA0T2dYWDFoaS1HNWw0QWpqaXZwT3drSXVNUWZtV2ZneGJfM0FMNE1nQ2VRTndBXzY2Q1hPU2JtUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z3NaMUktY2stdG1nT0dVYzJGa0w0V0xZVFZRQkRBQTVzWWU2aFA0T2dYWDFoaS1HNWw0QWpqaXZwT3drSXVNUWZtV2ZneGJfM0FMNE1nQ2VRTndBXzY2Q1hPU2JtUQ?oc=5\" target=\"_blank\">המחירים עולים, האינפלציה עשויה לרדת: ההפתעה שמחכה לישראלים ביום ראשון",
+  "date": "2026-12-11T04:00:00.000Z",
+  "fetched": "2026-12-11T13:03:13.042Z",
+  "fromCloud": "2026-12-11T1303.json"
  },
  {
   "id": "afbfc44e32eb4608",
@@ -7335,82 +7500,5 @@
   "date": "2026-12-10T13:06:00.000Z",
   "fetched": "2026-12-10T14:33:16.755Z",
   "fromCloud": "2026-12-10T1433.json"
- },
- {
-  "id": "6ff69dab3153ce55",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "Angler - calcalistech.com",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jZktVQm90ZEJnaXEwNTBxVnNPVGIxZVJnX201WlExajg2SU1XQnJyamhDX3k4UXpJeFdzVnFFSGh6U0xnWHBQUjJ6M2htYlhLSnc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jZktVQm90ZEJnaXEwNTBxVnNPVGIxZVJnX201WlExajg2SU1XQnJyamhDX3k4UXpJeFdzVnFFSGh6U0xnWHBQUjJ6M2htYlhLSnc?oc=5\" target=\"_blank\">Angler</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
-  "date": "2026-12-10T13:03:18.000Z",
-  "fetched": "2026-12-10T14:33:16.755Z",
-  "fromCloud": "2026-12-10T1433.json"
- },
- {
-  "id": "8e3b9b9ad6ec7770",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Epicrispr Biotechnologies and Rainier Acquisition - GlobeNewswire",
-  "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPR2ZQaWNBdWdyY3FPckQyVXhUeW95Z2txR1k2Mk9DOEY4QmI3UnBmbmVLeXNYYjBGajFqMHRHRzhucWdDY19aVzlTY0ZOaEFPSmoxdmFEOHFMTFZCTFZjamxtRi1EQXdVWFRUX1NJNjR2R3lNZ1QyakRmbW9aVWZ0dWJvRWN3OHhWTXlXaGtxYUxFdFJEZC1CdWFyRS11UmFkT0dfbkE4VGhUYWxUS3dpQ1cxWnVWbUxhcWIzUkdjX01wV2RocDdZdG8zbm1LTFhNcEtRQUxmcmExQVBVQnVnMW1HZmc0RHV0VER6N0FCM2Y1a0FjMUhrSi10UWloUzhRTFN0Um5HUU5hcVEteEVxbnpWTHB0QnRjVXRXYWhPbFFXQ2ZyQlhYdzIzeDlGdkplM1NFaGVUUVROTDdPdkk2MExGODRYclBGMGswWXpuQWt6ODdoTUJkR2FB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxPR2ZQaWNBdWdyY3FPckQyVXhUeW95Z2txR1k2Mk9DOEY4QmI3UnBmbmVLeXNYYjBGajFqMHRHRzhucWdDY19aVzlTY0ZOaEFPSmoxdmFEOHFMTFZCTFZjamxtRi1EQXdVWFRUX1NJNjR2R3lNZ1QyakRmbW9aVWZ0dWJvRWN3OHhWTXlXaGtxYUxFdFJEZC1CdWFyRS11UmFkT0dfbkE4VGhUYW",
-  "date": "2026-12-10T13:00:00.000Z",
-  "fetched": "2026-12-10T15:33:15.473Z",
-  "fromCloud": "2026-12-10T1533.json"
- },
- {
-  "id": "89ec36eba530097b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מירב ארד - כל הכתבות והמידע הקשורים למירב ארד - עמוד 335 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YbU01Zi1kYi1vMVJ3a0l1WmJ5bjNfanRqREpOa2tnSEU5OFdhVjdPNmF0VnU3ZGZjUmFxT2ZCalNsZFVkNlZQTDFTUEVOdjUzNXR3cnlNU21yN2RXd19EQ2x4Uy0zUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YbU01Zi1kYi1vMVJ3a0l1WmJ5bjNfanRqREpOa2tnSEU5OFdhVjdPNmF0VnU3ZGZjUmFxT2ZCalNsZFVkNlZQTDFTUEVOdjUzNXR3cnlNU21yN2RXd19EQ2x4Uy0zUQ?oc=5\" target=\"_blank\">מירב ארד - כל הכתבות והמידע הקשורים למירב ארד - עמוד 335</a>&nbsp;&nb",
-  "date": "2026-12-10T12:58:30.000Z",
-  "fetched": "2026-12-11T11:03:22.130Z",
-  "fromCloud": "2026-12-11T1103.json"
- },
- {
-  "id": "d8f21ed5c61737a8",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "איזה תואר ישרוד? זו השאלה הלא נכונה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12SG1XbjVNY0NIRVpRaGtNemRudFRXd1BwMkY5OVJqdFhydDVFeVBLT0pyVmpXUHdiTmp4Q0FGSV9JTVJKUEhJcmhiS0c5Z05fYkdIX0E5cGxxM0psXzRheHE4NlFlVEJS?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE12SG1XbjVNY0NIRVpRaGtNemRudFRXd1BwMkY5OVJqdFhydDVFeVBLT0pyVmpXUHdiTmp4Q0FGSV9JTVJKUEhJcmhiS0c5Z05fYkdIX0E5cGxxM0psXzRheHE4NlFlVEJS?oc=5\" target=\"_blank\">איזה תואר ישרוד? זו השאלה הלא נכונה</a>&nbsp;&nbsp;<font color=\"#6f",
-  "date": "2026-12-10T12:55:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "0afd7d538046a906",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "כמה הפסיד ג'נסן הואנג בגלל הרומן עם המרגלת הסינית? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLTTFaSHp2R0U2RThVUExYOXNlanUxQ2R3WTlibWd0ZnlIdzB4VmdkWVJOdVR5TUZ5dmZIcjFfUllqNzRIZHhIMFdFVXVKZkZrcU1nRU9Gd1R5MnVLTUF3YmlDRG9zYlBIMXZ2QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBLTTFaSHp2R0U2RThVUExYOXNlanUxQ2R3WTlibWd0ZnlIdzB4VmdkWVJOdVR5TUZ5dmZIcjFfUllqNzRIZHhIMFdFVXVKZkZrcU1nRU9Gd1R5MnVLTUF3YmlDRG9zYlBIMXZ2QQ?oc=5\" target=\"_blank\">כמה הפסיד ג'נסן הואנג בגלל הרומן עם המרגלת הסינית?</a>&nbsp;&",
-  "date": "2026-12-10T12:45:00.000Z",
-  "fetched": "2026-12-10T15:03:12.412Z",
-  "fromCloud": "2026-12-10T1503.json"
- },
- {
-  "id": "d26bbb20e0b2fd05",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "דרמה בתמ\"א 38: ביטול עסקאות וחילוט ערבויות בשל עיכוב במסירה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xNzVDMVhoU2gyRVlYVzEyMEIxQUx0ZFg5U0t2QUJtRk1pdkFJQ2tlRjI2UEJNTTk1ZGpfcjFxc1ZkUkZXXzZRcWJNeDJmdzYwcnZHVFdvMURKQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xNzVDMVhoU2gyRVlYVzEyMEIxQUx0ZFg5U0t2QUJtRk1pdkFJQ2tlRjI2UEJNTTk1ZGpfcjFxc1ZkUkZXXzZRcWJNeDJmdzYwcnZHVFdvMURKQQ?oc=5\" target=\"_blank\">דרמה בתמ\"א 38: ביטול עסקאות וחילוט ערבויות בשל עיכוב במסירה</a>&nbsp;&nbsp;<font colo",
-  "date": "2026-12-10T12:44:00.000Z",
-  "fetched": "2026-12-11T12:33:12.168Z",
-  "fromCloud": "2026-12-11T1233.json"
- },
- {
-  "id": "b5062f19988370c7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ming Yang Smart Energy Group Terminates Share & Cash Acquisition Of 100% Equity Of Uniwatt - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQWdTMzgwc21FWGU0bVRVdjk2Xy1VZUFqaFFrLWZmdFhNSzlnellORndic3RwZEh2QWhReHBvWkEzR3hkRzdKV3ZDQlp0RmJlbjJwUXRydHBjendFaUlVaDRfbno5QmdIcko1bU96WEZ1Ny1vWS1vSF9OSFV1emI0dHZET2dEUVVfcXRJdkpIc3lwR2JyYmJRQlo1d2NGQ2dSVmVQaG1ueDVtdTU3SHpnQUY4eDlWMDhJdzg2T2M3N0RQTjM0NzNzQ2FJUEZjQ2RRVjhLVk1qY2M1TEJNb2dnRmltREdfQ2Ixelk3Rg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQWdTMzgwc21FWGU0bVRVdjk2Xy1VZUFqaFFrLWZmdFhNSzlnellORndic3RwZEh2QWhReHBvWkEzR3hkRzdKV3ZDQlp0RmJlbjJwUXRydHBjendFaUlVaDRfbno5QmdIcko1bU96WEZ1Ny1vWS1vSF9OSFV1emI0dHZET2dEUVVfcXRJdkpIc3lwR2JyYmJRQlo1d2NGQ2dSVmVQaG1ueDVtdT",
-  "date": "2026-12-10T12:37:02.000Z",
-  "fetched": "2026-12-10T15:03:12.412Z",
-  "fromCloud": "2026-12-10T1503.json"
  }
 ]
