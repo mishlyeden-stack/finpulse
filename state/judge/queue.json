@@ -1,5 +1,82 @@
 [
  {
+  "id": "6f1904e0b12fb677",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Ryanair reveals data breach affecting 500,000 customers",
+  "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+  "summary": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
+  "date": "2026-12-11T19:55:42.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "fff7d40d2fec3a6d",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K/A - Federal Home Loan Bank of Indianapolis (0001331754) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000246/0001331754-26-000246-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001331754-26-000246 <b>Size:</b> 139 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-11T19:52:25.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "4665a61cd6a75c41",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מטא מזנקת 5% אחרי שג'יי פי מורגן בחרה בה למניה מועדפת ל-2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdmx3U0ttMFd4bmFjVkRfZEhKZU5jZ2EyUmZSNFZsZ0ZLeGVvaTdFYm5lWUxlME1fV0xMQzl5VjBULVdlOUdqYzVub1dpSjNkTjVPOHQ2WnJVSU5ORDFLVjFsY2I3YWwwdEFleE9QQVc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdmx3U0ttMFd4bmFjVkRfZEhKZU5jZ2EyUmZSNFZsZ0ZLeGVvaTdFYm5lWUxlME1fV0xMQzl5VjBULVdlOUdqYzVub1dpSjNkTjVPOHQ2WnJVSU5ORDFLVjFsY2I3YWwwdEFleE9QQVc?oc=5\" target=\"_blank\">מטא מזנקת 5% אחרי שג'יי פי מורגן בחרה בה למניה מועדפת ל-",
+  "date": "2026-12-11T19:45:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "72e9315627412b74",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVFjVnFoeURYeGVWUzA1U0VtZHZvYXdyN2RuYU55X0Q4RHg2bWVYR2tsVkxsb0F0TDA1S1RZb3JsM1ZqbmFrU0hCVi1CaHQwLUdWSWxSOTVQYlYtVUo1Z0NyR21tdzM0U3BKZ2xCbXhLMnBIN1YyUjJpNVdLZjR2TXU5WEhscWgzMVlRNjJWT0xMUEtiRXZVOHh1WERnVXNBUTRybmNmN2I?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVFjVnFoeURYeGVWUzA1U0VtZHZvYXdyN2RuYU55X0Q4RHg2bWVYR2tsVkxsb0F0TDA1S1RZb3JsM1ZqbmFrU0hCVi1CaHQwLUdWSWxSOTVQYlYtVUo1Z0NyR21tdzM0U3BKZ2xCbXhLMnBIN1YyUjJpNVdLZjR2TXU5WEhscWgzMVlRNjJWT0xMUEtiRXZVOHh1WERnVXNBUTRybmNmN2I?oc",
+  "date": "2026-12-11T19:43:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "45da4460e68f45f0",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NexPoint Capital, Inc. (0001588272) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1588272/000119312526494284/0001193125-26-494284-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001193125-26-494284 <b>Size:</b> 282 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-11T19:40:27.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "9111fbf026752d85",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מיקרון עולה 7% אחרי שהחלה לשלוח דגימות זיכרון לרכבים אוטונומיים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85OElkU3hXMzk2OVNqWmJtb0M3WEFRY1FvbGJSWkdfNjI0RTRIaXE1LUQzQkpic0E4Q1dCZERqQlpxb0drUVNkcGZTT29aejRkYmNFSmxVRUh2dFQ0aFlLMldTa1J2RTZfd0ZJX25RSVQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE85OElkU3hXMzk2OVNqWmJtb0M3WEFRY1FvbGJSWkdfNjI0RTRIaXE1LUQzQkpic0E4Q1dCZERqQlpxb0drUVNkcGZTT29aejRkYmNFSmxVRUh2dFQ0aFlLMldTa1J2RTZfd0ZJX25RSVQ?oc=5\" target=\"_blank\">מיקרון עולה 7% אחרי שהחלה לשלוח דגימות זיכרון לרכבים אוט",
+  "date": "2026-12-11T19:40:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
+  "id": "d82a3c3f00c808e1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Federal Acquisition Debate Pits Regulatory Reform Against Cultural Change - MeriTalk",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEM4eEk5NEhETnZjYTlrZTM2WjM3NllQMlpOZ25mZEY5ZDFud2RNdXhac3plZFhRZGN6MXFiQlI2QjlfTWNrcWh2QjlQbUZySVNrcU5mZ1FWVmQyUlZwWG9reHQ1RkttMnlwNmdBcHRvOFhiSVlFeEZZVlY3UXBDeHRjWlVnNUtkejZEU2VJemZINjFjUUtyTzRYS2xsb3BTVXlTZ0h6U2xhQW1T?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEM4eEk5NEhETnZjYTlrZTM2WjM3NllQMlpOZ25mZEY5ZDFud2RNdXhac3plZFhRZGN6MXFiQlI2QjlfTWNrcWh2QjlQbUZySVNrcU5mZ1FWVmQyUlZwWG9reHQ1RkttMnlwNmdBcHRvOFhiSVlFeEZZVlY3UXBDeHRjWlVnNUtkejZEU2VJemZINjFjUUtyTzRYS2xsb3BTVXlTZ0h6U2xhQW",
+  "date": "2026-12-11T19:34:37.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
   "id": "8f4bf04aab985a08",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -11,6 +88,17 @@
   "fromCloud": "2026-12-11T1933.json"
  },
  {
+  "id": "f3934340577dd40e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Singer Industrial Adds Southern Hose & Gasket for 4th Deal of 2026 - National Association of Wholesaler-Distributors",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEhYNHhlTlNHQUV0d3NpVHU0OUpra0dRMG9VTU5qaVh5dXI4Z0NmYklSbjRKQVF0OTU0b2g4MndUbHBsSDlmdzQ1TG0xV0tQUU5WT0JjNU5ZYnRQRVItc0hOU1czVWJLRkVvUjVPVmpDUXpNODFGekdtR1U1SFVsbkh4TE9pSHoyelNRempuV3hXYWFlOTQ5MVdB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEhYNHhlTlNHQUV0d3NpVHU0OUpra0dRMG9VTU5qaVh5dXI4Z0NmYklSbjRKQVF0OTU0b2g4MndUbHBsSDlmdzQ1TG0xV0tQUU5WT0JjNU5ZYnRQRVItc0hOU1czVWJLRkVvUjVPVmpDUXpNODFGekdtR1U1SFVsbkh4TE9pSHoyelNRempuV3hXYWFlOTQ5MVdB?oc=5\" target=\"_blank\"",
+  "date": "2026-12-11T19:21:12.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
   "id": "42f3113340cdfcdc",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -20,6 +108,17 @@
   "date": "2026-12-11T19:15:42.000Z",
   "fetched": "2026-12-11T19:33:15.191Z",
   "fromCloud": "2026-12-11T1933.json"
+ },
+ {
+  "id": "451d2b1d2ad16b74",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מירי רגב פיטרה אותה, עכשיו היא מחליפה אותה: קרן טרנר חוזרת למשרד התחבורה - כאן 11",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2SGtQN0lnT1JUbU9GVGhiWE9tSTAxRkx1YjJaMTM4elZVVXBGZ1BsamVnYTJQUGlqczltQW1hTTI3SUlIeFY4MVk2ajg2M2Y2YWNUUEpoYmV6YlVpZHAzd2NTQzZSXzVOOGtLQzZYbmFlb0lwRlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB2SGtQN0lnT1JUbU9GVGhiWE9tSTAxRkx1YjJaMTM4elZVVXBGZ1BsamVnYTJQUGlqczltQW1hTTI3SUlIeFY4MVk2ajg2M2Y2YWNUUEpoYmV6YlVpZHAzd2NTQzZSXzVOOGtLQzZYbmFlb0lwRlE?oc=5\" target=\"_blank\">מירי רגב פיטרה אותה, עכשיו היא מחליפה אותה: קרן ",
+  "date": "2026-12-11T19:15:41.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "6b7f8613601b5adf",
@@ -152,6 +251,17 @@
   "date": "2026-12-11T18:07:03.000Z",
   "fetched": "2026-12-11T19:33:15.191Z",
   "fromCloud": "2026-12-11T1933.json"
+ },
+ {
+  "id": "47f8cc3a6bf6713e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איילון 25/75 - ביזפורטל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZM0hBZXphMDdURXVoWm9aSG5zY29xR0FGTFp4bzRPMTJTZmpVQVRtZGJ1N0dQTHRWamZQYWVpQ0JwSmJWTjJ6QmtlN2lUVmNGbkVPY0U3aHcyNWhFM1FVSFRuOEFJRW1DcXV2QkxFajg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBZM0hBZXphMDdURXVoWm9aSG5zY29xR0FGTFp4bzRPMTJTZmpVQVRtZGJ1N0dQTHRWamZQYWVpQ0JwSmJWTjJ6QmtlN2lUVmNGbkVPY0U3aHcyNWhFM1FVSFRuOEFJRW1DcXV2QkxFajg?oc=5\" target=\"_blank\">איילון 25/75 - ביזפורטל</a>&nbsp;&nbsp;<font color=\"#6f6",
+  "date": "2026-12-11T18:07:01.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "a5e2a9b29d06e48d",
@@ -383,6 +493,17 @@
   "date": "2026-12-11T17:39:56.000Z",
   "fetched": "2026-12-11T18:03:13.550Z",
   "fromCloud": "2026-12-11T1803.json"
+ },
+ {
+  "id": "bf9acde90b8671a2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "OceanaGold Closes Acquisition of Ausgold on December 11, 2026 - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVhKbmh1RTJTM01JU3Y0djQzdWFmTWNHX0I1XzBmeFB6d0VwdnFzOF9kY1hRMXo3NUlUa1pRLUxyNTF0NDNIOWJWbmFWLV8yazdleEVXenp2YUQ5QmR0QTFaOWZhQ21oeWpjZHVIaVRRekktcUlUSmNDb0xhdGtlY1ZFVmhUVWdxN0pwRGpqbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVhKbmh1RTJTM01JU3Y0djQzdWFmTWNHX0I1XzBmeFB6d0VwdnFzOF9kY1hRMXo3NUlUa1pRLUxyNTF0NDNIOWJWbmFWLV8yazdleEVXenp2YUQ5QmR0QTFaOWZhQ21oeWpjZHVIaVRRekktcUlUSmNDb0xhdGtlY1ZFVmhUVWdxN0pwRGpqbw?oc=5\" target=\"_blank\">OceanaGold Cl",
+  "date": "2026-12-11T17:39:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "f5a565da0b963ffa",
@@ -726,6 +847,17 @@
   "fromCloud": "2026-12-11T1633.json"
  },
  {
+  "id": "3a3037510ed5a32d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Steris closes $2.1B acquisition of New Kensington-based Xodus Medical - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlFSdDYtSVRpS1ZicHJScFFTN0pTbkstTzMtQkpOcjR3VVlFU1N2X3FiNXZIYlJkZmJKMkNoWmZmWERBbEFTYUplWHZZdE9YOEZEdXVLOHUtckN0X3VaQXB3VUZucmJPVkdfd2lEMGU2cnlUZUg4UGV4djRaVjJoTHh2Rm9lSXlSc0hFNmg5U1dWNUZCcExzLS1n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlFSdDYtSVRpS1ZicHJScFFTN0pTbkstTzMtQkpOcjR3VVlFU1N2X3FiNXZIYlJkZmJKMkNoWmZmWERBbEFTYUplWHZZdE9YOEZEdXVLOHUtckN0X3VaQXB3VUZucmJPVkdfd2lEMGU2cnlUZUg4UGV4djRaVjJoTHh2Rm9lSXlSc0hFNmg5U1dWNUZCcExzLS1n?oc=5\" target=\"_blank\"",
+  "date": "2026-12-11T16:25:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
   "id": "4c98ae2071166425",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -955,6 +1087,17 @@
   "date": "2026-12-11T15:53:41.000Z",
   "fetched": "2026-12-11T16:03:12.751Z",
   "fromCloud": "2026-12-11T1603.json"
+ },
+ {
+  "id": "f76ca3e826ff847a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of SPACCircle Acquisition Corp. – BOATS:SCQC - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0k4LTRRWUZHMl9BSG1GTWd0Y2ItYUxnYUpFMTYyMURnblNmd2VSaXQ3WUpsNVNHQmNtb0p3TDl1cGM2c09iY0tmZnNWS1d4Uk92blB5ZTEzckEtWWlCQnBVTXhETUx2X01PX0pqdmtRRmFBbGszdUlLdjBFZ0pSdXJKc1A1TWI2UGZaQ19PWGV0bjlnOUNpM2NCSTFseDBhT1FoTE9oZ2E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0k4LTRRWUZHMl9BSG1GTWd0Y2ItYUxnYUpFMTYyMURnblNmd2VSaXQ3WUpsNVNHQmNtb0p3TDl1cGM2c09iY0tmZnNWS1d4Uk92blB5ZTEzckEtWWlCQnBVTXhETUx2X01PX0pqdmtRRmFBbGszdUlLdjBFZ0pSdXJKc1A1TWI2UGZaQ19PWGV0bjlnOUNpM2NCSTFseDBhT1FoTE9oZ2E?oc",
+  "date": "2026-12-11T15:52:39.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "93bce31d6a676f3a",
@@ -1274,6 +1417,17 @@
   "date": "2026-12-11T15:17:47.000Z",
   "fetched": "2026-12-11T15:33:14.707Z",
   "fromCloud": "2026-12-11T1533.json"
+ },
+ {
+  "id": "2120c2bc4b3e494e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "יורש העצר הסעודי מוותר על פסגת ה-G20 בגלל מתקפות החות'ים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LUdDT3RmelRFeGR6MlR6Y2M3MkpURmdYYzJFZXFpTGt6YXJ1aWc1c0YtSG9fYndQcXk1eXZ5ZUZpMFVOTlQ3cTRrQ1dmTElYaXdfR1FpajZScU01V1BBOEltd3VnRmhyUXJpOExna1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LUdDT3RmelRFeGR6MlR6Y2M3MkpURmdYYzJFZXFpTGt6YXJ1aWc1c0YtSG9fYndQcXk1eXZ5ZUZpMFVOTlQ3cTRrQ1dmTElYaXdfR1FpajZScU01V1BBOEltd3VnRmhyUXJpOExna1E?oc=5\" target=\"_blank\">יורש העצר הסעודי מוותר על פסגת ה-G20 בגלל מתקפות החות'ים",
+  "date": "2026-12-11T15:15:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "78125e63244c9143",
@@ -1815,6 +1969,17 @@
   "fromCloud": "2026-12-11T1403.json"
  },
  {
+  "id": "ff6fad8ef33d3902",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "“We'll start out with almost nothing”: Intel faces another year of server CPU shortages - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUDNXWVkzRFJ5UzRGeENqcWF3M2pZczFzQ2UwVm5xSEtvcHFfVFVJaWNTczVHSmlyMjRUeUsydnpUb0I0U3FjQlR0T0xKU2hDdXZuLWNBVl83RkVySWoxdW9YYnR0dHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUDNXWVkzRFJ5UzRGeENqcWF3M2pZczFzQ2UwVm5xSEtvcHFfVFVJaWNTczVHSmlyMjRUeUsydnpUb0I0U3FjQlR0T0xKU2hDdXZuLWNBVl83RkVySWoxdW9YYnR0dHc?oc=5\" target=\"_blank\">“We'll start out with almost nothing”: Intel faces another year of s",
+  "date": "2026-12-11T13:45:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
+ },
+ {
   "id": "0ef7463939e3a75e",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1846,6 +2011,17 @@
   "date": "2026-12-11T13:41:46.000Z",
   "fetched": "2026-12-11T15:33:14.707Z",
   "fromCloud": "2026-12-11T1533.json"
+ },
+ {
+  "id": "14c245c8a800d0fb",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "השערים היציגים: הדולר עלה ועומד על 3.3260 שקלים - חדשות מבזק לייב",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZWxLaXFnMkVVRXRQeFplTm44dXZXSWJRMmJGVFpNOFNkSE5NSUZtSGJKVkVrTE9ISExWeW9SdGlNUE1yMDN4Vy1LbGhFZlp2SUFZOFd3M2M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZWxLaXFnMkVVRXRQeFplTm44dXZXSWJRMmJGVFpNOFNkSE5NSUZtSGJKVkVrTE9ISExWeW9SdGlNUE1yMDN4Vy1LbGhFZlp2SUFZOFd3M2M?oc=5\" target=\"_blank\">השערים היציגים: הדולר עלה ועומד על 3.3260 שקלים</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">חדש",
+  "date": "2026-12-11T13:41:13.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "142b63f59386d477",
@@ -2209,6 +2385,17 @@
   "date": "2026-12-11T13:04:00.000Z",
   "fetched": "2026-12-11T19:33:15.191Z",
   "fromCloud": "2026-12-11T1933.json"
+ },
+ {
+  "id": "6d754faf788f049d",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "גד זאבי ישלם מס וקנס על 65 מיליון שקל שהרוויח ממכירת מניותיו באוברסיז - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNc0pFMnNUVlY5RWdGSGFjNGJWemp5MjMycXRoaDBNTEZmX083ZnpoTDNpclMyTjZQVVpZaURlT2tZMzQ0WXVBV1RRVEY1dEdPa1NSeWlJQld3dG1UV2VkTFdaQnowdWpv?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNc0pFMnNUVlY5RWdGSGFjNGJWemp5MjMycXRoaDBNTEZmX083ZnpoTDNpclMyTjZQVVpZaURlT2tZMzQ0WXVBV1RRVEY1dEdPa1NSeWlJQld3dG1UV2VkTFdaQnowdWpv?oc=5\" target=\"_blank\">גד זאבי ישלם מס וקנס על 65 מיליון שקל שהרוויח ממכירת מניותיו באוברס",
+  "date": "2026-12-11T13:04:00.000Z",
+  "fetched": "2026-12-11T20:03:13.982Z",
+  "fromCloud": "2026-12-11T2003.json"
  },
  {
   "id": "4a585835eb32c596",
@@ -7291,214 +7478,5 @@
   "date": "2026-12-10T20:05:20.000Z",
   "fetched": "2026-12-10T22:03:12.116Z",
   "fromCloud": "2026-12-10T2203.json"
- },
- {
-  "id": "319fa245fa41b4cb",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "בעלי השליטה בפרטנר יוכלו לרדת ל-15% מהמניות באישור השב\"כ - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SX3FBeVpBMG1SdUlFODdRdG1SaG9NaUMxUENzd2M1ZlJjUDE4RUJ2d3BTQmpmMG1Hb1FncjNxMk5pQjZTdi1ZOWN1c21teW9ZaHZwMmJNRE11Slo4cW5aYVpkTjV0dmRCeEpJdkw5dDc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SX3FBeVpBMG1SdUlFODdRdG1SaG9NaUMxUENzd2M1ZlJjUDE4RUJ2d3BTQmpmMG1Hb1FncjNxMk5pQjZTdi1ZOWN1c21teW9ZaHZwMmJNRE11Slo4cW5aYVpkTjV0dmRCeEpJdkw5dDc?oc=5\" target=\"_blank\">בעלי השליטה בפרטנר יוכלו לרדת ל-15% מהמניות באישור השב\"כ",
-  "date": "2026-12-10T20:02:00.000Z",
-  "fetched": "2026-12-10T23:03:12.375Z",
-  "fromCloud": "2026-12-10T2303.json"
- },
- {
-  "id": "7b4cbfcef1c947ac",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Wiley Plans $1.6B Refinancing After Emerald Buy - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3NOTTZyN3dtamhSd28xOXROLXEwQi1yang2N2YzdEprRzkzb0xYV2NsdmxMV0pnZjhQSVVHWDVLeEpvc2tObUp0cjBWOGJwQTJEUmZiNGdudWNwM3lodEhCc3lDa1RZMHgzNnhKdEdHbjU4ZkE0bl9nWHpBWXQzbUxWcC0wX09wNmdpeFVBb08?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3NOTTZyN3dtamhSd28xOXROLXEwQi1yang2N2YzdEprRzkzb0xYV2NsdmxMV0pnZjhQSVVHWDVLeEpvc2tObUp0cjBWOGJwQTJEUmZiNGdudWNwM3lodEhCc3lDa1RZMHgzNnhKdEdHbjU4ZkE0bl9nWHpBWXQzbUxWcC0wX09wNmdpeFVBb08?oc=5\" target=\"_blank\">Wiley Plans ",
-  "date": "2026-12-10T20:00:00.000Z",
-  "fetched": "2026-12-10T20:33:10.789Z",
-  "fromCloud": "2026-12-10T2033.json"
- },
- {
-  "id": "6e2cf461a2381885",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מזראטי תקצץ ב-50% את ההשקעות המתוכננות בעזרת שותפים סינים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ISVpMMGtEWW5HN0ZkLXNuYndEZzdsX0hRUmRkSUFYU0x6Q0tVTlM4WF9pWUpnWGhVc1hRbGJQOTQ2dXB2b2QtWktVVTcyT0N3TzBGQmZQQko3UmdXM1pJb3FKTQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ISVpMMGtEWW5HN0ZkLXNuYndEZzdsX0hRUmRkSUFYU0x6Q0tVTlM4WF9pWUpnWGhVc1hRbGJQOTQ2dXB2b2QtWktVVTcyT0N3TzBGQmZQQko3UmdXM1pJb3FKTQ?oc=5\" target=\"_blank\">מזראטי תקצץ ב-50% את ההשקעות המתוכננות בעזרת שותפים סינים</a>&nbsp;&nbsp;",
-  "date": "2026-12-10T19:56:00.000Z",
-  "fetched": "2026-12-10T20:33:10.789Z",
-  "fromCloud": "2026-12-10T2033.json"
- },
- {
-  "id": "e99a8518d210b0c9",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "גוגל מאפשרת לקנות ישירות מפרסומות ביוטיוב בארה\"ב - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxMjJPTDFKVFU5LXo3NlZub0JOMERCSnZYLUY2VTRVSDI2aFQtRk5RQ1hvaVZBblh1RlA3N0VNTi03ZlF3SjRjZGFxU01TY3ZmNjBsck1TeXVFSWh4VnZla3lWN0hPUDI2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxMjJPTDFKVFU5LXo3NlZub0JOMERCSnZYLUY2VTRVSDI2aFQtRk5RQ1hvaVZBblh1RlA3N0VNTi03ZlF3SjRjZGFxU01TY3ZmNjBsck1TeXVFSWh4VnZla3lWN0hPUDI2?oc=5\" target=\"_blank\">גוגל מאפשרת לקנות ישירות מפרסומות ביוטיוב בארה\"ב</a>&nbsp;&nbsp;<fo",
-  "date": "2026-12-10T19:56:00.000Z",
-  "fetched": "2026-12-11T02:03:11.976Z",
-  "fromCloud": "2026-12-11T0203.json"
- },
- {
-  "id": "59812b4d398ffe8e",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "דסק\"ש מגייסת 310 מיליון שקל כדי לסגור את החוב האחרון שלה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTk9fcjgtcFRQZXdCNjk2eE9oajh0bTVxZHowOFpmTDNhdzF1b0hyM2R1ZGozam1FTEFtblBpX2picDlfZXFJaTlaWGMzd2FkdTRpdlo5NUs5a2xHbVg0d3ZfSHZvVWlNX3JWTkpmZ2o?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTk9fcjgtcFRQZXdCNjk2eE9oajh0bTVxZHowOFpmTDNhdzF1b0hyM2R1ZGozam1FTEFtblBpX2picDlfZXFJaTlaWGMzd2FkdTRpdlo5NUs5a2xHbVg0d3ZfSHZvVWlNX3JWTkpmZ2o?oc=5\" target=\"_blank\">דסק\"ש מגייסת 310 מיליון שקל כדי לסגור את החוב האחרון שלה",
-  "date": "2026-12-10T19:50:00.000Z",
-  "fetched": "2026-12-10T21:33:12.490Z",
-  "fromCloud": "2026-12-10T2133.json"
- },
- {
-  "id": "35445f0b180540a0",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Federal Home Loan Bank of San Francisco (0001316944) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1316944/000131694426000201/0001316944-26-000201-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001316944-26-000201 <b>Size:</b> 151 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-  "date": "2026-12-10T19:48:40.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "db8893b507f6a414",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Florida insurance officials push to maintain reforms - WKMG",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIdHJKX3NERlBTVVdUMEc4dkoxbGZ0bE5oYXp4QVhKdVJsTEFJSVZmMnB1Qk5GYjRpdDk3alRQamdQZjgzOTVhUEtFLWFWQlRWMWFVN0w0T0ZtMVJBOFhLdnBEWWhmUWQzWEZNYlJ1OWFCekZxWDRyOVZ5U2hfNXcxOFhXX19XbERCUDBILU1DQ0xLMWZ2WFplVS1aZTA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIdHJKX3NERlBTVVdUMEc4dkoxbGZ0bE5oYXp4QVhKdVJsTEFJSVZmMnB1Qk5GYjRpdDk3alRQamdQZjgzOTVhUEtFLWFWQlRWMWFVN0w0T0ZtMVJBOFhLdnBEWWhmUWQzWEZNYlJ1OWFCekZxWDRyOVZ5U2hfNXcxOFhXX19XbERCUDBILU1DQ0xLMWZ2WFplVS1aZTA?oc=5\" target=\"",
-  "date": "2026-12-10T19:45:19.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "7ab0ba69c390c2b5",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - AB Commercial Real Estate Private Debt Fund, LLC (0001876255) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1876255/000119312526493068/0001193125-26-493068-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-493068 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
-  "date": "2026-12-10T19:44:13.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "98da2d761004830f",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "צניחה של 55% במכירת הדירות החדשות בתל אביב בשלושה חודשים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBY0xNTDNvWWsxTnlvZm5ZQjNGU1NnUzA3dy1KWXpIMEJRTmVCSUdIV2hTQTVjeHZWcWhCYW5UaS1LeG8zVmFPbnJhYnJuT0lobmVPN19adWFwSDc1dE9BQ1lZbVc5WkdVMElkTmFn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBBY0xNTDNvWWsxTnlvZm5ZQjNGU1NnUzA3dy1KWXpIMEJRTmVCSUdIV2hTQTVjeHZWcWhCYW5UaS1LeG8zVmFPbnJhYnJuT0lobmVPN19adWFwSDc1dE9BQ1lZbVc5WkdVMElkTmFn?oc=5\" target=\"_blank\">צניחה של 55% במכירת הדירות החדשות בתל אביב בשלושה חודשים</a",
-  "date": "2026-12-10T19:43:00.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "d7a51a9d09b80b18",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "משקיע חיצוני ייקח 60% ממידאס ב-45 מיליון שקל ויממן את תשלום האג\"ח - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82b19MOEZ3UDU3R0R0THRDV0FfMW1WbnBuQUticnU3bnNNV3NTTThDRHFVM2V5SEdRTEREY3g5Y1Y2b2d0cEk4dHg2OU80bGUwLTBSQjVNaENhUE4yelRtRjkxM3h4b2lUTjZSR0F1UXg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE82b19MOEZ3UDU3R0R0THRDV0FfMW1WbnBuQUticnU3bnNNV3NTTThDRHFVM2V5SEdRTEREY3g5Y1Y2b2d0cEk4dHg2OU80bGUwLTBSQjVNaENhUE4yelRtRjkxM3h4b2lUTjZSR0F1UXg?oc=5\" target=\"_blank\">משקיע חיצוני ייקח 60% ממידאס ב-45 מיליון שקל ויממן את תש",
-  "date": "2026-12-10T19:43:00.000Z",
-  "fetched": "2026-12-10T23:03:12.375Z",
-  "fromCloud": "2026-12-10T2303.json"
- },
- {
-  "id": "0e0d61f4f53cb83e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Technical Readiness Isn't the Whole Story in CFO Succession - Treasury & Risk",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDJnT2kwRk5rYXhfVElFd3hVV0tOQTRHRTNTVGNyVmh1RHMwU2lGS0VNb05TMVEwY0xSUDAtdXdXOU13blFFZzM3SUZZb2NnSWpCT2x1QU9OZUI4MEhEalBNQ3JUOWY5RnNkVzVudmdWeWh0enN3VnZHVmJUMmtXWkswRnljSzZpZmVMQ25PTDdIVnJ2STlHVjBuMk5QWEZ6UzZDMA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDJnT2kwRk5rYXhfVElFd3hVV0tOQTRHRTNTVGNyVmh1RHMwU2lGS0VNb05TMVEwY0xSUDAtdXdXOU13blFFZzM3SUZZb2NnSWpCT2x1QU9OZUI4MEhEalBNQ3JUOWY5RnNkVzVudmdWeWh0enN3VnZHVmJUMmtXWkswRnljSzZpZmVMQ25PTDdIVnJ2STlHVjBuMk5QWEZ6UzZDMA?oc=5\" t",
-  "date": "2026-12-10T19:42:35.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "f6928310abb77bc3",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Stepstone Private Credit Fund LLC (0001950803) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526493064/0001193125-26-493064-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-493064 <b>Size:</b> 280 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
-  "date": "2026-12-10T19:42:23.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "518a4157e51e2e4f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "רשות המסים לא תשלם שכר לעובדים על ימי שביתה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbUJQWHBGazdaMF9POUxraVczekFyOWs0MEhUVXh4UDdwdDFqOHFnY1NSVTR1eV9Kd3Rnc1lwN2c0UTVFS0NuV0E3c0RsVHpIUzFKMzdsY1o5RUJjM0ZUSXdzZ2hKeWhx?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbUJQWHBGazdaMF9POUxraVczekFyOWs0MEhUVXh4UDdwdDFqOHFnY1NSVTR1eV9Kd3Rnc1lwN2c0UTVFS0NuV0E3c0RsVHpIUzFKMzdsY1o5RUJjM0ZUSXdzZ2hKeWhx?oc=5\" target=\"_blank\">רשות המסים לא תשלם שכר לעובדים על ימי שביתה</a>&nbsp;&nbsp;<font co",
-  "date": "2026-12-10T19:42:00.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "69dfd7e3d7d0c86b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Inszone enters Louisiana with Stiel acquisition - Business Insurance",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbC1meFY3MjJIUGhMTUNqdUEyWTMyQVlHQUxFdnNYeVZ3Ri1lbFUwVF9USlVUbkdheUJnRXFyQ3E4TktjYW9tanlPaGlwMExBS0I0WmY2OGRDWHJWZl9ncFBxX2FpdlhNUVozUWdqUXFjT0FoUW02MGU5MTBfUG1vVTV5NzhyN0pqUEE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPbC1meFY3MjJIUGhMTUNqdUEyWTMyQVlHQUxFdnNYeVZ3Ri1lbFUwVF9USlVUbkdheUJnRXFyQ3E4TktjYW9tanlPaGlwMExBS0I0WmY2OGRDWHJWZl9ncFBxX2FpdlhNUVozUWdqUXFjT0FoUW02MGU5MTBfUG1vVTV5NzhyN0pqUEE?oc=5\" target=\"_blank\">Inszone enters Louis",
-  "date": "2026-12-10T19:41:24.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "809a60f5544ae56a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Empire expands grocery portfolio with Vince’s Market acquisition - Mass Market Retailers",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUk9nRWJ4SVRIZ1BFaEcyNkhwR0VEQ205WWxzbF95VG00X1BYMlh4blFNUFVaNG9oZ1ExLUpyTVROY1VuU1R4SnhieGpvb1VHY2cwTjh0cGE4aDd4ckNleDZ2UUd1TVpxczdKQkh4c0pBQno3YnJyNG9sVG13S05NMVpNdTBmV09CckEzTUZvVExweGR3YzFzNU1lRjQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQUk9nRWJ4SVRIZ1BFaEcyNkhwR0VEQ205WWxzbF95VG00X1BYMlh4blFNUFVaNG9oZ1ExLUpyTVROY1VuU1R4SnhieGpvb1VHY2cwTjh0cGE4aDd4ckNleDZ2UUd1TVpxczdKQkh4c0pBQno3YnJyNG9sVG13S05NMVpNdTBmV09CckEzTUZvVExweGR3YzFzNU1lRjQ?oc=5\" target=\"_bla",
-  "date": "2026-12-10T19:39:54.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
- },
- {
-  "id": "1b35339b6c76472a",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נביוס צונחת בכ־10% וקורוויב יורדת בכ־6% על רקע חששות מימון - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNeVg2R1JhcUgyTTEtekwxWmdQTzFWUGpLTWhRaDNNMGRZdnZERXJuQ3FKWUtreFVGR0t1Ry1DTmI3d2MyVjRBbVdmYXd5QzZ3NHFNWnZpbmFDaU9HdUdKdDJhWFc1d05DcmRkOVNSV3Y?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBNeVg2R1JhcUgyTTEtekwxWmdQTzFWUGpLTWhRaDNNMGRZdnZERXJuQ3FKWUtreFVGR0t1Ry1DTmI3d2MyVjRBbVdmYXd5QzZ3NHFNWnZpbmFDaU9HdUdKdDJhWFc1d05DcmRkOVNSV3Y?oc=5\" target=\"_blank\">נביוס צונחת בכ־10% וקורוויב יורדת בכ־6% על רקע חששות מימ",
-  "date": "2026-12-10T19:38:00.000Z",
-  "fetched": "2026-12-10T21:33:12.490Z",
-  "fromCloud": "2026-12-10T2133.json"
- },
- {
-  "id": "b949cef66be5c0c9",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "התקררות בשוק החוב: גם סלקום מגייסת בריבית המקסימום - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54R0VEUVFVeFgydC11bXRWcm5YWHNfQ08tdzBIb25fMXpIUDFuWVJRR1ppUUNNTk9kVEwwMXFYdndWVHMwV1hWX0xnVWo1QVJmZ21NR2lxM19DSHhlalNBX1hmQUVwUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE54R0VEUVFVeFgydC11bXRWcm5YWHNfQ08tdzBIb25fMXpIUDFuWVJRR1ppUUNNTk9kVEwwMXFYdndWVHMwV1hWX0xnVWo1QVJmZ21NR2lxM19DSHhlalNBX1hmQUVwUQ?oc=5\" target=\"_blank\">התקררות בשוק החוב: גם סלקום מגייסת בריבית המקסימום</a>&nbsp;&nbsp;<fo",
-  "date": "2026-12-10T19:38:00.000Z",
-  "fetched": "2026-12-11T02:03:11.976Z",
-  "fromCloud": "2026-12-11T0203.json"
- },
- {
-  "id": "5b71aca1cff21142",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Couche-Tard Considering $8 Billion Acquisition of Cumberland Farms - CStore Decisions",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR21nY1lMWnhRMjNzbHhSa3FrSUNQaHF2R1NUb2N2ZTVtXzN3R3VFMWlkUTZiVjZDRUh6TXZQRmZDSmJmQzA0OWtmbkhFS1ZLMUFaVHBydlM1dkFMSGUxU3ZXNXBTVXo5UENSS2lpa0drVDMyV3IxcUNmLTExcHR3cHN0MGNXMFZ1bEJFRnR6WFEtaUs1V21OUEhn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQR21nY1lMWnhRMjNzbHhSa3FrSUNQaHF2R1NUb2N2ZTVtXzN3R3VFMWlkUTZiVjZDRUh6TXZQRmZDSmJmQzA0OWtmbkhFS1ZLMUFaVHBydlM1dkFMSGUxU3ZXNXBTVXo5UENSS2lpa0drVDMyV3IxcUNmLTExcHR3cHN0MGNXMFZ1bEJFRnR6WFEtaUs1V21OUEhn?oc=5\" target=\"_blank\"",
-  "date": "2026-12-10T19:37:40.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "505c9fe07b643ac4",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "\"Mastercard is used to being the whale. Suddenly, there is a much bigger creature\" - CTech",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KQ3hhcU9ZS3ZBbmJSdUpxbER0X2QtTDFERlQ4UzRFWW9tbkttdk1RVW5Gb0dQUUpEVl9DSktyR1puQVA5aVdNaE53U3RxbHo2WXFQRm9YSWdIN2pRVklObHotT284ZzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KQ3hhcU9ZS3ZBbmJSdUpxbER0X2QtTDFERlQ4UzRFWW9tbkttdk1RVW5Gb0dQUUpEVl9DSktyR1puQVA5aVdNaE53U3RxbHo2WXFQRm9YSWdIN2pRVklObHotT284ZzA?oc=5\" target=\"_blank\">\"Mastercard is used to being the whale. Suddenly, there is a much bi",
-  "date": "2026-12-10T19:37:00.000Z",
-  "fetched": "2026-12-10T20:03:12.445Z",
-  "fromCloud": "2026-12-10T2003.json"
  }
 ]
