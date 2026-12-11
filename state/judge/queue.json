@@ -1,5 +1,60 @@
 [
  {
+  "id": "69415d2d30d866ce",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K/A - WASTE MANAGEMENT INC (0000823768) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/823768/000110465926136545/0001104659-26-136545-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001104659-26-136545 <b>Size:</b> 190 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-11T21:01:45.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
+  "id": "0261e206f8518539",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Avalo Therapeutics, Inc. (0001534120) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000061/0001534120-26-000061-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001534120-26-000061 <b>Size:</b> 175 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-11T21:00:59.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
+  "id": "2a62b6681003958c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Waterstone Financial, Inc. (0001569994) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1569994/000143774926039501/0001437749-26-039501-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001437749-26-039501 <b>Size:</b> 168 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-11T21:00:54.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
+  "id": "d92d4b91d4a5ce0f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Inland Real Estate Income Trust, Inc. (0001528985) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526494382/0001193125-26-494382-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001193125-26-494382 <b>Size:</b> 433 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-11T20:50:34.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
+  "id": "91fbaf6f636da593",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vincir expands R&D and intellectual property portfolio with acquisition - Washington Technology",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeU5OZkJQQnZGWTEyMXlMWEpFY01FYmVoTk1lT3FnUXpTY2tBMjVPQTcwWlpCVy1rbEo2a1MwamxKclF6dnJ6UXlxZ3hMdFV1V0d2V1Z4ZzhobTZWakN2eXJQV28wamEzVHl4c2x1YUpBelNxazdxV3dxbjZ2Y0VocWNCMHZ2OE9DNUVXOEdkYTEyX2lkX3NQSFgyakdQOVEzUEJxQkRSc0RmRlhsQjZYVTNrSW42eGMyX05VVUZWNWRBZlRkS3Rj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQeU5OZkJQQnZGWTEyMXlMWEpFY01FYmVoTk1lT3FnUXpTY2tBMjVPQTcwWlpCVy1rbEo2a1MwamxKclF6dnJ6UXlxZ3hMdFV1V0d2V1Z4ZzhobTZWakN2eXJQV28wamEzVHl4c2x1YUpBelNxazdxV3dxbjZ2Y0VocWNCMHZ2OE9DNUVXOEdkYTEyX2lkX3NQSFgyakdQOVEzUEJxQkRSc0RmRl",
+  "date": "2026-12-11T20:33:33.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
   "id": "e47ba139caddbe5a",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -3718,6 +3773,17 @@
   "fromCloud": "2026-12-11T1333.json"
  },
  {
+  "id": "d6d5a4a16cbd5f78",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נצבא - כל הכתבות והמידע הקשורים לנצבא - עמוד 6 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aR0ZQODlkRkREbTZDbTZ3TnQ4c05MSzZEQkxCN0o3M2tJcXdKdlVxQWdfX3lpSTlGN0thX2xjUDVFM0ktcTBtUF9DUF9GVlU1NTNsX0ItcG8zWm02c1Uw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aR0ZQODlkRkREbTZDbTZ3TnQ4c05MSzZEQkxCN0o3M2tJcXdKdlVxQWdfX3lpSTlGN0thX2xjUDVFM0ktcTBtUF9DUF9GVlU1NTNsX0ItcG8zWm02c1Uw?oc=5\" target=\"_blank\">נצבא - כל הכתבות והמידע הקשורים לנצבא - עמוד 6</a>&nbsp;&nbsp;<font color=\"#6f6",
+  "date": "2026-12-11T09:47:51.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
+ },
+ {
   "id": "004ebbbe1c1f0aa1",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -3738,6 +3804,17 @@
   "date": "2026-12-11T09:47:17.000Z",
   "fetched": "2026-12-11T10:33:11.258Z",
   "fromCloud": "2026-12-11T1033.json"
+ },
+ {
+  "id": "1a743ada8fde5160",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שבבים - כל הכתבות והמידע הקשורים לשבבים - עמוד 134 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5bVRnNEIya0M4STF2VWVld3NQc2dYa3ZhLTN3MWlZR2tOMHVDX1lSNFE0YzhtWkgzd3dhd1laV2pGLTNSMDBEMTlwRmhMbXFaNU53UElPckI0X1dMOHZtSnVR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5bVRnNEIya0M4STF2VWVld3NQc2dYa3ZhLTN3MWlZR2tOMHVDX1lSNFE0YzhtWkgzd3dhd1laV2pGLTNSMDBEMTlwRmhMbXFaNU53UElPckI0X1dMOHZtSnVR?oc=5\" target=\"_blank\">שבבים - כל הכתבות והמידע הקשורים לשבבים - עמוד 134</a>&nbsp;&nbsp;<font col",
+  "date": "2026-12-11T09:46:06.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
  },
  {
   "id": "dc26d6db463aa36e",
@@ -4409,6 +4486,17 @@
   "date": "2026-12-11T07:58:16.000Z",
   "fetched": "2026-12-11T10:33:11.258Z",
   "fromCloud": "2026-12-11T1033.json"
+ },
+ {
+  "id": "5426c815505b87f3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אלקואה - כל הכתבות והמידע הקשורים לאלקואה - עמוד 5 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YTThxYXdGdkQyVzFRbkREaGQ0dmloeVpMcll1NlMzcV9KcUMySmdlREl3Ym9KODNQT2dCQ2dHTm1YaTVWVjE2VkgxYWwzcUs5ZnZvZmlaVkZ0bHktMGd3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YTThxYXdGdkQyVzFRbkREaGQ0dmloeVpMcll1NlMzcV9KcUMySmdlREl3Ym9KODNQT2dCQ2dHTm1YaTVWVjE2VkgxYWwzcUs5ZnZvZmlaVkZ0bHktMGd3?oc=5\" target=\"_blank\">אלקואה - כל הכתבות והמידע הקשורים לאלקואה - עמוד 5</a>&nbsp;&nbsp;<font color=\"",
+  "date": "2026-12-11T07:53:24.000Z",
+  "fetched": "2026-12-11T21:03:12.784Z",
+  "fromCloud": "2026-12-11T2103.json"
  },
  {
   "id": "5a2d0629b85dad9d",
@@ -7170,247 +7258,5 @@
   "date": "2026-12-10T21:10:09.000Z",
   "fetched": "2026-12-10T22:33:11.553Z",
   "fromCloud": "2026-12-10T2233.json"
- },
- {
-  "id": "615742fcdea0d9c8",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מנהיגי העולם מברכים את איזנקוט; מקרון: \"מקווה שייפתח פרק חדש ביחסים בין צרפת לישראל\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ETjV6b2pyVk1yZzE0eE5YWlMwdEtjUXE0c1gyTHlGWUNaVnJuZFY1eFRUUGxianhyeHNrQ3NkZ1d0UEsyS3RTUnRpNHFuUnQxaE5WOHlZMWFxUlBPMk90RkZvVngzcXRR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ETjV6b2pyVk1yZzE0eE5YWlMwdEtjUXE0c1gyTHlGWUNaVnJuZFY1eFRUUGxianhyeHNrQ3NkZ1d0UEsyS3RTUnRpNHFuUnQxaE5WOHlZMWFxUlBPMk90RkZvVngzcXRR?oc=5\" target=\"_blank\">מנהיגי העולם מברכים את איזנקוט; מקרון: \"מקווה שייפתח פרק חדש ביחסים",
-  "date": "2026-12-10T21:03:00.000Z",
-  "fetched": "2026-12-10T21:33:12.490Z",
-  "fromCloud": "2026-12-10T2133.json"
- },
- {
-  "id": "55535af5fc9eb6bb",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ticketmaster completes $26.4 mn acquisition of Brazil’s Bilheteria Digital - Beinsure",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEdERkMzWkxFdFhDZXZlMDhoeC1MREU2S0IxVkRHZmIwNUhveXp0YUtxRUVLX05WMERlZFdkLVFjQ3Y0NV9GQ0JMOXV0T2MxNjZ5WThlT0VoV3VwdFdKYXBETl9YdG5NdHk4ZmkzNzdFQ3BmRUZPSjVLMU81TDRXRzFybzkxZ0Y0dVJ0el9wNzNOeVN5VnBVR1gwajcydktW?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEdERkMzWkxFdFhDZXZlMDhoeC1MREU2S0IxVkRHZmIwNUhveXp0YUtxRUVLX05WMERlZFdkLVFjQ3Y0NV9GQ0JMOXV0T2MxNjZ5WThlT0VoV3VwdFdKYXBETl9YdG5NdHk4ZmkzNzdFQ3BmRUZPSjVLMU81TDRXRzFybzkxZ0Y0dVJ0el9wNzNOeVN5VnBVR1gwajcydktW?oc=5\" target=",
-  "date": "2026-12-10T21:01:48.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "5c834355fd55d9bb",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - North Haven Private Income Fund A LLC (0001973476) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1973476/000119312526493151/0001193125-26-493151-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001193125-26-493151 <b>Size:</b> 187 KB <br>Item 3.02: Unregistered Sales of Equity Securities",
-  "date": "2026-12-10T21:01:23.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "260ccc72eb2c4716",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Carlyle Credit Income Fund (0001517767) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026078384/0001628280-26-078384-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001628280-26-078384 <b>Size:</b> 202 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-10T21:01:20.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "1f4dfebc28deb11e",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - MONOLITHIC POWER SYSTEMS, INC. (0001280452) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/0001628280-26-078385-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001628280-26-078385 <b>Size:</b> 164 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-10T21:01:14.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "8e6e04e9f17cd563",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - FRANKLIN WIRELESS CORP (0000722572) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/722572/000168316826009414/0001683168-26-009414-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001683168-26-009414 <b>Size:</b> 197 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
-  "date": "2026-12-10T21:00:35.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "8c9433c25c9b7114",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - UNITED STATES LIME & MINERALS INC (0000082020) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/82020/000110465926136240/0001104659-26-136240-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001104659-26-136240 <b>Size:</b> 238 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-10T21:00:13.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "062f3bcb853454d7",
-  "source": "CNBC Business",
-  "group": "global-press",
-  "title": "Michigan auto industry under pressure from China, Southern states",
-  "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-  "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-  "date": "2026-12-10T21:00:01.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "a34284b34b6a1e06",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TF1's Proposed Acquisition of M6 Would Create Group With €3.5 Billion in Combined 2025 Revenue - Señal News - Senal News",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtpcnNoWVVuOUVmUEU2Z3V6M2lIQ2ZVZ2dTWkw3cWg5VGVFUFdOWjUtYXdZNnREMzFKWWNyZmF3VzBWTlVHaVg1TTJfTHgxOGNUWXFDVHZJaTlWOEpSVWdjQS1iQXU3LWRWVUxaVndZMDl6UWFpanhhemdIXzQwb09wT0dTMmdNMmJMM1JlRVVOTFBOY2VROGxDRjh0TkJwVDdZbHdoYV9GaENUWElWSGg0SThDaHJtLWlPMkRMMzVYTHpaeDZB0gHHAUFVX3lxTE90a2lyc2hZVW45RWZQRTZndXozaUhDZlVnZ1NaTDdxaDlUZUVQV05aNS1hd1k2dEQzMUpZY3JmYXdXMFZOVUdpWDVNMl9MeDE4Y1RZcUNUdklpOVY4SlJVZ2NBLWJBdTctZFZVTFpWd1kwOXpRYWlqeGF6Z0hfNDBvT3BPR1MyZ00yYkwzUmVFVU5MUE5jZVE4bENGOHROQnBUN1lsd2hhX0ZoQ1RYSVZIaDRJOENocm0taU8yREwzNVhMelp4NkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtpcnNoWVVuOUVmUEU2Z3V6M2lIQ2ZVZ2dTWkw3cWg5VGVFUFdOWjUtYXdZNnREMzFKWWNyZmF3VzBWTlVHaVg1TTJfTHgxOGNUWXFDVHZJaTlWOEpSVWdjQS1iQXU3LWRWVUxaVndZMDl6UWFpanhhemdIXzQwb09wT0dTMmdNMmJMM1JlRVVOTFBOY2VROGxDRjh0TkJwVDdZbHdoYV9GaE",
-  "date": "2026-12-10T20:59:59.000Z",
-  "fetched": "2026-12-10T22:03:12.116Z",
-  "fromCloud": "2026-12-10T2203.json"
- },
- {
-  "id": "89672ddb60fdf796",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "דיסקונט ישיב ללקוחותיו כ-8.8 מיליון שקל בעקבות גביית עמלות דמי כרטיס - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SZm9Na1dkZ2VLN1hXYTVjOVFhZ3Q2NXFwWEMzRjBINEtJTkk0bzI2UmNYTkNlXzNPLVVOd00zLU45YmxtakEwZzRRT3hseXVRa1RPWDdrcG1rSG9EZ1hkUFBueFNMYVFi?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SZm9Na1dkZ2VLN1hXYTVjOVFhZ3Q2NXFwWEMzRjBINEtJTkk0bzI2UmNYTkNlXzNPLVVOd00zLU45YmxtakEwZzRRT3hseXVRa1RPWDdrcG1rSG9EZ1hkUFBueFNMYVFi?oc=5\" target=\"_blank\">דיסקונט ישיב ללקוחותיו כ-8.8 מיליון שקל בעקבות גביית עמלות דמי כרטי",
-  "date": "2026-12-10T20:59:14.000Z",
-  "fetched": "2026-12-10T23:03:12.375Z",
-  "fromCloud": "2026-12-10T2303.json"
- },
- {
-  "id": "9fdbf2e78472762d",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - EDISON INTERNATIONAL (0000827052) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/0000827052-26-000079-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0000827052-26-000079 <b>Size:</b> 293 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 7.01: Regulation FD Disclosure",
-  "date": "2026-12-10T20:59:10.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "e3be12a4d038a9a7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Formula 1, TKO Acquisition Talks Denied in Statement Amid Rumors of Takeover 'Discussions' - Bleacher Report",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGNyV3FXempuYjM2NDRIMU5zZzJVdGJHaXM1NUc1Q3ZQZ3FhNkdOTWJSb1dBWTF0TUwzdDlDYmVhd3pCVEptUi0tOTh2Sm1RYUlYUWI2R2lzcUlKSXJMdUZEdjdHTTY5S1ZFcDRQckFaTmluVEFETzJXa0xfeS1ObjZDeDd2VVlWYkJiejB2ZlFEdVR4bEc4U2F3T19uVEhLclN1OXliRWdWVmxnOTRGZDV4V0cxNS1aWHprOF96Z2RjeVQx?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGNyV3FXempuYjM2NDRIMU5zZzJVdGJHaXM1NUc1Q3ZQZ3FhNkdOTWJSb1dBWTF0TUwzdDlDYmVhd3pCVEptUi0tOTh2Sm1RYUlYUWI2R2lzcUlKSXJMdUZEdjdHTTY5S1ZFcDRQckFaTmluVEFETzJXa0xfeS1ObjZDeDd2VVlWYkJiejB2ZlFEdVR4bEc4U2F3T19uVEhLclN1OXliRWdWVm",
-  "date": "2026-12-10T20:51:59.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "ea6a267051c2f5cb",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "Inflation recedes as declining energy costs offset broad price gains",
-  "link": "https://www.cfodive.com/news/inflation-recedes-declining-energy-costs-offset-broad-price-gains-fed-federal-reserve-warsh/877016/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/SYynPpKYepkoz2Q59xoc4o3TUYjkZUw5Su-FxnQvUhI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcwMTQzNTkwLmpwZw==.webp\"/></div></figure><p>Price pressures across the economy ",
-  "date": "2026-12-10T20:50:27.000Z",
-  "fetched": "2026-12-10T21:33:12.490Z",
-  "fromCloud": "2026-12-10T2133.json"
- },
- {
-  "id": "61218a8496a05ef2",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Easy Street Capital Appoints Former Kiavi CFO Tim Lawlor to Drive Strategic Growth - FF News",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVN1VVRoQ05YUHV5cDM0TWI2MGZybVJ3dm9OUW1tMS1rRnEtdHpncko5T1JEbVZhOVZmeHVPUS1vSWlCbGV5OWVzMW52ZnRTOUx2VU03bzhtb1c2Ql9ZMC1RWU0yekU4MWpodnhNRWRvTWZzLXdKV2U4VGN1QjlDWERGSUtEVG85am5OWHFQRkVJNFg4M0FfbC02UXM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVN1VVRoQ05YUHV5cDM0TWI2MGZybVJ3dm9OUW1tMS1rRnEtdHpncko5T1JEbVZhOVZmeHVPUS1vSWlCbGV5OWVzMW52ZnRTOUx2VU03bzhtb1c2Ql9ZMC1RWU0yekU4MWpodnhNRWRvTWZzLXdKV2U4VGN1QjlDWERGSUtEVG85am5OWHFQRkVJNFg4M0FfbC02UXM?oc=5\" target=\"_bla",
-  "date": "2026-12-10T20:50:22.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "442027ce3515fb5d",
-  "source": "CNBC Business",
-  "group": "global-press",
-  "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-  "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-  "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-  "date": "2026-12-10T20:48:22.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "dd32d5bb7889f46d",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נסטלה מאשרת את הפריצה: לתוקפים הייתה גישה לנתוני עובדים וצרכנים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kalJtcHBqeTl0V2VvRldaTFE0NS1IclI1VktZNzJjWHhTR0pkZzNFMUhIXzZ0SzlLR2REWVFUWmxNZEplU1RpUTVlTllUQXhfekJWUWFOeTRscUx4LVFUZ2VIWkxmVWNUVEs3emk4Zms?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1kalJtcHBqeTl0V2VvRldaTFE0NS1IclI1VktZNzJjWHhTR0pkZzNFMUhIXzZ0SzlLR2REWVFUWmxNZEplU1RpUTVlTllUQXhfekJWUWFOeTRscUx4LVFUZ2VIWkxmVWNUVEs3emk4Zms?oc=5\" target=\"_blank\">נסטלה מאשרת את הפריצה: לתוקפים הייתה גישה לנתוני עובדים ",
-  "date": "2026-12-10T20:47:00.000Z",
-  "fetched": "2026-12-10T22:33:11.553Z",
-  "fromCloud": "2026-12-10T2233.json"
- },
- {
-  "id": "854e2e3b2de9f3c5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Couche-Tard completes $8.6B acquisition of Żabka Group - CSP Daily News",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ0dBN2FEOTBfM2RIWmd2eXJRMGJQYlhUM3hzbXpTdHdfRWdyQjl4M0QtaEpsc2RGSVgtbEtTVzFGTHZyN0VZdHhVWGdGd3pqNjlkQ0RwNzBKeEJxTmN4aThNUmJkRnpRM3kxSml2TkZFOUpfNW80ck55a2dobmVRMk1GN2dLVGdCRTVmTGNxNDJrbVVPYmJzcTdKaw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ0dBN2FEOTBfM2RIWmd2eXJRMGJQYlhUM3hzbXpTdHdfRWdyQjl4M0QtaEpsc2RGSVgtbEtTVzFGTHZyN0VZdHhVWGdGd3pqNjlkQ0RwNzBKeEJxTmN4aThNUmJkRnpRM3kxSml2TkZFOUpfNW80ck55a2dobmVRMk1GN2dLVGdCRTVmTGNxNDJrbVVPYmJzcTdKaw?oc=5\" target=\"_blan",
-  "date": "2026-12-10T20:43:54.000Z",
-  "fetched": "2026-12-11T02:33:11.760Z",
-  "fromCloud": "2026-12-11T0233.json"
- },
- {
-  "id": "79329071aeedaec7",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "כושר גופני - כל הכתבות והמידע הקשורים לכושר גופני - עמוד 2 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlcTVZNnRBUzN1dWRtTUdYQVZaNzhLWXB0cWx1OVU1eWpOYmt1NHo1aFoxMVkwcEQ3S0k0Ny1Jc3hoSDR3VHNIZW5iNFJFdlBGWko2WDE3N1MyYURiVGRV?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlcTVZNnRBUzN1dWRtTUdYQVZaNzhLWXB0cWx1OVU1eWpOYmt1NHo1aFoxMVkwcEQ3S0k0Ny1Jc3hoSDR3VHNIZW5iNFJFdlBGWko2WDE3N1MyYURiVGRV?oc=5\" target=\"_blank\">כושר גופני - כל הכתבות והמידע הקשורים לכושר גופני - עמוד 2</a>&nbsp;&nbsp;<font",
-  "date": "2026-12-10T20:43:16.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "b366fe0e58c2bf43",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - CNL Strategic Residential Credit, Inc. (0002066337) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2066337/000143774926039351/0001437749-26-039351-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-10 <b>AccNo:</b> 0001437749-26-039351 <b>Size:</b> 178 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
-  "date": "2026-12-10T20:42:40.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "f730e285b46592d8",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Mendoza: Patagonia Gold Completes Acquisition of Don Sixto and Presents Its Plans to the Provincial Government - Panorama Minero",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2NZRzVvOTRqOVRETy1pbXAxczFwcTNaVUJ2aTBmaFkxZVBJZDVBazlsYTlSanJwYW9JdnFQNWZjRE1WRlg5M3NKeGEyTFJTbG5uLXlyMlNwWlNhTWZHcnNpdDhGNkhTaVpKUzdZU21IbkczZ3Z2TFhqbHcwUGFucUJCV1I0a3lOVUFPTXlMT0NJOXk5RHktZHlubTI3SFR5ampvRnVFNkpaZ1pyeC1XQzFIdElLQ1RXTzd3RUVBS2RUOHJfOHlJRUROdHI2dlhRb3RrLUd0bUYwYWpjaUhyWUF1QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2NZRzVvOTRqOVRETy1pbXAxczFwcTNaVUJ2aTBmaFkxZVBJZDVBazlsYTlSanJwYW9JdnFQNWZjRE1WRlg5M3NKeGEyTFJTbG5uLXlyMlNwWlNhTWZHcnNpdDhGNkhTaVpKUzdZU21IbkczZ3Z2TFhqbHcwUGFucUJCV1I0a3lOVUFPTXlMT0NJOXk5RHktZHlubTI3SFR5ampvRnVFNkpaZ1",
-  "date": "2026-12-10T20:37:24.000Z",
-  "fetched": "2026-12-11T01:33:11.100Z",
-  "fromCloud": "2026-12-11T0133.json"
- },
- {
-  "id": "6a938b79444bdb14",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "אליסף פרץ ושרון שרעבי הצביעו בניגוד לעמדת סיעתם. מה קורה עכשיו?",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567126#utm_source=RSS",
-  "summary": "ההצבעה של שני הח\"כים נגד הממשלה בהצבעת האמון הביא רבים לקרוא להכריז עליהם כח\"כים פורשים &#8226; אבל איך נראית הדרך לשם, ומה יקרה אם המהלך יצליח? &#8226; המשרוקית של גלובס",
-  "date": "2026-12-10T20:35:00.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
- },
- {
-  "id": "f7a872ad8e75fdd7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Tree Care Partners Completes Three Acquisitions and Refinancing to Support National Expansion - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmozQlUxRklOVFJGRnhQWDZhcFNkaGliazJESHNYdXFYRVlESDNjMUdma0ZzTmNVemo3VUlncTVPZkJOZjhwb1hNalM2ZnRibGpMdUNOSnlENDlTeUhlWEM4Z3pBNEc2MDdXOXNLRlZneWs0RFN2S2NjYWdwcm5ySllMY19QbkZLdENVMEhZdURyX09ZZDVERE1IWVFPYnpFWWI5emVsajlfb2dTS1RINUhxb2o4ZUlXdWlCYTlsZ21wTVlTNDJXOTA0Y2Y?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmozQlUxRklOVFJGRnhQWDZhcFNkaGliazJESHNYdXFYRVlESDNjMUdma0ZzTmNVemo3VUlncTVPZkJOZjhwb1hNalM2ZnRibGpMdUNOSnlENDlTeUhlWEM4Z3pBNEc2MDdXOXNLRlZneWs0RFN2S2NjYWdwcm5ySllMY19QbkZLdENVMEhZdURyX09ZZDVERE1IWVFPYnpFWWI5emVsajlfb2",
-  "date": "2026-12-10T20:33:36.000Z",
-  "fetched": "2026-12-10T21:03:23.830Z",
-  "fromCloud": "2026-12-10T2103.json"
  }
 ]
