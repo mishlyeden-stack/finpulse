@@ -1,5 +1,126 @@
 [
  {
+  "id": "db8dcf5d7678643e",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+  "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+  "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+  "date": "2026-12-11T09:00:01.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "aa0bc5bc9214da56",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Telecom Egypt launches new domestic subsea cable and cable landing station",
+  "link": "https://www.datacenterdynamics.com/en/news/telecom-egypt-launches-new-domestic-subsea-cable-and-cable-landing-station/",
+  "summary": "<p data-block-key=\"2p4mi\">Sharm El Sheikh landing station opens, hosting Sharm El Sheikh-Ras Ghareb cable</p>",
+  "date": "2026-12-11T08:57:39.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "71934b29a6697110",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
+  "link": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+  "summary": "<p data-block-key=\"f5qx3\">As carrier says this paves the way for the satellite to extend terrestrial coverage</p>",
+  "date": "2026-12-11T08:56:46.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "4682b140e99c03d8",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+  "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+  "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+  "date": "2026-12-11T08:56:38.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "e832c254f9b03924",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bid deadline for Liberty Galati acquisition extended amid investor interest - EUROMETAL",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk5sYmkwZ3Z4Y0t0UngwR2RHSUUzZ19XT19vclREQVFva0kzXzBnQlFrSHljVTJIelNRbEU2N1d3VDlmWFpQcjg3b083aWx2c002eW9JSUVWMkVuak44Q0VsZ19SVHdBU0wydWZ1em1aT1lxX0d6VnZnRkhyTXN3dTA1cnFiUFg1WDNhQXFvMGJETVVMZmR1TVh2LW1lSWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk5sYmkwZ3Z4Y0t0UngwR2RHSUUzZ19XT19vclREQVFva0kzXzBnQlFrSHljVTJIelNRbEU2N1d3VDlmWFpQcjg3b083aWx2c002eW9JSUVWMkVuak44Q0VsZ19SVHdBU0wydWZ1em1aT1lxX0d6VnZnRkhyTXN3dTA1cnFiUFg1WDNhQXFvMGJETVVMZmR1TVh2LW1lSWc?oc=5\" target=\"",
+  "date": "2026-12-11T08:51:04.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "7d10df416df84feb",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נגר שנפצע ביד לא יקבל ביטוח אובדן כושר עבודה ממגדל ומנורה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZktjdGI4VWprem52SDFFOWZPQkdSbDc2V053RjJkd3hlQ3l4ekcxeGFCYW54blpnTlZOMW9nX2J6UlZ6LVRhOVVOaGU2Q0xBYnJPNEpQQW5ONlN1TTA3b2oyMW83Vm8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZktjdGI4VWprem52SDFFOWZPQkdSbDc2V053RjJkd3hlQ3l4ekcxeGFCYW54blpnTlZOMW9nX2J6UlZ6LVRhOVVOaGU2Q0xBYnJPNEpQQW5ONlN1TTA3b2oyMW83Vm8?oc=5\" target=\"_blank\">נגר שנפצע ביד לא יקבל ביטוח אובדן כושר עבודה ממגדל ומנורה</a>&nbsp;&",
+  "date": "2026-12-11T08:45:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "ebfd92d79543a002",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Sompo Holdings names CFO Katsuyuki Tajiri as next group chief executive - Insurance Business",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQam8zS0dDWTFZeGl0cks0TlBka2pwdnJqQXpENFhTdUZDeDlmX0FYcTRIc2hUbVNuODJNSEJXR2VheWg2Ym56Qk8weUZoN0R5S3BmWEJLcU1La0VtcmR4WjRqZGRaWW9DTm4zQ2hVSjhDdkIzYy02S2Zfb0ZlX1Nmd3pMSDctSnptX2VfaEhKRE85TmlXOThwZWJrVjEwWmxyank4Q0ZWSDUwTjhHelpsTE5iVFNRbWpONW9QLTNfSnJLMDhlaThBQzZIbEtHVlVPdWJZRTdIU1o3QQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQam8zS0dDWTFZeGl0cks0TlBka2pwdnJqQXpENFhTdUZDeDlmX0FYcTRIc2hUbVNuODJNSEJXR2VheWg2Ym56Qk8weUZoN0R5S3BmWEJLcU1La0VtcmR4WjRqZGRaWW9DTm4zQ2hVSjhDdkIzYy02S2Zfb0ZlX1Nmd3pMSDctSnptX2VfaEhKRE85TmlXOThwZWJrVjEwWmxyank4Q0ZWSDUwTj",
+  "date": "2026-12-11T08:41:39.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "a11528aee60c2ad1",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Digital Realty starts work on 27MW data center in Jakarta, Indonesia",
+  "link": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/",
+  "summary": "<p data-block-key=\"2pmpq\">Company adding new building to existing campus</p>",
+  "date": "2026-12-11T08:40:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "3644d4cadc3f004a",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "מעל מיליון איש צפו אתמול בהשבעה. איזה ערוץ הוביל ומי הביא רק 12 אלף צופים?",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567139#utm_source=RSS",
+  "summary": "המשדר המיוחד של חדשות 12 רשם 17.7% צפייה והקדים בפער את ערוץ 14, שהגיע למקום השני עם 10.4% &#8226; בזמן הריאיון של יו\"ר האופוזיציה בנימין נתניהו בתוכנית הפטריוטים עלה הרייטינג ל-11.5% &#8226; גם במהדורות החדשות וברצועת 19:00 נשמר אותו סדר בין הערוצים",
+  "date": "2026-12-11T08:35:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "544fba8a4fb4f0f3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "ASSA ABLOY acquires Rocky Mountain Hardware in the US - glassonweb.com",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnhWTmRrcTVuSnhTVUlzb0JxNlZqUl9lU001dGRySmZ1MUl2UWRMajZwYkU4d3ByWDg0N3ZOZlEtMGxoUmZCSWx5c2otbk9oZDdBZWRFelhfbHVxRDZhOHJ5cGZVOW1VNEJRZnp3QnpfbEdOeGFSSmNhQVNnbUhuQXFxbmI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnhWTmRrcTVuSnhTVUlzb0JxNlZqUl9lU001dGRySmZ1MUl2UWRMajZwYkU4d3ByWDg0N3ZOZlEtMGxoUmZCSWx5c2otbk9oZDdBZWRFelhfbHVxRDZhOHJ5cGZVOW1VNEJRZnp3QnpfbEdOeGFSSmNhQVNnbUhuQXFxbmI?oc=5\" target=\"_blank\">ASSA ABLOY acquires Rocky Mo",
+  "date": "2026-12-11T08:34:40.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
+  "id": "90eb798bf072ba1f",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "שמאלה או ימינה? הקריפטו בצומת דרכים כיצד הממשלה החדשה תפעל - אייס",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0OUlDMEVNTGdTb09rR1NrLTNwS1MyM2w3Y3VpZ2ZPWkZ0Ny1oNmVkY2RobS1ZSHo3MllmWHd3YWxoSVpGZUhueXZtTnFDWFRLM2kxWmhPWVJsWEZhb1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0OUlDMEVNTGdTb09rR1NrLTNwS1MyM2w3Y3VpZ2ZPWkZ0Ny1oNmVkY2RobS1ZSHo3MllmWHd3YWxoSVpGZUhueXZtTnFDWFRLM2kxWmhPWVJsWEZhb1E?oc=5\" target=\"_blank\">שמאלה או ימינה? הקריפטו בצומת דרכים כיצד הממשלה החדשה תפעל</a>&nbsp;&nbsp;<font ",
+  "date": "2026-12-11T08:32:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
+ },
+ {
   "id": "9dbf59fdd2e52e30",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -9,6 +130,17 @@
   "date": "2026-12-11T08:29:00.000Z",
   "fetched": "2026-12-11T08:33:19.911Z",
   "fromCloud": "2026-12-11T0833.json"
+ },
+ {
+  "id": "cf7b62a1fd807dc6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Closing: Polpharma’s EUR 270 Million Acquisition of Biofarm Now Closed - CEE Legal Matters",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDdRUk5qa3lycGY2UEZDX1ZYUUFTNmJXLTA1MmtyS1ZBalNfTV9zVzJvNGZOdVotSVlBLVNqQms5Y3djeG5uMV8xYjN1UlFlRjVteHNkemhmTFJEU1dhQ0xDQU1MalcyNk9xcUxFMC1yZEV3WXRDRmZSb1RjTU1yeVBKN1lhYWJ4X0dXdE01Q0ZNOTVKMU5rV3Q0UmJfblBQSUxscWtrd2oyZWxrMWpYbkNBa0c1Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDdRUk5qa3lycGY2UEZDX1ZYUUFTNmJXLTA1MmtyS1ZBalNfTV9zVzJvNGZOdVotSVlBLVNqQms5Y3djeG5uMV8xYjN1UlFlRjVteHNkemhmTFJEU1dhQ0xDQU1MalcyNk9xcUxFMC1yZEV3WXRDRmZSb1RjTU1yeVBKN1lhYWJ4X0dXdE01Q0ZNOTVKMU5rV3Q0UmJfblBQSUxscWtrd2oyZW",
+  "date": "2026-12-11T08:26:56.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "bf658158c8c0febc",
@@ -42,6 +174,17 @@
   "date": "2026-12-11T08:15:39.000Z",
   "fetched": "2026-12-11T08:33:19.911Z",
   "fromCloud": "2026-12-11T0833.json"
+ },
+ {
+  "id": "8ae5f7dbf11bdeee",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SAF: IFRS 18 reshapes reporting, with adjusted results and free cash flow largely unchanged - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdXM4T3BsQWhrVkdqaGZ3dkRxVWxhRDI1aGtmWjNWcTVEN3JILTBQM2JadkdsdUFjZUtBRWtIdUlsWUR0NkFyOHdnZlZGQUw5ZFY1c2ZTQ0xhZ1BIal95X1k5cXBtbXhHcUd3YUtxN2liV0xCekZncFVpa1hTcW91YWFVSFgxQzFTQ2ZsM3EyT2dKOHRoTG5fUk9nM3d0VFluZzNHdW8zZEctV1hua1FSWE44cjdZdkR2N1c5MnRCclUwTmZiNTF1cmNZTHFmT3VoWXNWeFNBeERFV2doeDZFN1liSlJfcnZORWxqd2pEYmVRMzhkTUkxUC1vV3h5ZUNYMW5EUF9KQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPdXM4T3BsQWhrVkdqaGZ3dkRxVWxhRDI1aGtmWjNWcTVEN3JILTBQM2JadkdsdUFjZUtBRWtIdUlsWUR0NkFyOHdnZlZGQUw5ZFY1c2ZTQ0xhZ1BIal95X1k5cXBtbXhHcUd3YUtxN2liV0xCekZncFVpa1hTcW91YWFVSFgxQzFTQ2ZsM3EyT2dKOHRoTG5fUk9nM3d0VFluZzNHdW8zZEctV1",
+  "date": "2026-12-11T08:13:13.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "d7adba6b9f1e49f1",
@@ -141,6 +284,17 @@
   "date": "2026-12-11T07:52:00.000Z",
   "fetched": "2026-12-11T08:03:11.114Z",
   "fromCloud": "2026-12-11T0803.json"
+ },
+ {
+  "id": "6942225ee6289ec0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TelevisaUnivision Promotes CFO Juan Pablo Newman To CEO. - Insideradio.com",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSklnMmQwNWxDT19wOThTYkNzVE5URWhhTkw5OHNQUmVWTXVTTVNEb3VlZEJnRDBnZzZuZHQ5RlotbUdyNWFpem1GUzBKWHJyLTFpVmFJemFDcFNHUmZrT3hjU2ZLa18wYmRyXzJ2TGxEZXJQeHZfcmJnMDR1MlRmT0xSTklfNWNLdnRFSThfMHhFQlZmdE5KUW5Hd0FZdTQ5MEdjb252c2JEN1dsWVIyc2xqMmFaUVJLeVV4VGtYaXowQjhaQXllek1IbHoxLUpWczZVbQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSklnMmQwNWxDT19wOThTYkNzVE5URWhhTkw5OHNQUmVWTXVTTVNEb3VlZEJnRDBnZzZuZHQ5RlotbUdyNWFpem1GUzBKWHJyLTFpVmFJemFDcFNHUmZrT3hjU2ZLa18wYmRyXzJ2TGxEZXJQeHZfcmJnMDR1MlRmT0xSTklfNWNLdnRFSThfMHhFQlZmdE5KUW5Hd0FZdTQ5MEdjb252c2JEN1",
+  "date": "2026-12-11T07:52:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "fb8e7c6b25b48cbf",
@@ -537,6 +691,17 @@
   "date": "2026-12-11T05:56:00.000Z",
   "fetched": "2026-12-11T06:33:13.584Z",
   "fromCloud": "2026-12-11T0633.json"
+ },
+ {
+  "id": "245b701a864e9d7c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Rakuten Eagles announced the acquisition of Neftalí Soto, who stated, \"I am very excited.\" - パ・リーグ.com",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkVXBCZmtwOHlVeC1NTVBiS25QbFB1QnN1TXhJalpxTnEwYVVDRDZiOTJDME8xTFczbGQyRHZWVnk3QVVidkl6cVRxcEFIQkJ2TFFKWE1xMWoyR21EZGFz?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkVXBCZmtwOHlVeC1NTVBiS25QbFB1QnN1TXhJalpxTnEwYVVDRDZiOTJDME8xTFczbGQyRHZWVnk3QVVidkl6cVRxcEFIQkJ2TFFKWE1xMWoyR21EZGFz?oc=5\" target=\"_blank\">Rakuten Eagles announced the acquisition of Neftalí Soto, who stated, \"I am ver",
+  "date": "2026-12-11T05:55:12.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "229a22e997c9b8c4",
@@ -1032,6 +1197,17 @@
   "date": "2026-12-11T04:02:00.000Z",
   "fetched": "2026-12-11T04:33:15.273Z",
   "fromCloud": "2026-12-11T0433.json"
+ },
+ {
+  "id": "da23fd23597be29d",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "לא רק מגדל: גם כלל במגעים לרכישת 20% מפעילות המגורים להשכרה של אשטרום - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96cU1pWHFVRlh6ZEJRa1FmZDhrVmp3WVhxNDZxSmF4bnBmOFhLblJyYkhpMFk1S21zVGFROVZ5cXZULVItcFd4RGpqSkNPQ2pKb250Q2loQkZHWEVXOW50dUNvRQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE96cU1pWHFVRlh6ZEJRa1FmZDhrVmp3WVhxNDZxSmF4bnBmOFhLblJyYkhpMFk1S21zVGFROVZ5cXZULVItcFd4RGpqSkNPQ2pKb250Q2loQkZHWEVXOW50dUNvRQ?oc=5\" target=\"_blank\">לא רק מגדל: גם כלל במגעים לרכישת 20% מפעילות המגורים להשכרה של אשטרום</a>",
+  "date": "2026-12-11T04:00:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "afbfc44e32eb4608",
@@ -1571,6 +1747,17 @@
   "date": "2026-12-10T23:29:57.000Z",
   "fetched": "2026-12-11T00:03:24.539Z",
   "fromCloud": "2026-12-11T0003.json"
+ },
+ {
+  "id": "2f9bad21e0adfa91",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ממשלת ישראל ה-38 הושבעה בתמיכת 58 חברי כנסת; המבחן הכלכלי עובר לתקציב 2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3SlpZUmdBZzJIMC03aE5wVEpsTUlmdk9GSE9RQTNEd20yWVNKZDJQZWZ3REhVa2ZWZm83NlBkUGd2ZTZWTmdBNzF0UGF6WFRGY0NvWHU4bDBEbXREX0tqb0M1YUpVenJu?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3SlpZUmdBZzJIMC03aE5wVEpsTUlmdk9GSE9RQTNEd20yWVNKZDJQZWZ3REhVa2ZWZm83NlBkUGd2ZTZWTmdBNzF0UGF6WFRGY0NvWHU4bDBEbXREX0tqb0M1YUpVenJu?oc=5\" target=\"_blank\">ממשלת ישראל ה-38 הושבעה בתמיכת 58 חברי כנסת; המבחן הכלכלי עובר לתקצ",
+  "date": "2026-12-10T23:28:00.000Z",
+  "fetched": "2026-12-11T09:03:12.904Z",
+  "fromCloud": "2026-12-11T0903.json"
  },
  {
   "id": "a3c73ff5020cbe73",
@@ -5916,38 +6103,5 @@
   "date": "2026-12-10T09:30:42.000Z",
   "fetched": "2026-12-10T18:33:19.730Z",
   "fromCloud": "2026-12-10T1833.json"
- },
- {
-  "id": "1524cf8f21e94808",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שוק ההון כתבות נוספות - עמוד 4071 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15X3BvZmVKMGRKc1gyTTktSURLeDVsTWd4YkZHc2JBUHA2cDc3Vm5qS2RJbnpOekNNLUxseGdXMEU2bUE1dnczc3p5YjNhQTNfQUU2NndkZmlwY0xEbDRBNS1NMWp4dmM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15X3BvZmVKMGRKc1gyTTktSURLeDVsTWd4YkZHc2JBUHA2cDc3Vm5qS2RJbnpOekNNLUxseGdXMEU2bUE1dnczc3p5YjNhQTNfQUU2NndkZmlwY0xEbDRBNS1NMWp4dmM?oc=5\" target=\"_blank\">שוק ההון כתבות נוספות - עמוד 4071</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-  "date": "2026-12-10T09:01:33.000Z",
-  "fetched": "2026-12-11T01:33:11.100Z",
-  "fromCloud": "2026-12-11T0133.json"
- },
- {
-  "id": "09eadc9d42e545d1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Proximus Group affiliate BICS strengthens leadership in global connectivity with acquisition of iBASIS - TelecomTV",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR3JKMktiLVhTR2dPWlEzNEYwYS1TdlQybldBcU9UTmQ4MGpqdmxPbGlWaDR1eDFKTm1idk8tdlZndzRwMUhHOUxrblNRZV9QcEl4NDNDRDBpbjBNOFMwREtna3hrTzg0U3N2bjlqNVVfVktFNjAxUmRlWEJQdnJQNUVGNkNmNlJFUW5fVWJrbWY4LW5SZzdCbWM0TU5ab0dJMnVWX3E5azloYk1fVC0yMV8zbnNwUmNhU004VTZmMTNnSUVGM1ktNWlyNmZYMDNEMHV0RlFNLVkzNDJKQmFfQ2FRakN1cDJwclJxYzR0dUYyZ9IB9wFBVV95cUxPQUl2RWNVNWV1OFpOeGZMM25kWjlJLVYxUVhJbjFlblpYNFNBSG10WXJRUG1oN3hSY0s3NVB2OGhhSUhuQXBISXNfdjdzNEo1OW9SUkVfQ1lDa3djTE1HcjRMd1hNbVUydl9fNHFsUFgtWHJzSEZmdFVicmQxMWFNQkpqX3hLUzVyeThrVks0Q2ZCbmxMUkNNUVloME1YbnpMZVNKdDRhdHlXamV3dTQtVjBldjNEZWlTbGFXcjgwNDlTUXlJRTg3cWFGRWxDdmYwTUVYS21oMmZ5V24tUU9QcXZiTjJPXzR2M1VGaGROd092QlJkRFpB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR3JKMktiLVhTR2dPWlEzNEYwYS1TdlQybldBcU9UTmQ4MGpqdmxPbGlWaDR1eDFKTm1idk8tdlZndzRwMUhHOUxrblNRZV9QcEl4NDNDRDBpbjBNOFMwREtna3hrTzg0U3N2bjlqNVVfVktFNjAxUmRlWEJQdnJQNUVGNkNmNlJFUW5fVWJrbWY4LW5SZzdCbWM0TU5ab0dJMnVWX3E5azloYk",
-  "date": "2026-12-10T08:52:31.000Z",
-  "fetched": "2026-12-10T16:33:18.034Z",
-  "fromCloud": "2026-12-10T1633.json"
- },
- {
-  "id": "d0e58beec7380428",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Oryx Dental appoints CFO, VP of people, culture - DrBicuspid.com",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEdCaVZVSTJWWFliR1EwanUydm5McHFVLXpzX24zUW56TlJDbWs0d25RM25VZkpOZDJiNFNqSm5zS215bWdJTVFaaS0wem1kTi1nMmhlaEo3bFJuX1IzUDFrNzZ1S1c1STFNVWg0RmFtWVEyazNhQkpJeFJYRXFwVmt1cnZRS3pmM2JMcDNmWWN2MXAwTDdvdTNLS3EyMEpuclJDVzFjQ3FrREpLMW5DeU44RXNkRHpQMVRWdUd1bw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEdCaVZVSTJWWFliR1EwanUydm5McHFVLXpzX24zUW56TlJDbWs0d25RM25VZkpOZDJiNFNqSm5zS215bWdJTVFaaS0wem1kTi1nMmhlaEo3bFJuX1IzUDFrNzZ1S1c1STFNVWg0RmFtWVEyazNhQkpJeFJYRXFwVmt1cnZRS3pmM2JMcDNmWWN2MXAwTDdvdTNLS3EyMEpuclJDVzFjQ3FrRE",
-  "date": "2026-12-10T08:34:26.000Z",
-  "fetched": "2026-12-10T15:03:12.412Z",
-  "fromCloud": "2026-12-10T1503.json"
  }
 ]
