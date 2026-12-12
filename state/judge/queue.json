@@ -1,5 +1,27 @@
 [
  {
+  "id": "53672a0e14ef5b63",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "תקווה וחשדנות: כך רואים בעולם הערבי את כניסת איזנקוט לתפקיד - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZYU9SbTZLUDFhZnpIU2VlQVF0Vy1CdmxsSk5wNmJSOU02NjdEeUNYeDViaVkwcWVUMzJYeGFVbm5NN2xtYVBRVlpfRVJib1JTN1JBZGhDT2FodElkMC1wd2VpMkZqSEly?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZYU9SbTZLUDFhZnpIU2VlQVF0Vy1CdmxsSk5wNmJSOU02NjdEeUNYeDViaVkwcWVUMzJYeGFVbm5NN2xtYVBRVlpfRVJib1JTN1JBZGhDT2FodElkMC1wd2VpMkZqSEly?oc=5\" target=\"_blank\">תקווה וחשדנות: כך רואים בעולם הערבי את כניסת איזנקוט לתפקיד</a>&nbs",
+  "date": "2026-12-12T10:00:00.000Z",
+  "fetched": "2026-12-12T10:03:11.808Z",
+  "fromCloud": "2026-12-12T1003.json"
+ },
+ {
+  "id": "c8d7a3da7170358f",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "\"When the tech stops being the moat, Go-To-Market becomes the moat.\" - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ESjdfVm5KWjdZMHRSLVZGdmc5YkJkTUR0OTNQdlNMbldDdHpUWFpBYkdIWnEzODBRQm9lMHl5Nl94R3NJYk93N2xxYUd3c0ZiMUxORUJvZmZhUWtFM0xVWVRCeWNabTg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ESjdfVm5KWjdZMHRSLVZGdmc5YkJkTUR0OTNQdlNMbldDdHpUWFpBYkdIWnEzODBRQm9lMHl5Nl94R3NJYk93N2xxYUd3c0ZiMUxORUJvZmZhUWtFM0xVWVRCeWNabTg?oc=5\" target=\"_blank\">\"When the tech stops being the moat, Go-To-Market becomes the moat.\"",
+  "date": "2026-12-12T09:55:00.000Z",
+  "fetched": "2026-12-12T10:03:11.808Z",
+  "fromCloud": "2026-12-12T1003.json"
+ },
+ {
   "id": "940d923d3ba70eb7",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -20,6 +42,17 @@
   "date": "2026-12-12T09:05:00.000Z",
   "fetched": "2026-12-12T09:33:14.195Z",
   "fromCloud": "2026-12-12T0933.json"
+ },
+ {
+  "id": "5706655568522a13",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חצי מיליון נוסעי ריינאייר נחשפו בפריצה לספק התשלומים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOUIyd0U2a1J5SEdjbEJ4dW5PWGtmOGZKaXExYkJ1QVZfaWlpN3VKNWtqYnplN1J1eUFteVRNa0NOYWhvWmRSZFQzVm1XalJqcWRNM2Z1a19EcTVjOU0xNDEydk1ZZVNhWnc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOUIyd0U2a1J5SEdjbEJ4dW5PWGtmOGZKaXExYkJ1QVZfaWlpN3VKNWtqYnplN1J1eUFteVRNa0NOYWhvWmRSZFQzVm1XalJqcWRNM2Z1a19EcTVjOU0xNDEydk1ZZVNhWnc?oc=5\" target=\"_blank\">חצי מיליון נוסעי ריינאייר נחשפו בפריצה לספק התשלומים</a>&nbsp;&n",
+  "date": "2026-12-12T09:02:00.000Z",
+  "fetched": "2026-12-12T10:03:11.808Z",
+  "fromCloud": "2026-12-12T1003.json"
  },
  {
   "id": "8da4de598252df55",
@@ -53,6 +86,17 @@
   "date": "2026-12-12T08:45:00.000Z",
   "fetched": "2026-12-12T09:03:13.354Z",
   "fromCloud": "2026-12-12T0903.json"
+ },
+ {
+  "id": "c27a1ef29003d819",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Perdoceo Education: Deep Value At 3.8x EV/EBITDA Ahead Of A Self-Funded Acquisition - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXhlVlB2QW9QdEE2aWxKTTZVWGRQTFB0aVRYY2M4b0M1SXdkU1BXUkZmR0s2cENBUlQ1czZUbGFzZzZzZ1NIRDZKTVViSlRNeFZtekRwalVaemFXLWhiQ1Y1Vkl0TGlNcnNPYnlkcVVObUpCVDRmaFZaTHdyNnl3SWx4UUpuYk1pQzhpdzBJZ0kza2RiYmRNaUh4bUJnUm9lQnotd29FUlE0ZTViNm8zMEV0eXJVZUhQVUZxS3JDZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXhlVlB2QW9QdEE2aWxKTTZVWGRQTFB0aVRYY2M4b0M1SXdkU1BXUkZmR0s2cENBUlQ1czZUbGFzZzZzZ1NIRDZKTVViSlRNeFZtekRwalVaemFXLWhiQ1Y1Vkl0TGlNcnNPYnlkcVVObUpCVDRmaFZaTHdyNnl3SWx4UUpuYk1pQzhpdzBJZ0kza2RiYmRNaUh4bUJnUm9lQnotd29FUlE0ZT",
+  "date": "2026-12-12T08:36:09.000Z",
+  "fetched": "2026-12-12T10:03:11.808Z",
+  "fromCloud": "2026-12-12T1003.json"
  },
  {
   "id": "b3651b2b7fd1c05e",
@@ -471,6 +515,17 @@
   "date": "2026-12-12T05:00:09.000Z",
   "fetched": "2026-12-12T05:33:11.010Z",
   "fromCloud": "2026-12-12T0533.json"
+ },
+ {
+  "id": "a9844688201f9638",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "A SPAC I Acquisition Corp. announced that it has received $0.5 million in funding from A SPAC Acquisition Corp. - www.marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONFpXMkloT1JBQ0xKQnFMMlg1OW9WeWhQdEtMODFMTzJQT3B2ZnBaSktTY0xPVDZSUlFlR3NsYXMxX3U4SW5YMmxEcmx2RWYwS2tvdXdLZkRwLXBGTllDXy1Na3lOc3NEMHQxSTJGSWFmLTZsSUdXVW9xcEtzUGpYbU0xQ21vOC1hTWhvaVh1NF96NXVhX0E2ZVJmZjkzWE5Qc0k5c0Q0TXY5SWEwVnJNN2dkYjI5NDFydDF1ZFdVZXlHUkN1Y1hIVW9aS3phTVFNbzg2NHBYZGdtaFdSTWMwZkFDM0YwRlEwU0pqMjNtYlBNQ0RRTnpLd0ZBMnMzTlVVNmw2cVJ1M1RMeGs?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxONFpXMkloT1JBQ0xKQnFMMlg1OW9WeWhQdEtMODFMTzJQT3B2ZnBaSktTY0xPVDZSUlFlR3NsYXMxX3U4SW5YMmxEcmx2RWYwS2tvdXdLZkRwLXBGTllDXy1Na3lOc3NEMHQxSTJGSWFmLTZsSUdXVW9xcEtzUGpYbU0xQ21vOC1hTWhvaVh1NF96NXVhX0E2ZVJmZjkzWE5Qc0k5c0Q0TXY5SW",
+  "date": "2026-12-12T04:05:21.000Z",
+  "fetched": "2026-12-12T10:03:11.808Z",
+  "fromCloud": "2026-12-12T1003.json"
  },
  {
   "id": "a90d4da9c6805a29",
@@ -5685,214 +5740,5 @@
   "date": "2026-12-11T10:03:34.000Z",
   "fetched": "2026-12-11T19:03:25.714Z",
   "fromCloud": "2026-12-11T1903.json"
- },
- {
-  "id": "0081d718d21d738d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Evolution Global Acquisition Corp Class A Ordinary Shares (EVOX) Stock Price and Data - Business Insider",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNGN0ZlVCNlNFUERZR253V2Z0RE04VlRYdGRBWUxEajhzR2Q3SlJGX3lmWEpXSnZOMU9RWjZINVJZT3Zlc0hNR3pUX2s2aVBBVUttOGk0ZHp2WU9FRFFCZWVyaTZtR29u?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNGN0ZlVCNlNFUERZR253V2Z0RE04VlRYdGRBWUxEajhzR2Q3SlJGX3lmWEpXSnZOMU9RWjZINVJZT3Zlc0hNR3pUX2s2aVBBVUttOGk0ZHp2WU9FRFFCZWVyaTZtR29u?oc=5\" target=\"_blank\">Evolution Global Acquisition Corp Class A Ordinary Shares (EVOX) St",
-  "date": "2026-12-11T09:59:24.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "947bd32e724b2275",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מבול של ברכות לאיזנקוט מהעולם: טראמפ הזמין אותו לבית הלבן, בספרד ובבריטניה מבטיחים \"דף חדש ביחסים\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV3ZHd3pJSk56My0zUjY4NWRPdjFKci1QZGdjbXpvSUphQ2ZKRjFST2VyWVJzQ25XUm9nMjB5bWVta3AwYWlRdEtDMnk3QUd5MnJObzJFVmlMbktDSkVoR2txaGRfS1Bo?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV3ZHd3pJSk56My0zUjY4NWRPdjFKci1QZGdjbXpvSUphQ2ZKRjFST2VyWVJzQ25XUm9nMjB5bWVta3AwYWlRdEtDMnk3QUd5MnJObzJFVmlMbktDSkVoR2txaGRfS1Bo?oc=5\" target=\"_blank\">מבול של ברכות לאיזנקוט מהעולם: טראמפ הזמין אותו לבית הלבן, בספרד וב",
-  "date": "2026-12-11T09:55:00.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "f39978e88481178c",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הכנסות שנתיות של יותר ממיליארד דולר: אחרי 30 שנה מתחת לרדאר, חברת התרופות הישראלית נחשפת",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567080#utm_source=RSS",
-  "summary": "עם מודל עסקי ייחודי שהביא אותה לשוק הבינלאומי, מדיסון פארמה יוצאת כעת מהצללים בעקבות עסקה גדולה שנחתמה השבוע &#8226; אחרי שנים של הימנעות מתקשורת, מסביר מייסד החברה מאיר יעקבסון, דור שלישי למשפחה של משווקי תרופות, איך הפך לזרוע ההפצה של \"רוב העולם\", מהו השווי האמיתי של החברה ולמה",
-  "date": "2026-12-11T09:54:00.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "34613144be987112",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "סמנכ\"ל כספים - כל הכתבות והמידע הקשורים לסמנכ\"ל כספים - עמוד 4 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iNDZVdzlnbXk1OXFZOXJGQ045V1Q0TVUtV1lNdVpWVkduZi1jQTYxNzFtdzRjS255VHBEOGcyWHg2SFlucXltNUR0VVVHUEtucFV4eVY4cGlIdF9UZjF3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iNDZVdzlnbXk1OXFZOXJGQ045V1Q0TVUtV1lNdVpWVkduZi1jQTYxNzFtdzRjS255VHBEOGcyWHg2SFlucXltNUR0VVVHUEtucFV4eVY4cGlIdF9UZjF3?oc=5\" target=\"_blank\">סמנכ\"ל כספים - כל הכתבות והמידע הקשורים לסמנכ\"ל כספים - עמוד 4</a>&nbsp;&nbsp;<",
-  "date": "2026-12-11T09:48:22.000Z",
-  "fetched": "2026-12-11T13:33:12.159Z",
-  "fromCloud": "2026-12-11T1333.json"
- },
- {
-  "id": "d6d5a4a16cbd5f78",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נצבא - כל הכתבות והמידע הקשורים לנצבא - עמוד 6 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aR0ZQODlkRkREbTZDbTZ3TnQ4c05MSzZEQkxCN0o3M2tJcXdKdlVxQWdfX3lpSTlGN0thX2xjUDVFM0ktcTBtUF9DUF9GVlU1NTNsX0ItcG8zWm02c1Uw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aR0ZQODlkRkREbTZDbTZ3TnQ4c05MSzZEQkxCN0o3M2tJcXdKdlVxQWdfX3lpSTlGN0thX2xjUDVFM0ktcTBtUF9DUF9GVlU1NTNsX0ItcG8zWm02c1Uw?oc=5\" target=\"_blank\">נצבא - כל הכתבות והמידע הקשורים לנצבא - עמוד 6</a>&nbsp;&nbsp;<font color=\"#6f6",
-  "date": "2026-12-11T09:47:51.000Z",
-  "fetched": "2026-12-11T21:03:12.784Z",
-  "fromCloud": "2026-12-11T2103.json"
- },
- {
-  "id": "004ebbbe1c1f0aa1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Gen Temizer Advises Turkiye Wealth Fund on Acquisition of Stake in Togg - CEE Legal Matters",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcElCTndnYnAzbVZ3VGdyQ0dnYTJ4Q1FNTVJ3WUVlT0YyN01NeWFndW1ISUIxLV8xUzlRb1o3Ymp4ZGhOSjdRNUw0X2J3M0NFVEtNcHJRaVFXOElnVXRfSE5NaVFUZHU4YXBlMWF4ZjBiNWs0YmRDcG4ta2hiUV9GRnVTOGwtZVBrUWs1eVZBWEtranF2a2RvVUJoVFFQd28xUlgtcDhiQkFtWWtTd2dYV1NtNVM5Q0xBb1E?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOcElCTndnYnAzbVZ3VGdyQ0dnYTJ4Q1FNTVJ3WUVlT0YyN01NeWFndW1ISUIxLV8xUzlRb1o3Ymp4ZGhOSjdRNUw0X2J3M0NFVEtNcHJRaVFXOElnVXRfSE5NaVFUZHU4YXBlMWF4ZjBiNWs0YmRDcG4ta2hiUV9GRnVTOGwtZVBrUWs1eVZBWEtranF2a2RvVUJoVFFQd28xUlgtcDhiQkFtWW",
-  "date": "2026-12-11T09:47:17.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "91debe60dadff1ab",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Tegos Advises Euroaptieka on Acquisition of Galma Aptieka Pharmacy Business in Latvia - CEE Legal Matters",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNclRSUWVvQ2lzeXl4aXp3eW5YZjFMaHdfNjBIejZDNDV5c0dkbHo3SjhrTk53MlZzM2ttbEZzN0l6NE90YjQ5ZDlMQWI0LXBqbW5VQ1F5Q2NnMF9ndWk5UDBYbGFHWVhxY01RaFdYeWhudGJ1bjFwQWI2ZlE4Qjc3MFIxc0xEeENFeHVYYXdKZmRSU1Y3TFhkQ3dQOHRXeFJNcWVtQzU0ZHY0aE40b3RoMUZ5THhXQ1BaZDRvcU9RRFdYMDNnNU9qUU5QNA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNclRSUWVvQ2lzeXl4aXp3eW5YZjFMaHdfNjBIejZDNDV5c0dkbHo3SjhrTk53MlZzM2ttbEZzN0l6NE90YjQ5ZDlMQWI0LXBqbW5VQ1F5Q2NnMF9ndWk5UDBYbGFHWVhxY01RaFdYeWhudGJ1bjFwQWI2ZlE4Qjc3MFIxc0xEeENFeHVYYXdKZmRSU1Y3TFhkQ3dQOHRXeFJNcWVtQzU0ZHY0aE",
-  "date": "2026-12-11T09:47:17.000Z",
-  "fetched": "2026-12-11T10:33:11.258Z",
-  "fromCloud": "2026-12-11T1033.json"
- },
- {
-  "id": "1a743ada8fde5160",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שבבים - כל הכתבות והמידע הקשורים לשבבים - עמוד 134 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5bVRnNEIya0M4STF2VWVld3NQc2dYa3ZhLTN3MWlZR2tOMHVDX1lSNFE0YzhtWkgzd3dhd1laV2pGLTNSMDBEMTlwRmhMbXFaNU53UElPckI0X1dMOHZtSnVR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5bVRnNEIya0M4STF2VWVld3NQc2dYa3ZhLTN3MWlZR2tOMHVDX1lSNFE0YzhtWkgzd3dhd1laV2pGLTNSMDBEMTlwRmhMbXFaNU53UElPckI0X1dMOHZtSnVR?oc=5\" target=\"_blank\">שבבים - כל הכתבות והמידע הקשורים לשבבים - עמוד 134</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-11T09:46:06.000Z",
-  "fetched": "2026-12-11T21:03:12.784Z",
-  "fromCloud": "2026-12-11T2103.json"
- },
- {
-  "id": "dc26d6db463aa36e",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-  "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-  "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
-  "date": "2026-12-11T09:45:00.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "98039b991d2d9796",
-  "source": "DCD – Data Center Dynamics",
-  "group": "industry",
-  "title": "Emtel and Mauritius Telecom partner on subsea cable project",
-  "link": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
-  "summary": "<p data-block-key=\"3pn1o\">Cable to link to Google’s America-India Connect Initiative</p>",
-  "date": "2026-12-11T09:44:16.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "1cf9fd9d50bd44a2",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Dangote increases stake in Jaiz Bank with $21 million share acquisition - Businessfront",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPWU4xUzlRS1N0Z29JMTlIMDhtOGwyVTdJRjhvb2JZZS1tQ3E1bU0zR04zektuVUZOMFBSekhfS0JaLXFKTHRFbmNfSDU4Y3pkX0dhYlhYNkdnZEdhQzVQcXZJdlFEMTFIRDN1NnBJUkxLZE8yRm1JbU80TTBJdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBPWU4xUzlRS1N0Z29JMTlIMDhtOGwyVTdJRjhvb2JZZS1tQ3E1bU0zR04zektuVUZOMFBSekhfS0JaLXFKTHRFbmNfSDU4Y3pkX0dhYlhYNkdnZEdhQzVQcXZJdlFEMTFIRDN1NnBJUkxLZE8yRm1JbU80TTBJdw?oc=5\" target=\"_blank\">Dangote increases stake in Jaiz Bank ",
-  "date": "2026-12-11T09:43:29.000Z",
-  "fetched": "2026-12-11T11:03:22.130Z",
-  "fromCloud": "2026-12-11T1103.json"
- },
- {
-  "id": "155667e7e023a7bf",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "בזק הגיעה להסכמות: ההפרדה מ-yes תבוטל, בזק תיפרד לשתי חברות - תקשורת ומדיה - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODlOejFnQUF4ektkTXF1eXg3RnhsbWwwNG14b3VTcFY3NFh3RlRQMk1uRzJvbjB0SjNXR0M3dFdVN0FtOEV0U2JYWmZnVVBBaGhUN1gweWktNnFBTDJYS2hRbVpJV0ZkcTRSdHMzSWVPS3ZQTkE0TGZxckFucF9VZEhmTEN4cGJGQXB3RTZnZ1EtQ3JxX2FGUThEajR4cUk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPODlOejFnQUF4ektkTXF1eXg3RnhsbWwwNG14b3VTcFY3NFh3RlRQMk1uRzJvbjB0SjNXR0M3dFdVN0FtOEV0U2JYWmZnVVBBaGhUN1gweWktNnFBTDJYS2hRbVpJV0ZkcTRSdHMzSWVPS3ZQTkE0TGZxckFucF9VZEhmTEN4cGJGQXB3RTZnZ1EtQ3JxX2FGUThEajR4cUk?oc=5\" target=\"",
-  "date": "2026-12-11T09:42:00.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "782c9be6276c42a9",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "בזק הגיעה להסכמות: ההפרדה מ-yes תבוטל, בזק תיפרד לשתי חברות - שוק ההון - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXSk93anJTMXJWQ2F0b09xV1lacUxDSE1ObTBNR0o2MlU5ZC0xb3BvNHY0TEJqa0QxeEE3WEhWQXZrYUlFT1BDVVpkWkZCZ2htdHpzLWwyUUNZMEU0LW5sQ3hmc0tnVXFlOHQ1ZTV2TG1xRlFJeVM0R0tDV0sweDhHTDVpVzlUcURqaERtelpzd2otZkNzQVNoWFFILXVCTUF1MXFB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXSk93anJTMXJWQ2F0b09xV1lacUxDSE1ObTBNR0o2MlU5ZC0xb3BvNHY0TEJqa0QxeEE3WEhWQXZrYUlFT1BDVVpkWkZCZ2htdHpzLWwyUUNZMEU0LW5sQ3hmc0tnVXFlOHQ1ZTV2TG1xRlFJeVM0R0tDV0sweDhHTDVpVzlUcURqaERtelpzd2otZkNzQVNoWFFILXVCTUF1MXFB?oc=5\"",
-  "date": "2026-12-11T09:42:00.000Z",
-  "fetched": "2026-12-11T13:33:12.159Z",
-  "fromCloud": "2026-12-11T1333.json"
- },
- {
-  "id": "91bee7dfa7b1adc5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אנבידיה מחקה את כל הזינוק שהביאה החזרה של הואנג - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZ2U2WGlmcDZsQy04cHBkYUVZUXVsZUxBRzFqS1pQZV96eTJNSDU1QUdjV29HOHFFTWhPMkF4a0hvSl9XaHgxc05aejZJcU95dkxpSUQtUGp0Q1VoSk13TEF3S0lsWUhPWTZ0aA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZ2U2WGlmcDZsQy04cHBkYUVZUXVsZUxBRzFqS1pQZV96eTJNSDU1QUdjV29HOHFFTWhPMkF4a0hvSl9XaHgxc05aejZJcU95dkxpSUQtUGp0Q1VoSk13TEF3S0lsWUhPWTZ0aA?oc=5\" target=\"_blank\">אנבידיה מחקה את כל הזינוק שהביאה החזרה של הואנג</a>&nbsp;&nbs",
-  "date": "2026-12-11T09:40:00.000Z",
-  "fetched": "2026-12-11T11:03:22.130Z",
-  "fromCloud": "2026-12-11T1103.json"
- },
- {
-  "id": "b1623c3a470ea525",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Hyperscaler Free Cash Flow Is Nearing A Bottom. Now What? - Real Investment Advice",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=",
-  "date": "2026-12-11T09:39:26.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "9540fd33b53f4d78",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "פיץ' מעלה את תחזית הצמיחה העולמית ל-2.8% בזכות בום ה-AI - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tODlpSmJvQ2F3a1VuWEZEaVFPQ0lCLVhGXzdTdVdtSm8xMDRocXpBUHJham1LNGJSZ2dFeDdUdjNKNlZjekEwbjRJdVBEVkpkYzJzRDN2TFk2cENrSTlCaFFEMk42dmE1TUVPQ1Nxb0I?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE4tODlpSmJvQ2F3a1VuWEZEaVFPQ0lCLVhGXzdTdVdtSm8xMDRocXpBUHJham1LNGJSZ2dFeDdUdjNKNlZjekEwbjRJdVBEVkpkYzJzRDN2TFk2cENrSTlCaFFEMk42dmE1TUVPQ1Nxb0I?oc=5\" target=\"_blank\">פיץ' מעלה את תחזית הצמיחה העולמית ל-2.8% בזכות בום ה-AI<",
-  "date": "2026-12-11T09:39:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "ab79a58d654bf903",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "חדשות 12 רשמה 17.7% רייטינג בהשבעת הממשלה, ערוץ 14 עם 10.4% - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSHRQSFlsb2RucDFnM1QwT2xmeDV0bzVseDVSbXhxa0dJU1JTRzEyVzBvQk5naWVPUEwteWM5MlR6eUtMMkd0bVF3emhQZ1FuSnR3UzN3MWZHSmQxMDNWNjA3cFFaWkNyUTF6dnhPMjEzeFZKMWJibFNJcnp4NDg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSHRQSFlsb2RucDFnM1QwT2xmeDV0bzVseDVSbXhxa0dJU1JTRzEyVzBvQk5naWVPUEwteWM5MlR6eUtMMkd0bVF3emhQZ1FuSnR3UzN3MWZHSmQxMDNWNjA3cFFaWkNyUTF6dnhPMjEzeFZKMWJibFNJcnp4NDg?oc=5\" target=\"_blank\">חדשות 12 רשמה 17.7% רייטינג בהשבעת ה",
-  "date": "2026-12-11T09:38:00.000Z",
-  "fetched": "2026-12-11T15:03:12.142Z",
-  "fromCloud": "2026-12-11T1503.json"
- },
- {
-  "id": "c090244fc11983c3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Mercedes-Benz Names Olaf Schick As CFO From April 2027 - BW Marketing World",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1hVZ3J4VGN6QlZFNExMLTZmczZrcjhlbU1TUkFSUl9sZ1ByYUNERnBfb0pkU2xPUEVST2ZvUXpJNXRNazk0RThqNERpQUhhOHhzdlEwakdFOUNQa3ZpdFE2ZXNEYWhnZE5MY0ZIY1pfeVRxaTMxTUM5N0t3Q1BMYU9qaDh4WkpOX21mNzdqUkx3bHFJVm53NEhybVN4aDBqd2lacg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1hVZ3J4VGN6QlZFNExMLTZmczZrcjhlbU1TUkFSUl9sZ1ByYUNERnBfb0pkU2xPUEVST2ZvUXpJNXRNazk0RThqNERpQUhhOHhzdlEwakdFOUNQa3ZpdFE2ZXNEYWhnZE5MY0ZIY1pfeVRxaTMxTUM5N0t3Q1BMYU9qaDh4WkpOX21mNzdqUkx3bHFJVm53NEhybVN4aDBqd2lacg?oc=5\" t",
-  "date": "2026-12-11T09:35:37.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "c6517593c1a3628a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Lufthansa Technik CFO Leifeld to leave in February 2027 - AviTrader Aviation News",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3p0cVE2THFDekVMWU4yUkpEQVpkUUJxenVmakxTQ3R2S0F5LXcySkpvekROczRXR1pZdUs5YkwxT0ZvX0c5aXBld0cwY3N5c0JwVGZIVmE2eEo4MkhWY1pyQmRvVFV4N1M5MnRMTXNyRHJmUHJVUmdCTmxPTWJZRGlXNDRyMnkxSHlOd1VlM3p3MW8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3p0cVE2THFDekVMWU4yUkpEQVpkUUJxenVmakxTQ3R2S0F5LXcySkpvekROczRXR1pZdUs5YkwxT0ZvX0c5aXBld0cwY3N5c0JwVGZIVmE2eEo4MkhWY1pyQmRvVFV4N1M5MnRMTXNyRHJmUHJVUmdCTmxPTWJZRGlXNDRyMnkxSHlOd1VlM3p3MW8?oc=5\" target=\"_blank\">Lufthans",
-  "date": "2026-12-11T09:34:54.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
  }
 ]
