@@ -55,6 +55,17 @@
   "fromCloud": "2026-12-12T0333.json"
  },
  {
+  "id": "117779f2cd16ab3a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ג'נרל מוטורס נכנסת לנאסד\"ק 100 פחות מחודש אחרי שעזבה את בורסת ניו יורק - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUlpuQTd6VkxOdFo2NmUtcDU1YW5fMDQ4M3plZEpsbnZIN2tEZzNiV2EtMDBmdjRLYTZOQXJoOTgwWUQ4YmN0WThaUDdWUEJoNjllazkzbmNzZzU5N3djT3ZOSDRpQ3RfdjFJcg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUlpuQTd6VkxOdFo2NmUtcDU1YW5fMDQ4M3plZEpsbnZIN2tEZzNiV2EtMDBmdjRLYTZOQXJoOTgwWUQ4YmN0WThaUDdWUEJoNjllazkzbmNzZzU5N3djT3ZOSDRpQ3RfdjFJcg?oc=5\" target=\"_blank\">ג'נרל מוטורס נכנסת לנאסד\"ק 100 פחות מחודש אחרי שעזבה את בורסת",
+  "date": "2026-12-12T03:09:00.000Z",
+  "fetched": "2026-12-12T05:03:11.303Z",
+  "fromCloud": "2026-12-12T0503.json"
+ },
+ {
   "id": "d3cf781ba30eb619",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -108,6 +119,17 @@
   "date": "2026-12-12T02:15:00.000Z",
   "fetched": "2026-12-12T03:03:11.053Z",
   "fromCloud": "2026-12-12T0303.json"
+ },
+ {
+  "id": "0ec3f3e0752733a6",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בעלת דירה בבת ים תבעה 179 אלף שקל וקיבלה 47 אלף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMEZKTVJ4WnRIRloyblZDWGhPWV84N2lrTTFvTHlNWXdzc0plOEprZVpDQ1RxUkJCQXpsTm5lclZ3cXpHc2RUUHZMQU5LcjNpRGNxcWoyRnF3UEVsTXpKUTBMLWZMWEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMEZKTVJ4WnRIRloyblZDWGhPWV84N2lrTTFvTHlNWXdzc0plOEprZVpDQ1RxUkJCQXpsTm5lclZ3cXpHc2RUUHZMQU5LcjNpRGNxcWoyRnF3UEVsTXpKUTBMLWZMWEU?oc=5\" target=\"_blank\">בעלת דירה בבת ים תבעה 179 אלף שקל וקיבלה 47 אלף</a>&nbsp;&nbsp;<font",
+  "date": "2026-12-12T02:15:00.000Z",
+  "fetched": "2026-12-12T05:03:11.303Z",
+  "fromCloud": "2026-12-12T0503.json"
  },
  {
   "id": "759dd53ea2bd3b29",
@@ -6521,214 +6543,5 @@
   "date": "2026-12-11T05:11:13.000Z",
   "fetched": "2026-12-11T05:33:11.987Z",
   "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "1bbb0027d51b3827",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Majority of proposed data centres in Texas do not have customers",
-  "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
-  "summary": "Revelation by state grid operator casts doubt over financial viability of projects at heart of AI boom",
-  "date": "2026-12-11T05:01:59.000Z",
-  "fetched": "2026-12-11T13:03:13.042Z",
-  "fromCloud": "2026-12-11T1303.json"
- },
- {
-  "id": "084b5c5f93c9b2f6",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Low tide approaches for indebted AI builders",
-  "link": "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1",
-  "summary": "It’s a good moment for investors to reflect on what it would mean if an ambitious neocloud were really to come unstuck",
-  "date": "2026-12-11T05:00:30.000Z",
-  "fetched": "2026-12-11T11:03:22.130Z",
-  "fromCloud": "2026-12-11T1103.json"
- },
- {
-  "id": "9641d40f40e9ba61",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Can Netanyahu make a comeback?",
-  "link": "https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1",
-  "summary": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career",
-  "date": "2026-12-11T05:00:20.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "d988234b1286fd67",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Trump’s fight for cultural capital in his new Gilded Age",
-  "link": "https://www.ft.com/content/f961dfb0-2e86-44e8-af3a-5d3ea2621481?syn-25a6b1a6=1",
-  "summary": "Whatever you think of his aesthetic, the president has changed the ‘habitus’ of America",
-  "date": "2026-12-11T05:00:20.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "1533e74645af64e1",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Germany to install anti-ballistic radars on Nato’s eastern flank",
-  "link": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1",
-  "summary": "Berlin in talks with Polish and Romanian authorities about stationing equipment capable of detecting Russian ballistic missiles",
-  "date": "2026-12-11T05:00:20.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "49afaa33a03205fb",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Emerging markets aren’t what you think",
-  "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1",
-  "summary": "Just three chip stocks account for the entire return in the benchmark index this year",
-  "date": "2026-12-11T05:00:12.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "5bf44cd8be1457be",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "China takes aim at Europe’s last shipbuilding stronghold",
-  "link": "https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1",
-  "summary": "Large cruise liners risk becoming the ‘automotive industry 2.0’, says MSC executive",
-  "date": "2026-12-11T05:00:11.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "5d2e89a725bf85cf",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ירח הדבש של הממשלה: חלון הזדמנויות קצר לשינוי מבני בכלכלה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ga3JlYzNGUjRDZ25HZ1U1WnRrRTg2eXBtWW5mSFZZWnl2Qzg0S24wbDc2VGE1QVpWN0R3aUlqWVlvZ215cTJVdXZYa1FlSTBFNmNUWkdPWlluQXdwd1lvOTBEblBsc1V3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ga3JlYzNGUjRDZ25HZ1U1WnRrRTg2eXBtWW5mSFZZWnl2Qzg0S24wbDc2VGE1QVpWN0R3aUlqWVlvZ215cTJVdXZYa1FlSTBFNmNUWkdPWlluQXdwd1lvOTBEblBsc1V3?oc=5\" target=\"_blank\">ירח הדבש של הממשלה: חלון הזדמנויות קצר לשינוי מבני בכלכלה</a>&nbsp;",
-  "date": "2026-12-11T05:00:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "8956b4ef5763de9d",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מסיגריות ועד שטריימל: הסודות המדהימים של ההסכמים הקואליציוניים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTzlHeXh5RkxWaVAxVU9PWkNfQmNTelhSeVh3OEx3WjBGejdTdUt0YVJVS2JYb2E3aUpBVDZXUWllV2YwTzdkQUJjYW1ackhBTUVqN0RSY2NaS083UldyNERxT3Y3TWV2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTzlHeXh5RkxWaVAxVU9PWkNfQmNTelhSeVh3OEx3WjBGejdTdUt0YVJVS2JYb2E3aUpBVDZXUWllV2YwTzdkQUJjYW1ackhBTUVqN0RSY2NaS083UldyNERxT3Y3TWV2?oc=5\" target=\"_blank\">מסיגריות ועד שטריימל: הסודות המדהימים של ההסכמים הקואליציוניים</a>&",
-  "date": "2026-12-11T05:00:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "808cdef4366d25a8",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "צריך עור עבה: העבודה שבה מחלקים לפילים חיזוקים חיוביים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81eGpmb3A4TThMWVZrb2QwR2Q1WmdBYTFraF9zRVA0SWNEWnNScHRmem1jY3htbktKd0drS3o4U1VrUVZDM1pUR0lQaVBzMUxYMjJjM0FRZV9yRDRFVUtEa1Azb0V4Qmph?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE81eGpmb3A4TThMWVZrb2QwR2Q1WmdBYTFraF9zRVA0SWNEWnNScHRmem1jY3htbktKd0drS3o4U1VrUVZDM1pUR0lQaVBzMUxYMjJjM0FRZV9yRDRFVUtEa1Azb0V4Qmph?oc=5\" target=\"_blank\">צריך עור עבה: העבודה שבה מחלקים לפילים חיזוקים חיוביים</a>&nbsp;&nb",
-  "date": "2026-12-11T05:00:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "22331172e029dd79",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מלכודת הגנריות: כשה-AI עושה את העבודה, איך מזהים עובדים מוכשרים? - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTnN5ZVRmQVlWUFdaOENSU3pPTHVWS2kyMmw4Uk1qdno4a0lVQ2VjbGlrM1F2MC03QTJ2ZDd5c2hTWFhZcDFoMFlDR2JBY1BINkYtTE03dXY2bWJhek9jMnRyZ1ZUcVRHejdB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTnN5ZVRmQVlWUFdaOENSU3pPTHVWS2kyMmw4Uk1qdno4a0lVQ2VjbGlrM1F2MC03QTJ2ZDd5c2hTWFhZcDFoMFlDR2JBY1BINkYtTE03dXY2bWJhek9jMnRyZ1ZUcVRHejdB?oc=5\" target=\"_blank\">מלכודת הגנריות: כשה-AI עושה את העבודה, איך מזהים עובדים מוכשרים",
-  "date": "2026-12-11T05:00:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "af5a6dd8d4125460",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "France's new merger: TF1 Proposed the Acquisition of M6 - Señal News - Senal News",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2pUM3B2MFNsdm16QXl3bnRsWEZ4TjZMcXEzNWNrM05yVS1nUER6S3piZFZOaEdNajA4RUZhREZVb01BX1BPNTBqeFhBVEk5T1dra0t4VGZ0N3JUeG83RVFfSVBOSXRBTS0yX1BWT2hHaTRSUWs2QzZRbnpZeHZkQ2NaMFQwQUM4bXI0bWRGUDdSd3l00gGUAUFVX3lxTE9LalQzcHYwU2x2bXpBeXdudGxYRnhONkxxcTM1Y2szTnJVLWdQRHpLemJkVk5oR01qMDhFRmFERlVvTUFfUE81MGp4WEFUSTlPV2trS3hUZnQ3clR4bzdFUV9JUE5JdEFNLTJfUFZPaEdpNFJRazZDNlFuell4dmRDY1owVDBBQzhtcjRtZEZQN1J3eXQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2pUM3B2MFNsdm16QXl3bnRsWEZ4TjZMcXEzNWNrM05yVS1nUER6S3piZFZOaEdNajA4RUZhREZVb01BX1BPNTBqeFhBVEk5T1dra0t4VGZ0N3JUeG83RVFfSVBOSXRBTS0yX1BWT2hHaTRSUWs2QzZRbnpZeHZkQ2NaMFQwQUM4bXI0bWRGUDdSd3l00gGUAUFVX3lxTE9LalQzcHYwU2x2bX",
-  "date": "2026-12-11T04:59:36.000Z",
-  "fetched": "2026-12-11T10:03:22.415Z",
-  "fromCloud": "2026-12-11T1003.json"
- },
- {
-  "id": "a3a28f3098954666",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "החברה שהבהילה את וול סטריט הוקמה לפני כשנתיים ומעולם לא הרוויחה",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567132#utm_source=RSS",
-  "summary": "חברת Nscale, הוקמה לפני כשנתיים בידי כורה פחם לשעבר בן 33, צמחה מתוך פעילות של כריית ביטקוין והתרחבה בקצב מסחרר, בין היתר בתמיכת אנבידיה &#8226; כעת היא מקפיאה פרויקט ענק בשל קשיי מימון ומציתה מחדש את החששות מפני בועת הבינה המלאכותית &#8226; כ-95% ממניות מדד S&amp;P 500 סיימו את ",
-  "date": "2026-12-11T04:48:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "11354a8985295d6b",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "זו מכונית למשפחות גדולות ולמי שמוכן לשלם הרבה",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567029#utm_source=RSS",
-  "summary": "יונדאי פליסייד היא מובילת משפחות ענקית, מפוארת, איכותית וחסכונית יחסית בזכות הנעה היברידית &#8226; עם מחיר התחלתי של 350 אלף שקל היא תתקשה להתמודד מול רכבי ה־7 מושבים הסיניים",
-  "date": "2026-12-11T04:46:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "cbb82fd947c27907",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "\"ברכה וגם ביזנס\": הרוכש של אייס וביתילי מסביר למה הוא לא פותח בשבת",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567062#utm_source=RSS",
-  "summary": "רונן גנון פעל שנים מחוץ לעיניי התקשורת, בעיקר בעסקים בצפת &#8226; אבל עם רכישת רשת זול סטוק והשליטה במולטי ריטייל, הוא פרץ לשוק ההון בסערה &#8226; השבוע הודיע על מיזוג שתי החברות שבבעלותו וסגירת כל הסניפים בשבת &#8226; כעת הוא מסביר את ההחלטה: \"במוצ\"ש הקרוב ההנהלה הקודמת תבין שטע",
-  "date": "2026-12-11T04:45:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "8db8051ff34ee2dc",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הם ניהלו את הקמפיין, רקמו את ההסכמים וגיבשו את המדיניות. זוהי הכוורת של איזנקוט",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567078#utm_source=RSS",
-  "summary": "חלקם צעדו לצידו שנים ארוכות בבור בקריה ובלשכת הרמטכ\"ל, ואחרים חצו את הקווים מלשכת נתניהו ומקמפיין הליכוד כדי לבנות עבורו את התשתית השלטונית &#8226; מבט אל הדמויות המרכזיות שמלוות את ראש הממשלה הנכנס גדי איזנקוט מאחורי הקלעים - ואל אלה שעשויות לאייש את עמדות המפתח",
-  "date": "2026-12-11T04:42:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
- },
- {
-  "id": "24720cf8c12f5930",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Dubber Corporation Limited TEMP – CHIXAU:DUBDB - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0pWXzZUNFUxV2RzbENtZjlkM3FGN0xvSGRhTTd4d3V6Y3pwNjY0S19JRWZocm5fU2VjMUVNN29hNUh2NUw0UDY5NlhsYjZVODJDTHQ5LU50bEVDdUtMMjRVRDNDUk1sMU1Xb2hidWtnZUw3RzdUUGlHU0s1d0tnZEhORFVReE1CcUVMdGl3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0pWXzZUNFUxV2RzbENtZjlkM3FGN0xvSGRhTTd4d3V6Y3pwNjY0S19JRWZocm5fU2VjMUVNN29hNUh2NUw0UDY5NlhsYjZVODJDTHQ5LU50bEVDdUtMMjRVRDNDUk1sMU1Xb2hidWtnZUw3RzdUUGlHU0s1d0tnZEhORFVReE1CcUVMdGl3?oc=5\" target=\"_blank\">Free cash flow ",
-  "date": "2026-12-11T04:41:28.000Z",
-  "fetched": "2026-12-11T07:03:12.247Z",
-  "fromCloud": "2026-12-11T0703.json"
- },
- {
-  "id": "a9d30f53ced1f03b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Emaar Properties Receives 16.83% Acceptances For Emaar Development Shares Acquisition Offer - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUXJiamg3VGstVWlQRW9Xb3RLMFZmWkR6cTFEbXQ3YXZtM1RiX08ta2o5T2pBWDg2NkdLempKdDY5M2FZMDBYVHQxUHRzRWstWkhuV2R2SlRjNzdMQUV6MGhyTlFBTTYtQ2swaXU1X3VTdUFWNzh2ampHZFc3YVdCMWJmbEVubGhlQnFNR292N1NBWF9teUJjTHRxVmw0ZFY3Ymt0el9wdE0xQV9aLXpubkJnZzJpLUpOa0FpSkxRRmN5U2dCVGZJZUFmV2RwajdjYkdRNmpmUVNWMXB4bXhDQm9kajVDbE8xeENneGc0U3E0QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUXJiamg3VGstVWlQRW9Xb3RLMFZmWkR6cTFEbXQ3YXZtM1RiX08ta2o5T2pBWDg2NkdLempKdDY5M2FZMDBYVHQxUHRzRWstWkhuV2R2SlRjNzdMQUV6MGhyTlFBTTYtQ2swaXU1X3VTdUFWNzh2ampHZFc3YVdCMWJmbEVubGhlQnFNR292N1NBWF9teUJjTHRxVmw0ZFY3Ymt0el9wdE0xQV",
-  "date": "2026-12-11T04:39:25.000Z",
-  "fetched": "2026-12-11T05:33:11.987Z",
-  "fromCloud": "2026-12-11T0533.json"
- },
- {
-  "id": "8611754353644a7d",
-  "source": "Globes English",
-  "group": "israel-press",
-  "title": "Gadi Eisenkot sworn in as Israel’s prime minister",
-  "link": "https://en.globes.co.il/en/article-1001567131#utm_source=RSS",
-  "summary": "Gadi Eisenkot&rsquo;s government won the Knesset vote of confidence with 58 MKs voting in favor, 50 against and 11 abstentions.",
-  "date": "2026-12-11T04:38:00.000Z",
-  "fetched": "2026-12-11T05:03:11.460Z",
-  "fromCloud": "2026-12-11T0503.json"
  }
 ]
