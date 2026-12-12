@@ -1,5 +1,16 @@
 [
  {
+  "id": "8c10f63ff2514299",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Meloni scuppers extension of EU carbon trading system",
+  "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+  "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+  "date": "2026-12-12T11:14:31.000Z",
+  "fetched": "2026-12-12T11:33:11.170Z",
+  "fromCloud": "2026-12-12T1133.json"
+ },
+ {
   "id": "7740fa533ce438e3",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -9,6 +20,17 @@
   "date": "2026-12-12T11:02:24.000Z",
   "fetched": "2026-12-12T11:03:11.843Z",
   "fromCloud": "2026-12-12T1103.json"
+ },
+ {
+  "id": "afaa9ab3d5eaa2a9",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+  "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+  "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+  "date": "2026-12-12T11:00:08.000Z",
+  "fetched": "2026-12-12T11:33:11.170Z",
+  "fromCloud": "2026-12-12T1133.json"
  },
  {
   "id": "6e649d03dafdf327",
@@ -75,6 +97,17 @@
   "date": "2026-12-12T10:15:00.000Z",
   "fetched": "2026-12-12T10:33:15.925Z",
   "fromCloud": "2026-12-12T1033.json"
+ },
+ {
+  "id": "864f3d6c835004fa",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טריוויה שבועית: הממשלה, הנפט ואנבידיה: כמה מהשבוע נשאר לכם בראש? - Biz - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GV21xNmtqb25tVGQwM0E5Ymh3MS1OLUVWVnN1c2hSUTlzcDR6dldPazBtalg3VE0xcWJTZTJ5WUVGcDNJZEg5WEpwLTg4NjNDN2RkcTFkbWlxUGdrRG81MVMzYUJIWVZnY3lQZVZNVF9FbmMz?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9GV21xNmtqb25tVGQwM0E5Ymh3MS1OLUVWVnN1c2hSUTlzcDR6dldPazBtalg3VE0xcWJTZTJ5WUVGcDNJZEg5WEpwLTg4NjNDN2RkcTFkbWlxUGdrRG81MVMzYUJIWVZnY3lQZVZNVF9FbmMz?oc=5\" target=\"_blank\">טריוויה שבועית: הממשלה, הנפט ואנבידיה: כמה מהשבוע נ",
+  "date": "2026-12-12T10:13:21.000Z",
+  "fetched": "2026-12-12T11:33:11.170Z",
+  "fromCloud": "2026-12-12T1133.json"
  },
  {
   "id": "0bfc6bbd43947e5f",
@@ -5366,225 +5399,5 @@
   "date": "2026-12-11T11:34:01.000Z",
   "fetched": "2026-12-11T12:03:11.140Z",
   "fromCloud": "2026-12-11T1203.json"
- },
- {
-  "id": "ef881c9dd306e324",
-  "source": "AV Network",
-  "group": "industry",
-  "title": "How a Fire Station Enhanced Its Emergency Communications with AtlasIED",
-  "link": "https://www.avnetwork.com/news/how-a-fire-station-enhanced-its-emergency-communications-with-atlasied",
-  "summary": "The facility implemented an updated multi-zone paging and announcement system built around the AtlasIED Atmosphere platform.",
-  "date": "2026-12-11T11:30:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "9f726f845027b314",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Inside America’s Third-Biggest Private Company’s Largest Acquisition Ever - Forbes",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3NRVTNrRHp0S0ZlM19ZTkZaWGV0UWVKZFQ3Zjh0SXVuNjBFLUJkS1NabEF4d1ZwSUdxRlhzT3NMQVBIdm1iTWJwemUwSnVfYWhkc3ptS1lhaERseEhrNGtYUTRNTE5XUHBoY0pwTXFEYWZ1QVUwbjA5VlZVQUdTcFEzNl90dGNZSTcyV0c3bmhBRUl5SUk4czdjYTdPVEtVOExqMmZTWWJLRDRYN3hvTmZFWm1hM2d1bjE4aEo0MTg5STNCSGlxcQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3NRVTNrRHp0S0ZlM19ZTkZaWGV0UWVKZFQ3Zjh0SXVuNjBFLUJkS1NabEF4d1ZwSUdxRlhzT3NMQVBIdm1iTWJwemUwSnVfYWhkc3ptS1lhaERseEhrNGtYUTRNTE5XUHBoY0pwTXFEYWZ1QVUwbjA5VlZVQUdTcFEzNl90dGNZSTcyV0c3bmhBRUl5SUk4czdjYTdPVEtVOExqMmZTWWJLRD",
-  "date": "2026-12-11T11:30:00.000Z",
-  "fetched": "2026-12-11T12:03:11.140Z",
-  "fromCloud": "2026-12-11T1203.json"
- },
- {
-  "id": "8332cde69525f49c",
-  "source": "ynet כלכלה",
-  "group": "israel-press",
-  "title": "מהשב\"כ ועד רפאל: משרד האדריכלים שעובד עם גופי הביטחון ונקלע לחובות עתק",
-  "link": "https://www.ynet.co.il/economy/article/ryki6ufexe",
-  "summary": "בית המשפט הוציא אתמול צו הקפאת הליכים זמני למשרד ב. פלג אדריכלים ומתכנני ערים, שלפי הבקשה צבר חובות של יותר מ-30 מיליון שקל. המשרד מעסיק 58 עובדים, ועל לקוחותיו נמנים גם משרד הביטחון, הכנסת ורכבת ישראל. לטענת החברה, השב\"כ חייב לה כ-5 מיליון שקל, והיא הגישה נגדו תביעה כספית",
-  "date": "2026-12-11T11:29:44.000Z",
-  "fetched": "2026-12-11T12:03:11.140Z",
-  "fromCloud": "2026-12-11T1203.json"
- },
- {
-  "id": "7907a231e59a12a7",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "קובי הבר צפוי להתמנות למנכ\"ל משרד ראש הממשלה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SOTFzWWxOQXJrYmFpOGhEcmVpaUNYUWVuQmdoZ3J6ZEh2blFqT0prdl9NUkFsa2RHSDBfR2gwbWQtOU12MUh1ZVNTZ3B5R05wZlJ6VzQ3Y1hpZnY2aXlBTFQtdi1fRUxXbUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5SOTFzWWxOQXJrYmFpOGhEcmVpaUNYUWVuQmdoZ3J6ZEh2blFqT0prdl9NUkFsa2RHSDBfR2gwbWQtOU12MUh1ZVNTZ3B5R05wZlJ6VzQ3Y1hpZnY2aXlBTFQtdi1fRUxXbUE?oc=5\" target=\"_blank\">קובי הבר צפוי להתמנות למנכ\"ל משרד ראש הממשלה</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-11T11:24:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "7cc5de3c53b1bfe4",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Oil sinks to four-month low on Iran peace hopes",
-  "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-  "summary": "Brent crude tumbles more than 5% following the ousting of Netanyahu as Israeli prime minister and US House resolution to withdraw troops",
-  "date": "2026-12-11T11:21:45.000Z",
-  "fetched": "2026-12-11T12:03:11.140Z",
-  "fromCloud": "2026-12-11T1203.json"
- },
- {
-  "id": "8cd732dcf3e00d27",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K/A - Yum China Holdings, Inc. (0001673358) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526493802/0001193125-26-493802-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001193125-26-493802 <b>Size:</b> 223 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-  "date": "2026-12-11T11:21:22.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "3e42ead9d347f1b9",
-  "source": "DCD – Data Center Dynamics",
-  "group": "industry",
-  "title": "Two more buildings topped out at Project Jupiter campus in New Mexico",
-  "link": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
-  "summary": "<p data-block-key=\"27klt\">First building topped out October</p>",
-  "date": "2026-12-11T11:19:59.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "79af396773561eea",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Virgin Hotels Collection names CCO and CFO - Boutique Hotel News",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1FtYjFPOUY0UC1VcndnOWxSVkRmQXhKNzQxRDdjVEY0ME9NZzRfMzN0dGdmV1Q4UkFaNEtUemR5ZzZqdGdZME5OSzJrMEVGandCMjlCNmM0YVB6SlNhSWMwaDJfSzB0RjZDTkRNaEhNeDJobzl4YVBJTVdlRlVad1Rn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1FtYjFPOUY0UC1VcndnOWxSVkRmQXhKNzQxRDdjVEY0ME9NZzRfMzN0dGdmV1Q4UkFaNEtUemR5ZzZqdGdZME5OSzJrMEVGandCMjlCNmM0YVB6SlNhSWMwaDJfSzB0RjZDTkRNaEhNeDJobzl4YVBJTVdlRlVad1Rn?oc=5\" target=\"_blank\">Virgin Hotels Collection names ",
-  "date": "2026-12-11T11:19:24.000Z",
-  "fetched": "2026-12-11T13:03:13.042Z",
-  "fromCloud": "2026-12-11T1303.json"
- },
- {
-  "id": "59b2c1093db80c37",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "לאחר ארבעה ימים: כובו יחידות ייצור חשמל משריפת פחם בחדרה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGeFFoRUV2T3BwOUhibnNLVl9iWHM2SjQ5ZVVoVTE2Wnl1T1pWME0zemY4eDlCVExRMnJOX21pUklsYWtfSjVfX1lBQWhKR2RpSU5CWXZsV19uYmJGcEpUZzhqdXlBM1RO?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGeFFoRUV2T3BwOUhibnNLVl9iWHM2SjQ5ZVVoVTE2Wnl1T1pWME0zemY4eDlCVExRMnJOX21pUklsYWtfSjVfX1lBQWhKR2RpSU5CWXZsV19uYmJGcEpUZzhqdXlBM1RO?oc=5\" target=\"_blank\">לאחר ארבעה ימים: כובו יחידות ייצור חשמל משריפת פחם בחדרה</a>&nbsp;&",
-  "date": "2026-12-11T11:18:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "fbcdcc6ee8578506",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Crown PropTech Acquisitions (0001827899) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026128631/0001213900-26-128631-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001213900-26-128631 <b>Size:</b> 199 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-11T11:17:28.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "2b1feb7c7cfc49b5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Rapid City Schools CFO: 2027 legislative session ‘sneaky critical’ for public schooling - SDPB",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzJBdzE2WHdIRElDcVdCVFczeDhXbkdSc0NXN0k0ZzVfRnZrc0tCTmJMZk9SN0FqTzRBNnFhRGpPS0pLV0MwNFptRzF5RkZxSm5oWjRxOFJYZUwtMVJBTDB1TWZ3NnpiaENfdkwtV0liMk56OGI3bFZUR1RFRTFiMWlYLUx5TWhxd0ZHR0Y1a0M5U0FFM2hvNHNIbHVwM2JHTUIwUDAxRm9MaWg4MXIyNklEYVh2c0pyakxmck1YbnhVZ1E?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzJBdzE2WHdIRElDcVdCVFczeDhXbkdSc0NXN0k0ZzVfRnZrc0tCTmJMZk9SN0FqTzRBNnFhRGpPS0pLV0MwNFptRzF5RkZxSm5oWjRxOFJYZUwtMVJBTDB1TWZ3NnpiaENfdkwtV0liMk56OGI3bFZUR1RFRTFiMWlYLUx5TWhxd0ZHR0Y1a0M5U0FFM2hvNHNIbHVwM2JHTUIwUDAxRm9MaW",
-  "date": "2026-12-11T11:16:36.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "9e21e51b1e3bf1a3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "DCC Energy (LSE:DCC) Draws In Depth Ireland Probe Over Subsidiary Acquisition - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWtaaUZ3VUpJbUctbmhUOEZRN3EyZTlHTUk5OGtCaVpRaERjOC1WLTVzSFVNVlpxclhPb1I4THl4WEJkUW03VVg4dlB4YnVOSXFiUlNNUFpoOUdtUWFOb1paWXd5Z3l0bS01NC0xOFQ5ZkJ1ZE1ha1JiRlpmbjRsTVpoYkVJQmpI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWtaaUZ3VUpJbUctbmhUOEZRN3EyZTlHTUk5OGtCaVpRaERjOC1WLTVzSFVNVlpxclhPb1I4THl4WEJkUW03VVg4dlB4YnVOSXFiUlNNUFpoOUdtUWFOb1paWXd5Z3l0bS01NC0xOFQ5ZkJ1ZE1ha1JiRlpmbjRsTVpoYkVJQmpI?oc=5\" target=\"_blank\">DCC Energy (LSE:DCC) Dr",
-  "date": "2026-12-11T11:11:50.000Z",
-  "fetched": "2026-12-11T13:03:13.042Z",
-  "fromCloud": "2026-12-11T1303.json"
- },
- {
-  "id": "671c97f5f5f67dc4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Strawberry Fields REIT Announces Acquisition Of Skilled Nursing Facility In Indiana - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd2dsWUFwZkxlSnAzVklKdEFMSlVfcjlEU2Z5MEkzNVlQd1dMVVlZVEEyX0tDLUJtV1Q0dlVSOG9WRUc0WXZpNm1jMURHcGZRNlJqZ3NmUU42ZXNQSGZCWTBRNkdzUWg0Z2d1dEluc0w3d0NNZ3dDdlgyYjN6d0dobktNLWFGbEdKSEJvOW4yMjJ5UFVvX2ZNeHhCZ1EzSkhTeEQzOFA1ZmdGMXl1VW9xQTBSUmJvUEY5SmphTU5fLTZKU1oyazRuVmQtM2J2QW8xS1N3TEktNEhWOVhEUjVoOVQ4cG1QNHdK?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd2dsWUFwZkxlSnAzVklKdEFMSlVfcjlEU2Z5MEkzNVlQd1dMVVlZVEEyX0tDLUJtV1Q0dlVSOG9WRUc0WXZpNm1jMURHcGZRNlJqZ3NmUU42ZXNQSGZCWTBRNkdzUWg0Z2d1dEluc0w3d0NNZ3dDdlgyYjN6d0dobktNLWFGbEdKSEJvOW4yMjJ5UFVvX2ZNeHhCZ1EzSkhTeEQzOFA1ZmdGMX",
-  "date": "2026-12-11T11:10:13.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "73c0edfbeb91031a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Gold Fields: The Acquisition Overhang Is Gone, But The Upside Remains Limited (NYSE:GFI) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVg0TjdSalZvTGtGTDZqbXVmS1ZzaWVXWTYwXy1fLUhWb0ZydUJnV1BqY21ycjk3VURsVy11dEpRQnk3R0E3V2NEMnpWZHRod09lYmpUdnEyMlpsTXBrQUlyWUtoUEdxTmJEZFlMYWhxVkw5dk5fWVNvR3FPQWZIOHZWYmNmTDM2aWRQSG0zdl91RGNYV3Z6QVpyaDV1cWJyQl9YX0pXd2J0UzU2MndIMXd0cXU4SEk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVg0TjdSalZvTGtGTDZqbXVmS1ZzaWVXWTYwXy1fLUhWb0ZydUJnV1BqY21ycjk3VURsVy11dEpRQnk3R0E3V2NEMnpWZHRod09lYmpUdnEyMlpsTXBrQUlyWUtoUEdxTmJEZFlMYWhxVkw5dk5fWVNvR3FPQWZIOHZWYmNmTDM2aWRQSG0zdl91RGNYV3Z6QVpyaDV1cWJyQl9YX0pXd2J0Uz",
-  "date": "2026-12-11T11:10:13.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "0622e6647ce5de9d",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "איזנקוט מינה את ירדן בן יוסף למזכיר הממשלה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kNy11ZHdXNGpyTzhfRmctU1NGcTZKdEFXbmR4a0NKenhOTEFma25td1MzcjN2dTRJUnh0Q3hDVjhndkFHMnlScUhZTHE5N0lQYnVlQjBSa3ZoMW96alJkTHZSV3hQbjBqU2c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9kNy11ZHdXNGpyTzhfRmctU1NGcTZKdEFXbmR4a0NKenhOTEFma25td1MzcjN2dTRJUnh0Q3hDVjhndkFHMnlScUhZTHE5N0lQYnVlQjBSa3ZoMW96alJkTHZSV3hQbjBqU2c?oc=5\" target=\"_blank\">איזנקוט מינה את ירדן בן יוסף למזכיר הממשלה</a>&nbsp;&nbsp;<font ",
-  "date": "2026-12-11T11:10:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "efbae53c657fcf2f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מגוריט אגח יג: תשואה, מח\"מ ונתוני מסחר - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Ym1lYVpZTG5SNEdWbEJRRWNaOXVtVU96eVh3d2NxMmFCb1Zsc2tVTk1YMW1nQ0FUWFJ6SGw2MEVrMl93WUlxOWJoMUhsSG92ZGVSaEZJMl9xVUpMNlgyM0ZFTXk2dGRsdHBN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE12Ym1lYVpZTG5SNEdWbEJRRWNaOXVtVU96eVh3d2NxMmFCb1Zsc2tVTk1YMW1nQ0FUWFJ6SGw2MEVrMl93WUlxOWJoMUhsSG92ZGVSaEZJMl9xVUpMNlgyM0ZFTXk2dGRsdHBN?oc=5\" target=\"_blank\">מגוריט אגח יג: תשואה, מח\"מ ונתוני מסחר</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-11T11:09:42.000Z",
-  "fetched": "2026-12-11T12:33:12.168Z",
-  "fromCloud": "2026-12-11T1233.json"
- },
- {
-  "id": "ab69f2a4251e63c1",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "משפחת בן עזר - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDluOW1SOG1Fai1mTjVEMktvMUpvRXVVdlZBanBYcGc2by1JZl9QcTR0eHJlLXJKTmw1dnNxZ21kVXJmUzdrNGc0YXdxRm51aHJBdWpVU3g4Mk9wWEQtQm9STFhLNEUxTEhLWU15Wi1xejZsdV9Ga3RnVnJMU1N6aTBRbkZTNVNPTkU5MDR6OXktOGNsRWdjMDM4QQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDluOW1SOG1Fai1mTjVEMktvMUpvRXVVdlZBanBYcGc2by1JZl9QcTR0eHJlLXJKTmw1dnNxZ21kVXJmUzdrNGc0YXdxRm51aHJBdWpVU3g4Mk9wWEQtQm9STFhLNEUxTEhLWU15Wi1xejZsdV9Ga3RnVnJMU1N6aTBRbkZTNVNPTkU5MDR6OXktOGNsRWdjMDM4QQ?oc=5\" target=\"_blan",
-  "date": "2026-12-11T11:09:24.000Z",
-  "fetched": "2026-12-11T12:03:11.140Z",
-  "fromCloud": "2026-12-11T1203.json"
- },
- {
-  "id": "646f5fa484bbe95f",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Artificial Intelligence Technology Solutions Inc. (0001498148) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226056278/0001493152-26-056278-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001493152-26-056278 <b>Size:</b> 231 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-11T11:05:28.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "7ec7a8314f6b0e5f",
-  "source": "AV Network",
-  "group": "industry",
-  "title": "SCN Top 50: The Nexus Effect",
-  "link": "https://www.avnetwork.com/news/scn-top-50-the-nexus-effect",
-  "summary": "Here's how Immedia turned its showroom into a (very) successful shared business engine.",
-  "date": "2026-12-11T11:05:00.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
- },
- {
-  "id": "2dd2a05d8f7a49cf",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - NXP Semiconductors N.V. (0001413447) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001413447-26-000066 <b>Size:</b> 195 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
-  "date": "2026-12-11T11:03:56.000Z",
-  "fetched": "2026-12-11T11:33:11.372Z",
-  "fromCloud": "2026-12-11T1133.json"
  }
 ]
