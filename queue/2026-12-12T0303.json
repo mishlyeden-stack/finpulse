@@ -1,0 +1,36 @@
+{
+ "batch": "2026-12-12T0303",
+ "created": "2026-12-12T03:03:11.053Z",
+ "items": [
+  {
+   "id": "87187d00a650c189",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "US Senate averts shutdown by passing short-term funding bill",
+   "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+   "summary": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
+   "date": "2026-12-12T02:26:58.000Z",
+   "fetched": "2026-12-12T03:03:11.053Z"
+  },
+  {
+   "id": "e3b4a136278c1c53",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEV5bEs4UVhjVXg0TU5fSG02dDhYRE1pV1k0aHhvUUV5M0tFVVVKWFFPWGZMaTFTRzBCSmxZTXBLQ25WU0RHdXFZaDFTemVFU2FacHcycEhOT0JkUjZIV0hhUVJ5Z3dqMXFFYVNQcWU2ajc5RlJndFFqLWhEdURKWm5YcDAwb3FJVUV3clhhSmdDYktRalln?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEV5bEs4UVhjVXg0TU5fSG02dDhYRE1pV1k0aHhvUUV5M0tFVVVKWFFPWGZMaTFTRzBCSmxZTXBLQ25WU0RHdXFZaDFTemVFU2FacHcycEhOT0JkUjZIV0hhUVJ5Z3dqMXFFYVNQcWU2ajc5RlJndFFqLWhEdURKWm5YcDAwb3FJVUV3clhhSmdDYktRalln?oc=5\" target=\"_blank\">Bri",
+   "date": "2026-12-12T02:15:00.000Z",
+   "fetched": "2026-12-12T03:03:11.053Z"
+  },
+  {
+   "id": "7204695b99ad7bfb",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Bazooka Brands adds David Cooperman as CFO - Snack Food & Wholesale Bakery",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWo4V04tclJyU0NEVFo0Z0VLeENjWXROYjg1cm9oZXh3QkIzajhmS3V4dHBQS2d1MVNxZWF6am1Fd19EbXNRMm92emZjQThoTk5zd3F3Vy1pQW1adVJIWWRLeEFMZDVfaFVINjZOTHdUNTZvczEzMXZCWnRUZkZicGZ3cWp3NU9aYkhqT1h5YTVXOEU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWo4V04tclJyU0NEVFo0Z0VLeENjWXROYjg1cm9oZXh3QkIzajhmS3V4dHBQS2d1MVNxZWF6am1Fd19EbXNRMm92emZjQThoTk5zd3F3Vy1pQW1adVJIWWRLeEFMZDVfaFVINjZOTHdUNTZvczEzMXZCWnRUZkZicGZ3cWp3NU9aYkhqT1h5YTVXOEU?oc=5\" target=\"_blank\">Bazooka ",
+   "date": "2026-12-11T20:14:00.000Z",
+   "fetched": "2026-12-12T03:03:11.053Z"
+  }
+ ]
+}
