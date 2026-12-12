@@ -1,0 +1,26 @@
+{
+ "batch": "2026-12-12T1433",
+ "created": "2026-12-12T14:33:11.927Z",
+ "items": [
+  {
+   "id": "fe0a443a20301431",
+   "source": "כלכליסט (Google News)",
+   "group": "israel-press",
+   "title": "אלפא מודוס - כלכליסט",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEtCUDMza1o4Q0tPSkNLQTdBQXhyWDFHSzhMZFpPd0xWYWZFd0VIcEUzdVFRMGF6blVSRDktM0Q1MXQ2TDU3RzdlQWhZM1FTTlpRZmdtZjZkaG02TXZoWXBXVG13ZDNwMFFjNm5MS29qRG1NRm9FSjBGSV81NjJ0a1liU0FrWS1jdjhVbElLWXlCQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEtCUDMza1o4Q0tPSkNLQTdBQXhyWDFHSzhMZFpPd0xWYWZFd0VIcEUzdVFRMGF6blVSRDktM0Q1MXQ2TDU3RzdlQWhZM1FTTlpRZmdtZjZkaG02TXZoWXBXVG13ZDNwMFFjNm5MS29qRG1NRm9FSjBGSV81NjJ0a1liU0FrWS1jdjhVbElLWXlCQQ?oc=5\" target=\"_blank\">אלפא מודו",
+   "date": "2026-12-12T12:30:56.000Z",
+   "fetched": "2026-12-12T14:33:11.927Z"
+  },
+  {
+   "id": "1c2b2e6408d3292f",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Iran expands attacks to throttle Gulf oil exports",
+   "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+   "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+   "date": "2026-12-12T14:00:06.000Z",
+   "fetched": "2026-12-12T14:33:11.927Z"
+  }
+ ]
+}
