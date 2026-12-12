@@ -1,0 +1,86 @@
+{
+ "batch": "2026-12-12T0533",
+ "created": "2026-12-12T05:33:11.010Z",
+ "items": [
+  {
+   "id": "1af042d7ca7b746d",
+   "source": "ביזפורטל (Google News)",
+   "group": "israel-press",
+   "title": "ממשל טראמפ פתח בחקירה שעלולה להוביל למכסים על יבוא סוללות - ביזפורטל",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NU2l6RXRwQmNqOTlfYmhlYXJsNHdjRUNiVWhCT2pNMnlQOUhPaGZHa3JjcG9WRGRnWldvTzNrYkNzcDdST004OHdUNndIcjhUcHZZVWtKS3p4emZZbC13WTk2anFJUmgxdDBVTTd3bXA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1NU2l6RXRwQmNqOTlfYmhlYXJsNHdjRUNiVWhCT2pNMnlQOUhPaGZHa3JjcG9WRGRnWldvTzNrYkNzcDdST004OHdUNndIcjhUcHZZVWtKS3p4emZZbC13WTk2anFJUmgxdDBVTTd3bXA?oc=5\" target=\"_blank\">ממשל טראמפ פתח בחקירה שעלולה להוביל למכסים על יבוא סוללו",
+   "date": "2026-12-12T02:01:00.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "18ad60081ee8122b",
+   "source": "בנק ישראל ומשק (Google News)",
+   "group": "israel-official",
+   "title": "ממקרון ועד פוטין: מה מצפים בעולם מגדי איזנקוט? - כאן 11",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84T1YtcDlmT250Nklac0lNV3lUZ2lqU3NOLXdFRDJycnJPUENfSXRJMEJpbS1LTGVhVmtkeHVGNzRHRWlaaFRZeE91d2dqSDI5S3prOXItazNmUmhNUk9PX2pqMUc2V0x4ZXNkQm9Vei02ZE9wUWc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE84T1YtcDlmT250Nklac0lNV3lUZ2lqU3NOLXdFRDJycnJPUENfSXRJMEJpbS1LTGVhVmtkeHVGNzRHRWlaaFRZeE91d2dqSDI5S3prOXItazNmUmhNUk9PX2pqMUc2V0x4ZXNkQm9Vei02ZE9wUWc?oc=5\" target=\"_blank\">ממקרון ועד פוטין: מה מצפים בעולם מגדי איזנקוט?</",
+   "date": "2026-12-11T18:28:40.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "3fb01bbfd07fcf6d",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "The booming business of being alone",
+   "link": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
+   "summary": "Companies have discovered a lucrative market for solo leisure and living",
+   "date": "2026-12-12T05:00:09.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "6d002bcde854efa6",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "How to tell whether AI is safe",
+   "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+   "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+   "date": "2026-12-12T05:00:37.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "16c4a00488895f9e",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Britain’s fatal laughter",
+   "link": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+   "summary": "How the nation’s sense of humour has contributed to its malaise",
+   "date": "2026-12-12T05:00:27.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "8bd6dca5dcd72f72",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Cyber security stocks soar as AI fears mount",
+   "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+   "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+   "date": "2026-12-11T21:00:06.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "a94ca930462abd0f",
+   "source": "Google News – CFO / M&A",
+   "group": "cfo",
+   "title": "Falcons sign K Jake Moody to 2-year extension - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMG9CUjVrOHZZSVE3MWJEWUtCLVVlLXQ3em9hOFZMd0pObHNYVXhxM1ktOEk0cEx2ZWZwY0RfUlBWa1hHdWowLUktZC03XzR2eDh6cnQyNGQ0NWtrYkctV3JNT3F6WS1sM2N1eTBhd0RWNjJ2ZHpfWmtjTm45MG1JUUZqS3cyU3ItLUdIb3JZWGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOMG9CUjVrOHZZSVE3MWJEWUtCLVVlLXQ3em9hOFZMd0pObHNYVXhxM1ktOEk0cEx2ZWZwY0RfUlBWa1hHdWowLUktZC03XzR2eDh6cnQyNGQ0NWtrYkctV3JNT3F6WS1sM2N1eTBhd0RWNjJ2ZHpfWmtjTm45MG1JUUZqS3cyU3ItLUdIb3JZWGc?oc=5\" target=\"_blank\">Falcons sign",
+   "date": "2026-12-11T17:10:00.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  },
+  {
+   "id": "f17ac5f355ba4ee1",
+   "source": "AV Network",
+   "group": "industry",
+   "title": "On Audio: Ampetronic | Listen Technologies",
+   "link": "https://www.avnetwork.com/news/on-audio-ampetronic-listen-technologies",
+   "summary": "Kevin Jewkes, Senior Vice President of Global Revenue at Ampetronic | Listen Technologies, shares insights and trends on audio developments for enterprise, higher ed, live events, and similar markets.",
+   "date": "2026-12-12T05:05:00.000Z",
+   "fetched": "2026-12-12T05:33:11.010Z"
+  }
+ ]
+}
