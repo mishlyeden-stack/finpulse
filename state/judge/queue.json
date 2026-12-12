@@ -1,5 +1,27 @@
 [
  {
+  "id": "87187d00a650c189",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US Senate averts shutdown by passing short-term funding bill",
+  "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+  "summary": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
+  "date": "2026-12-12T02:26:58.000Z",
+  "fetched": "2026-12-12T03:03:11.053Z",
+  "fromCloud": "2026-12-12T0303.json"
+ },
+ {
+  "id": "e3b4a136278c1c53",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEV5bEs4UVhjVXg0TU5fSG02dDhYRE1pV1k0aHhvUUV5M0tFVVVKWFFPWGZMaTFTRzBCSmxZTXBLQ25WU0RHdXFZaDFTemVFU2FacHcycEhOT0JkUjZIV0hhUVJ5Z3dqMXFFYVNQcWU2ajc5RlJndFFqLWhEdURKWm5YcDAwb3FJVUV3clhhSmdDYktRalln?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEV5bEs4UVhjVXg0TU5fSG02dDhYRE1pV1k0aHhvUUV5M0tFVVVKWFFPWGZMaTFTRzBCSmxZTXBLQ25WU0RHdXFZaDFTemVFU2FacHcycEhOT0JkUjZIV0hhUVJ5Z3dqMXFFYVNQcWU2ajc5RlJndFFqLWhEdURKWm5YcDAwb3FJVUV3clhhSmdDYktRalln?oc=5\" target=\"_blank\">Bri",
+  "date": "2026-12-12T02:15:00.000Z",
+  "fetched": "2026-12-12T03:03:11.053Z",
+  "fromCloud": "2026-12-12T0303.json"
+ },
+ {
   "id": "759dd53ea2bd3b29",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1131,6 +1153,17 @@
   "date": "2026-12-11T20:16:06.000Z",
   "fetched": "2026-12-11T20:33:12.761Z",
   "fromCloud": "2026-12-11T2033.json"
+ },
+ {
+  "id": "7204695b99ad7bfb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bazooka Brands adds David Cooperman as CFO - Snack Food & Wholesale Bakery",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWo4V04tclJyU0NEVFo0Z0VLeENjWXROYjg1cm9oZXh3QkIzajhmS3V4dHBQS2d1MVNxZWF6am1Fd19EbXNRMm92emZjQThoTk5zd3F3Vy1pQW1adVJIWWRLeEFMZDVfaFVINjZOTHdUNTZvczEzMXZCWnRUZkZicGZ3cWp3NU9aYkhqT1h5YTVXOEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWo4V04tclJyU0NEVFo0Z0VLeENjWXROYjg1cm9oZXh3QkIzajhmS3V4dHBQS2d1MVNxZWF6am1Fd19EbXNRMm92emZjQThoTk5zd3F3Vy1pQW1adVJIWWRLeEFMZDVfaFVINjZOTHdUNTZvczEzMXZCWnRUZkZicGZ3cWp3NU9aYkhqT1h5YTVXOEU?oc=5\" target=\"_blank\">Bazooka ",
+  "date": "2026-12-11T20:14:00.000Z",
+  "fetched": "2026-12-12T03:03:11.053Z",
+  "fromCloud": "2026-12-12T0303.json"
  },
  {
   "id": "4b0dac990d4277dc",
@@ -6939,137 +6972,5 @@
   "date": "2026-12-11T03:07:41.000Z",
   "fetched": "2026-12-11T17:03:12.908Z",
   "fromCloud": "2026-12-11T1703.json"
- },
- {
-  "id": "6c8f5e3950395cec",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Fastly CFO sells $125,820 in common stock - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDdTY1B6N0NtdXdKTk5Fc1ZuSng1bEd2WDZjQ04yWjRUdmNRcUlHcjVLZUw4QTBHa3FIYzF1LWk1TkVzRHVnT2FUWnpVbWxQVmVBcEtFWEJTRDJTUW9LSjFtRFB0MjBHYWhZR1pDUFktdUlvdjJpejB0YWh5NURpM2FoQmljaHJaTVNta2FYUkNMckVfLVFmSjd5cFhsclM3ZV84VGp6TQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDdTY1B6N0NtdXdKTk5Fc1ZuSng1bEd2WDZjQ04yWjRUdmNRcUlHcjVLZUw4QTBHa3FIYzF1LWk1TkVzRHVnT2FUWnpVbWxQVmVBcEtFWEJTRDJTUW9LSjFtRFB0MjBHYWhZR1pDUFktdUlvdjJpejB0YWh5NURpM2FoQmljaHJaTVNta2FYUkNMckVfLVFmSjd5cFhsclM3ZV84VGp6TQ?oc=",
-  "date": "2026-12-11T02:57:59.000Z",
-  "fetched": "2026-12-11T03:40:07.537Z",
-  "fromCloud": "2026-12-11T0340.json"
- },
- {
-  "id": "851c3f314df9d852",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "קיצוצים בענקית השבבים: מארוול ישראל מפטרת עשרות עובדים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVUYzdkhoWFFUUE1vUTNnOHAtZ3RWX0YwRFpXbk8yRllYc1ljTHgzeUxhMzMyWDB3QTQzdlh6blYwNE5lb1ZFNHlNR1BaXzFmX3gwSUgtLWdkRmZlS1g4ZUhNVVJwTldqNEJR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVUYzdkhoWFFUUE1vUTNnOHAtZ3RWX0YwRFpXbk8yRllYc1ljTHgzeUxhMzMyWDB3QTQzdlh6blYwNE5lb1ZFNHlNR1BaXzFmX3gwSUgtLWdkRmZlS1g4ZUhNVVJwTldqNEJR?oc=5\" target=\"_blank\">קיצוצים בענקית השבבים: מארוול ישראל מפטרת עשרות עובדים</a>&nbsp",
-  "date": "2026-12-11T02:57:19.000Z",
-  "fetched": "2026-12-11T04:03:12.348Z",
-  "fromCloud": "2026-12-11T0403.json"
- },
- {
-  "id": "8165aab1a5d14121",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "השקר המנחם: \"הבינה תבצע, אנחנו נחשוב\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TX084b1JzSmpqYlZtaU9zazd6Vnk5XzF1T09FMWNtUFBnZUtJeUJqMnhmZVFsR3dpQnFOSTZmdXJ4SDVKbVE4aldJU013b0xDRi11VkNiOFZSeGpvNVc1TmY2aXNRUUt6OFE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5TX084b1JzSmpqYlZtaU9zazd6Vnk5XzF1T09FMWNtUFBnZUtJeUJqMnhmZVFsR3dpQnFOSTZmdXJ4SDVKbVE4aldJU013b0xDRi11VkNiOFZSeGpvNVc1TmY2aXNRUUt6OFE?oc=5\" target=\"_blank\">השקר המנחם: \"הבינה תבצע, אנחנו נחשוב\"</a>&nbsp;&nbsp;<font color",
-  "date": "2026-12-11T02:55:08.000Z",
-  "fetched": "2026-12-11T06:33:13.584Z",
-  "fromCloud": "2026-12-11T0633.json"
- },
- {
-  "id": "02b4fe9282e8452b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נומה סקיוריטי - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wYk5tQWZTMXhNa3k5eEFFQW9zcU1mbzRZbktzaWFGU2xQVGNpZVlXalZldjVuX3EwTWNEOFNDSEJ6ZlE1ZllmTXJtSzliVlBpN3k1V0lB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wYk5tQWZTMXhNa3k5eEFFQW9zcU1mbzRZbktzaWFGU2xQVGNpZVlXalZldjVuX3EwTWNEOFNDSEJ6ZlE1ZllmTXJtSzliVlBpN3k1V0lB?oc=5\" target=\"_blank\">נומה סקיוריטי</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
-  "date": "2026-12-11T02:50:08.000Z",
-  "fetched": "2026-12-11T14:03:11.891Z",
-  "fromCloud": "2026-12-11T1403.json"
- },
- {
-  "id": "b2cfc2dea0b44bdd",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Capitalworks Emerging Markets Acquisition Corp Approves Proposed Business Combination - The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNamNvSFZCTzl6TmJpNDhJaGgxLUZhSmFGX3ZDRlItV0paS1ZqRmpzaC1VYnYtT1RKVXpKVnB0Y0hMdXdrazZWVXR5Z1cwaVBWYUF1SmxscWZ6dDZJaXFXZHVkUTR5NWhzQnhzbEk4X2xBbmRCR0RlQkRhSXJaMVA2NEdsODhwRE9hM2VuenRScUxpRzNiQ0FFV3ppWU5hTlFRbmNWN3RzNnd3YUdwS3VBVTZIYUF3TlJQU3FWQWh3UkFNaGVFSUN1ZFpCd1ItTndUSWQ2RUVvRDVqdDJwV3d0MnJUdFVHSXJMZlZmaE95NDFnUGk0czJ3NHdR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNamNvSFZCTzl6TmJpNDhJaGgxLUZhSmFGX3ZDRlItV0paS1ZqRmpzaC1VYnYtT1RKVXpKVnB0Y0hMdXdrazZWVXR5Z1cwaVBWYUF1SmxscWZ6dDZJaXFXZHVkUTR5NWhzQnhzbEk4X2xBbmRCR0RlQkRhSXJaMVA2NEdsODhwRE9hM2VuenRScUxpRzNiQ0FFV3ppWU5hTlFRbmNWN3RzNnd3YU",
-  "date": "2026-12-11T02:47:47.000Z",
-  "fetched": "2026-12-11T04:33:15.273Z",
-  "fromCloud": "2026-12-11T0433.json"
- },
- {
-  "id": "633da358270fb7af",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Softcat PLC – OTC:SFTCY - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPem1mbWlMM1BGSmtrcTlyYTc3SXMwSzVxbFFrWmdOS3p6V3VxOGdTWGt0LU5EczNYMDFjSzRzWGZZa1AwVWZRbUNPbkd5R1Yyc2RlbXhESUNocUpiMVFPU1kzSm1NSEx4bHlTMmZycnVIYlRYaDcyUWlLOVZfSkd3NDNxWXVOeGFMVUJPcmlwUDQ4ajU4U3pUXzdiVWZYYVBqRXdwYlJRWQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPem1mbWlMM1BGSmtrcTlyYTc3SXMwSzVxbFFrWmdOS3p6V3VxOGdTWGt0LU5EczNYMDFjSzRzWGZZa1AwVWZRbUNPbkd5R1Yyc2RlbXhESUNocUpiMVFPU1kzSm1NSEx4bHlTMmZycnVIYlRYaDcyUWlLOVZfSkd3NDNxWXVOeGFMVUJPcmlwUDQ4ajU4U3pUXzdiVWZYYVBqRXdwYlJRWQ?oc=",
-  "date": "2026-12-11T02:42:39.000Z",
-  "fetched": "2026-12-11T04:33:15.273Z",
-  "fromCloud": "2026-12-11T0433.json"
- },
- {
-  "id": "05a0235b4b725bb6",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "קמטק ונובה צפויות לרדת בפתיחה בתל אביב - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbXpXSWo1bGNXclZoR0hiOU01eXJUeHpjNXNNRVgtSVJjODlzcy04ZFJQNDBLbnNXSGd5eTZwUmdtM0sxUVM5dlM0YXhYLVBHVjBJci1Sb0JPbDlSTW00cEhzWHlJdmJPUzI3NHVKOXI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbXpXSWo1bGNXclZoR0hiOU01eXJUeHpjNXNNRVgtSVJjODlzcy04ZFJQNDBLbnNXSGd5eTZwUmdtM0sxUVM5dlM0YXhYLVBHVjBJci1Sb0JPbDlSTW00cEhzWHlJdmJPUzI3NHVKOXI?oc=5\" target=\"_blank\">קמטק ונובה צפויות לרדת בפתיחה בתל אביב</a>&nbsp;&nbsp;<f",
-  "date": "2026-12-11T02:42:00.000Z",
-  "fetched": "2026-12-11T03:33:11.258Z",
-  "fromCloud": "2026-12-11T0333.json"
- },
- {
-  "id": "0bd9de3b6c14442d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "NYCFC’s Brad Sims staunchly supports club CFO despite links to Manchester City scandal - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHc0T29SUjhmQVM4WlpOam1ULWdqblVmVHdLbDNIWld3QkhnZW5PS1ZYQzE5ZGRUWlFSSjBlN3AwaHF2MXp2c1dlWWRoSzJENjVPNDFISUVuWDlKWE9XTTdtTnpuM1NFcjRFYzBuZm5IdnFSU1FoWTRYd2QwRTRIb2NLa2FzMU1VTTVmWF80SjZaSWo2bWd3d1g2RHBxNkNCcVZ0SUNSOGpBSzB2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONHc0T29SUjhmQVM4WlpOam1ULWdqblVmVHdLbDNIWld3QkhnZW5PS1ZYQzE5ZGRUWlFSSjBlN3AwaHF2MXp2c1dlWWRoSzJENjVPNDFISUVuWDlKWE9XTTdtTnpuM1NFcjRFYzBuZm5IdnFSU1FoWTRYd2QwRTRIb2NLa2FzMU1VTTVmWF80SjZaSWo2bWd3d1g2RHBxNkNCcVZ0SUNSOGpBSz",
-  "date": "2026-12-11T02:40:00.000Z",
-  "fetched": "2026-12-11T03:03:19.877Z",
-  "fromCloud": "2026-12-11T0303.json"
- },
- {
-  "id": "26fd80b8ac960221",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "דיווח: המרגלת הסינית שסיבכה את ג'נסן הואנג נמצאה בבייג'ינג - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05Skc1b01mTFp3UkMtdUZ2cVMyMmFRVVNGLU1pVHgxMVhOVi10ZzR4RXNiVkZUa1lMWF9HbzBjcERkYlZCdXRUYnVLekJBOHFBQ052aU1CVHpRQ2Z1bENKUWw4Um9ZVEZsV2lZ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE05Skc1b01mTFp3UkMtdUZ2cVMyMmFRVVNGLU1pVHgxMVhOVi10ZzR4RXNiVkZUa1lMWF9HbzBjcERkYlZCdXRUYnVLekJBOHFBQ052aU1CVHpRQ2Z1bENKUWw4Um9ZVEZsV2lZ?oc=5\" target=\"_blank\">דיווח: המרגלת הסינית שסיבכה את ג'נסן הואנג נמצאה בבייג'ינג</a>&",
-  "date": "2026-12-11T02:39:33.000Z",
-  "fetched": "2026-12-11T04:33:15.273Z",
-  "fromCloud": "2026-12-11T0433.json"
- },
- {
-  "id": "22b0bc406dc1842b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "העולם היה חם ביותר מ-2 מעלות במשך חודש שלם, לראשונה במדידות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HdWM2RTMxaHQ0VS11MzhfdW1uS2pBZ2pZM29qem9LM1E1Qmh3S1NkUVVZU3N6VEwyQUY3TVNpSnhGM2ZtZm9CNGdKQjZSZVV2VjEtVm5lM1d3anZpN0JQN2lPQ2l3dEZv?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HdWM2RTMxaHQ0VS11MzhfdW1uS2pBZ2pZM29qem9LM1E1Qmh3S1NkUVVZU3N6VEwyQUY3TVNpSnhGM2ZtZm9CNGdKQjZSZVV2VjEtVm5lM1d3anZpN0JQN2lPQ2l3dEZv?oc=5\" target=\"_blank\">העולם היה חם ביותר מ-2 מעלות במשך חודש שלם, לראשונה במדידות</a>&nbs",
-  "date": "2026-12-11T02:36:00.000Z",
-  "fetched": "2026-12-11T03:33:11.258Z",
-  "fromCloud": "2026-12-11T0333.json"
- },
- {
-  "id": "a980852c892be313",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הזהב בדרך לשנתו הגרועה מאז 2013 אחרי ירידה של 13% - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00a3FVVzZkcjBmRjJoamQ4VTdxZ2FXdnpwMlBob0RFSVFBNWQ1dW1ZZUVmLVNQTHEwNTdXX1BkV0ZPZFdCYXRvaVpobHFBX0l4TThSWkVfOV83LVJMMldBLTY3R2xOUGd1UWM4anRDUEk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE00a3FVVzZkcjBmRjJoamQ4VTdxZ2FXdnpwMlBob0RFSVFBNWQ1dW1ZZUVmLVNQTHEwNTdXX1BkV0ZPZFdCYXRvaVpobHFBX0l4TThSWkVfOV83LVJMMldBLTY3R2xOUGd1UWM4anRDUEk?oc=5\" target=\"_blank\">הזהב בדרך לשנתו הגרועה מאז 2013 אחרי ירידה של 13%</a>&nb",
-  "date": "2026-12-11T02:35:00.000Z",
-  "fetched": "2026-12-11T03:33:11.258Z",
-  "fromCloud": "2026-12-11T0333.json"
- },
- {
-  "id": "c14c4e4e4d60b8de",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "IBM מעריכה שהמחשוב הקוונטי יכול להניב לה 30 מיליארד דולר בשנה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4Rk1HbHprVGV4MFY2VF9qUVJWZjZhSk1FSXliRzByT0F0SVBOOHFRLUpFS2JiOGozUEpack1jelpuWkM5RndpaDlqOVNTRWJhdHlKWGx5WnhMQkVqYXBRT2JMampvOWZKWGxrWA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA4Rk1HbHprVGV4MFY2VF9qUVJWZjZhSk1FSXliRzByT0F0SVBOOHFRLUpFS2JiOGozUEpack1jelpuWkM5RndpaDlqOVNTRWJhdHlKWGx5WnhMQkVqYXBRT2JMampvOWZKWGxrWA?oc=5\" target=\"_blank\">IBM מעריכה שהמחשוב הקוונטי יכול להניב לה 30 מיליארד דולר בשנה",
-  "date": "2026-12-11T02:34:00.000Z",
-  "fetched": "2026-12-11T03:03:19.877Z",
-  "fromCloud": "2026-12-11T0303.json"
  }
 ]
