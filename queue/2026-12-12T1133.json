@@ -1,0 +1,36 @@
+{
+ "batch": "2026-12-12T1133",
+ "created": "2026-12-12T11:33:11.170Z",
+ "items": [
+  {
+   "id": "864f3d6c835004fa",
+   "source": "ביזפורטל (Google News)",
+   "group": "israel-press",
+   "title": "טריוויה שבועית: הממשלה, הנפט ואנבידיה: כמה מהשבוע נשאר לכם בראש? - Biz - ביזפורטל",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GV21xNmtqb25tVGQwM0E5Ymh3MS1OLUVWVnN1c2hSUTlzcDR6dldPazBtalg3VE0xcWJTZTJ5WUVGcDNJZEg5WEpwLTg4NjNDN2RkcTFkbWlxUGdrRG81MVMzYUJIWVZnY3lQZVZNVF9FbmMz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9GV21xNmtqb25tVGQwM0E5Ymh3MS1OLUVWVnN1c2hSUTlzcDR6dldPazBtalg3VE0xcWJTZTJ5WUVGcDNJZEg5WEpwLTg4NjNDN2RkcTFkbWlxUGdrRG81MVMzYUJIWVZnY3lQZVZNVF9FbmMz?oc=5\" target=\"_blank\">טריוויה שבועית: הממשלה, הנפט ואנבידיה: כמה מהשבוע נ",
+   "date": "2026-12-12T10:13:21.000Z",
+   "fetched": "2026-12-12T11:33:11.170Z"
+  },
+  {
+   "id": "afaa9ab3d5eaa2a9",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+   "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+   "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+   "date": "2026-12-12T11:00:08.000Z",
+   "fetched": "2026-12-12T11:33:11.170Z"
+  },
+  {
+   "id": "8c10f63ff2514299",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Meloni scuppers extension of EU carbon trading system",
+   "link": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+   "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+   "date": "2026-12-12T11:14:31.000Z",
+   "fetched": "2026-12-12T11:33:11.170Z"
+  }
+ ]
+}
