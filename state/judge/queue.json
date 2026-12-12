@@ -1,5 +1,16 @@
 [
  {
+  "id": "1c2b2e6408d3292f",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Iran expands attacks to throttle Gulf oil exports",
+  "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+  "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+  "date": "2026-12-12T14:00:06.000Z",
+  "fetched": "2026-12-12T14:33:11.927Z",
+  "fromCloud": "2026-12-12T1433.json"
+ },
+ {
   "id": "fb6f2811203cb308",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -185,6 +196,17 @@
   "date": "2026-12-12T12:33:00.000Z",
   "fetched": "2026-12-12T13:33:10.765Z",
   "fromCloud": "2026-12-12T1333.json"
+ },
+ {
+  "id": "fe0a443a20301431",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "אלפא מודוס - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEtCUDMza1o4Q0tPSkNLQTdBQXhyWDFHSzhMZFpPd0xWYWZFd0VIcEUzdVFRMGF6blVSRDktM0Q1MXQ2TDU3RzdlQWhZM1FTTlpRZmdtZjZkaG02TXZoWXBXVG13ZDNwMFFjNm5MS29qRG1NRm9FSjBGSV81NjJ0a1liU0FrWS1jdjhVbElLWXlCQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEtCUDMza1o4Q0tPSkNLQTdBQXhyWDFHSzhMZFpPd0xWYWZFd0VIcEUzdVFRMGF6blVSRDktM0Q1MXQ2TDU3RzdlQWhZM1FTTlpRZmdtZjZkaG02TXZoWXBXVG13ZDNwMFFjNm5MS29qRG1NRm9FSjBGSV81NjJ0a1liU0FrWS1jdjhVbElLWXlCQQ?oc=5\" target=\"_blank\">אלפא מודו",
+  "date": "2026-12-12T12:30:56.000Z",
+  "fetched": "2026-12-12T14:33:11.927Z",
+  "fromCloud": "2026-12-12T1433.json"
  },
  {
   "id": "17dc59272a98794b",
@@ -4508,181 +4530,5 @@
   "date": "2026-12-11T14:35:07.000Z",
   "fetched": "2026-12-11T15:33:14.707Z",
   "fromCloud": "2026-12-11T1533.json"
- },
- {
-  "id": "69bcad5092ec1c66",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K/A - Constellation Energy Corp (0001868275) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-11 <b>AccNo:</b> 0001868275-26-000130 <b>Size:</b> 195 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-11T14:33:28.000Z",
-  "fetched": "2026-12-11T15:03:12.142Z",
-  "fromCloud": "2026-12-11T1503.json"
- },
- {
-  "id": "30fa27d8b126e97f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Jack in the Box Appoints Former BJ’s Restaurants CFO Tom Houdek as Chief Financial Officer - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2k0bWFDSlIzM0ZiM0dVUURDSDFxVTFPWXcyaFIweW9rMUhSRFJGSmFHMFBhcld0ZDZDa3V3bm1zOEM1X1RudkpRRWxTb0k0UDU0ZnZVbklrQVRSN3BIOVMzRGdhR0FOekhmMzhrUGxYd1VZX1Z3Um5uUWZmTktKc08yNDhPa3FlcEIwMTZ5MnkxaVZzbkI2QTB5ckZFNVNHLXV0cE41YWZadGdUMm1zUGg1WUNNQ1F5Rld0Ym9yRGZNU0tkVnVB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2k0bWFDSlIzM0ZiM0dVUURDSDFxVTFPWXcyaFIweW9rMUhSRFJGSmFHMFBhcld0ZDZDa3V3bm1zOEM1X1RudkpRRWxTb0k0UDU0ZnZVbklrQVRSN3BIOVMzRGdhR0FOekhmMzhrUGxYd1VZX1Z3Um5uUWZmTktKc08yNDhPa3FlcEIwMTZ5MnkxaVZzbkI2QTB5ckZFNVNHLXV0cE41YWZadG",
-  "date": "2026-12-11T14:32:44.000Z",
-  "fetched": "2026-12-11T15:03:12.142Z",
-  "fromCloud": "2026-12-11T1503.json"
- },
- {
-  "id": "cc07eff37860043c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of American Ocean Minerals Corporation – BOATS:AOMC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWRHel84Y0V6RndxVC01aVlKelZyU0FXRjZyVzNmWkxJNEhjNHFIckpVQi1zdlJnM2pKZzhoTDZqOEFsZE5hdUlqUHhuSWRhRXFOcHVtUWZMUjFZRGRkb2kzV29iZWVDZXc2Y2VIQmI5QWY1YmhXbnlDLVlfb09lZnZCSzJQYzBXRE1MN1ZaWVFhd1c5Q3N1M3RNQjdIYTh2bng3Ulg0bVU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWRHel84Y0V6RndxVC01aVlKelZyU0FXRjZyVzNmWkxJNEhjNHFIckpVQi1zdlJnM2pKZzhoTDZqOEFsZE5hdUlqUHhuSWRhRXFOcHVtUWZMUjFZRGRkb2kzV29iZWVDZXc2Y2VIQmI5QWY1YmhXbnlDLVlfb09lZnZCSzJQYzBXRE1MN1ZaWVFhd1c5Q3N1M3RNQjdIYTh2bng3Ulg0bVU?oc",
-  "date": "2026-12-11T14:30:53.000Z",
-  "fetched": "2026-12-11T17:03:12.908Z",
-  "fromCloud": "2026-12-11T1703.json"
- },
- {
-  "id": "37b58999a8894ede",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Tradewinds Universal Completes Acquisition of Cybersecurity Firm AIO Solutions - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXFTMUdqdE9tbnR1TmJWdFN0ZGM4N1ZDM0lRX25rMDdDWV9rM3hlaFhiSlpkWjVVR242TlFIYXVkUE41cG1kbVIwc0dDS0JSTHk4MDYxOFVBbWRXOXIzTXRVdFFVWDRnT0pldXhhZmV3aXpGUkFHYjdDVXZOSVJNV1BuRVJuLWxISUR1Z2VLaFhrMTM0ZEtUWmV0WHBOa2FQT3RscWxvOV9FZllIT1JINXVoV1hvSFgz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXFTMUdqdE9tbnR1TmJWdFN0ZGM4N1ZDM0lRX25rMDdDWV9rM3hlaFhiSlpkWjVVR242TlFIYXVkUE41cG1kbVIwc0dDS0JSTHk4MDYxOFVBbWRXOXIzTXRVdFFVWDRnT0pldXhhZmV3aXpGUkFHYjdDVXZOSVJNV1BuRVJuLWxISUR1Z2VLaFhrMTM0ZEtUWmV0WHBOa2FQT3RscWxvOV9FZl",
-  "date": "2026-12-11T14:28:22.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "146c47ee4d196f28",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Uber Is Bringing in $9.8 Billion of Free Cash Flow a Year, per Jenny Harrington. Robotaxis Can’t Starve It - TIKR.com",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaXhCXy1wbF9HdTVpbmp0M3dPZlFBUm5QRy03ZzFJd3dwcklBVkwwN19tbUxtRVRaeWFiLWZmekViNzhZTlMtV1JReGtkZ2NObHcyeU04eHktQUtKY1g4YUJOVU5ReTBFeTBVWkU4SVhmZ3MtOGM1WDFUeTNlNTIxa25sOWFRT3J4TTBJS2RUTTZ5c2FibTUzTzlSbFVJTGhlX09nbW00SXFvbE1GZ3ltR0UwMFFlZ2paUzlpZlE2ZE1lWlRzbElSaEFJS0xIdC1PbU4zR2FVb2s1aXVlZUswUE5iRzBoZTYyWVQzM0w3Zm1WWEE4VGhTUzFsanhtVGVfV0gwcEwyVk5FWHM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaXhCXy1wbF9HdTVpbmp0M3dPZlFBUm5QRy03ZzFJd3dwcklBVkwwN19tbUxtRVRaeWFiLWZmekViNzhZTlMtV1JReGtkZ2NObHcyeU04eHktQUtKY1g4YUJOVU5ReTBFeTBVWkU4SVhmZ3MtOGM1WDFUeTNlNTIxa25sOWFRT3J4TTBJS2RUTTZ5c2FibTUzTzlSbFVJTGhlX09nbW00SXFvbE",
-  "date": "2026-12-11T14:27:33.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "ee9e111289eb66be",
-  "source": "AV Network",
-  "group": "industry",
-  "title": "Now Available: The Integration Guide to Video Display and Mounts",
-  "link": "https://www.avnetwork.com/news/now-available-the-integration-guide-to-video-display-and-mounts",
-  "summary": "For organizations that manage multiple spaces, mobile displays offer a cost-effective alternative to equipping every room.",
-  "date": "2026-12-11T14:25:02.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "0edc66e76ed53ef5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "סיילספורס - כל הכתבות והמידע הקשורים לסיילספורס - עמוד 7 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11NzFpMXdnR0JMdzhkTGlsbjRoU1RkYkFkaWY1WGY1U0dKUDdqTUVtSFpMazVMRnpGQVJ6VGx0ZWRiZGUtelE3SEFEV0MwaGs3anVyRy1CZ09nWGY5OUc4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE11NzFpMXdnR0JMdzhkTGlsbjRoU1RkYkFkaWY1WGY1U0dKUDdqTUVtSFpMazVMRnpGQVJ6VGx0ZWRiZGUtelE3SEFEV0MwaGs3anVyRy1CZ09nWGY5OUc4?oc=5\" target=\"_blank\">סיילספורס - כל הכתבות והמידע הקשורים לסיילספורס - עמוד 7</a>&nbsp;&nbsp;<font c",
-  "date": "2026-12-11T14:19:00.000Z",
-  "fetched": "2026-12-11T20:33:12.761Z",
-  "fromCloud": "2026-12-11T2033.json"
- },
- {
-  "id": "ffcfade81cc2c427",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Starbucks Has 3 Assets That Could Power a Future Acquisition - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0pLOFR1VHlScVZMYVBqWW9UZXQ5TDhReHBiYm55RklHcl8zU2Z4bkU1WnJqLVFTbk9KV1R1eThEcWh3Ynpqc0RWdUE2bXBUSnJGRFZ0RzVSRVVYQ2t3bTZocWJkYWI0YTBvbUtoUEl5QW5PcGQyMmhGX1dzaDVkRlVfNk4wUWNrNzNWdTFfMXdtUlBuTE16b0FTYjNGTG5Ub0tTRHJpdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0pLOFR1VHlScVZMYVBqWW9UZXQ5TDhReHBiYm55RklHcl8zU2Z4bkU1WnJqLVFTbk9KV1R1eThEcWh3Ynpqc0RWdUE2bXBUSnJGRFZ0RzVSRVVYQ2t3bTZocWJkYWI0YTBvbUtoUEl5QW5PcGQyMmhGX1dzaDVkRlVfNk4wUWNrNzNWdTFfMXdtUlBuTE16b0FTYjNGTG5Ub0tTRHJpdw?oc=",
-  "date": "2026-12-11T14:18:00.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "e77c2c29409af5dd",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "CFOs On the Move: Week ending Dec. 11 - CFO.com",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3o0a3NVaU96cmFsSzNpRDJCNmFLVWN1NzBkMXRGdnZ3cGQ5dk1KS2RWOVFHYllmQXFyd2hVUnltendyX0RjbW9ZeWRwS2F1QjhEVlVubkhQSm5ROTY0SkFONUQ0YmNwUGlrUEhuV2FjYlRUeXVQRUdxRW1ibVM2OGJKS29SeTdjTU5WbWJyRzB3LVZZLS15LVBnenlHTmdkVHlrSFdad2U3cTEzdU15WE9xZWVaYW5FNDlqUFlGTy1hRUNqXzdXaQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3o0a3NVaU96cmFsSzNpRDJCNmFLVWN1NzBkMXRGdnZ3cGQ5dk1KS2RWOVFHYllmQXFyd2hVUnltendyX0RjbW9ZeWRwS2F1QjhEVlVubkhQSm5ROTY0SkFONUQ0YmNwUGlrUEhuV2FjYlRUeXVQRUdxRW1ibVM2OGJKS29SeTdjTU5WbWJyRzB3LVZZLS15LVBnenlHTmdkVHlrSFdad2U3cT",
-  "date": "2026-12-11T14:17:38.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "1e4f01741d7fcdfd",
-  "source": "SecurityWeek",
-  "group": "industry",
-  "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-  "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-  "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on Security",
-  "date": "2026-12-11T14:15:00.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "c4db54fcda40634a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Simmons & Simmons advises Tikehau Capital on acquisition and financing - Simmons & Simmons",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEtwOVltOGNJQTg5QUJMUW5sUVozeDRJYXM1MzRRcjFZd19ZVzZzVE5YUW1FcjRIM0xrVFQxLWx4RktleGZsekRMOE8wQVYySFpBbXdQb0R0bkpQQzhmeE1XU2JuLXhYWElMVnlWUGx5dGtkUGZOZHBnTkJ1Q0ZiVmN3NEduTHB6ZG9PNnVaekFHbnNGQXhBaDZlb09MdmY3RGxIVXI4WFRTUzNpYVIwWldsZnJVcldM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEtwOVltOGNJQTg5QUJMUW5sUVozeDRJYXM1MzRRcjFZd19ZVzZzVE5YUW1FcjRIM0xrVFQxLWx4RktleGZsekRMOE8wQVYySFpBbXdQb0R0bkpQQzhmeE1XU2JuLXhYWElMVnlWUGx5dGtkUGZOZHBnTkJ1Q0ZiVmN3NEduTHB6ZG9PNnVaekFHbnNGQXhBaDZlb09MdmY3RGxIVXI4WFRTUz",
-  "date": "2026-12-11T14:13:59.000Z",
-  "fetched": "2026-12-11T16:33:11.819Z",
-  "fromCloud": "2026-12-11T1633.json"
- },
- {
-  "id": "b3b601f3c077cc54",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Seagate’s CFO Promises “Much More” Buyback Starting in the March Quarter. Finally, Cash Coming Back - TIKR.com",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1B0dHhZS0lQMGgzeWNvNmNldDNZQmtiZWswa2QtLUV5RTFWOUNpcDZaR3lodXNRdlFSYkZYUG9TOHZVRnlJRElCLXl5bFpRdFlUWDlBemVITnJmOGdFaFhfVXJZX09FWFV3QlJfeGlxZFZZX2xkZ1g0N0dHT2JFS1VHb1JHYzA0azNRNElZNVFvRHMzRVhfeUVFTHVIZ1FZUTh1dm05OXg0VlJ1TDk0LTd0RzNHMENNOVJkOXExNVNMX2F5QnlhcjhnRnhUWnFHZGM3OFczdXJ2WE5EUFozZ3lzU1o3bWlTOHpkVElocGg1MU0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX1B0dHhZS0lQMGgzeWNvNmNldDNZQmtiZWswa2QtLUV5RTFWOUNpcDZaR3lodXNRdlFSYkZYUG9TOHZVRnlJRElCLXl5bFpRdFlUWDlBemVITnJmOGdFaFhfVXJZX09FWFV3QlJfeGlxZFZZX2xkZ1g0N0dHT2JFS1VHb1JHYzA0azNRNElZNVFvRHMzRVhfeUVFTHVIZ1FZUTh1dm05OXg0Vl",
-  "date": "2026-12-11T14:10:09.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "84256fe0f26f650e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Franklin Electric Co., Inc. Completes Acquisition of Challenge Pumps Holdings Pty Ltd - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVU0RGpkWEFOMEZadzFjT0hYcm1idEtJcTRxVUhWTnpPVmRSeFVSUm9NZ0FScmhoQVkwN1U5eVo1WHdabWo3Rmw0Ty1iV2loUUpjcDZvaktXWm9oTEFRampjWmtfUVpYV2dQbGxmMFpDaGlGLS02YVhGVDRRbkhtTXAxV1pJRXJwaDZxMFpUMTNNNF8taHVxelR6b2xNbXhidmdoYk04Z0QxN21hYVBJNQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVU0RGpkWEFOMEZadzFjT0hYcm1idEtJcTRxVUhWTnpPVmRSeFVSUm9NZ0FScmhoQVkwN1U5eVo1WHdabWo3Rmw0Ty1iV2loUUpjcDZvaktXWm9oTEFRampjWmtfUVpYV2dQbGxmMFpDaGlGLS02YVhGVDRRbkhtTXAxV1pJRXJwaDZxMFpUMTNNNF8taHVxelR6b2xNbXhidmdoYk04Z0QxN2",
-  "date": "2026-12-11T14:09:00.000Z",
-  "fetched": "2026-12-11T15:03:12.142Z",
-  "fromCloud": "2026-12-11T1503.json"
- },
- {
-  "id": "fc43b5822029eed1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Space Force standing up new acquisition shop for global orbital cargo delivery network - Breaking Defense",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFFHYWY0bndfNTUwUHQ3WTZjcjNKaWlTVGVPdFI5UlJwSkZQaU1mQUdUM3Z3YjBfTWtVZldqZ1dmdkExR25JcFg2VWlfdWFBenZQQUV0SjEyUlV2QTF0LVo4QUMyNW9qYldvN2MxX19RSU5vTmdXeHRnc0U0c041QVlmTHVSbFYyQkZJRUd4RGxuY0dGQkZYbXpCSF9fczYxR1ZPMXdENTJNYVM0SndlMFBWcUhVOHZndFduYzlIWWI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFFHYWY0bndfNTUwUHQ3WTZjcjNKaWlTVGVPdFI5UlJwSkZQaU1mQUdUM3Z3YjBfTWtVZldqZ1dmdkExR25JcFg2VWlfdWFBenZQQUV0SjEyUlV2QTF0LVo4QUMyNW9qYldvN2MxX19RSU5vTmdXeHRnc0U0c041QVlmTHVSbFYyQkZJRUd4RGxuY0dGQkZYbXpCSF9fczYxR1ZPMXdENTJNYV",
-  "date": "2026-12-11T14:08:22.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "ac53ba3ffcb05159",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments - Connect CRE",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWo2U2phNjFlQWJEQXBfTGkwQm9RYlBfdDFITFUwams4QW1GNmdZVnozMElpelFER1JHRTY4Mk1nUWVfQzlza053OGRZVjJDVGo0NWFydk1VSFZwOE5iNHJyc2VUNnVoQXN4dEFuaHlLeUFFQy1pMnJDQk5OZGJ4eW5oOTNrVVBockl2bkdCRzFGQTQ1OE5DNWNUaW9EejFfbXc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWo2U2phNjFlQWJEQXBfTGkwQm9RYlBfdDFITFUwams4QW1GNmdZVnozMElpelFER1JHRTY4Mk1nUWVfQzlza053OGRZVjJDVGo0NWFydk1VSFZwOE5iNHJyc2VUNnVoQXN4dEFuaHlLeUFFQy1pMnJDQk5OZGJ4eW5oOTNrVVBockl2bkdCRzFGQTQ1OE5DNWNUaW9EejFfbXc?oc=5\" targ",
-  "date": "2026-12-11T14:06:56.000Z",
-  "fetched": "2026-12-11T14:33:12.191Z",
-  "fromCloud": "2026-12-11T1433.json"
- },
- {
-  "id": "1d232f0c3a6156a6",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Car bomb kills three senior military officers in Kyiv",
-  "link": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
-  "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
-  "date": "2026-12-11T14:05:10.000Z",
-  "fetched": "2026-12-11T15:03:12.142Z",
-  "fromCloud": "2026-12-11T1503.json"
  }
 ]
