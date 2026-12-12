@@ -44,6 +44,17 @@
   "fromCloud": "2026-12-12T0733.json"
  },
  {
+  "id": "19210448b4a82d79",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "MCH-backed Noucor refinances €170 million following the acquisition of Helm Pharma - Capital-Riesgo.es",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hFQklVTEtxRnpxRWlwelJ4Q2U3Y1VBNXZBb294eGhvNDgzY1ZEenRzSWs3X1czU1dJQURNU25jQzUzdU1GbC02UXhJTGJFZnd2WmU4Tm04S3E4RVlLYVo5eDY4RlBkcnhOUFctek5ZQTI1b29Yb1lqb1NJck9BOVh4VjJlWDJ1TmFjMmJvLTkzaVpMVVJacU04Zi1uTVdYQUtiSWl6ZDdNT3lmb3BSdjNiMU5ra2lnVEl6eg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hFQklVTEtxRnpxRWlwelJ4Q2U3Y1VBNXZBb294eGhvNDgzY1ZEenRzSWs3X1czU1dJQURNU25jQzUzdU1GbC02UXhJTGJFZnd2WmU4Tm04S3E4RVlLYVo5eDY4RlBkcnhOUFctek5ZQTI1b29Yb1lqb1NJck9BOVh4VjJlWDJ1TmFjMmJvLTkzaVpMVVJacU04Zi1uTVdYQUtiSWl6ZDdNT3",
+  "date": "2026-12-12T07:06:21.000Z",
+  "fetched": "2026-12-12T08:03:12.514Z",
+  "fromCloud": "2026-12-12T0803.json"
+ },
+ {
   "id": "18242dc30b9581e8",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -97,6 +108,17 @@
   "date": "2026-12-12T06:50:00.000Z",
   "fetched": "2026-12-12T07:03:19.642Z",
   "fromCloud": "2026-12-12T0703.json"
+ },
+ {
+  "id": "3db109bda8bc65ec",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "שרת האוצר החדשה עוד לא התחילה לעבוד, וכבר שופטים אותה - וואלה כסף",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRkpMNzNKMEYwMEUwdkZoOTdvdWtmUDV6YkxmZFBwMnptVmc3N0NybDZfMzB5WVJWUmczUG5UVTVQU1N2c2F1VTB4V1VLbWR1ZVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRkpMNzNKMEYwMEUwdkZoOTdvdWtmUDV6YkxmZFBwMnptVmc3N0NybDZfMzB5WVJWUmczUG5UVTVQU1N2c2F1VTB4V1VLbWR1ZVE?oc=5\" target=\"_blank\">שרת האוצר החדשה עוד לא התחילה לעבוד, וכבר שופטים אותה</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">וואלה",
+  "date": "2026-12-12T06:48:00.000Z",
+  "fetched": "2026-12-12T08:03:12.514Z",
+  "fromCloud": "2026-12-12T0803.json"
  },
  {
   "id": "dfa157f1ad2fa11e",
@@ -6202,170 +6224,5 @@
   "date": "2026-12-11T08:06:00.000Z",
   "fetched": "2026-12-11T08:33:19.911Z",
   "fromCloud": "2026-12-11T0833.json"
- },
- {
-  "id": "91ad5a79e852de47",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "רפורמת השידורים בדרך לביטול, ולמנכ\"ל משרד התקשורת יש בקשה אחת מהממשלה החדשה",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567096#utm_source=RSS",
-  "summary": "אלעד מקדסי, שמינה השר קרעי, קורא לממשלה הבאה לשמר את התשתית המקצועית של רפורמת השידורים ולא \"להרוס אותה עם D-9\", ומודה: \"הדיון בוועדה הפך לסמל פוליטי, ונאמרו שם דברים שאסור שייאמרו\" &#8226; עוד בריאיון: התחרות בשוק הסיבים, התוכנית להכפלת האנטנות על נכסי ציבור - והסיבה שבגללה סטאר",
-  "date": "2026-12-11T08:00:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "184fc0a2abd74e75",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "ירידות בפתיחת המסחר בת\"א: המדדים המובילים יורדים במעל ל-1%",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567072#utm_source=RSS",
-  "summary": "המסחר בת\"א נפתח הבוקר על רקע השבעת הממשלה החדשה &#8226; הירידות בשווקים, אתמול בוול סטריט והבוקר באסיה מעיבים על הפתיחה &#8226; המניות הדואליות חוזרות בפערי ארביטראז' שליליים &#8226; הדולר מתחזק במעל 1% מול השקל, 3.33 שקלים",
-  "date": "2026-12-11T08:00:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "8f304327fed187cb",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Key facts: VYGR ends VY7523; analysts cut target; appoints interim CFO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmRoRkJnWGFFWEhJaVhmT1FHWmxZeXM2MERpdmR3U09US0o4d3RhUGJzcEd1Y0RiUXR6bmR5aU1kelpSRVdfZlp3OWo5Sy0xX1I3eEs3ZGFBR2VyaHRWdTdhZ0MwLVRmaEpqLUFzNGRqWHlUWHlEMk1ZUHgzNkJveTRHUkI1cVpVNzNXRlRIRDFmWWRSUFk5XzhEZW12MnJJVWxnVkFQRlJNSVN1OG5zZTYtM1I4TXViVHU2Sml6MUdDT1JULW10aQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmRoRkJnWGFFWEhJaVhmT1FHWmxZeXM2MERpdmR3U09US0o4d3RhUGJzcEd1Y0RiUXR6bmR5aU1kelpSRVdfZlp3OWo5Sy0xX1I3eEs3ZGFBR2VyaHRWdTdhZ0MwLVRmaEpqLUFzNGRqWHlUWHlEMk1ZUHgzNkJveTRHUkI1cVpVNzNXRlRIRDFmWWRSUFk5XzhEZW12MnJJVWxnVkFQRlJNSV",
-  "date": "2026-12-11T08:00:00.000Z",
-  "fetched": "2026-12-11T08:33:19.911Z",
-  "fromCloud": "2026-12-11T0833.json"
- },
- {
-  "id": "02ddd0f2e4071be4",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "בעקבות המינוי לאוצר: בבן חורין אלכסנדרוביץ נפרדים ביוזמתם משלושה לקוחות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567138#utm_source=RSS",
-  "summary": "איתי בן חורין ושותפתו טל אלכסנדרוביץ-שגב הודיעו כי ייפרדו משטראוס, בנק מזרחי טפחות ואיגוד לשכות המסחר בעקבות מינויה של לירן אבישר אשתו של איתי לשרת האוצר",
-  "date": "2026-12-11T07:59:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "db7790ce0415406b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "JR & Ali Show with Guest Adrienne Holsey. The Changing CMS Acquisition Playbook: What Industry Needs to Know - OrangeSlices AI",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWNkWHVaYVVyVXBoY242Y1ZWaFFXUHl1dkRNeWV0WjF6dUtOS2tCajdQUUdvMkNIdlNtT1JxZVUyM1JwR2R6N21XRVB2SjMwWkNmM3N4cTdEMWJ1UGJuYWNpdXpidmRHTDA1eU1SS2lFa0lOaVlYTVVSTGZ2c1cxRzBqY2dHVnRQaVN5aFk2T3NKaE9jZGVwc1ByWk5vbk5YY19nUm5ySmV1M0k5XzhzbENqTTBuOUk0QmE5TUEzVTVQU3l5anRSeg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWNkWHVaYVVyVXBoY242Y1ZWaFFXUHl1dkRNeWV0WjF6dUtOS2tCajdQUUdvMkNIdlNtT1JxZVUyM1JwR2R6N21XRVB2SjMwWkNmM3N4cTdEMWJ1UGJuYWNpdXpidmRHTDA1eU1SS2lFa0lOaVlYTVVSTGZ2c1cxRzBqY2dHVnRQaVN5aFk2T3NKaE9jZGVwc1ByWk5vbk5YY19nUm5ySmV1M0",
-  "date": "2026-12-11T07:58:16.000Z",
-  "fetched": "2026-12-11T10:33:11.258Z",
-  "fromCloud": "2026-12-11T1033.json"
- },
- {
-  "id": "5426c815505b87f3",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אלקואה - כל הכתבות והמידע הקשורים לאלקואה - עמוד 5 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YTThxYXdGdkQyVzFRbkREaGQ0dmloeVpMcll1NlMzcV9KcUMySmdlREl3Ym9KODNQT2dCQ2dHTm1YaTVWVjE2VkgxYWwzcUs5ZnZvZmlaVkZ0bHktMGd3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YTThxYXdGdkQyVzFRbkREaGQ0dmloeVpMcll1NlMzcV9KcUMySmdlREl3Ym9KODNQT2dCQ2dHTm1YaTVWVjE2VkgxYWwzcUs5ZnZvZmlaVkZ0bHktMGd3?oc=5\" target=\"_blank\">אלקואה - כל הכתבות והמידע הקשורים לאלקואה - עמוד 5</a>&nbsp;&nbsp;<font color=\"",
-  "date": "2026-12-11T07:53:24.000Z",
-  "fetched": "2026-12-11T21:03:12.784Z",
-  "fromCloud": "2026-12-11T2103.json"
- },
- {
-  "id": "5a2d0629b85dad9d",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "\"סוף עידן\": הכותרות המרכזיות בעולם על חילופי השלטון בישראל",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567137#utm_source=RSS",
-  "summary": "העיתונות הבינלאומית קיבלה את חילופי השלטון בישראל כנקודת מפנה, אך לצד התקווה לשיקום היחסים עם העולם ולריפוי השסעים מבית, עלו גם סימני שאלה לגבי יציבות הקואליציה ובעיקר לגבי האפשרות שאיזנקוט ישנה את מדיניות ישראל בעזה ובגדה המערבית",
-  "date": "2026-12-11T07:53:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "65f81738e6b9546b",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מטא חוסמת את סוכן ה-AI של אינסטינקט בווטסאפ - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hV1pqZzAtc1J4TDJfN2tLUzd0YjFzSzB0U2p6MFNfZ0lpWkpNdE83elU2aXJ2MkpjSFlHS0IxQnROb3lqRUw0aVZmLV9KQ21YaklUeTZLUFZsUFo5dkIyY3hFdTNrTWhHYVlB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9hV1pqZzAtc1J4TDJfN2tLUzd0YjFzSzB0U2p6MFNfZ0lpWkpNdE83elU2aXJ2MkpjSFlHS0IxQnROb3lqRUw0aVZmLV9KQ21YaklUeTZLUFZsUFo5dkIyY3hFdTNrTWhHYVlB?oc=5\" target=\"_blank\">מטא חוסמת את סוכן ה-AI של אינסטינקט בווטסאפ</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-11T07:52:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "6942225ee6289ec0",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "TelevisaUnivision Promotes CFO Juan Pablo Newman To CEO. - Insideradio.com",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSklnMmQwNWxDT19wOThTYkNzVE5URWhhTkw5OHNQUmVWTXVTTVNEb3VlZEJnRDBnZzZuZHQ5RlotbUdyNWFpem1GUzBKWHJyLTFpVmFJemFDcFNHUmZrT3hjU2ZLa18wYmRyXzJ2TGxEZXJQeHZfcmJnMDR1MlRmT0xSTklfNWNLdnRFSThfMHhFQlZmdE5KUW5Hd0FZdTQ5MEdjb252c2JEN1dsWVIyc2xqMmFaUVJLeVV4VGtYaXowQjhaQXllek1IbHoxLUpWczZVbQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSklnMmQwNWxDT19wOThTYkNzVE5URWhhTkw5OHNQUmVWTXVTTVNEb3VlZEJnRDBnZzZuZHQ5RlotbUdyNWFpem1GUzBKWHJyLTFpVmFJemFDcFNHUmZrT3hjU2ZLa18wYmRyXzJ2TGxEZXJQeHZfcmJnMDR1MlRmT0xSTklfNWNLdnRFSThfMHhFQlZmdE5KUW5Hd0FZdTQ5MEdjb252c2JEN1",
-  "date": "2026-12-11T07:52:00.000Z",
-  "fetched": "2026-12-11T09:03:12.904Z",
-  "fromCloud": "2026-12-11T0903.json"
- },
- {
-  "id": "fb8e7c6b25b48cbf",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מינוי ראשון של שרת התקשורת רייטן: תמנה את יעל מזוז הרפז למנכ\"לית המשרד - תקשורת ומדיה - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREh3TFNtYlZ6WEhFXzZOV3ZQVVUyY2ZfVWR6Sm9lTDF6ZlI1d2pHaFVzcXcyQmFkWnVMYXJ4TlJDeThXaUEzRGhXSkVyLS1BYkJvc01mSzAxX2o2WVBpWTVKLXFJVDd5Tk1aX0VTTlpxVEN2ZmRmWXJOYk01QlNYeVJtNXZnX1ltcVhWZ2REbVpac0JrOXdhbHo1a2NzSG5ILUwxenV2OVRyVjQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREh3TFNtYlZ6WEhFXzZOV3ZQVVUyY2ZfVWR6Sm9lTDF6ZlI1d2pHaFVzcXcyQmFkWnVMYXJ4TlJDeThXaUEzRGhXSkVyLS1BYkJvc01mSzAxX2o2WVBpWTVKLXFJVDd5Tk1aX0VTTlpxVEN2ZmRmWXJOYk01QlNYeVJtNXZnX1ltcVhWZ2REbVpac0JrOXdhbHo1a2NzSG5ILUwxenV2OVRyVj",
-  "date": "2026-12-11T07:49:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "5ee8bf4f150a256b",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "לאיטלקים יש פיאט 500, אז איך זה שהם מעדיפים סינית חשמלית קטנה? - בעולם - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd3RuV00xWHZzeEUxYU9SNEVNN180MzZQRGNyQU52LUxmOUNBVFJJWU5NUnV0SThuQVExSHU0Zlk0YjlJTzM2aFF0MUpheVFiY21tLUEzcXZZcTBFbDZ5Q3ptY3lORksyVmxMRzdZcmJYUHlkbGVLYk9uNkRjTGFEakJBZ1FuTXlPa2VfWkJER2pfSnVMYjRWQkpUdnhGUnpYNzhzLW1VNA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPd3RuV00xWHZzeEUxYU9SNEVNN180MzZQRGNyQU52LUxmOUNBVFJJWU5NUnV0SThuQVExSHU0Zlk0YjlJTzM2aFF0MUpheVFiY21tLUEzcXZZcTBFbDZ5Q3ptY3lORksyVmxMRzdZcmJYUHlkbGVLYk9uNkRjTGFEakJBZ1FuTXlPa2VfWkJER2pfSnVMYjRWQkpUdnhGUnpYNzhzLW1VNA?oc=",
-  "date": "2026-12-11T07:43:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "8708c805c78d49cf",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Apar Industries In Ongoing Discussions For Strategic Partnership, Joint Venture, Acquisition - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFJrU2FMZTAwM0RoeXN6SkhIRVlGaE5oZ05COUhUU1hZUVkxQi01Qk5SekNSRmdZU0w5X2JtZ01GWE01eEIyNm1ValV2VEQyWFJ4alk4ZHhUV0gyd001V3Q1QkRnMTM0LVN1X1pxNXFRdy02bjZDdEpyemtsSGk4R29tSU1PVEFKSHFmWnQzeGxIYkVaX01tRjhBSkQ0SnctT3EwWlYxeGpJMnlSUEFNM1lta1FDLUdHekdlTUs3aEVvZHFtVGJJS2FfRXJIcGJGT1BmUzNFRlNkQU9uNmJ0a1d2NG9DUXZ4SWRLVGxkVkRudw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFJrU2FMZTAwM0RoeXN6SkhIRVlGaE5oZ05COUhUU1hZUVkxQi01Qk5SekNSRmdZU0w5X2JtZ01GWE01eEIyNm1ValV2VEQyWFJ4alk4ZHhUV0gyd001V3Q1QkRnMTM0LVN1X1pxNXFRdy02bjZDdEpyemtsSGk4R29tSU1PVEFKSHFmWnQzeGxIYkVaX01tRjhBSkQ0SnctT3EwWlYxeGpJMn",
-  "date": "2026-12-11T07:39:00.000Z",
-  "fetched": "2026-12-11T08:33:19.911Z",
-  "fromCloud": "2026-12-11T0833.json"
- },
- {
-  "id": "75647afd1b96338c",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "\"מתנה\" של 82 מיליארד דולר: אושרה הפחתת דרישות הון מהבנקים בארה\"ב - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1gyZ3JIN1FEOEk5QVhHaUJOLTVjNl96SlZwRDN5Y3Z5UUhQS1llUXdFZjFCbldBdk8za0t2R0lUYlVHcERsZC1IR1JBVTdjVHBaMGZXN2NTdml3SDg1SDdQTTY5ejB2MVRzeDJBWHNCZE42aHNCQm5MZkJ2aHY4Y3VJakpVQm5KQjV6Q2V5QXIzeW5NR3lyRlFncEI3cWFDS0hSd0ZtOA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1gyZ3JIN1FEOEk5QVhHaUJOLTVjNl96SlZwRDN5Y3Z5UUhQS1llUXdFZjFCbldBdk8za0t2R0lUYlVHcERsZC1IR1JBVTdjVHBaMGZXN2NTdml3SDg1SDdQTTY5ejB2MVRzeDJBWHNCZE42aHNCQm5MZkJ2aHY4Y3VJakpVQm5KQjV6Q2V5QXIzeW5NR3lyRlFncEI3cWFDS0hSd0ZtOA?oc=",
-  "date": "2026-12-11T07:38:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "8bd0f10caa423c98",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5\" target=\"_blank\">השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל</a>&nbsp",
-  "date": "2026-12-11T07:36:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
- },
- {
-  "id": "c072d5206e4546ab",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "\"Long gone are the days when the public markets had appetite for a $4B tech IPO\" - CTech",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRnpKUWIzZzJqN2xZWWxqdHM3SHp1NmNxQ1JWWFBKTzNHOGJXbnJQWkdmN09qZWRTUWZqTUlXaG5kd3JvdzA4MERKRVlpMmJVT1NZbzNVRWM2ckNqZWRqYWVfUlc0ZlU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRnpKUWIzZzJqN2xZWWxqdHM3SHp1NmNxQ1JWWFBKTzNHOGJXbnJQWkdmN09qZWRTUWZqTUlXaG5kd3JvdzA4MERKRVlpMmJVT1NZbzNVRWM2ckNqZWRqYWVfUlc0ZlU?oc=5\" target=\"_blank\">\"Long gone are the days when the public markets had appetite for a $",
-  "date": "2026-12-11T07:34:00.000Z",
-  "fetched": "2026-12-11T08:03:11.114Z",
-  "fromCloud": "2026-12-11T0803.json"
  }
 ]
