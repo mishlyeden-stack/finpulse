@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 489,
+  "ok": 491,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 365
+  "blocked": 371
  },
  "en.globes.co.il": {
   "ok": 87,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 93
+  "blocked": 94
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 452
+  "blocked": 454
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 187
+  "blocked": 191
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -380,7 +380,7 @@
   "blocked": 0
  },
  "finance.walla.co.il": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "tech-insider.org": {
@@ -556,7 +556,7 @@
   "blocked": 0
  },
  "tikr.com": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "simplywall.st": {
