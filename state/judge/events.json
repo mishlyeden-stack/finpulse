@@ -1,47 +1,5 @@
 [
  {
-  "key": "אורקל / מימון נעול / שוק שואל מה הרווח / נובמבר 2026",
-  "level": "learn",
-  "first": 1795948789730,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / עלות מיירטי פטריוט / 4-5.6 מיליארד דולר במערכה אחת / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795949089561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ברקשייר / חברת חשמל PacifiCorp / תביעות ענק אסונות טבע / נובמבר 2026",
-  "level": "learn",
-  "first": 1795949089561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נפט ברנט / 95 דולר + איום איראני על מצור ימי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795949089561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Zebra Technologies / רפינננסינג 3.5 מיליארד דולר + הרחבת אשראי / נובמבר 2026",
-  "level": "learn",
-  "first": 1795949213444,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AWS / אסטרטגיית הוצאות AI / CFO מסביר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795949213444,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "סופטבנק / צניחה 65% / מגדל קלפים AI / נובמבר 2026",
   "level": "learn",
   "first": 1795952158273,
@@ -3720,6 +3678,27 @@
   "key": "UK Atomic Energy Authority / מתקפת סייבר / דצמבר 2026",
   "level": "yellow",
   "first": 1797158238227,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / גירעון מפתיע לטובה + סיכון תקציב ביטחון 5% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797161752561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבישר בן חורין / נאום כניסה לתפקיד + רפורמות ענק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797161752561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / משכנתאות 107 מיליארד / קרוב לשיא 2022 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797161752561,
   "sentLive": false,
   "candidate": true
  }
