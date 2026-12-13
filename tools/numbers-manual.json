@@ -1,13 +1,13 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "numbers": [
     {
       "key": "cpi",
       "label": "אינפלציה שנתית",
       "value": "1.1%",
       "change": "-0.5",
-      "note": "אוקטובר · המדד הבא: 15.12 (מוערך)",
+      "note": "אוקטובר · המדד הבא: 15.12",
       "source": "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/326/10_26_326b.pdf",
       "by": "הלמ״ס (CBS)",
       "asOf": "2026-11-15",
@@ -16,34 +16,34 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "4,154",
-      "change": "-0.9%",
-      "note": "נעילת 8 דצמבר 2026",
+      "value": "4,149",
+      "change": "-0.1%",
+      "note": "נעילת 11 דצמבר 2026",
       "source": "https://il.investing.com/indices/ta25",
       "by": "Investing.com",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-11",
       "maxAgeDays": 5
     },
     {
       "key": "il10y",
       "label": "אג״ח ממשלתי 10ש׳ ישראל",
-      "value": "4.03%",
-      "change": "0",
-      "note": "8 דצמבר 2026",
-      "source": "http://www.worldgovernmentbonds.com/country/israel/",
-      "by": "World Government Bonds",
-      "asOf": "2026-12-08",
+      "value": "4.02%",
+      "change": "-0.01",
+      "note": "11 דצמבר 2026",
+      "source": "https://tradingeconomics.com/israel/government-bond-yield",
+      "by": "Trading Economics",
+      "asOf": "2026-12-11",
       "maxAgeDays": 5
     },
     {
       "key": "us10y",
       "label": "אג״ח 10ש׳ ארה״ב",
-      "value": "5.02%",
-      "change": "+0.01",
-      "note": "8 דצמבר 2026 — ערב החלטת הפד",
-      "source": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-      "by": "CNBC",
-      "asOf": "2026-12-08",
+      "value": "4.88%",
+      "change": "-0.14",
+      "note": "11 דצמבר 2026 — אחרי החלטת הפד ונתוני CPI",
+      "source": "https://seekingalpha.com/article/4977291-treasury-yields-snapshot-december-11-2026",
+      "by": "Seeking Alpha",
+      "asOf": "2026-12-11",
       "maxAgeDays": 5
     },
     {
@@ -71,16 +71,12 @@
   ],
   "events": [
     {
-      "date": "10–11.12",
-      "what": "הצבעת אמון — ממשלת איזנקוט (הכנסת)"
-    },
-    {
-      "date": "11.12",
-      "what": "CPI נובמבר ארה\"ב (BLS)"
-    },
-    {
       "date": "15.12",
       "what": "פרסום מדד נובמבר (הלמ\"ס)"
+    },
+    {
+      "date": "16.12",
+      "what": "ועדת תקציב בונדסטאג — עסקת אלביט (EXTRA-S)"
     },
     {
       "date": "17.12",
@@ -89,6 +85,10 @@
     {
       "date": "04.01.2027",
       "what": "החלטת ריבית בנק ישראל"
+    },
+    {
+      "date": "13.01.2027",
+      "what": "CPI דצמבר ארה\"ב (BLS)"
     }
   ],
   "forecasts": [
