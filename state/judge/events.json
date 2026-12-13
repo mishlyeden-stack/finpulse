@@ -1,19 +1,5 @@
 [
  {
-  "key": "סופטבנק / צניחה 65% / מגדל קלפים AI / נובמבר 2026",
-  "level": "learn",
-  "first": 1795952158273,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בר דוד / איום השבתה / קרנות השתלמות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795952158273,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רפאל / CFO פורש / שיעורי ניהול כספים ביטחוני / נובמבר 2026",
   "level": "learn",
   "first": 1795955849913,
@@ -3699,6 +3685,20 @@
   "key": "ישראל / משכנתאות 107 מיליארד / קרוב לשיא 2022 / דצמבר 2026",
   "level": "yellow",
   "first": 1797161752561,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SailPoint / רכישת Akeyless ישראלית / 400 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797165377525,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / החכרת מעבדי AI לספקיות ענן אזוריות / עקיפת חרם סין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797165377525,
   "sentLive": false,
   "candidate": true
  }
