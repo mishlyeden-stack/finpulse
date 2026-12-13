@@ -1,26 +1,5 @@
 [
  {
-  "key": "רפאל / מנכ״ל תוקף מדינה / חוב 8 מיליארד + בשלות להנפקה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795961094686,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רפאל / חוב משרד ביטחון 8 מיליארד + צבר שיא 83 מיליארד / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795962868199,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק ישראל / ריבית לא תרד ב-2027 / תחזית כלכלנים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795962868200,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "קורוויב / מינוף גבוה בחברת AI / סיכון חוב / נובמבר 2026",
   "level": "learn",
   "first": 1796011598294,
@@ -3664,6 +3643,27 @@
   "key": "אנבידיה / החכרת מעבדי AI לספקיות ענן אזוריות / עקיפת חרם סין / דצמבר 2026",
   "level": "yellow",
   "first": 1797165377525,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Celestica / פקטורינג חייבים / תזרים חיובי / דצמבר 2026",
+  "level": "learn",
+  "first": 1797172586460,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / ליברמן / הנחיות למטכ״ל / AI קוונטום וזרוע טילים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797172586460,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / מנכ״ל משרד האוצר / ניסן דחה מינוי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797172586460,
   "sentLive": false,
   "candidate": true
  }
