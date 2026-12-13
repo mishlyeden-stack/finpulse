@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 191
+  "blocked": 192
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -69,10 +69,10 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 29
+  "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 147,
+  "ok": 148,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -96,7 +96,7 @@
   "blocked": 2
  },
  "stocktwits.com": {
-  "ok": 7,
+  "ok": 8,
   "blocked": 0
  },
  "defensehere.com": {
@@ -1138,5 +1138,9 @@
  "scanx.trade": {
   "ok": 0,
   "blocked": 1
+ },
+ "vettimes.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }
