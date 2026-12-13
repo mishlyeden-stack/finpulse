@@ -5,15 +5,15 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 374
+  "blocked": 376
  },
  "en.globes.co.il": {
-  "ok": 87,
+  "ok": 88,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 97
+  "blocked": 100
  },
  "news.google.com": {
   "ok": 0,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 66,
-  "blocked": 82
+  "blocked": 83
  },
  "ft.com": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 105,
+  "ok": 106,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 24,
+  "ok": 26,
   "blocked": 13
  },
  "datacenterdynamics.com": {

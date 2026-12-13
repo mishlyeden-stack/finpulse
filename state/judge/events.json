@@ -1,103 +1,5 @@
 [
  {
-  "key": "ChatGPT / אתרים חושפים נתוני עסקים / מחקר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486289,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "OpenAI / תביעה נגדית נגד אפל / גניבת סודות מסחריים / נובמבר 2026",
-  "level": "learn",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חיל האוויר האמריקאי / פריצה למערכת ענן / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "יוון / קבלת תחמושת SPICE ורמפייג' מישראל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גרמניה / בדיקת תחמושת מתמועעת עם AI בליטא / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "BAE Systems / שדרוג מערכות IFF / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל וארה״ב / ניסוי משותף ראשון ליירוט רחפנים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיסוי קריפטו ישראל / המרת ביטקוין לאתריום חייבת במס / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סי.אי / הזמנה אסייתית 3.5 מיליון דולר / שבבים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795941486290,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ויתניה / לה גווארדיה / הפסד ומינוף עולה / נובמבר 2026",
-  "level": "learn",
-  "first": 1795944322248,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חוב AI / מטא אלפבית מיקרוסופט אורקל / סיכוני מינוף / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795944322248,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מניות ישראליות וול סטריט / סיכום שבועי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795944322248,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשת טוגו / סגירה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795944322248,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דלק ישראל / ירידת מחיר דצמבר 2026",
-  "level": "yellow",
-  "first": 1795944322249,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רשות המסים / התנגדות לביטול פטור קרנות השתלמות / נובמבר 2026",
   "level": "yellow",
   "first": 1795946710115,
@@ -3790,6 +3692,34 @@
   "key": "AstraZeneca / עסקת ביוטק 10 מיליארד דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1797150947759,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / הלם מהסכם ביטחוני קואליציוני / תקציב ביטחון 185 מיליארד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797154622231,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המים / העלאת תעריף מים 5.8% / ינואר 2027",
+  "level": "yellow",
+  "first": 1797154622232,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משכנתאות ישראל / זינוק 14% / שיא כל הזמנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797154622232,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קבלנים ישראל / 0% הון עצמי / עקיפת מגבלות בנק ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797154622232,
   "sentLive": false,
   "candidate": true
  }
