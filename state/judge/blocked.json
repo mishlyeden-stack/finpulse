@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 493,
+  "ok": 495,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 100
+  "blocked": 101
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 454
+  "blocked": 455
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 102,
+  "ok": 105,
   "blocked": 2
  },
  "themarker.com": {
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 66,
-  "blocked": 83
+  "blocked": 84
  },
  "ft.com": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 106,
+  "ok": 107,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,7 +60,7 @@
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 26,
+  "ok": 27,
   "blocked": 13
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 149,
+  "ok": 150,
   "blocked": 0
  },
  "ptnow.co.il": {

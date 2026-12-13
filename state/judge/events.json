@@ -1,47 +1,5 @@
 [
  {
-  "key": "רשות המסים / התנגדות לביטול פטור קרנות השתלמות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795946710115,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פאלו אלטו / מנכ״ל / AI משבש עובדי IT הודו / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795946710116,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / עצמאות חימושית / תוכנית פעולה עד 2028 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795948627827,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / איום על מיליון משרות בישראל / היי-טק בחזית / נובמבר 2026",
-  "level": "yellow",
-  "first": 1795948627827,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Siemens Energy / תזרים חופשי vs רכישה עצמית / נובמבר 2026",
-  "level": "learn",
-  "first": 1795948627827,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דלק ישראל / ירידת מחיר דצמבר 2026 / הנחת בלו מסתיימת",
-  "level": "yellow",
-  "first": 1795948627827,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אורקל / מימון נעול / שוק שואל מה הרווח / נובמבר 2026",
   "level": "learn",
   "first": 1795948789730,
@@ -3720,6 +3678,48 @@
   "key": "קבלנים ישראל / 0% הון עצמי / עקיפת מגבלות בנק ישראל / דצמבר 2026",
   "level": "yellow",
   "first": 1797154622232,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נאט״ו / ראש סייבר קורא לממשלות ולאזרחים ללכת אופליין / דצמבר 2026",
+  "level": "learn",
+  "first": 1797158238226,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "האיחוד האירופי / איסור פיטורים אלגוריתמיים / דצמבר 2026",
+  "level": "learn",
+  "first": 1797158238227,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דולר שקל / תחזיות אנליסטים אחרי פד + איזנקוט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797158238227,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלביט / עסקת רקטות אקסטרא-S + 7 מיליארד אירו גרמניה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797158238227,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / עלות בנייה מחדש של הצבא / עשור אבוד לכלכלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797158238227,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "UK Atomic Energy Authority / מתקפת סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797158238227,
   "sentLive": false,
   "candidate": true
  }
