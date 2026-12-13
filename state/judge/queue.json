@@ -3331,16 +3331,5 @@
   "date": "2026-12-12T02:35:38.000Z",
   "fetched": "2026-12-12T19:33:12.621Z",
   "fromCloud": "2026-12-12T1933.json"
- },
- {
-  "id": "87187d00a650c189",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "US Senate averts shutdown by passing short-term funding bill",
-  "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-  "summary": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
-  "date": "2026-12-12T02:26:58.000Z",
-  "fetched": "2026-12-12T03:03:11.053Z",
-  "fromCloud": "2026-12-12T0303.json"
  }
 ]
