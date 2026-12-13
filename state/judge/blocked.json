@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 372
+  "blocked": 374
  },
  "en.globes.co.il": {
   "ok": 87,
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 95
+  "blocked": 97
  },
  "news.google.com": {
   "ok": 0,
@@ -72,7 +72,7 @@
   "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 148,
+  "ok": 149,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 16,
+  "ok": 17,
   "blocked": 22
  },
  "govconwire.com": {

@@ -1,12 +1,5 @@
 [
  {
-  "key": "וויי בוקס / צחי אבו / השקעה 60 מיליון שקל + הזרמה נוספת / נובמבר 2026",
-  "level": "learn",
-  "first": 1795939499963,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ChatGPT / אתרים חושפים נתוני עסקים / מחקר / נובמבר 2026",
   "level": "yellow",
   "first": 1795941486289,
@@ -3783,6 +3776,20 @@
   "key": "DoorDash / רכישת Instacart 17 מיליארד דולר / מו״מ מתקדם / דצמבר 2026",
   "level": "yellow",
   "first": 1797145523872,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / 300 מגיבי אירועים עובדים 80 שעות / ביקוש עולה על היצע / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797150947758,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AstraZeneca / עסקת ביוטק 10 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797150947759,
   "sentLive": false,
   "candidate": true
  }
