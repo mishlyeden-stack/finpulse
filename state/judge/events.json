@@ -1,26 +1,5 @@
 [
  {
-  "key": "שקל / פיחות / סיכון הורדת ריבית / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796029602322,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בריטניה / מחלקת עבודה ופנסיות / מתקפת סייבר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796029602322,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הדריאן אוטומיישן / הלוואת פנטגון 15 מיליארד דולר / ניגוד עניינים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796029602323,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אינטל / מיקוד קרן 5 מיליארד דולר / קוונטום ו-AI / נובמבר 2026",
   "level": "yellow",
   "first": 1796033307082,
@@ -3650,6 +3629,48 @@
   "key": "סרביה / פיצוצים במפעל הגנה / הרוגים ומאות פצועים / דצמבר 2026",
   "level": "yellow",
   "first": 1797237430211,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טראמפ / צו ביקורת סייבר פדרלי + AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096298,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הראל / רכישת 3.2% אל על / 400 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096299,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וונדרפול / 125 מיליון דולר ARR / 15 חודשים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096299,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow / עסקי אבטחה הוכפלו לפני רכישת Armis / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096299,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חמש חברות תעופה אירופיות / פרצת נתוני לקוחות / APEXX Global / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096299,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בריטניה / תוכנית 2 מיליארד פאונד לייצור תחמושת מקומי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797241096299,
   "sentLive": false,
   "candidate": true
  }

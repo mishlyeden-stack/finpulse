@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 512,
+  "ok": 514,
   "blocked": 7
  },
  "calcalist.co.il": {
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 110,
+  "ok": 111,
   "blocked": 2
  },
  "themarker.com": {
@@ -56,11 +56,11 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 136,
+  "ok": 138,
   "blocked": 0
  },
  "ice.co.il": {
-  "ok": 27,
+  "ok": 28,
   "blocked": 13
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 152,
+  "ok": 153,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 24,
+  "ok": 25,
   "blocked": 0
  },
  "visionmonday.com": {
@@ -189,7 +189,7 @@
  },
  "mckinsey.com": {
   "ok": 0,
-  "blocked": 9
+  "blocked": 11
  },
  "wsj.com": {
   "ok": 0,
@@ -1154,5 +1154,9 @@
  "gov.uk": {
   "ok": 1,
   "blocked": 0
+ },
+ "estatesgazette.co.uk": {
+  "ok": 0,
+  "blocked": 1
  }
 }
