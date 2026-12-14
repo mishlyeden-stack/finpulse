@@ -1,5 +1,137 @@
 [
  {
+  "id": "761df8ab1145f5fd",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hashdex Nasdaq CME Crypto Index ETF (0002031069) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026129186/0001213900-26-129186-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-14 <b>AccNo:</b> 0001213900-26-129186 <b>Size:</b> 700 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-14T17:00:35.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "38d999358a16f9b7",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Wikimedia's hardware costs have tripled since December 2025",
+  "link": "https://www.datacenterdynamics.com/en/news/w/",
+  "summary": "<p data-block-key=\"9bwvq\">\"No sign of easing in the near future\"</p>",
+  "date": "2026-12-14T16:56:27.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "23664acf97bc285b",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+  "link": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+  "summary": "<p data-block-key=\"nyl2p\">ChronoScale signs a ten-year lease for capacity</p>",
+  "date": "2026-12-14T16:50:24.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "84a3c363d0c52e7a",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+  "link": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+  "summary": "<p data-block-key=\"ccyk3\">Stack lining up \"several billions\" in investment for project</p>",
+  "date": "2026-12-14T16:50:12.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "f05fa045ee425d6d",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Republican senator proposes one-year moratorium on AI data centers",
+  "link": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/",
+  "summary": "<p data-block-key=\"i4mco\">Unless they meet five stringent criteria</p>",
+  "date": "2026-12-14T16:47:19.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "c3347f3cdf939b95",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "רמת גן: אושרה תוכנית התחדשות בז'בוטינסקי",
+  "link": "https://www.ynet.co.il/economy/article/b13quqalme",
+  "summary": "מדובר בתוכנית התחדשות עירונית להקמת פרויקט הכולל 130 דירות, 1,300 מ\"ר מבני ציבור וחזית מסחרית שאושרה בוועדה המחוזית לתכנון ובנייה. התוכנית כוללת מגדל בן 30 קומות",
+  "date": "2026-12-14T16:46:58.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "6c14d1199f85bfcc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Oura closes acquisition of Counsel Health - MedTech Dive",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDh4cGxJekR0a20yUnVfRU9VS1lTMHJXTndOeWhYMHdJenkzdlV0R3pRdklTVzJaM0J1WS00VVNRSzdHSWZiLVZlanB2d3dROG1FQzR4aDE5OGtMZncyc1FMZGFNeVJxTE80SW9fbGpsMTVxU1ZQa0xLdUU1MURsN3BQMl9KTV84a3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDh4cGxJekR0a20yUnVfRU9VS1lTMHJXTndOeWhYMHdJenkzdlV0R3pRdklTVzJaM0J1WS00VVNRSzdHSWZiLVZlanB2d3dROG1FQzR4aDE5OGtMZncyc1FMZGFNeVJxTE80SW9fbGpsMTVxU1ZQa0xLdUU1MURsN3BQMl9KTV84a3c?oc=5\" target=\"_blank\">Oura closes acquisit",
+  "date": "2026-12-14T16:45:52.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "21526084bf38a806",
+  "source": "ECB",
+  "group": "global-official",
+  "title": "ECB selects design for new euro banknotes",
+  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+  "summary": "",
+  "date": "2026-12-14T16:40:00.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "32d989ca28b3bbae",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Fiber density in AI clusters: Why lanes and tiers drive network growth",
+  "link": "https://www.datacenterdynamics.com/en/whitepapers/fiber-density-in-ai-clusters-why-lanes-and-tiers-drive-network-growth/",
+  "summary": "<p data-block-key=\"307sd\">How AI clusters multiply fiber from the accelerator port to the campus, and how to plan for it</p>",
+  "date": "2026-12-14T16:38:57.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "2d4699416a9b44c6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Vireo Growth Inc. (VREO) Completes Planet 13 Acquisition, Adds 37 Dispensaries - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNk1uWGNvTmZtTURJMHpiczNTb3RiRVV0MlZjeE5LczJIdFN0R3NpVWZURE5qZTYxdDdEeXY2ZTRKa3RnQzc5eXRfRF85SnRHZWM2SkZKZUlzODhvSlRKOFJTTWRtNGUwTjV3a0RzMnhSWTQwYl9RX2JKUzVEbzRMZmdGNnJKdDRuNWVCcnFvTDlrMWZaQlRhN0o4SVBuNzlJTmpveUhwS0NsSlJuckpENlZXbDQzUVFpbkZvU2xTRkpSUXZubjVKN3hfU053N3FNWnc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNk1uWGNvTmZtTURJMHpiczNTb3RiRVV0MlZjeE5LczJIdFN0R3NpVWZURE5qZTYxdDdEeXY2ZTRKa3RnQzc5eXRfRF85SnRHZWM2SkZKZUlzODhvSlRKOFJTTWRtNGUwTjV3a0RzMnhSWTQwYl9RX2JKUzVEbzRMZmdGNnJKdDRuNWVCcnFvTDlrMWZaQlRhN0o4SVBuNzlJTmpveUhwS0NsSl",
+  "date": "2026-12-14T16:38:00.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "01d270f184ada3d0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ticketmaster Accelerates Brazilian Expansion With Acquisition of Bilheteria Digital - TicketNews",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczN1eG9FVlY0ZTZDanJ3amVVNjdVVk1SaXJpV2ZRSGlyd0FRSk0xN0hCc2Y2LWRUWWRuS1kwUUs1QWtXYUw2U04tZlJkWU9DSHBtN0ZLby0wLTQ0YU5uNDRwRmowUGZHd3ZaTzFBVXdJMUs0MlBJa1hGWTAzbzZZa244ZElmZ092bzNhRE0yQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPczN1eG9FVlY0ZTZDanJ3amVVNjdVVk1SaXJpV2ZRSGlyd0FRSk0xN0hCc2Y2LWRUWWRuS1kwUUs1QWtXYUw2U04tZlJkWU9DSHBtN0ZLby0wLTQ0YU5uNDRwRmowUGZHd3ZaTzFBVXdJMUs0MlBJa1hGWTAzbzZZa244ZElmZ092bzNhRE0yQQ?oc=5\" target=\"_blank\">Ticketmaster ",
+  "date": "2026-12-14T16:33:27.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
+  "id": "dbb48ea60fa9b892",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Brighthouse Restarts Search for Buyer as CFO to Exit - AdvisorHub",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1F4bHY4Z2xCcElkLWRlY0JsRzJnTWFUY0ZkOXJZclVadnppQ3FMZ1V1U3pnakFoQ3k0cC1helZubjh1cUxoTHlkSzUtV2FDcTZJRzl6d3NVWVhuWktMZnYzaENrTDVDaHRqUWFwSzN4bE12SE5GWV9jcFhROEhHLV9WZ2VWSjA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxON1F4bHY4Z2xCcElkLWRlY0JsRzJnTWFUY0ZkOXJZclVadnppQ3FMZ1V1U3pnakFoQ3k0cC1helZubjh1cUxoTHlkSzUtV2FDcTZJRzl6d3NVWVhuWktMZnYzaENrTDVDaHRqUWFwSzN4bE12SE5GWV9jcFhROEhHLV9WZ2VWSjA?oc=5\" target=\"_blank\">Brighthouse Restarts Sea",
+  "date": "2026-12-14T16:31:26.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
   "id": "151b30f024979a36",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -194,6 +326,17 @@
   "date": "2026-12-14T15:54:00.000Z",
   "fetched": "2026-12-14T16:33:12.189Z",
   "fromCloud": "2026-12-14T1633.json"
+ },
+ {
+  "id": "4ddc179f83c073de",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "How AI Is Unsettling The Acquisition Case - Legal 500",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWhISEhUcEV0ZVoyOElJLTBQY1Z0UG5TdTdha1AzQTkxb2E5aUtNQ0VtRndxMHViTXl6RmRfN2ZaZ0FxYmZGQUNkVGEzbVpRcDZpMl8tbHg2QlhmRFpIS1dVVVZWRm5aRmVFZ3Byc2FQOE5xRjk0aDl5bEU3MDNYMW82QnZkczN6YklwWjZ2SVVzYkVXeU1Qd1lEWjVuZDd3ODJuODB5NnBxLUozNnVHckdFWk9Lb0FlSXJj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWhISEhUcEV0ZVoyOElJLTBQY1Z0UG5TdTdha1AzQTkxb2E5aUtNQ0VtRndxMHViTXl6RmRfN2ZaZ0FxYmZGQUNkVGEzbVpRcDZpMl8tbHg2QlhmRFpIS1dVVVZWRm5aRmVFZ3Byc2FQOE5xRjk0aDl5bEU3MDNYMW82QnZkczN6YklwWjZ2SVVzYkVXeU1Qd1lEWjVuZDd3ODJuODB5NnBxLU",
+  "date": "2026-12-14T15:53:31.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
  },
  {
   "id": "f8e7e4241ae3d058",
@@ -540,6 +683,17 @@
   "fromCloud": "2026-12-14T1533.json"
  },
  {
+  "id": "3ad138221e57b0f3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cubic³ appoints Peter Dunne as chief financial officer - Cubic3",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WRHZ4YXR0a09Gdm9hUTNyb05EcTZnOEV0QUZrMFowb1hyTmVWdWRaUzJMM29Iel9TNXlFQnRwUnpHNVV4N1V6TnMxZnpXNEZiY3ozcnFra2dEaW80dUJsZFJxMU0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WRHZ4YXR0a09Gdm9hUTNyb05EcTZnOEV0QUZrMFowb1hyTmVWdWRaUzJMM29Iel9TNXlFQnRwUnpHNVV4N1V6TnMxZnpXNEZiY3ozcnFra2dEaW80dUJsZFJxMU0?oc=5\" target=\"_blank\">Cubic³ appoints Peter Dunne as chief financial officer</a>&nbsp;&nbsp;<f",
+  "date": "2026-12-14T15:17:05.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
   "id": "fe0f0718e7e1cf96",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -582,6 +736,17 @@
   "date": "2026-12-14T15:09:13.000Z",
   "fetched": "2026-12-14T15:33:24.333Z",
   "fromCloud": "2026-12-14T1533.json"
+ },
+ {
+  "id": "da751d8f777c862e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "“We Have Not Seen Any Change in the Business,” Says Seagate’s CFO. The Memory Selloff Hasn’t Reached Hard Drives - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0ZWNkFkekJRaDg2bENDaVBzd0NVLVR1TC1BUFdKOWtWRHlvdmhMN2p5TVY3Sy1DaWxGQnFfTEJZVUdJMmpkb2FUbVFuWG44UWJnZEpmSnJCUzV6TlRTVUxyNWJkdjZIREwxUFVvT1Z5VlZRaV9xbmRSbld1ZGxfb29UNHQwWE5fc3Zfdm0tWTQwTnRjTUJiV2p3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0ZWNkFkekJRaDg2bENDaVBzd0NVLVR1TC1BUFdKOWtWRHlvdmhMN2p5TVY3Sy1DaWxGQnFfTEJZVUdJMmpkb2FUbVFuWG44UWJnZEpmSnJCUzV6TlRTVUxyNWJkdjZIREwxUFVvT1Z5VlZRaV9xbmRSbld1ZGxfb29UNHQwWE5fc3Zfdm0tWTQwTnRjTUJiV2p3?oc=5\" target=\"_blank\"",
+  "date": "2026-12-14T15:08:15.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
  },
  {
   "id": "ad53af7f8f611327",
@@ -1575,6 +1740,17 @@
   "fromCloud": "2026-12-14T1433.json"
  },
  {
+  "id": "6aa623e7130cfbe3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בית המשפט דחה עסק תקין שסורב למספר הקצאה לחשבונית - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zSm1IaDZxTWtjYWdRbGpGX2ZZVnhzR2dIdVlpanQtY2pmaVFOb2NocDZDTV9kemlZQVhCaUNtbTVGVERJNlVYZXZjTkdQZzRmTUlhLWxrUlJDb21pNVpxZlB0TDRJdWhYV09GMzZzdEdPaHlLUmRVNmV3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5zSm1IaDZxTWtjYWdRbGpGX2ZZVnhzR2dIdVlpanQtY2pmaVFOb2NocDZDTV9kemlZQVhCaUNtbTVGVERJNlVYZXZjTkdQZzRmTUlhLWxrUlJDb21pNVpxZlB0TDRJdWhYV09GMzZzdEdPaHlLUmRVNmV3?oc=5\" target=\"_blank\">בית המשפט דחה עסק תקין שסורב למספר הקצאה לח",
+  "date": "2026-12-14T13:17:00.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
   "source": "Times of Israel",
   "group": "israel-press",
   "title": "Live! Daily Briefing Dec. 14 &#8211; Israel reboots with new diplomacy, Oct. 7 commission",
@@ -1719,6 +1895,17 @@
   "fromCloud": "2026-12-14T1603.json"
  },
  {
+  "id": "0f01e28e480f8d63",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "What owners need to know before refinancing - Hotel Management",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWERsNnlKVFVBdEZNQzFJRElCd2wyeFBfUjVtVWlOMjhVRHZyVXNpb282VlVXM2lpNUVUMVpLaG9IbWtBdGxuUGY0WWNSaTh6QWNJcWRuV0d6WWQtN0VPdkUxejhjVzZYZU9Fd0dsM2p3N2VkSVNUV2pxU2M3YXRmcg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNWERsNnlKVFVBdEZNQzFJRElCd2wyeFBfUjVtVWlOMjhVRHZyVXNpb282VlVXM2lpNUVUMVpLaG9IbWtBdGxuUGY0WWNSaTh6QWNJcWRuV0d6WWQtN0VPdkUxejhjVzZYZU9Fd0dsM2p3N2VkSVNUV2pxU2M3YXRmcg?oc=5\" target=\"_blank\">What owners need to know before r",
+  "date": "2026-12-14T11:36:05.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
+ },
+ {
   "source": "Times of Israel",
   "group": "israel-press",
   "title": "EU sanctions Iran Guards cyber unit over October cyberattacks on supermarkets",
@@ -1779,6 +1966,17 @@
   "date": "2026-12-14T11:00:00.000Z",
   "fetched": "2026-12-14T16:33:12.189Z",
   "fromCloud": "2026-12-14T1633.json"
+ },
+ {
+  "id": "e0df815501ce5e81",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Weekly Recap: Match Group expects nearly $1.1 billion free cash flow and nears user growth - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSlFUWlg5ZFVwQjdJc0xRTVU5aS1HcjhnVHdyWGp0MGplMG83OWNwNzBwUDV2dF9yWV9UZnppNk83NlFEM3FjTWFkd3hPeUo0dUJqZEdXRHc1d2RsQWJVRnhTdTZoNmJfUlhNQURlTFg2TUlxMkNXMWNVZVltQzBGZmRSN0d2cnVncngwS3NIN1IxQV9JMDctZE9BOVh3UlBGaXJsc3VobDlIOUJGbTgtOV9TOG5PWjZwWExSV2pPTnJKblJpbEVscXpoZm9GN01GbjlHYUNwMTRfZ1JtdU1kTWlFTl8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSlFUWlg5ZFVwQjdJc0xRTVU5aS1HcjhnVHdyWGp0MGplMG83OWNwNzBwUDV2dF9yWV9UZnppNk83NlFEM3FjTWFkd3hPeUo0dUJqZEdXRHc1d2RsQWJVRnhTdTZoNmJfUlhNQURlTFg2TUlxMkNXMWNVZVltQzBGZmRSN0d2cnVncngwS3NIN1IxQV9JMDctZE9BOVh3UlBGaXJsc3VobDlIOU",
+  "date": "2026-12-14T11:00:00.000Z",
+  "fetched": "2026-12-14T17:03:23.363Z",
+  "fromCloud": "2026-12-14T1703.json"
  },
  {
   "source": "Times of Israel",
