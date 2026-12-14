@@ -5,10 +5,10 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 392
+  "blocked": 394
  },
  "en.globes.co.il": {
-  "ok": 89,
+  "ok": 90,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 463
+  "blocked": 464
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 196
+  "blocked": 199
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 267
+  "blocked": 269
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 33
+  "blocked": 35
  },
  "techtarget.com": {
   "ok": 1,
