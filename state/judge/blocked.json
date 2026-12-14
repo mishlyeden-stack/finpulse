@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 519,
+  "ok": 520,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 408
+  "blocked": 411
  },
  "en.globes.co.il": {
   "ok": 90,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 139
+  "blocked": 142
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 486
+  "blocked": 491
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 207
+  "blocked": 208
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 68,
-  "blocked": 87
+  "blocked": 88
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 277
+  "blocked": 278
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 140,
+  "ok": 142,
   "blocked": 0
  },
  "ice.co.il": {
@@ -69,7 +69,7 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 30
+  "blocked": 32
  },
  "calcalistech.com": {
   "ok": 158,
@@ -121,7 +121,7 @@
  },
  "maariv.co.il": {
   "ok": 28,
-  "blocked": 0
+  "blocked": 1
  },
  "visionmonday.com": {
   "ok": 1,
@@ -149,7 +149,7 @@
  },
  "tradingview.com": {
   "ok": 19,
-  "blocked": 23
+  "blocked": 24
  },
  "govconwire.com": {
   "ok": 0,
@@ -1172,6 +1172,10 @@
   "blocked": 0
  },
  "eureporter.co": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "mivzaklive.co.il": {
   "ok": 0,
   "blocked": 1
  }

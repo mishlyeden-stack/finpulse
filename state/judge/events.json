@@ -1,82 +1,5 @@
 [
  {
-  "key": "Leadspace / קריסה לאחר גיוס 100 מיליון דולר / כינוס נכסים / נובמבר 2026",
-  "level": "learn",
-  "first": 1796044107256,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סטארט-אפ ישראלי / זיהוי רחפנים / גיוס 23 מיליון דולר / קצין יח׳ 81 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796044107256,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / התקפות סייבר מואצות AI / גלישה על מגיבים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796044107256,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "צרפת / הסכם תעשיית ביטחון / נגד רחפנים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796044107256,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / מהפכת שוק עבודה מחוץ להייטק / AI ומשרות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796044229058,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פתאל / שקל חזק מחק 200 מיליון שקל מהכנסות / נובמבר 2026",
-  "level": "learn",
-  "first": 1796045830065,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גילת / פרויקט התראת צונאמי צ'ילה / 303 מיליון דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796045830066,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיטב / ממשלת שינוי / פוטנציאל כלכלי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796045830066,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "GFI / הפרת אמות מידה אג״ח / יום לפני פירעון הלוואה / נובמבר 2026",
-  "level": "learn",
-  "first": 1796046082936,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מקורות / הסכם קיבוצי 62 מיליון שקל בשנה / רבעון הפסד / נובמבר 2026",
-  "level": "learn",
-  "first": 1796046082936,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הבורסה / רכישת שליטה במס״ב / 300 מיליון שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796046082936,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מיקרון / תשלומים מראש 12.9 מיליארד דולר / שבבים / נובמבר 2026",
   "level": "yellow",
   "first": 1796049488498,
@@ -3713,6 +3636,27 @@
   "key": "דלויט / סקר CFO אירופאי / סתיו 2026",
   "level": "learn",
   "first": 1797252154203,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / גירעון מיליארד שקל הון חוזר + לחץ מכירת שליטה / דצמבר 2026",
+  "level": "learn",
+  "first": 1797257250311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Vite / חולשת RCE קריטית נוצלה לפני פרסום CVE / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797257250311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Social Security Administration / ניתוק חיבורים ממדינות / מתקפות סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797257541102,
   "sentLive": false,
   "candidate": true
  }
