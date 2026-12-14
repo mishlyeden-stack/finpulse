@@ -1,47 +1,5 @@
 [
  {
-  "key": "SCN Top 50 / אינטגרטורי Pro AV 2026 / דוח שנתי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796040476331,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Diversified / מינוי CFO חדש / Pro AV / נובמבר 2026",
-  "level": "learn",
-  "first": 1796040476332,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אורקון לאבס / גיוס 23 מיליון דולר / איתור רחפנים וכטב״מים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796040476332,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "LG / מסגרת אבטחה B2B לתצוגות מסחריות / LG Shield / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796040476332,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גילת / פרויקט התראת צונאמי צ׳ילה / 303 מיליון דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796040476332,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חוב פרטי ישראל / הלוואות ישירות ואשראי מגובה נכסים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796040476332,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Leadspace / קריסה לאחר גיוס 100 מיליון דולר / כינוס נכסים / נובמבר 2026",
   "level": "learn",
   "first": 1796044107256,
@@ -3692,6 +3650,48 @@
   "key": "נגה / ביטול מינוי מנכ״ל / פרקש-הכהן / דצמבר 2026",
   "level": "yellow",
   "first": 1797248291977,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Pro AV / רכישה ומינויים / Crestron Sony EAW / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797249941940,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Costco / תנועה ממקורות AI גדלה בספרות שלוש ספרות / דצמבר 2026",
+  "level": "learn",
+  "first": 1797250160016,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו CEO / תעשיית סייבר על סף פאניקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797250160017,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Samsung / רכישת Modexus Solutions 14.5 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797250490562,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Assemblin Caverion / רכישת GK נורבגיה שוודיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797250490562,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מדד CPI ישראל / פרסום מחר / נובמבר 2026 / אינפלציה עולה",
+  "level": "yellow",
+  "first": 1797250670997,
   "sentLive": false,
   "candidate": true
  }
