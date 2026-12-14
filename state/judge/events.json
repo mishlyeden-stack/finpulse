@@ -1,68 +1,5 @@
 [
  {
-  "key": "קורוויב / מינוף גבוה בחברת AI / סיכון חוב / נובמבר 2026",
-  "level": "learn",
-  "first": 1796011598294,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נאסד״ק / מסחר 23 שעות / ישראל לא ערוכה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011598294,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Megaport / רכישת Aryaka 84 מיליון דולר / כניסה לשוק SASE / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011598294,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דוראל ונופר אנרג׳י / תוצאות שיא רבעוני / מניות אנרגיה מתאוששות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011598294,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אל על / רכישת 25% ממועדון נוסע מתמיד / מיליארד שקל / נובמבר 2026",
-  "level": "learn",
-  "first": 1796011773754,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "UOB CFO / סוכני AI / חסכונות לקוחות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011773754,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "משכנתא צמודת דולר / התייקרות 13% / זינוק הדולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011773754,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / מיסוי בוגרי יחידות טכנולוגיות / עשור איסור עזיבה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011967610,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שמיר אנרגיה / הנפקה בת״א / שווי 5.3 מיליארד שקל / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796011967611,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "קרפור ישראל / דחיית הנפקה בת״א + בחינת מכירת שליטה / נובמבר 2026",
   "level": "yellow",
   "first": 1796012224760,
@@ -3664,6 +3601,90 @@
   "key": "אוצר ישראל / מנכ״ל משרד האוצר / ניסן דחה מינוי / דצמבר 2026",
   "level": "yellow",
   "first": 1797172586460,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס רווחי הון / פטור על רווחי שע״ח / סוף 2026",
+  "level": "yellow",
+  "first": 1797221230321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sun Pharma / רכישת Organon 11.75 מיליארד דולר / שלב אינטגרציה / דצמבר 2026",
+  "level": "learn",
+  "first": 1797221230321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רפורמות שרי אוצר וכלכלה / ענקיות מזון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221230321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / פאנלים סולאריים / 10% בקשות אושרו / 2026",
+  "level": "yellow",
+  "first": 1797221230321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרל אייקן / חוב גדול לפירעון + מחזיקי אג״ח מתארגנים / דצמבר 2026",
+  "level": "learn",
+  "first": 1797221521993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בזק / המלצה לביטול הפרדה מבנית / 1.2 מיליארד שקל / החלטת שרה חדשה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221521993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / עצירת הנפקה + מכירת סניפים + ספיר מתמודדת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221521993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המים / העלאת תעריף מים 6% / ינואר 2027 / כפול מהתכנון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221521993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / S&P 500 סף תיקון + נפט נמוך + ריביות + ענקיות AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221804081,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "זפרן ישראלית / גיוס לפי שווי מיליארד דולר / יוניקורן סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221804082,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות התחרות / אישור רכישת אלטשולר שחם פיננסים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221804082,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / כתב אישום NFT / העלמת 3.2 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797221804082,
   "sentLive": false,
   "candidate": true
  }

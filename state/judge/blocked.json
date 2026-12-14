@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 497,
+  "ok": 508,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 384
+  "blocked": 392
  },
  "en.globes.co.il": {
-  "ok": 88,
+  "ok": 89,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 110
+  "blocked": 119
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 458
+  "blocked": 463
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 195
+  "blocked": 196
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 67,
-  "blocked": 86
+  "blocked": 87
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 265
+  "blocked": 267
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -72,7 +72,7 @@
   "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 151,
+  "ok": 152,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -85,7 +85,7 @@
  },
  "bloomberg.com": {
   "ok": 1,
-  "blocked": 11
+  "blocked": 12
  },
  "fortworthinc.com": {
   "ok": 0,
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 17,
+  "ok": 18,
   "blocked": 22
  },
  "govconwire.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 32
+  "blocked": 33
  },
  "techtarget.com": {
   "ok": 1,
@@ -1142,5 +1142,9 @@
  "vettimes.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "kalkine.com.au": {
+  "ok": 0,
+  "blocked": 1
  }
 }
