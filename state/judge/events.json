@@ -3694,5 +3694,26 @@
   "first": 1797250670997,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "דלויט / פרצת נתוני שכר עובדים / ספטמבר 2026",
+  "level": "yellow",
+  "first": 1797251859479,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ת״א / עליות חדות / אלביט +7% נקסט ויז׳ן +6% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797251859480,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דלויט / סקר CFO אירופאי / סתיו 2026",
+  "level": "learn",
+  "first": 1797252154203,
+  "sentLive": false,
+  "candidate": true
  }
 ]
