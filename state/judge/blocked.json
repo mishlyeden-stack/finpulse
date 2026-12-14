@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 121
+  "blocked": 122
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 467
+  "blocked": 468
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 107,
+  "ok": 110,
   "blocked": 2
  },
  "themarker.com": {
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 67,
+  "ok": 68,
   "blocked": 87
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 274
+  "blocked": 275
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 18,
+  "ok": 19,
   "blocked": 22
  },
  "govconwire.com": {
@@ -1146,5 +1146,13 @@
  "kalkine.com.au": {
   "ok": 0,
   "blocked": 2
+ },
+ "kotakneo.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "gov.uk": {
+  "ok": 1,
+  "blocked": 0
  }
 }
