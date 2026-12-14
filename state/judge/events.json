@@ -1,12 +1,5 @@
 [
  {
-  "key": "אוקראינה / לוויין ישראלי במקום ספייסX / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796036768715,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "SCN Top 50 / אינטגרטורי Pro AV 2026 / דוח שנתי / נובמבר 2026",
   "level": "yellow",
   "first": 1796040476331,
@@ -3671,6 +3664,34 @@
   "key": "ביט / עמלה 1.1% / עדיין הפסדית / דצמבר 2026",
   "level": "yellow",
   "first": 1797244645605,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "NemesIIS / מתקפת AI על שרתי ממשל ארה״ב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797248291976,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הגירה שלילית / 21 אלף ב-2025 / 57% אקדמאים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797248291977,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Carnegie Robotics / חוזה 606 מיליון דולר / רכבים לוגיסטיים אוטונומיים / צבא ארה״ב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797248291977,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נגה / ביטול מינוי מנכ״ל / פרקש-הכהן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797248291977,
   "sentLive": false,
   "candidate": true
  }

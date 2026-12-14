@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 516,
+  "ok": 518,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 396
+  "blocked": 407
  },
  "en.globes.co.il": {
   "ok": 90,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 123
+  "blocked": 125
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 469
+  "blocked": 478
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,12 +28,12 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 111,
+  "ok": 112,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 202
+  "blocked": 206
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 275
+  "blocked": 277
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -56,7 +56,7 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 138,
+  "ok": 139,
   "blocked": 0
  },
  "ice.co.il": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 48,
-  "blocked": 109
+  "blocked": 110
  },
  "funder.co.il": {
   "ok": 0,
