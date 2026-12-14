@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 514,
+  "ok": 516,
   "blocked": 7
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 395
+  "blocked": 396
  },
  "en.globes.co.il": {
   "ok": 90,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 122
+  "blocked": 123
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 468
+  "blocked": 469
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 200
+  "blocked": 202
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -72,7 +72,7 @@
   "blocked": 30
  },
  "calcalistech.com": {
-  "ok": 153,
+  "ok": 154,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 25,
+  "ok": 26,
   "blocked": 0
  },
  "visionmonday.com": {
@@ -1156,6 +1156,10 @@
   "blocked": 0
  },
  "estatesgazette.co.uk": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "ceelegalmatters.com": {
   "ok": 0,
   "blocked": 1
  }

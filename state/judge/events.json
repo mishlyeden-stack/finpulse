@@ -1,26 +1,5 @@
 [
  {
-  "key": "אינטל / מיקוד קרן 5 מיליארד דולר / קוונטום ו-AI / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796033307082,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "FBI / פריצה ל-NCIC מאגר פלילי לאומי / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796033307082,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אופ״ק / עיראק מאיימת לפרוש / משבר מכסות 2027 / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796033307082,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוקראינה / לוויין ישראלי במקום ספייסX / נובמבר 2026",
   "level": "yellow",
   "first": 1796036768715,
@@ -3671,6 +3650,27 @@
   "key": "בריטניה / תוכנית 2 מיליארד פאונד לייצור תחמושת מקומי / דצמבר 2026",
   "level": "yellow",
   "first": 1797241096299,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דולר שקל / המשך היחלשות / תחזית 3.40 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797244645604,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "F5 / רכישת Zenity / בקרת AI agents / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797244645605,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביט / עמלה 1.1% / עדיין הפסדית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797244645605,
   "sentLive": false,
   "candidate": true
  }
