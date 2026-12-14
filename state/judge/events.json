@@ -1,47 +1,5 @@
 [
  {
-  "key": "רכבת ישראל / שכר עולה 9% + סיכון נזילות / נובמבר 2026",
-  "level": "learn",
-  "first": 1796022361972,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הואנג / עדות קונגרס / שבוע קריטי שווקים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796022778552,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נטפליקס / רכישה עצמית עולה על תזרים מזומנים / נובמבר 2026",
-  "level": "learn",
-  "first": 1796023015271,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וריזון / רכישת Fidium / 6 מיליארד דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796023015271,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אופ״ק פלוס / עלות שילוח וביטוח / שליש משווי הנפט / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796023015271,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווייץ / הקלת יצוא נשק / התחמשות אירופה / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796023015271,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "צה״ל וארה״ב / AI בסייבר ביטחוני / תרגיל משולב ראשון / נובמבר 2026",
   "level": "yellow",
   "first": 1796026074940,
@@ -3664,6 +3622,20 @@
   "key": "מטא / תקלה עולמית בוואטסאפ אינסטגרם פייסבוק / דצמבר 2026",
   "level": "yellow",
   "first": 1797228393897,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלביט / חוזה 500 מיליון דולר משרד הביטחון ישראלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797233764022,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / פתיחת שבוע + ת״א + פגישת טראמפ-שי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797233764022,
   "sentLive": false,
   "candidate": true
  }
