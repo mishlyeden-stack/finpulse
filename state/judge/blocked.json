@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 466
+  "blocked": 467
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 272
+  "blocked": 273
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -1145,6 +1145,6 @@
  },
  "kalkine.com.au": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  }
 }
