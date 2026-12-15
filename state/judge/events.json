@@ -3623,7 +3623,7 @@
   "level": "red",
   "first": 1797323888853,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "מדד CPI ישראל / נובמבר 2026 / תחזית שלילי אבל אינפלציה שנתית עולה",
@@ -3664,6 +3664,27 @@
   "key": "ישראל / פרויקט נקסוס / 12 חברות מאושרות למכרז פלטפורמת קוונטום / דצמבר 2026",
   "level": "yellow",
   "first": 1797324050522,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / תוצאות Q2 2027 / ענן AI / חששות השקעה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797327428705,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יוטפו ישראלית / פרצת נתונים / לקוחות קמעונאים עולמיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797327428705,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / מרכז פיתוח ישראלי / אבטחת AI agents / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797327428705,
   "sentLive": false,
   "candidate": true
  }
