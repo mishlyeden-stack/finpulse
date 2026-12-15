@@ -1,47 +1,5 @@
 [
  {
-  "key": "בנק הפועלים / אזהרת סנקציות / ועידת ישראל לעסקים / דצמבר 2026",
-  "level": "red",
-  "first": 1796119744926,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "שקל / התחזקות חדה / דולר 3.25 / דצמבר 2026",
-  "level": "red",
-  "first": 1796119744926,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "משרד הביטחון / דיבידנד ביטחון / תקציב ביטחון עולמי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796119744926,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / גזירות מס על חיסכון מעמד ביניים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796119744926,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הייטק ישראלי / גיוסי הון נובמבר / 940 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796119744926,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / קטאר / שבבי AI יותר מישראל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796119744926,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "הייטק ישראלי / עסקאות נובמבר / אמזון-דקארט 7.5 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1796123236337,
@@ -3685,6 +3643,13 @@
   "key": "אנבידיה / מרכז פיתוח ישראלי / אבטחת AI agents / דצמבר 2026",
   "level": "yellow",
   "first": 1797327428705,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעופה עולמית / גל מתקפות סייבר על ספקי תשלום / החרפת מגמה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797331002436,
   "sentLive": false,
   "candidate": true
  }

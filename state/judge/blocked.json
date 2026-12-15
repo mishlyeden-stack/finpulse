@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 536,
+  "ok": 537,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 423
+  "blocked": 424
  },
  "en.globes.co.il": {
   "ok": 93,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 219
+  "blocked": 220
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -389,7 +389,7 @@
  },
  "sponser.co.il": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "smestreet.in": {
   "ok": 1,
