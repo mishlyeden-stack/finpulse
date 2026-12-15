@@ -1,33 +1,5 @@
 [
  {
-  "key": "ישראל / שקל מזנק / הסכם קואליציוני בנט-איזנקוט / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796134262971,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה ישראל / עמית קריג / בנה עוד מלאנוקסים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796134262971,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סמארט שוטר / הזמנה ראשונה ממדינת נאט״ו אירופית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796134262971,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מינט סקיוריטי / יציאה מ-Stealth / גיוס 35 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796134262971,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנט / אוצר / גזירות 40 מיליארד + מתחים ביטחוניים / דצמבר 2026",
   "level": "yellow",
   "first": 1796184389757,
@@ -3615,6 +3587,20 @@
   "key": "קואליציה ואוצר / אזהרות בכירי אוצר / שר בכיר / דצמבר 2026",
   "level": "yellow",
   "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / אזהרה על חוב לתוצר 93% + תקציב ביטחון 185 מיליארד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797345615164,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טלפוניקה / ערעור על חסימת רכישת Netomnia 2.4 מיליארד אירו / UK / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797345615165,
   "sentLive": false,
   "candidate": true
  }

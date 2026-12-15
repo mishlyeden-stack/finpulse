@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 539,
+  "ok": 541,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 426
+  "blocked": 428
  },
  "en.globes.co.il": {
-  "ok": 94,
+  "ok": 95,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 162
+  "blocked": 164
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 503
+  "blocked": 504
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 220
+  "blocked": 222
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 51,
-  "blocked": 115
+  "blocked": 116
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 34
  },
  "calcalistech.com": {
-  "ok": 162,
+  "ok": 163,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -460,7 +460,7 @@
   "blocked": 1
  },
  "emess.co.il": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "thedailyupside.com": {
@@ -1177,7 +1177,7 @@
  },
  "mivzaklive.co.il": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "thestreet.com": {
   "ok": 0,
@@ -1192,6 +1192,14 @@
   "blocked": 0
  },
  "invidis.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "axios.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "thecorner.eu": {
   "ok": 1,
   "blocked": 0
  }
