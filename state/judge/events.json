@@ -1,40 +1,5 @@
 [
  {
-  "key": "ישראל / שקל מתחזק + בורסה זינקה / איזנקוט הסכמים קואליציוניים / דצמבר 2026",
-  "level": "red",
-  "first": 1796130395256,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "F5 / רכישת זניטי הישראלית / 700 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796130598893,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סרברס / שיתוף פעולה עם אנבידיה / קפיצת 20% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796130598894,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראייר / רבעון שיא + אזהרת רווח שנתי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796130598894,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Rheinmetall / הזמנת 66 כלי Lynx לרומניה / 738 מיליון אירו / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796130598894,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / שקל מזנק / הסכם קואליציוני בנט-איזנקוט / דצמבר 2026",
   "level": "yellow",
   "first": 1796134262971,
@@ -3608,6 +3573,48 @@
   "key": "Meeza קטאר / חכירת 3.6MW / hyperscaler גלובלי / דצמבר 2026",
   "level": "yellow",
   "first": 1797338241746,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Diversified / מינוי CFO חדש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מתקפת שרשרת אספקה על יצרן מנועים / מאות ארגונים נפגעו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / חרמות / שינוי דרך עסקים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Tecsys / רכישה במזומן 897 מיליון קנדי / פרמיה 56% / דצמבר 2026",
+  "level": "learn",
+  "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וולווורת׳ס אוסטרליה / מתקפת סייבר / מדפים ריקים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797341944434,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קואליציה ואוצר / אזהרות בכירי אוצר / שר בכיר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797341944434,
   "sentLive": false,
   "candidate": true
  }
