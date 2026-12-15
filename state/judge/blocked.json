@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 537,
+  "ok": 539,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 159
+  "blocked": 162
  },
  "news.google.com": {
   "ok": 0,
@@ -64,8 +64,8 @@
   "blocked": 13
  },
  "datacenterdynamics.com": {
-  "ok": 50,
-  "blocked": 113
+  "ok": 51,
+  "blocked": 114
  },
  "funder.co.il": {
   "ok": 0,
@@ -105,7 +105,7 @@
  },
  "seekingalpha.com": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "investing.com": {
   "ok": 0,
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 20,
+  "ok": 21,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -176,7 +176,7 @@
   "blocked": 6
  },
  "cnbc.com": {
-  "ok": 29,
+  "ok": 30,
   "blocked": 3
  },
  "inquirer.com": {
@@ -857,7 +857,7 @@
  },
  "magdilim.co.il": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "satelliteprome.com": {
   "ok": 0,
@@ -1186,5 +1186,9 @@
  "esgnews.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "inn.co.il": {
+  "ok": 1,
+  "blocked": 0
  }
 }

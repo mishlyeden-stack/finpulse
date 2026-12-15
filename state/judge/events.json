@@ -1,61 +1,5 @@
 [
  {
-  "key": "בזק / מיזוגים ורכישות / כבלים תת-ימיים וחוות שרתים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915157,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Top Integrators 2026 / שווקים אנכיים / AV Network / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915157,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "React2Keys / גניבת 50,000 קרדנציאלים / ניצול React2Shell / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915157,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קנדה / מתקפת סייבר AI-Assisted על ממשלה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915157,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוקראינה / מיזוג פלטפורמות AI ליירוט רחפנים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915158,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ISE 2027 / תוכן ותחומים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915158,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רגולציה / קרנות גידור נאמנות / חובת השקעה 2 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915158,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "עיראק / הכחשת פרישה מאופ״ק / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796126915158,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / שקל מתחזק + בורסה זינקה / איזנקוט הסכמים קואליציוניים / דצמבר 2026",
   "level": "red",
   "first": 1796130395256,
@@ -3629,6 +3573,41 @@
   "key": "תעופה עולמית / גל מתקפות סייבר על ספקי תשלום / החרפת מגמה / דצמבר 2026",
   "level": "yellow",
   "first": 1797331002436,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Pfizer / תחזית 2027 רכה / פקיעת פטנטים 5 מיליארד / דצמבר 2026",
+  "level": "learn",
+  "first": 1797338241746,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תל אביב / ארנונה / העלאה עד 117% / חמישה מתחמים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797338241746,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AVIXA / QSC / עתיד תעשיית AV / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797338241746,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סעודיה / הוזלת נפט / תחרות עם ארה״ב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797338241746,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Meeza קטאר / חכירת 3.6MW / hyperscaler גלובלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797338241746,
   "sentLive": false,
   "candidate": true
  }
