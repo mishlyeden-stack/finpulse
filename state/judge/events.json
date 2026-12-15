@@ -1,26 +1,5 @@
 [
  {
-  "key": "ServiceNow / AI חסך 9500 משרות / פיטורים נמשכים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796112410913,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / הימור גדול על תשתית AI ישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796112410914,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / רישיון יצוא יחיד לכל מוצרי הצפנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796112410914,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק הפועלים / אזהרת סנקציות / ועידת ישראל לעסקים / דצמבר 2026",
   "level": "red",
   "first": 1796119744926,
@@ -3636,6 +3615,55 @@
   "key": "שווקים / וול סטריט תיקון + בנקים רצף שלילי שיא + פגישת טראמפ-שי / דצמבר 2026",
   "level": "yellow",
   "first": 1797320157013,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / נגיד / תקציב ביטחון 185 מיליארד / מע״מ 25% / דצמבר 2026",
+  "level": "red",
+  "first": 1797323888853,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "מדד CPI ישראל / נובמבר 2026 / תחזית שלילי אבל אינפלציה שנתית עולה",
+  "level": "yellow",
+  "first": 1797323888853,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ועדת כספים / פינדרוס / יו״ר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797323888853,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים / שבוע עמוס / 16 החלטות ריבית / פד יפן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797323888853,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / הארכת מגבלות מימון קבלנים 0% הון עצמי עד 2027",
+  "level": "yellow",
+  "first": 1797323888853,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "עומר אדם + חג׳ג׳ / חוות שרתים ברומניה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797323888853,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / פרויקט נקסוס / 12 חברות מאושרות למכרז פלטפורמת קוונטום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797324050522,
   "sentLive": false,
   "candidate": true
  }
