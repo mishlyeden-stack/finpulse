@@ -1,96 +1,5 @@
 [
  {
-  "key": "מיקרון / תשלומים מראש 12.9 מיליארד דולר / שבבים / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796049488498,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שקל / פיחות נוסף / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796049488498,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ביג-טק 50 / פירוק שותפות / אין יכולת גיוס הון / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796049488499,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיטרוניקס / פער שווי ספרים מול הצעת רכישה / פימי / דצמבר 2026",
-  "level": "learn",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / הקפאת מדרגות מס הכנסה / שנה שלישית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קשרי תעופה / חוב בנקאי עלה 42% / הרחבה לנדל'ן אירופי / דצמבר 2026",
-  "level": "learn",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וול סטריט / נובמבר הגרוע מאז 2008 / תחזית דצמבר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מודי'ס / טריליון דולר השקעות ענן ב-AI / 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בלום אנרג'י / הסכם SpaceX מרכז נתונים / קפיצת 18% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סין / הידוק פיקוח על כסף טכנולוגיה ועובדים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רובינהוד / מסחר בשבת במניות אמריקאיות / ינואר 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098134425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "F5 / רכישת Zenity הישראלית / מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098301257,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Leonardo DRS / רכישת Raft 450 מיליון דולר / תוכנה צבאית ו-AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098301258,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנבידיה / מפעלי AI ישראל / 200 אלף GPU / 2030",
   "level": "red",
   "first": 1796098607809,
@@ -3657,6 +3566,62 @@
   "key": "Social Security Administration / ניתוק חיבורים ממדינות / מתקפות סייבר / דצמבר 2026",
   "level": "yellow",
   "first": 1797257541102,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיקי פדרמן / calcalistech / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797307621351,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "KPMG / מכסי טראמפ כאן להישאר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797307757346,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנקים ישראל / העלאת ריבית פיקדונות + 6% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797307941677,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גוש דן / מכרזי קרקע ללא מציעים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797307941677,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סעודיה / רכישת 48 מטוסי F-35 / עסקה 24.3 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797308192296,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / מרד רפובליקני על עסקת ג׳נסן הואנג / חשש לדליפת שבבים לסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797308192296,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ויקימדיה / הכפלת עלויות חומרה מאז דצמבר 2025 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797308192296,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI / מחסור בזיכרון / בעיית ארכיטקטורה / עלות לטרה-בייט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797308192296,
   "sentLive": false,
   "candidate": true
  }
