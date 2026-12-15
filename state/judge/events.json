@@ -1,82 +1,5 @@
 [
  {
-  "key": "אנבידיה / מפעלי AI ישראל / 200 אלף GPU / 2030",
-  "level": "red",
-  "first": 1796098607809,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "פד / הסתברות 100% להעלאת ריבית / 9 דצמבר 2026",
-  "level": "red",
-  "first": 1796098607810,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "רפא / הורדת תחזית רווח / 4 חודשים אחרי הנפקה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796098607810,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חברה לא ידועה / פיטורי CFO חודשיים אחרי מינוי / ממשל תאגידי / דצמבר 2026",
-  "level": "learn",
-  "first": 1796098607810,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט / הצבעת בעלי מניות / מרכזי נתונים ישראל ומפרץ / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098607810,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פנטגון / כיפת הזהב / הדחת ספייסX ופיירפליי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098607810,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חד קרן AI רפואי / אירוע אבטחה שני / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796098607810,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נגיד בנק ישראל / סנקציות + רבולוט + צמיחה / ועידת ישראל לעסקים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796099877323,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / תשואות אג״ח עולות / קראת דוח תעסוקה וריבית פד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796099877324,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשתות 4G/5G פרטיות / 9600 ברחבי העולם / 135 מדינות / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796100213722,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנט / תיק אוצר / דרישות ורפורמות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796100379153,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Rival / סוכני AI לסייבר / גיוס 10 מיליון דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796103652564,
@@ -3622,6 +3545,83 @@
   "key": "AI / מחסור בזיכרון / בעיית ארכיטקטורה / עלות לטרה-בייט / דצמבר 2026",
   "level": "yellow",
   "first": 1797308192296,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow / עסקי CRM הוכפלו / אזהרה לסיילספורס / דצמבר 2026",
+  "level": "learn",
+  "first": 1797309529199,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / אקזיטים שיא + האטה בגיוסים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309529199,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלביט / מניה +50% + עסקאות ענק + שווי 127 מיליארד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309529200,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס רכישה למשקיעים / החלטת שרת אוצר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309529200,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נמל חיפה / חברות קרוז אמריקאיות / חזרה לישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309529200,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרן אלומה / גיוס 116 מיליון שקל / רכישת OPC אנרגיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309529200,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "JPMorgan / תקרת השקעות AI / 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309927562,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תיקון 15 לחוק הגנת הפרטיות / סטנדרט GDPR / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797309927563,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow CFO / מודלי AI זולים מספיקים לרוב המשימות / דצמבר 2026",
+  "level": "learn",
+  "first": 1797310188756,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ZIM / הצעת רכישה משופרת של Hapag-Lloyd ו-FIMI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797310188756,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בריטניה / רוסיה / מתקפת סייבר על מגזר האנרגיה / יוני 2026",
+  "level": "yellow",
+  "first": 1797310188756,
   "sentLive": false,
   "candidate": true
  }
