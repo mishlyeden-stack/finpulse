@@ -1,12 +1,5 @@
 [
  {
-  "key": "פלייטיקה / פיטורים 15% + AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796205979559,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "CISA FBI / הנחיות מתקפות AI על סוכנויות פדרליות / דצמבר 2026",
   "level": "yellow",
   "first": 1796209663117,
@@ -3489,6 +3482,13 @@
   "key": "BT TalkTalk / אישור ממשלת בריטניה / שירותים חיוניים / דצמבר 2026",
   "level": "yellow",
   "first": 1797415012542,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שערוריית חוב הביטחון / עומק המשבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797417410789,
   "sentLive": false,
   "candidate": true
  }
