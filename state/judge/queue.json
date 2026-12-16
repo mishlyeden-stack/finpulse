@@ -1,5 +1,16 @@
 [
  {
+  "id": "0b07fb9f12a736a7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - TriplePoint Private Venture Credit Inc. (0001792509) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1792509/000121390026130093/0001213900-26-130093-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-16 <b>AccNo:</b> 0001213900-26-130093 <b>Size:</b> 673 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
+  "date": "2026-12-16T19:56:05.000Z",
+  "fetched": "2026-12-16T20:03:12.208Z",
+  "fromCloud": "2026-12-16T2003.json"
+ },
+ {
   "id": "32ecc927c2cc6921",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -42,6 +53,17 @@
   "date": "2026-12-16T19:30:04.000Z",
   "fetched": "2026-12-16T19:33:12.617Z",
   "fromCloud": "2026-12-16T1933.json"
+ },
+ {
+  "id": "ca386c3a4cb3d791",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Air Liquide completes acquisition of Keyi Gas in China’s Henan Province - ChemEngOnline",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXJXbmR0eWc0VGduWDM4TXVwOXVCZHlhOUo0S0VXbWRDU3NBSlFSV2l4Z2ZQRFFYdlk2RVZ0U1FwYTN5c0llRHhXT28yM3luUUFqWGFjdk0wdGtaTXFtOERTMDBTWVJiQmVXcDYwUHdUNDRQdDBTaU9OQ1ppSVFkU1ZiQlVKQ3MzdGJLUzZYTHJNRUp0SVpJcVFQWjRaci1jQ0Fr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxObXJXbmR0eWc0VGduWDM4TXVwOXVCZHlhOUo0S0VXbWRDU3NBSlFSV2l4Z2ZQRFFYdlk2RVZ0U1FwYTN5c0llRHhXT28yM3luUUFqWGFjdk0wdGtaTXFtOERTMDBTWVJiQmVXcDYwUHdUNDRQdDBTaU9OQ1ppSVFkU1ZiQlVKQ3MzdGJLUzZYTHJNRUp0SVpJcVFQWjRaci1jQ0Fr?oc=5\" tar",
+  "date": "2026-12-16T19:29:46.000Z",
+  "fetched": "2026-12-16T20:03:12.208Z",
+  "fromCloud": "2026-12-16T2003.json"
  },
  {
   "id": "0720c1bf45df8970",
@@ -163,6 +185,17 @@
   "date": "2026-12-16T19:00:00.000Z",
   "fetched": "2026-12-16T19:03:12.330Z",
   "fromCloud": "2026-12-16T1903.json"
+ },
+ {
+  "id": "512440082f55b69d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "PGIM’s European core strategy enters Spain with prime logistics acquisition - Institutional Real Estate, Inc.",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjdOamhRTGhITUtXSFJINDBudmJCR3hMSDF2SU12dmdLUERyZWNhdGZsSEhDSEk3TzZUNVZpUHNTcmdmMlhjTzBWbTV3Rm1wTTRPNEFhOExMZzdKU2ZWODVkWlpzT0JsSzYzZTg0YkNhbEZRUEdIMzhRRURsTDV3UjQyZjV6eTRLUklzNzdNOERXNXFiX3VZOUJKZHIydw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWjdOamhRTGhITUtXSFJINDBudmJCR3hMSDF2SU12dmdLUERyZWNhdGZsSEhDSEk3TzZUNVZpUHNTcmdmMlhjTzBWbTV3Rm1wTTRPNEFhOExMZzdKU2ZWODVkWlpzT0JsSzYzZTg0YkNhbEZRUEdIMzhRRURsTDV3UjQyZjV6eTRLUklzNzdNOERXNXFiX3VZOUJKZHIydw?oc=5\" target=\"_",
+  "date": "2026-12-16T18:55:35.000Z",
+  "fetched": "2026-12-16T20:03:12.208Z",
+  "fromCloud": "2026-12-16T2003.json"
  },
  {
   "id": "5955826445c228b2",
@@ -306,6 +339,17 @@
   "date": "2026-12-16T18:17:00.000Z",
   "fetched": "2026-12-16T18:33:11.404Z",
   "fromCloud": "2026-12-16T1833.json"
+ },
+ {
+  "id": "c4bb1b1415c183ad",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Harmony enters epilepsy fray with $1.14bn Neurelis acquisition - Pharmaceutical Technology",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMW5tdjN2TXdQWDZIWDNQdlVCZkJXaEZIejJyQmkzcXk5S2xHQXdDNzhTNS1yQm4wRXN1LW9GdnZER3k3YVRvUWJyWGxsSXdRLVl5c0tVcmliVk41bXVGZXZIaFBMV2NvNUpNZ3B5SVV2SFV3TERzVWNsUG5la1F3LVFSY09COExaZU9LbHczMlNPOW9jRTVLUjBEWkk1QW5XZWZfb2NSZExUQWNmWG1F?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOMW5tdjN2TXdQWDZIWDNQdlVCZkJXaEZIejJyQmkzcXk5S2xHQXdDNzhTNS1yQm4wRXN1LW9GdnZER3k3YVRvUWJyWGxsSXdRLVl5c0tVcmliVk41bXVGZXZIaFBMV2NvNUpNZ3B5SVV2SFV3TERzVWNsUG5la1F3LVFSY09COExaZU9LbHczMlNPOW9jRTVLUjBEWkk1QW5XZWZfb2NSZExUQW",
+  "date": "2026-12-16T18:14:47.000Z",
+  "fetched": "2026-12-16T20:03:12.208Z",
+  "fromCloud": "2026-12-16T2003.json"
  },
  {
   "id": "c5d850ec4fc50372",
