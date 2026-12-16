@@ -1,5 +1,49 @@
 [
  {
+  "id": "221a236d6a359864",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New Orleans firm advises on Louisiana manufacturing acquisition - New Orleans CityBusiness",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2l5bk00VTBJZWlMRDFvQzNaMWZqREdNQ00zbVVTNFZBbHRnckc1NkczS3lRNHVhMUlPeWEtVGlUYlIxOXF3M0JnaTlXaC0zUzZDWF8yY1N0VGNuWW1MVVlRQ2VLSnUwQVNKTFZPV09VR1l3cEh1UVo3d1RvZE8tYkxJVGY0NkNCZXdXN0NfbHpPV1M4V2J1U3NR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2l5bk00VTBJZWlMRDFvQzNaMWZqREdNQ00zbVVTNFZBbHRnckc1NkczS3lRNHVhMUlPeWEtVGlUYlIxOXF3M0JnaTlXaC0zUzZDWF8yY1N0VGNuWW1MVVlRQ2VLSnUwQVNKTFZPV09VR1l3cEh1UVo3d1RvZE8tYkxJVGY0NkNCZXdXN0NfbHpPV1M4V2J1U3NR?oc=5\" target=\"_blank\"",
+  "date": "2026-12-16T20:15:58.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
+  "id": "b3406508171b4f18",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אחרי קנס של 550 מיליון אירו: עליאקספרס תידרש להחמיר את הפיקוח על המוצרים באתר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50dkxxM0w2eHFkYzhSdkRoZFFEbU9KWEU1WWc4WUxTRmx5WEllajh4ODZaSDdWbE9hZ3BrVHBPbU5FaTF4aHl5di1taVRBWHNnYlQzS0hlaGN1MEdXNGJfOUVlNnRFWXdqOWh4MVEzX0w?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE50dkxxM0w2eHFkYzhSdkRoZFFEbU9KWEU1WWc4WUxTRmx5WEllajh4ODZaSDdWbE9hZ3BrVHBPbU5FaTF4aHl5di1taVRBWHNnYlQzS0hlaGN1MEdXNGJfOUVlNnRFWXdqOWh4MVEzX0w?oc=5\" target=\"_blank\">אחרי קנס של 550 מיליון אירו: עליאקספרס תידרש להחמיר את ה",
+  "date": "2026-12-16T20:11:00.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
+  "id": "05dd89a90a70acb5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hi-Great Group Holding Co (0001807616) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1807616/000121390026130098/0001213900-26-130098-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-16 <b>AccNo:</b> 0001213900-26-130098 <b>Size:</b> 179 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-16T20:08:03.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
+  "id": "2308673fa8d50539",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Invesco Commercial Real Estate Finance Trust, Inc. (0001976927) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1976927/000197692726000098/0001976927-26-000098-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-16 <b>AccNo:</b> 0001976927-26-000098 <b>Size:</b> 180 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-16T20:07:24.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
   "id": "0b07fb9f12a736a7",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +53,17 @@
   "date": "2026-12-16T19:56:05.000Z",
   "fetched": "2026-12-16T20:03:12.208Z",
   "fromCloud": "2026-12-16T2003.json"
+ },
+ {
+  "id": "e628bbfd1962b378",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Northwest Indiana Stadium Authority approves property acquisition resolution at first meeting - WVPE",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObTZCeEpjU3JJYjdrMzVGQXBnY3hyLVI2NjR6R1h3a1pUNVZJU1d4dDlOUjhZOFo0enZUWVFidWtwVEtxWDdsbkI3NnVIOW9BQnhoV2N5N2xXVmxiQVJBdkdyTTN5a2tpd2NWVi1vanhoUS1NRkxMaE9jLXluVTE3WF9xbEY1RDJQaG5RU1NxVXdDczN5elBBcWRhMENDVEluY1VCSHdIMTc4eVNScmFxTER2SFh4Q2N0MGVjeWdLRXQxS2ozdko5UnlsZUJrSEc1?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxObTZCeEpjU3JJYjdrMzVGQXBnY3hyLVI2NjR6R1h3a1pUNVZJU1d4dDlOUjhZOFo0enZUWVFidWtwVEtxWDdsbkI3NnVIOW9BQnhoV2N5N2xXVmxiQVJBdkdyTTN5a2tpd2NWVi1vanhoUS1NRkxMaE9jLXluVTE3WF9xbEY1RDJQaG5RU1NxVXdDczN5elBBcWRhMENDVEluY1VCSHdIMTc4eV",
+  "date": "2026-12-16T19:52:00.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
  },
  {
   "id": "32ecc927c2cc6921",
@@ -44,6 +99,17 @@
   "fromCloud": "2026-12-16T1953.json"
  },
  {
+  "id": "9206808f78fdfa5e",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+  "link": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
+  "summary": "Fervo has struggled on Wall Street since listing in May despite early backing from Chris Wright’s former company",
+  "date": "2026-12-16T19:38:02.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
   "id": "07f84454ea644217",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -77,6 +143,17 @@
   "fromCloud": "2026-12-16T1933.json"
  },
  {
+  "id": "cf2ebf16f53f35f2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Albany Innovative Materials, Inc. Approves Supplemental Compensation for Acting CFO and Adopts Executive Severance Plan - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1lIcmZpdC1xajh0b2V6Y1JGZm9GVzZ3YjhucjE3cXlCUU5FakdNUmxmZXhpY3Qxa2tDVEFqaUdVQVUxRGZodHBoUmd4VEhlTk13QjRsQ0ZJM2JVT3RjQk5odVlCbkJrWGF2RFM1eFBDSnkxQkt6a25zeU5IWXItN0lqN1l5Vk01MTY4U2lUVkszbzlYVWZlS3U2WnFpazFEamgzM1NPam9ZeVRmUW5aUTRDcVdseHp3V2ZPNQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1lIcmZpdC1xajh0b2V6Y1JGZm9GVzZ3YjhucjE3cXlCUU5FakdNUmxmZXhpY3Qxa2tDVEFqaUdVQVUxRGZodHBoUmd4VEhlTk13QjRsQ0ZJM2JVT3RjQk5odVlCbkJrWGF2RFM1eFBDSnkxQkt6a25zeU5IWXItN0lqN1l5Vk01MTY4U2lUVkszbzlYVWZlS3U2WnFpazFEamgzM1NPam9ZeV",
+  "date": "2026-12-16T19:28:00.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
   "id": "6f8925300a5aff4a",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -86,6 +163,17 @@
   "date": "2026-12-16T19:26:06.000Z",
   "fetched": "2026-12-16T19:33:12.617Z",
   "fromCloud": "2026-12-16T1933.json"
+ },
+ {
+  "id": "6cf53eb935e600f4",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אנתרופיק בשיא חדש: בפייפר סנדלר צופים אפסייד של 28% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzSWItYm9QdE53cEsxcWF0ZFZ2RHZWYi0xejJJZy1WYWpod2tlcGtFUjVIWDgxRGxUUjRPTFlheDFTVERQS1lSdFQ0S0puSEcxazB3elVQdFhnb2dvNkx2TVJGVTlSOG9hXzF5SlVfNEw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFAzSWItYm9QdE53cEsxcWF0ZFZ2RHZWYi0xejJJZy1WYWpod2tlcGtFUjVIWDgxRGxUUjRPTFlheDFTVERQS1lSdFQ0S0puSEcxazB3elVQdFhnb2dvNkx2TVJGVTlSOG9hXzF5SlVfNEw?oc=5\" target=\"_blank\">אנתרופיק בשיא חדש: בפייפר סנדלר צופים אפסייד של 28%</a>&",
+  "date": "2026-12-16T19:26:00.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
  },
  {
   "id": "8f997f38dbb43ef0",
@@ -185,6 +273,28 @@
   "date": "2026-12-16T19:00:00.000Z",
   "fetched": "2026-12-16T19:03:12.330Z",
   "fromCloud": "2026-12-16T1903.json"
+ },
+ {
+  "id": "d3dc18959fe68165",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "עובדים שחשופים יותר להשפעת ה־AI מעריכים שסיכויי פיטוריהם גבוהים ב-28% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NcWdldFFJMDdUaWNLZFE2ZkgxbFFqeGZZY3hCZDJNRnZ0UUE2TU95Skh6bUNfdVNiNW5xN2plUGx2TVpVU3JpaVFWVU82VmNKOWJEb2FUTEJJR01nWEY4SmZoaDJxU1lGOGJ0MWRqdTc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9NcWdldFFJMDdUaWNLZFE2ZkgxbFFqeGZZY3hCZDJNRnZ0UUE2TU95Skh6bUNfdVNiNW5xN2plUGx2TVpVU3JpaVFWVU82VmNKOWJEb2FUTEJJR01nWEY4SmZoaDJxU1lGOGJ0MWRqdTc?oc=5\" target=\"_blank\">עובדים שחשופים יותר להשפעת ה־AI מעריכים שסיכויי פיטוריהם",
+  "date": "2026-12-16T19:00:00.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
+ },
+ {
+  "id": "f7fc4c216a7e4be5",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US charges two former WHSmith executives with fraud",
+  "link": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
+  "summary": "Justice department declines to charge UK retailer itself after it self-disclosed accounting irregularities",
+  "date": "2026-12-16T18:55:49.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
  },
  {
   "id": "512440082f55b69d",
@@ -295,6 +405,17 @@
   "date": "2026-12-16T18:30:22.000Z",
   "fetched": "2026-12-16T18:33:11.404Z",
   "fromCloud": "2026-12-16T1833.json"
+ },
+ {
+  "id": "5bbe3a0afbeaae40",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Walker & Dunlop arranges $71.1 million refinancing for Arvada apartment complex - ColoradoBiz",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDhfS29pZW5jMDZ6V2JpQmpjT1JORFUtRDctOFd6RDRZZkZFb0U0eUl5dV9LT0I4bmNrejNYUG9EQ0R0OE81Y3poVkhCVy1MTzJ4OThMQjFISVZ6X0hkaXdiY0s5ejJ3YTdhQVd5bUdtTUdQcVFjVjF6NGxiM09YSURIOWFIdUpXOUN1VUpscVhiZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDhfS29pZW5jMDZ6V2JpQmpjT1JORFUtRDctOFd6RDRZZkZFb0U0eUl5dV9LT0I4bmNrejNYUG9EQ0R0OE81Y3poVkhCVy1MTzJ4OThMQjFISVZ6X0hkaXdiY0s5ejJ3YTdhQVd5bUdtTUdQcVFjVjF6NGxiM09YSURIOWFIdUpXOUN1VUpscVhiZw?oc=5\" target=\"_blank\">Walker & ",
+  "date": "2026-12-16T18:30:19.000Z",
+  "fetched": "2026-12-16T20:33:11.592Z",
+  "fromCloud": "2026-12-16T2033.json"
  },
  {
   "id": "0dbcc514965703e6",
