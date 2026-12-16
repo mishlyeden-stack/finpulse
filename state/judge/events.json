@@ -1,82 +1,5 @@
 [
  {
-  "key": "בנק ירושלים / בחינת רכישת כאל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186934432,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קיסטון / תוכנית פיצול הוט מובייל והנפקת אגד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186934432,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תעש ישראל / Radar Guard / הגנה על רדארים צבאיים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186934432,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנט / שליטה על 70 חברות ממשלתיות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186934432,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שיכון ובינוי / מכירת פעילות אנרגיה / נזילות 3 מיליארד / דצמבר 2026",
-  "level": "learn",
-  "first": 1796188058461,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / חששות אנבידיה + ין יפני / בוקר דצמבר 2026",
-  "level": "yellow",
-  "first": 1796188058461,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "כנסת / קיצוץ 2.6 מיליארד שקל / תקציב שיקום / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796188058462,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הואנג / עדות קונגרס / שבבים לסין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796188058462,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גרטנר / קיצוצי כוח אדם לטובת תקציב AI / 2027 / דצמבר 2026",
-  "level": "learn",
-  "first": 1796188252127,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נגיד בנק ישראל / ריבית וגזירות מס / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796188252127,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / האקרים אוטונומיים / קיצור מתקפות מחודשים לשעות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796188395885,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנבידיה CFO / עדות קונגרס + הרגעת שוק / דצמבר 2026",
   "level": "yellow",
   "first": 1796195166485,
@@ -3538,6 +3461,27 @@
   "key": "האיחוד האירופי / נסיגה מהגבלת הורייזון על ישראל / דצמבר 2026",
   "level": "yellow",
   "first": 1797396393557,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גולדמן זאקס / העלאת סיכון מיתון + שווקים / התאוששות אסיה / דצמבר 2026",
+  "level": "red",
+  "first": 1797399419799,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "בנק ישראל / ריבית ינואר 2027 / לא צפויה הפחתה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797399419799,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / מייסדים עוזבים לחו״ל / יותר מ-1 מתוך 4 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797399419799,
   "sentLive": false,
   "candidate": true
  }

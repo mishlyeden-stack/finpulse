@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 552,
+  "ok": 554,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 431
+  "blocked": 432
  },
  "en.globes.co.il": {
   "ok": 96,
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 166
+  "blocked": 167
  },
  "news.google.com": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 289
+  "blocked": 290
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 29,
+  "ok": 30,
   "blocked": 2
  },
  "visionmonday.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 37
+  "blocked": 38
  },
  "techtarget.com": {
   "ok": 1,
