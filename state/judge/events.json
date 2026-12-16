@@ -1,138 +1,5 @@
 [
  {
-  "key": "אלקטרה-סימנס / מכרז מטרו 30 מיליארד שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נפט / מכלית שלישית על מוקש בהורמוז / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AWS / Nvidia Vera Rubin + 2 מיליון GPU / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סימנס-אנבידיה-Stulz / תבנית מרכז נתונים 100MW משולב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AMD / עסקה עם ויימו / זינוק 8% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בלקרוק / הגדלת חשיפה מניות ארה״ב / AI לא מתומחר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796185152561,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אמזון / הנפקת אג״ח להמרה 13 מיליארד דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186371845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CoreWeave CFO / רווח נקי חיובי 2028 / אין סיכון מהותי לתוכניות / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186371845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קרסו / צמיחה 18% במכירות / רווח צנח 69% / השפעת מטבע / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186371845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארית תעשיות / ירידת שווי 70% / עיכובי הזמנות / רווח מהשקעות מטשטש הפסד / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רובריק / צניחה 13% למרות דוחות חזקים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רובינהוד / מסחר בשבת / ינואר 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Orron Energy / 2.1GW חיבור לרשת / מרכזי נתונים גרמניה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה וSpaceX / פלטפורמת מחשוב מסלולי / Space Computing / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דלק / נכסי נפט קנדה / רכישה 860 מיליון דולר / שווי 1.6 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186371846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "B2B / 82% קונים משלמים באיחור / סקר CFO.com / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186660062,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Airbnb / מודל AI קטן ב-1% מהמחיר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796186660063,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רבולוט / חיבור לזה\"ב ומס\"ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186660063,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה\"ב / משרות פנויות 7.7 מיליון / ערב החלטת ריבית פד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796186660063,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק ירושלים / בחינת רכישת כאל / דצמבר 2026",
   "level": "yellow",
   "first": 1796186934432,
@@ -3587,6 +3454,90 @@
   "key": "אבן קיסר / חדלות פירעון ציפטר 11 / תביעות סיליקה / דצמבר 2026",
   "level": "yellow",
   "first": 1797394749937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דולר שקל / מעל 3.38 + אזהרת נגיד מע\"מ 25% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מידרוג / תחזית 2027 / נדל\"ן בנקים ביטחוניות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משכנתאות ישראל / זינוק מסלול פריים פי 3 / הנחה מצטמצמת / דצמבר 2026",
+  "level": "learn",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Doppel / 150 מיליון דולר Series D / שווי 1.25 מיליארד / הגנה על זהות AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / מייסדים עוזבים לחו\"ל / יותר מ-1 מתוך 4 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסת ת\"א / רכישת שליטה במס\"ב / 146 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בליאק / ועדה לרפורמות פיננסיות / כנסת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טראמפ G20 / תקיפת הפד + ירידות בוול סטריט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797395939993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "KT קוריאה / המרת 3500 מרכזות טלפון לאתרי Edge AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797396203491,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Oracle / תמחור usage-based + השקעות capex גדלות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797396203491,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צ'יין ריאקשן / הקפאת הליכים אחרי גיוס 120 מיליון דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1797396393557,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "האיחוד האירופי / נסיגה מהגבלת הורייזון על ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797396393557,
   "sentLive": false,
   "candidate": true
  }
