@@ -1,16 +1,16 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "numbers": [
     {
       "key": "cpi",
       "label": "אינפלציה שנתית",
-      "value": "1.1%",
-      "change": "-0.5",
-      "note": "אוקטובר · מדד נובמבר מתפרסם היום 15.12",
-      "source": "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/326/10_26_326b.pdf",
+      "value": "1.4%",
+      "change": "+0.3",
+      "note": "נובמבר · מדד דצמבר צפוי ינואר 2027",
+      "source": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N3ZX0KW:0-israel-inflation-rate-rises-to-1-4-in-november-within-1-to-3-target/",
       "by": "הלמ״ס (CBS)",
-      "asOf": "2026-11-15",
+      "asOf": "2026-12-15",
       "maxAgeDays": 45
     },
     {
@@ -70,10 +70,6 @@
     }
   ],
   "events": [
-    {
-      "date": "15.12",
-      "what": "פרסום מדד נובמבר (הלמ\"ס)"
-    },
     {
       "date": "16.12",
       "what": "ועדת תקציב בונדסטאג — עסקת אלביט (EXTRA-S)"
