@@ -1,19 +1,5 @@
 [
  {
-  "key": "וורן באפט / פטירה בגיל 96 / דצמבר 2026",
-  "level": "red",
-  "first": 1796202424603,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "ישראל / ניסוי חץ 4 ראשון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796202424603,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פלייטיקה / פיטורים 15% + AI / דצמבר 2026",
   "level": "yellow",
   "first": 1796205979559,
@@ -3489,6 +3475,20 @@
   "key": "יוטפו / פרצת נתונים מגיעה לישראל / סופר-פארם מזהירה לקוחות / דצמבר 2026",
   "level": "yellow",
   "first": 1797412009342,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ת״א / ירידות + מדד בנקים -3% / אזהרות נגיד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797415012542,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BT TalkTalk / אישור ממשלת בריטניה / שירותים חיוניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797415012542,
   "sentLive": false,
   "candidate": true
  }

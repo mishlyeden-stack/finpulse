@@ -1,14 +1,14 @@
 {
  "globes.co.il": {
-  "ok": 556,
+  "ok": 557,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 432
+  "blocked": 433
  },
  "en.globes.co.il": {
-  "ok": 96,
+  "ok": 97,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 146,
-  "blocked": 1
+  "blocked": 2
  },
  "ice.co.il": {
   "ok": 28,
@@ -1152,7 +1152,7 @@
   "blocked": 1
  },
  "gov.uk": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "estatesgazette.co.uk": {
