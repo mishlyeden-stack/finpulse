@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 555,
+  "ok": 556,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 146,
-  "blocked": 0
+  "blocked": 1
  },
  "ice.co.il": {
   "ok": 28,

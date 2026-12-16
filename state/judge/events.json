@@ -1,12 +1,5 @@
 [
  {
-  "key": "סייברסטארס / גיוס 460 מיליון דולר לשתי קרנות המשך / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796198842831,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "וורן באפט / פטירה בגיל 96 / דצמבר 2026",
   "level": "red",
   "first": 1796202424603,
@@ -3482,6 +3475,13 @@
   "key": "דולר שקל / מעל 3.39 + שיא 15 חודשים / דצמבר 2026",
   "level": "yellow",
   "first": 1797406458031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דולר שקל / מעל 3.4 שקלים / שיא 15 חודשים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797410101172,
   "sentLive": false,
   "candidate": true
  }
