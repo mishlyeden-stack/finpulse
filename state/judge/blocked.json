@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 548
+  "blocked": 549
  },
  "13tv.co.il": {
   "ok": 0,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 147,
-  "blocked": 4
+  "blocked": 5
  },
  "ice.co.il": {
   "ok": 29,
@@ -473,7 +473,7 @@
  },
  "boi.org.il": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "gurufocus.com": {
   "ok": 0,
@@ -1177,7 +1177,7 @@
  },
  "mivzaklive.co.il": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "thestreet.com": {
   "ok": 0,
