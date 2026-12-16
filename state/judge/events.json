@@ -1,61 +1,5 @@
 [
  {
-  "key": "בנט / אוצר / גזירות 40 מיליארד + מתחים ביטחוניים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184389757,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה CFO / תוכניות צמיחה למרות מגבלות יצוא / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184389757,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Transocean / רכישת Valaris / יצירת ציי קידוח ענק / דצמבר 2026",
-  "level": "learn",
-  "first": 1796184389757,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נגיד בנק ישראל / אזהרת מפץ פיננסי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184874090,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה CFO / עיכוב 10-Q + הרגעת שוק / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184874091,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / מרכזי נתונים יישאו עלויות שדרוג רשת חשמל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184874091,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / משרות פתוחות עולות / אין קטסטרופת AI בתעסוקה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796184874091,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מנור אוורגרין / רכישת מחצית ממלכה-עמית / 400 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796184874091,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלקטרה-סימנס / מכרז מטרו 30 מיליארד שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1796185152561,
@@ -3601,6 +3545,48 @@
   "key": "טלפוניקה / ערעור על חסימת רכישת Netomnia 2.4 מיליארד אירו / UK / דצמבר 2026",
   "level": "yellow",
   "first": 1797345615165,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / אג״ח זבל נדל״ן / תשואה דו-ספרתית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394101427,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "UnitedHealth / תחזית 2027 מעורבת + קיצוץ עלויות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394286834,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / מחירי יצרנים ליבה 4.9% / מכסי טראמפ ו-AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394509181,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נדל״ן ישראל / ספיגת ההפסדים מתחילה / חשבון ענף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394509181,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Jupiter Systems / סגירה + תוכניות מיגרציה Userful Activu / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394749937,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבן קיסר / חדלות פירעון ציפטר 11 / תביעות סיליקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797394749937,
   "sentLive": false,
   "candidate": true
  }

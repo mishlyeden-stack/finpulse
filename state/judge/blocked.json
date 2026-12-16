@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 541,
+  "ok": 544,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 504
+  "blocked": 543
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 287
+  "blocked": 288
  },
  "ecb.europa.eu": {
   "ok": 8,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 113,
+  "ok": 114,
   "blocked": 1
  },
  "securityweek.com": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 51,
-  "blocked": 116
+  "blocked": 117
  },
  "funder.co.il": {
   "ok": 0,
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 53,
+  "ok": 54,
   "blocked": 1
  },
  "businesswire.com": {
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 21,
+  "ok": 22,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -176,7 +176,7 @@
   "blocked": 6
  },
  "cnbc.com": {
-  "ok": 30,
+  "ok": 31,
   "blocked": 3
  },
  "inquirer.com": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 16
+  "blocked": 17
  },
  "einpresswire.com": {
   "ok": 1,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 16
+  "blocked": 17
  },
  "newsquawk.com": {
   "ok": 1,
