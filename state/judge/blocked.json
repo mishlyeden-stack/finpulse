@@ -57,10 +57,10 @@
  },
  "securityweek.com": {
   "ok": 146,
-  "blocked": 2
+  "blocked": 3
  },
  "ice.co.il": {
-  "ok": 28,
+  "ok": 29,
   "blocked": 13
  },
  "datacenterdynamics.com": {
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 22,
+  "ok": 23,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -1200,6 +1200,10 @@
   "blocked": 1
  },
  "thecorner.eu": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "cyberscoop.com": {
   "ok": 1,
   "blocked": 0
  }
