@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 557,
+  "ok": 559,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 434
+  "blocked": 435
  },
  "en.globes.co.il": {
-  "ok": 97,
+  "ok": 98,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 171
+  "blocked": 173
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 547
+  "blocked": 548
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 222
+  "blocked": 223
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,19 +45,19 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 290
+  "blocked": 291
  },
  "ecb.europa.eu": {
   "ok": 8,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 116,
+  "ok": 117,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 146,
-  "blocked": 3
+  "ok": 147,
+  "blocked": 4
  },
  "ice.co.il": {
   "ok": 29,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 52,
-  "blocked": 119
+  "blocked": 120
  },
  "funder.co.il": {
   "ok": 0,
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 23,
+  "ok": 25,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -173,7 +173,7 @@
  },
  "streetinsider.com": {
   "ok": 0,
-  "blocked": 6
+  "blocked": 7
  },
  "cnbc.com": {
   "ok": 31,
@@ -389,7 +389,7 @@
  },
  "sponser.co.il": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "smestreet.in": {
   "ok": 1,

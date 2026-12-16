@@ -1,19 +1,5 @@
 [
  {
-  "key": "לאומי פרטנרס / יחידת השקעות AI פינטק סייבר דיפנס-טק / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796216724466,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / גירעון 2026 עובר לתקציב 2027 / 20 מיליארד שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796216791460,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנתרופיק CFO / מכירת מניות 75 מיליון דולר / 8 ימים אחרי IPO / דצמבר 2026",
   "level": "learn",
   "first": 1796220408984,
@@ -3447,6 +3433,55 @@
   "key": "רכישה כמשטח תקיפה / אבטחת M&A / דצמבר 2026",
   "level": "learn",
   "first": 1797421001731,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Cyera ישראלית / גיוס מיליארד דולר נוסף / שווי 20 מיליארד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316425,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סלברייט / רכישת Vetric ישראלית / 60 מיליון דולר / OSINT וידאו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Oracle / עדכון אבטחה דצמבר 2026 / 797 פגיעויות / חולשה קריטית 24 שנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מנהלי השקעות / תחזית ת״א 2027 / נובמבר חלש + ציפיות חיוביות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SDVoE Alliance / תוכנית מוצרים מוסמכים / Kramer ועוד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AV + AI / אודיו עכשיו קריטי בחדרי ישיבות / תובנות מנהיגי מחשבה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / פערים בדיווחי הטבות מימון קבלנים / עסקאות 20-80 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797428316426,
   "sentLive": false,
   "candidate": true
  }
