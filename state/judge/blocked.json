@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 544
+  "blocked": 545
  },
  "13tv.co.il": {
   "ok": 0,
@@ -72,7 +72,7 @@
   "blocked": 34
  },
  "calcalistech.com": {
-  "ok": 164,
+  "ok": 165,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 30,
+  "ok": 31,
   "blocked": 2
  },
  "visionmonday.com": {
