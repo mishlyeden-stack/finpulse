@@ -8,12 +8,12 @@
   "blocked": 443
  },
  "en.globes.co.il": {
-  "ok": 99,
+  "ok": 100,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 190
+  "blocked": 191
  },
  "news.google.com": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 229
+  "blocked": 230
  },
  "silicon.co.uk": {
   "ok": 1,
