@@ -1,187 +1,5 @@
 [
  {
-  "key": "אלפבית / תזרים חופשי שלילי 9.1 מיליארד דולר / הוצאות AI / דצמבר 2026",
-  "level": "learn",
-  "first": 1796234463698,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Sony / ירידת תקציבים ב-AV מסחרי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234463714,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנט / תוכניות כלכליות לאוצר / פירוק מונופולים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234463720,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Sony / BRAVIA מקצועי 115 אינץ / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234463724,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות ניירות ערך / הונאות הרצת מניות ווטסאפ / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234463727,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ECB / Philip Lane / ריבית ומדיניות מוניטרית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234463733,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CFO / פער בין אחריות לשליטה / סקר CFO.com / דצמבר 2026",
-  "level": "learn",
-  "first": 1796234732177,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Rival Security / מודל תמחור תוצאות בלבד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234732188,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קרפור ישראל / רשות התחרות חוסמת רכישת שליטה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234732192,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ECB / Philip Lane / עקום תשואות אירו 2026 מול 2019 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234732195,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פלייטיקה / סבב פיטורים שלישי 2026 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234732198,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פרמיאן / גז שלילי / מרכז נתונים AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234732201,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ויזה / רכישת BioCatch ישראלית 2.4 מיליארד דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796234989682,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / תעסוקה מגזר פרטי נובמבר / ADP 76 אלף / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234989692,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מארוול / תחזית 22 מיליארד דולר + רכישת לומנטום / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234989697,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סלולר ישראל / רווחיות שיא + דיבידנדים / רבעון שלישי 2026",
-  "level": "yellow",
-  "first": 1796234989702,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טופ גרופ / רכישת סמארט בריין / הרחבה לענן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796234989707,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "GFI / מחזיקי אג״ח אישרו הסדר חוב עד 2029 / דצמבר 2026",
-  "level": "learn",
-  "first": 1796235303501,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / הכפלת כוח אדם בישראל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796235303507,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AWS / סוכני AI מניעים מהפכת ענן חדשה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796235303510,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טנסנט / העברת תקציב שבבים לספקים סיניים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796235303514,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / תשתיות חשמל / צוואר בקבוק AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796270832739,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סוכן AI / תקיפת פרפלקסיטי / גניבת גישה ענן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796270832739,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "NSA / האצת החלפת שיטות הצפנה / אזהרת AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796271099714,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פרטנר / רשתות פרטיות 5G / השקה 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796271472079,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / השקעת ביטחון בחלל / עשרות מיליארדים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796271472079,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנדוריל / פתיחת משרד ישראל / דצמבר 2026",
   "level": "yellow",
   "first": 1796286950366,
@@ -3426,6 +3244,90 @@
   "key": "אוצר ישראל / פערים בדיווחי הטבות מימון קבלנים / עסקאות 20-80 / דצמבר 2026",
   "level": "yellow",
   "first": 1797428316426,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נדל״ן ישראל / ירידת מחירי דירות חדשות 9% / מלאי שיא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480489215,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / חוק חסימת רכבים מחוברים סינים / סנאט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480489215,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל ארה״ב / מו״מ הפחתת מכס ל-10% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480672218,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFOs / ציפיות AI לרווחים 2027 / סקר Grant Thornton / דצמבר 2026",
+  "level": "learn",
+  "first": 1797480672218,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFOs / ציפיות העלאת מחירים 4% / Duke-Fed / דצמבר 2026",
+  "level": "learn",
+  "first": 1797480877554,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / דילמה דולר-משכנתא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480877554,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבן קיסר / קיבוץ שדות ים / קרן טנא / נפילת ערך 99% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480877554,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "FASB / דיווח חצי-שנתי / פרויקט חדש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797480877554,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארנונה 2027 / העלאות חריגות + עלייה אוטומטית 3.05% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797481107882,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Inwit איטליה / רכישה פרטית 1.8 מיליארד דולר / בעלי מניות מובילים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797481107882,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Renesas / רכישת מפעל שבבים מ-Sharp 525 מיליון / יפן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797481107882,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביטקוין / מחקר קריפטוגרפי סיני / צניחה מתחת 43 אלף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797481107882,
   "sentLive": false,
   "candidate": true
  }
