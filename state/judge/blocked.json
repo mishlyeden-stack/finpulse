@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 230
+  "blocked": 231
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 147,
-  "blocked": 6
+  "blocked": 7
  },
  "ice.co.il": {
   "ok": 30,
@@ -69,7 +69,7 @@
  },
  "funder.co.il": {
   "ok": 0,
-  "blocked": 34
+  "blocked": 35
  },
  "calcalistech.com": {
   "ok": 168,
@@ -173,7 +173,7 @@
  },
  "streetinsider.com": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "cnbc.com": {
   "ok": 32,
