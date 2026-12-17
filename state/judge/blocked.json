@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 193
+  "blocked": 194
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 559
+  "blocked": 560
  },
  "13tv.co.il": {
   "ok": 0,
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 74,
-  "blocked": 91
+  "blocked": 92
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 302
+  "blocked": 303
  },
  "ecb.europa.eu": {
   "ok": 8,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 147,
-  "blocked": 7
+  "blocked": 8
  },
  "ice.co.il": {
   "ok": 30,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 122
+  "blocked": 123
  },
  "funder.co.il": {
   "ok": 0,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 32,
+  "ok": 33,
   "blocked": 2
  },
  "visionmonday.com": {
