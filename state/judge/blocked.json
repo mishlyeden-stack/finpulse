@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 570,
+  "ok": 571,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 557
+  "blocked": 558
  },
  "13tv.co.il": {
   "ok": 0,
@@ -1224,6 +1224,10 @@
   "blocked": 1
  },
  "news-israel.net": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "20il.co.il": {
   "ok": 1,
   "blocked": 0
  }
