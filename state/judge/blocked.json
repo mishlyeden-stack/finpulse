@@ -5,19 +5,19 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 444
+  "blocked": 445
  },
  "en.globes.co.il": {
-  "ok": 101,
+  "ok": 104,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 194
+  "blocked": 196
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 560
+  "blocked": 561
  },
  "13tv.co.il": {
   "ok": 0,
@@ -48,11 +48,11 @@
   "blocked": 303
  },
  "ecb.europa.eu": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 120,
+  "ok": 121,
   "blocked": 1
  },
  "securityweek.com": {
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 123
+  "blocked": 124
  },
  "funder.co.il": {
   "ok": 0,
@@ -184,16 +184,16 @@
   "blocked": 0
  },
  "fortune.com": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "mckinsey.com": {
   "ok": 0,
-  "blocked": 11
+  "blocked": 12
  },
  "wsj.com": {
   "ok": 0,
-  "blocked": 9
+  "blocked": 10
  },
  "cfobrew.com": {
   "ok": 5,
@@ -1177,7 +1177,7 @@
  },
  "mivzaklive.co.il": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "thestreet.com": {
   "ok": 0,

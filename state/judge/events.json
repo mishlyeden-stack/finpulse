@@ -1,40 +1,5 @@
 [
  {
-  "key": "סיילספורס / תחזית מאכזבת למרות תוצאות טובות / ירידה 10% במניה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796305153474,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Meta / מו״מ עם Crux AI ל-375MW קיבולת TPU / עשרות מיליארדי דולרים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796305153474,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Google Cloud / אישור נאט״ו לעומסי עבודה מסווגים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796305153474,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אינטל / מפעל שבבים ישראל / התקדמות לאחר עיכובים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796305153474,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Groq / מינוי CEO חדש לאחר עסקת רישיון 20 מיליארד דולר עם אנבידיה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796305153474,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Snowflake / CFO חדש + העלאת תחזית + התחייבות Azure / דצמבר 2026",
   "level": "learn",
   "first": 1796308640549,
@@ -3405,6 +3370,34 @@
   "key": "רפאל גרמניה / חוזה 1.4 מיליארד אירו מוקשים נגד טנקים + Trophy / דצמבר 2026",
   "level": "yellow",
   "first": 1797507356949,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ECB / העלאת ריבית ל-2.75% / דצמבר 2026",
+  "level": "red",
+  "first": 1797516546095,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "אלביט גרמניה / חוזה 5 מיליארד דולר / חתימה רשמית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797516546095,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Catena / CFO ראשון / בנק לסוכני AI / דצמבר 2026",
+  "level": "learn",
+  "first": 1797516546095,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ICL / חוזה אשלג סין / סיכון שילוח ים סוף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797516546096,
   "sentLive": false,
   "candidate": true
  }
