@@ -1,19 +1,5 @@
 [
  {
-  "key": "ענקיות טק / הצהרה משותפת הצפנה קוונטית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796290630272,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / מרד בבנט / שישה חברים מנהלים מו״מ עצמאי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796290630272,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "CrowdStrike / רכישת Zscaler / תזרים מזומנים מול מניה / דצמבר 2026",
   "level": "learn",
   "first": 1796297836254,
@@ -3489,6 +3475,20 @@
   "key": "אלביט ורפאל / עסקאות ענק גרמניה 7 מיליארד + מיליארדים נוספים / דצמבר 2026",
   "level": "yellow",
   "first": 1797500139916,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ריבית עולמית / חזרה להעלאות ריבית בעולם / האם ישראל תוכל להוריד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797503725358,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Deel / פיטורים כשירות / layoffs as a service / דצמבר 2026",
+  "level": "learn",
+  "first": 1797503725358,
   "sentLive": false,
   "candidate": true
  }
