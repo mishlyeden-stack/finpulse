@@ -1,5 +1,126 @@
 [
  {
+  "id": "4fafb381ba5d4749",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - SUNation Energy, Inc. (0000022701) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-17 <b>AccNo:</b> 0001140361-26-048511 <b>Size:</b> 203 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-17T18:29:38.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "ff26871eadfd8ff3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "New College of Florida Completes Landmark Financial Agreement, Securing Full Acquisition of USF Sarasota-Manatee Campus - The Des Moines Register",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcWhKYzMxLWJXSG91WVBUZ21lRmtha2dXVkQxbU1iTkRCRVpsLVZ5MlE5TmhQSjg3eFhjNFNPVk9RZDhMU3ZJaXBqQzNHazdyMEVEY2NxNUZKejA4TFZkTUg4dGpWdGo2aklqam9KbUpLeG1WMnVuaXRaVEUtcVBWNjNJeHhCRHVlbTd1b001WlEtUjl5eVVyQ0lLNGZhTTBUaVYyQlNpZ0h5Q2RVM3huOXVIRmVWMHVyclVVZ1hRZnpubW1qTC1wZXY5aUtVakdOWXNXbWxUV01wbXlJSTdXOExkaXNQQ0dFMGYxZ2x1cnoySjQtSW9IcjlyYjNNNTMyWmkwSTUtUGplSlVw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNcWhKYzMxLWJXSG91WVBUZ21lRmtha2dXVkQxbU1iTkRCRVpsLVZ5MlE5TmhQSjg3eFhjNFNPVk9RZDhMU3ZJaXBqQzNHazdyMEVEY2NxNUZKejA4TFZkTUg4dGpWdGo2aklqam9KbUpLeG1WMnVuaXRaVEUtcVBWNjNJeHhCRHVlbTd1b001WlEtUjl5eVVyQ0lLNGZhTTBUaVYyQlNpZ0h5Q2",
+  "date": "2026-12-17T18:27:04.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "70dc800a996ee3a5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Rocket Lab Closes Iridium Acquisition With FCC Approval - Defense Daily",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnctb0NCN0IyQ0FQQ3pUTC1KVUtaeV8tQzhLeDJaWU01QTB1V1BpS0t2X3EwcDh6ZUNHWWlqTHlMOElzcG9TLUZWVFU3TGdDNHJlT3A1TEQ2S2xTVWh0NzBHOTF2UXV3VWQ2MFphc3dXOTVhS2NhMEhBV3gtR0g0aTJMbVpEZmhNVGRUemhKb0loNnhTd3hQSzRWRlB2WnE3dGI4WkIzWQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnctb0NCN0IyQ0FQQ3pUTC1KVUtaeV8tQzhLeDJaWU01QTB1V1BpS0t2X3EwcDh6ZUNHWWlqTHlMOElzcG9TLUZWVFU3TGdDNHJlT3A1TEQ2S2xTVWh0NzBHOTF2UXV3VWQ2MFphc3dXOTVhS2NhMEhBV3gtR0g0aTJMbVpEZmhNVGRUemhKb0loNnhTd3hQSzRWRlB2WnE3dGI4WkIzWQ?oc=",
+  "date": "2026-12-17T18:26:45.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "0cc0c60580025b0d",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+  "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+  "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+  "date": "2026-12-17T18:19:59.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "09e9dce6ce90d89f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Oracle Promises \"$30 Billion Plus\" in Free Cash Flow by 2029. Can It Get There? - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFZwVnQyT0Rtc0p5ZmhHejVsazRsNUhvWlNOR01Ma3F2dzdiNTF6c0c2QVM0dmphcW85Mkl3bzUyY05vSkJuQ1FwbTFwSTkxX0VMeWFObktpOFFQU3FnMi1GbXByVHBpTENKOUU5bEF1QUVicDhCY0MySkZKMUc0TTR4M2s1MDhjOFFrX3pZVG94bHhVbm81OWp5cFNsNlJab0R4MFFDdkhKSzV2WUJCM2FYUUJ3Y3ZHSUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFZwVnQyT0Rtc0p5ZmhHejVsazRsNUhvWlNOR01Ma3F2dzdiNTF6c0c2QVM0dmphcW85Mkl3bzUyY05vSkJuQ1FwbTFwSTkxX0VMeWFObktpOFFQU3FnMi1GbXByVHBpTENKOUU5bEF1QUVicDhCY0MySkZKMUc0TTR4M2s1MDhjOFFrX3pZVG94bHhVbm81OWp5cFNsNlJab0R4MFFDdkhKSz",
+  "date": "2026-12-17T18:17:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "0208d9651cf78999",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מדד MSCI WORLD VALUE NTR: שער, הרכב וגרף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qSkpzVjFYSzJnNzBfX0RWUlVLYkZBR083dzV4OTQ5WTRhYWswcmlsX0JlS09zQ01OM1gzWHNkQ0JsWFI1cTYzN2ZPa3NhYVI2RDFXeE9JWmJTaE5QRXMtVVdTRU9YZEtuUWM2dUxIY0h4UUo3cWJMZHNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5qSkpzVjFYSzJnNzBfX0RWUlVLYkZBR083dzV4OTQ5WTRhYWswcmlsX0JlS09zQ01OM1gzWHNkQ0JsWFI1cTYzN2ZPa3NhYVI2RDFXeE9JWmJTaE5QRXMtVVdTRU9YZEtuUWM2dUxIY0h4UUo3cWJMZHNn?oc=5\" target=\"_blank\">מדד MSCI WORLD VALUE NTR: שער, הרכב וגרף</a",
+  "date": "2026-12-17T18:14:35.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "e025af3017c89c9d",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מדד BLUESTAR GLOBAL 5G CONNECTIVITY NTR: שער, הרכב וגרף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9veXdOSC1nRGtjcUxMVURhUURiOU11UWpCWE1YeHNSX2FDVDRvX0lOMy1GNmZ4b1FLVTFoZjAtcFlMdy0ydEx1YjdFeUlkc3FENFQ2NzVyYzN2Wno2eXJGakJiU2NOQ1E2clFGc3pWQXZGLXFIM0R4ZGhB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9veXdOSC1nRGtjcUxMVURhUURiOU11UWpCWE1YeHNSX2FDVDRvX0lOMy1GNmZ4b1FLVTFoZjAtcFlMdy0ydEx1YjdFeUlkc3FENFQ2NzVyYzN2Wno2eXJGakJiU2NOQ1E2clFGc3pWQXZGLXFIM0R4ZGhB?oc=5\" target=\"_blank\">מדד BLUESTAR GLOBAL 5G CONNECTIVITY NTR: שע",
+  "date": "2026-12-17T18:14:29.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "880abad453ed3ff7",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "\"ונדליזם חוקתי\": ראש ממשלת בריטניה מתכנן לבטל את בית הלורדים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568090#utm_source=RSS",
+  "summary": "אנדי ברנהאם מתכנן להחליף את הבית העליון של הפרלמנט הבריטי, שמונה כיום כמעט 800 חברים ומתבסס על מינויים לכל החיים, בסנאט נבחר שייצג את אזורי הממלכה &#8226; המתנגדים מזהירים כי המעבר לבית נבחר עלול להפוך את המוסד למפלגתי וליצור מאבקי כוח שיקשו על חקיקת חוקים",
+  "date": "2026-12-17T18:10:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "178e7238c5a4fd8b",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+  "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+  "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+  "date": "2026-12-17T18:10:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "a6028ffbc349a2f7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FCEL Stock Drops After CFO Declines To Reaffirm Fiscal 2027 Target For Positive Adjusted EBITDA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0w4dVp3RmFfVGNpcVoxQlNMd1h0VlBLMW9NN2pZWTlYUHU4VW5VMUljVXBlNnhRRlJSNkE0Y19PdTZLRmdJRHcyTHJLNU5RRXhsRFZuVzVyUlliMDI2MXhIdEtlS3VRdi1KTkxqbUxVSENNclVGdzRXUG9FbFR0ck15cGEtR0JxS19PYXBqZWtFX1FVUnBXVUNlTjlqWXlZcWg5YndsWTg5Zm5mRjdyWlV1aFQzNjVYbTZUZ180d3RERGYzMHh6cGc4YUN6azA1SHZ4bnV2UGwxTlQyYS1FVXJVZnJLcDdXMHZIcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0w4dVp3RmFfVGNpcVoxQlNMd1h0VlBLMW9NN2pZWTlYUHU4VW5VMUljVXBlNnhRRlJSNkE0Y19PdTZLRmdJRHcyTHJLNU5RRXhsRFZuVzVyUlliMDI2MXhIdEtlS3VRdi1KTkxqbUxVSENNclVGdzRXUG9FbFR0ck15cGEtR0JxS19PYXBqZWtFX1FVUnBXVUNlTjlqWXlZcWg5YndsWTg5Zm",
+  "date": "2026-12-17T18:07:28.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
+  "id": "a97bb8458b823ec2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Federal Home Loan Bank of Des Moines (0001325814) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000199/0001325814-26-000199-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-17 <b>AccNo:</b> 0001325814-26-000199 <b>Size:</b> 181 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-17T18:03:49.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
   "id": "0bbadfc0ac69023a",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -31,6 +152,17 @@
   "date": "2026-12-17T17:51:00.000Z",
   "fetched": "2026-12-17T18:03:39.978Z",
   "fromCloud": "2026-12-17T1803.json"
+ },
+ {
+  "id": "377a6950033ea60e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Latent View Analytics Names Sole Arbitrator in Decision Point Acquisition Dispute | EquityBulls - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fTEV1eUUwcVA1a05Qa1M0TEFJcW9SdVpjUXhTSVc5c2ZVYUM5ZVhwT1ZPVlhsb2N4aVFZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fTEV1eUUwcVA1a05Qa1M0TEFJcW9SdVpjUXhTSVc5c2ZVYUM5ZVhwT1ZPVlhsb2N4aVFZ?oc=5\" target=\"_blank\">Latent View Analytics Names Sole Arbitrator in Decision Point Acquisition Dispute | EquityBulls</a>&nbsp;&nbsp;<font color=\"#6f",
+  "date": "2026-12-17T17:49:16.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
  },
  {
   "id": "3c1a11c7e4dd41bf",
@@ -88,6 +220,17 @@
   "fromCloud": "2026-12-17T1803.json"
  },
  {
+  "id": "4bf2ebface1316b7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of KRAKacquisition Corp – BOATS:NTAQ - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU1oU00wa1cyRXNfbS04ZUlTVmh0Zkl5Ujk3eVJWOTBaQUw0c3BPWmR5bzJvQVJES0xKWEtkZmctOTM4eHRnaVhaUXYyNTdlMmV2bnVFMzNxeWxMWlF5Wk14VEtja3YtN293Rmd3NVJDU3BWckpyNnNabWVodDNMUE5tSVUtRWVPY1cw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU1oU00wa1cyRXNfbS04ZUlTVmh0Zkl5Ujk3eVJWOTBaQUw0c3BPWmR5bzJvQVJES0xKWEtkZmctOTM4eHRnaVhaUXYyNTdlMmV2bnVFMzNxeWxMWlF5Wk14VEtja3YtN293Rmd3NVJDU3BWckpyNnNabWVodDNMUE5tSVUtRWVPY1cw?oc=5\" target=\"_blank\">Free cash flow of K",
+  "date": "2026-12-17T17:31:44.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
   "id": "1523ee57417cbf41",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -119,6 +262,17 @@
   "date": "2026-12-17T17:26:00.000Z",
   "fetched": "2026-12-17T17:33:14.643Z",
   "fromCloud": "2026-12-17T1733.json"
+ },
+ {
+  "id": "8cfc1bcdfffc3745",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "HomeTrust Bank set to close on acquisition of Blue Ridge Bank on Jan. 1 - Financial Regulation News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMF9aT0w4NTcteHl1UmQ2cXd3aHdlTjlUQXo0cWFzVFZKU3ZDZWlwckh5akZXTmlJZFExVjVXb2RtRnZCRWdLN1FVR3RRUHk5N3N0ZUp6dWl0SG1SclYtRVQ4NjAyQUN0Y0NKVW5XQnpKUklYN0JGb0ZVNlNQX1RrRnpVQzJmdjdVb1lqcDljRk1OUDl1OVBCY1pkZHluNkYwX3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOMF9aT0w4NTcteHl1UmQ2cXd3aHdlTjlUQXo0cWFzVFZKU3ZDZWlwckh5akZXTmlJZFExVjVXb2RtRnZCRWdLN1FVR3RRUHk5N3N0ZUp6dWl0SG1SclYtRVQ4NjAyQUN0Y0NKVW5XQnpKUklYN0JGb0ZVNlNQX1RrRnpVQzJmdjdVb1lqcDljRk1OUDl1OVBCY1pkZHluNkYwX3c?oc=5\" targ",
+  "date": "2026-12-17T17:25:16.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
  },
  {
   "id": "37d6743d4824bb7f",
@@ -198,6 +352,17 @@
   "fromCloud": "2026-12-17T1733.json"
  },
  {
+  "id": "4dcd6813f90475bf",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk9IMmRMVFo0SmE4R1VvX0ladi1YLUdkX2hDQ3B1Y2dkc0hQMXdJR0hBc1g5MEQ5NlJrYWJXY1pGdVJWbS1VQzByT1VQSWFoejlaXzVPamJMbkRMczI2QjVTMC1tZUZwb1hTN3dPamxLVXJibjk3bVJWRDBMcnNtWFFTUGxCODJzY0Q1a3ZzZTVlU2pqSXJOa0dSbUhpc1R6VlhReThaWldJeXJiRjNuX3pXbEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk9IMmRMVFo0SmE4R1VvX0ladi1YLUdkX2hDQ3B1Y2dkc0hQMXdJR0hBc1g5MEQ5NlJrYWJXY1pGdVJWbS1VQzByT1VQSWFoejlaXzVPamJMbkRMczI2QjVTMC1tZUZwb1hTN3dPamxLVXJibjk3bVJWRDBMcnNtWFFTUGxCODJzY0Q1a3ZzZTVlU2pqSXJOa0dSbUhpc1R6VlhReThaWldJeX",
+  "date": "2026-12-17T17:17:53.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
   "id": "d292338c829b9445",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -242,6 +407,17 @@
   "fromCloud": "2026-12-17T1733.json"
  },
  {
+  "id": "5a920970822df0b6",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+  "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+  "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+  "date": "2026-12-17T17:08:07.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
   "id": "a824443606f2db69",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -284,6 +460,17 @@
   "date": "2026-12-17T17:00:38.000Z",
   "fetched": "2026-12-17T17:03:19.918Z",
   "fromCloud": "2026-12-17T1703.json"
+ },
+ {
+  "id": "e3ba3d9715d0f9f0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Year in Review: Williams' acquisition of Momentum Midstream was a Deal of the Week - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDRHUW9vNV9NRmtWOUtINmVYNjhKQmFzMTBfYmtUXzJyX2lvOU5Tem5WOE9pYVdBS04ydG5DbXhjT240aWNHdGpHMkFwNERTT082ZGZweVV6RzJNczR0VkJfb3M2YkdCb2NkbHlCWGF0dVI5ODdlWnQ3alg1RmhrTDl1YjVMVnppZUZwblFnUWphMkx0UmsxdDhyaGRIMTJTdGlOT0hyYw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDRHUW9vNV9NRmtWOUtINmVYNjhKQmFzMTBfYmtUXzJyX2lvOU5Tem5WOE9pYVdBS04ydG5DbXhjT240aWNHdGpHMkFwNERTT082ZGZweVV6RzJNczR0VkJfb3M2YkdCb2NkbHlCWGF0dVI5ODdlWnQ3alg1RmhrTDl1YjVMVnppZUZwblFnUWphMkx0UmsxdDhyaGRIMTJTdGlOT0hyYw?oc=",
+  "date": "2026-12-17T17:00:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
  },
  {
   "id": "130868824acb1c66",
@@ -385,6 +572,17 @@
   "fromCloud": "2026-12-17T1703.json"
  },
  {
+  "id": "52b927cb4508c2ed",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "EEF - calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QUjF2eFhlNkVrUmE1OGRiZnV3LUMtTGk5ZHR1UWUzeVcwZ0REX0FHVmNHUHV0ZFFOcENXWG9abDg3dHBvRXA1ZDlFR0dQQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QUjF2eFhlNkVrUmE1OGRiZnV3LUMtTGk5ZHR1UWUzeVcwZ0REX0FHVmNHUHV0ZFFOcENXWG9abDg3dHBvRXA1ZDlFR0dQQQ?oc=5\" target=\"_blank\">EEF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
+  "date": "2026-12-17T16:39:01.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
+ },
+ {
   "id": "e92836bbd3e70ab6",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -416,6 +614,17 @@
   "date": "2026-12-17T16:33:54.000Z",
   "fetched": "2026-12-17T17:03:19.918Z",
   "fromCloud": "2026-12-17T1703.json"
+ },
+ {
+  "id": "e45972194b059942",
+  "source": "Globes English",
+  "group": "israel-press",
+  "title": "Elbit Systems CEO: German missile deal is just the beginning",
+  "link": "https://en.globes.co.il/en/article-1001568070#utm_source=RSS",
+  "summary": "After the signing of Israel's largest ever export contract, Bezhalel Machlis told \"Globes\": I expect we&rsquo;ll see more deals like this, including from outside Europe. Elbit can provide a complete solution.",
+  "date": "2026-12-17T16:31:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
  },
  {
   "id": "3d878f8a72179c61",
@@ -1428,6 +1637,17 @@
   "date": "2026-12-17T14:41:17.000Z",
   "fetched": "2026-12-17T15:03:21.356Z",
   "fromCloud": "2026-12-17T1503.json"
+ },
+ {
+  "id": "9775ddf2e52f9f19",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פאלו אלטו מתכננת לרכוש את Clutch Security בכ-400 מיליון דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSkZjOGItc0JyTlRmTXJGSmlMTTRVS1pHX0ZESFh2M2RPeVF6clVITkpxZHdGR3NHTFI0YVNFSjlhMDZtR2Q2bVJMYmFPb1lKVUVvWmZJV0lPYjRvNVZyRWlMVGxRY19S?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSkZjOGItc0JyTlRmTXJGSmlMTTRVS1pHX0ZESFh2M2RPeVF6clVITkpxZHdGR3NHTFI0YVNFSjlhMDZtR2Q2bVJMYmFPb1lKVUVvWmZJV0lPYjRvNVZyRWlMVGxRY19S?oc=5\" target=\"_blank\">פאלו אלטו מתכננת לרכוש את Clutch Security בכ-400 מיליון דולר</a>&nb",
+  "date": "2026-12-17T14:39:00.000Z",
+  "fetched": "2026-12-17T18:33:12.007Z",
+  "fromCloud": "2026-12-17T1833.json"
  },
  {
   "id": "0101e5377be0404f",
