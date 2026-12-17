@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 564,
+  "ok": 568,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 439
+  "blocked": 442
  },
  "en.globes.co.il": {
-  "ok": 98,
+  "ok": 99,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 565,
-  "blocked": 184
+  "blocked": 187
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 554
+  "blocked": 557
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,26 +33,26 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 224
+  "blocked": 229
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 71,
+  "ok": 74,
   "blocked": 91
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 296
+  "blocked": 300
  },
  "ecb.europa.eu": {
   "ok": 8,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 118,
+  "ok": 120,
   "blocked": 1
  },
  "securityweek.com": {
@@ -61,11 +61,11 @@
  },
  "ice.co.il": {
   "ok": 29,
-  "blocked": 14
+  "blocked": 15
  },
  "datacenterdynamics.com": {
-  "ok": 54,
-  "blocked": 121
+  "ok": 59,
+  "blocked": 122
  },
  "funder.co.il": {
   "ok": 0,
@@ -85,7 +85,7 @@
  },
  "bloomberg.com": {
   "ok": 1,
-  "blocked": 14
+  "blocked": 15
  },
  "fortworthinc.com": {
   "ok": 0,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 31,
+  "ok": 32,
   "blocked": 2
  },
  "visionmonday.com": {
@@ -128,11 +128,11 @@
   "blocked": 0
  },
  "ttnews.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "cfo.com": {
-  "ok": 10,
+  "ok": 11,
   "blocked": 0
  },
  "cfodive.com": {
@@ -513,7 +513,7 @@
  },
  "ladaat.co": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "businessmodelanalyst.com": {
   "ok": 1,
@@ -997,7 +997,7 @@
  },
  "ffnews.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "passportnews.co.il": {
   "ok": 0,
@@ -1212,6 +1212,14 @@
   "blocked": 1
  },
  "endpoints.news": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "bankingdive.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "ecolab.com": {
   "ok": 0,
   "blocked": 1
  }
