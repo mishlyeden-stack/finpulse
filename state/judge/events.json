@@ -1,61 +1,5 @@
 [
  {
-  "key": "Snowflake / CFO חדש + העלאת תחזית + התחייבות Azure / דצמבר 2026",
-  "level": "learn",
-  "first": 1796308640549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ממשלות וענקיות טק / האצת מעבר להצפנה פוסט-קוונטית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / תעריף חשמל עולה 2.17% / ינואר 2027",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מג'סטיק לאבס / עדכון צבר הזמנות + יתרון תחרותי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / תביעה ייצוגית נגד 4 בנקים על ריבית עו'ש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוקראינה ובעלות ברית / הגבלות סטארלינק / חיפוש חלופות תקשורת לוויינית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה'ב / עיכובים חמורים בייצור פגזי טנק 120מ'מ / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796308640550,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "SAIC / מינוי CFO לשעבר ממארינס / ביטחון / דצמבר 2026",
-  "level": "learn",
-  "first": 1796308682757,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "JPMorgan / מינוי CFO חדש Bregje De Best / דצמבר 2026",
   "level": "learn",
   "first": 1796530142549,
@@ -3398,6 +3342,13 @@
   "key": "ICL / חוזה אשלג סין / סיכון שילוח ים סוף / דצמבר 2026",
   "level": "yellow",
   "first": 1797516546096,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ביזפורטל / עלות גיוס אג״ח בבורסה מול הלוואה בנקאית / דצמבר 2026",
+  "level": "learn",
+  "first": 1797518581031,
   "sentLive": false,
   "candidate": true
  }

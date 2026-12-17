@@ -1,18 +1,18 @@
 {
  "globes.co.il": {
-  "ok": 572,
+  "ok": 573,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 445
+  "blocked": 447
  },
  "en.globes.co.il": {
   "ok": 104,
   "blocked": 0
  },
  "bizportal.co.il": {
-  "ok": 565,
+  "ok": 566,
   "blocked": 196
  },
  "news.google.com": {
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 303
+  "blocked": 304
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 124
+  "blocked": 125
  },
  "funder.co.il": {
   "ok": 0,
