@@ -1,5 +1,82 @@
 [
  {
+  "id": "9a033169a4cdcb33",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BA Credit Card Funding, LLC (0001370238) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1370238/000092963826004754/0000929638-26-004754-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000929638-26-004754 <b>Size:</b> 603 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-18T19:28:13.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "214a5be3ea887ed8",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BA Credit Card Trust (0001128250) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1128250/000092963826004754/0000929638-26-004754-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000929638-26-004754 <b>Size:</b> 603 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-18T19:28:13.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "72f2c860a1e1d980",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BA Master Credit Card Trust II (0000936988) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/936988/000092963826004754/0000929638-26-004754-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000929638-26-004754 <b>Size:</b> 603 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-18T19:28:13.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "eaafe0c0e6217c73",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Fortress Net Lease REIT (0001966394) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1966394/000119312526503037/0001193125-26-503037-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001193125-26-503037 <b>Size:</b> 316 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-18T19:26:51.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "eec8da7a0cbace5f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Power Funding Expands Credit Facilities, Names Kyle Allen CFO and COO - citybiz",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPelBwVUNZX1VvbDJpM2ZEeDlHU0x2c3I2Z3RHd0ZxYVZYOUlGcXJFcWVLZXQ5MjZmX2tWRUxJZnJYSzJPVlBZR3VtOGhIV1hCYVRfWkJuTk85NHVTMkI3cEdKNURvc0RSTEJHQmxjNXdNQ09zX3JQYkJMeTFBRmd3LXZMSk9qb0JOOHVnYTdvRkdUVnhBMk1ZTW53UXhkaUo0ZElCYVN1OXRadEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPelBwVUNZX1VvbDJpM2ZEeDlHU0x2c3I2Z3RHd0ZxYVZYOUlGcXJFcWVLZXQ5MjZmX2tWRUxJZnJYSzJPVlBZR3VtOGhIV1hCYVRfWkJuTk85NHVTMkI3cEdKNURvc0RSTEJHQmxjNXdNQ09zX3JQYkJMeTFBRmd3LXZMSk9qb0JOOHVnYTdvRkdUVnhBMk1ZTW53UXhkaUo0ZElCYVN1OXRadE",
+  "date": "2026-12-18T19:07:41.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "e9e3cc97d36aac73",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Trinseo pivots from seller to buyer in Americas Styrenics deal - Plastics News",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zOHFFSWhPaVhDUFAwQTBJNHZqTnZmVEJQRTJ3S0RkVnJ0d3RIbjM2bXFoM1FjemxDby1sUU1rRHR1dGl2UDhFc3dmcVV2RzctcWlPMERyWE1kT01SYXNkNjh6STR6amllTkhiOGpwOVg3U0locGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0zOHFFSWhPaVhDUFAwQTBJNHZqTnZmVEJQRTJ3S0RkVnJ0d3RIbjM2bXFoM1FjemxDby1sUU1rRHR1dGl2UDhFc3dmcVV2RzctcWlPMERyWE1kT01SYXNkNjh6STR6amllTkhiOGpwOVg3U0locGc?oc=5\" target=\"_blank\">Trinseo pivots from seller to buyer in Americas ",
+  "date": "2026-12-18T19:06:00.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
+  "id": "578d2bc5f8c94ff2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EigenQ Says Martin Zinny Will Continue as CFO After Closing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaURtaUdoZC1fU21yWWhHbHJKXzNxMHU3TnhRT3U2NjlFOFhEYVc5bXduSnBDd3h2SEpzTlpRVGg2dVY0MnM2Nks1UDhLVVBhS25MNHlNMk9DallfZldTSXRLdzdMMklRdzZWTmxNcjZ0NGdYeGlDa19nR3lhc19sb2Vlck1lMVZfdVM5MVBBaFczQTYxanJOTHZibmxOS3l3d3JENVk4Y0o0bnVTbGVNdi00VUZJMHBGRnlBV0pB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNaURtaUdoZC1fU21yWWhHbHJKXzNxMHU3TnhRT3U2NjlFOFhEYVc5bXduSnBDd3h2SEpzTlpRVGg2dVY0MnM2Nks1UDhLVVBhS25MNHlNMk9DallfZldTSXRLdzdMMklRdzZWTmxNcjZ0NGdYeGlDa19nR3lhc19sb2Vlck1lMVZfdVM5MVBBaFczQTYxanJOTHZibmxOS3l3d3JENVk4Y0o0bn",
+  "date": "2026-12-18T19:02:00.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
   "id": "0f827b48cdbafc38",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -22,6 +99,17 @@
   "fromCloud": "2026-12-18T1903.json"
  },
  {
+  "id": "9ddff74fff51f067",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Ukraine’s ambassador to UK resigns from high-profile post",
+  "link": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+  "summary": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+  "date": "2026-12-18T18:46:25.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
+ },
+ {
   "id": "3eadf08eba8104ec",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -31,6 +119,17 @@
   "date": "2026-12-18T18:45:00.000Z",
   "fetched": "2026-12-18T19:03:36.753Z",
   "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "ec359c6d0b525d94",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Heico's $1.2 billion acquisition spree adds to aerospace, defense portfolio - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUoxWTFOa3V6M2ZSNTcyUUk4U3duNHp4eW5RQ1hrNWt5R2FKazNjc3ZkRXJrTUI3aWl6RkJ0NlMwX3RjMkVPVW50Z0xUN2pUZlF3c1hqYk0wTkZCelFsaURabXcxdHA0VVBBVWtNSEFQYmpfbU5Ob09DbnVJRzRMYU9LVXFhcXhaclFOTEpFN1JGazVRSzVULQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUoxWTFOa3V6M2ZSNTcyUUk4U3duNHp4eW5RQ1hrNWt5R2FKazNjc3ZkRXJrTUI3aWl6RkJ0NlMwX3RjMkVPVW50Z0xUN2pUZlF3c1hqYk0wTkZCelFsaURabXcxdHA0VVBBVWtNSEFQYmpfbU5Ob09DbnVJRzRMYU9LVXFhcXhaclFOTEpFN1JGazVRSzVULQ?oc=5\" target=\"_blank\">H",
+  "date": "2026-12-18T18:45:00.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
  },
  {
   "id": "b7ea23d80aaf57e5",
@@ -75,6 +174,17 @@
   "date": "2026-12-18T18:34:38.000Z",
   "fetched": "2026-12-18T19:03:36.753Z",
   "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "ff493c7894459766",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of PIMCO New York Municipal Income Fund II – NASDAQ:XPNIX - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2IxWWU2UzYyNDh4Vko2WUtmdXpvclZFcEg2T1k4N3h6T0Zzd3RaUUplczdJeVRHX2N5ektDUEdnSkJRVmZ5TlVmR3ViS1MyR2tvTFZGUEY0dUt1OEJzSmNsd2dMRWtJRWl6b0JQMWtJMTdadlV3ZDB6UHZuazlHWGZDaVFWQ05ERlBUWWtvNE9YR1RGeUNnZ2tmeVZEcW9nS2otUy0yeC1JRGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2IxWWU2UzYyNDh4Vko2WUtmdXpvclZFcEg2T1k4N3h6T0Zzd3RaUUplczdJeVRHX2N5ektDUEdnSkJRVmZ5TlVmR3ViS1MyR2tvTFZGUEY0dUt1OEJzSmNsd2dMRWtJRWl6b0JQMWtJMTdadlV3ZDB6UHZuazlHWGZDaVFWQ05ERlBUWWtvNE9YR1RGeUNnZ2tmeVZEcW9nS2otUy0yeC1JRG",
+  "date": "2026-12-18T18:18:29.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
  },
  {
   "id": "a72621987d9e1f38",
@@ -713,6 +823,17 @@
   "date": "2026-12-18T16:00:15.000Z",
   "fetched": "2026-12-18T17:33:15.353Z",
   "fromCloud": "2026-12-18T1733.json"
+ },
+ {
+  "id": "89b1ee40808dadfc",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "The twisted victory of globalisation",
+  "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+  "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+  "date": "2026-12-18T16:00:09.000Z",
+  "fetched": "2026-12-18T19:33:39.464Z",
+  "fromCloud": "2026-12-18T1933.json"
  },
  {
   "id": "b0cef1e9a9ee3efb",
@@ -7511,159 +7632,5 @@
   "date": "2026-12-17T19:34:58.000Z",
   "fetched": "2026-12-17T20:03:12.310Z",
   "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "972ec965dd6288a5",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "אנבידיה במכפיל 8: מה השוק רואה שהמשקיעים מפספסים? - הסוכנים - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjRrRFFCWFFKUEx3eUFUbkRYZ2JLSE9raUlKRi0zZ0x4TjN3ckRjQXdxS0hKTTlGV2t2Z0tmSU9TX3pNUjdDSTU1LW5hV1VjdElIUFhCSEs1YXlXS212N3FuVHJiRzRHcTlxLTZXVUZjYmh0d3lEVnlBQXRwUkFmaWVESEVUbjdnQjU2alZlb2lUM1VDRkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjRrRFFCWFFKUEx3eUFUbkRYZ2JLSE9raUlKRi0zZ0x4TjN3ckRjQXdxS0hKTTlGV2t2Z0tmSU9TX3pNUjdDSTU1LW5hV1VjdElIUFhCSEs1YXlXS212N3FuVHJiRzRHcTlxLTZXVUZjYmh0d3lEVnlBQXRwUkFmaWVESEVUbjdnQjU2alZlb2lUM1VDRkE?oc=5\" target=\"_blank\">אנבי",
-  "date": "2026-12-17T19:31:00.000Z",
-  "fetched": "2026-12-17T21:33:11.718Z",
-  "fromCloud": "2026-12-17T2133.json"
- },
- {
-  "id": "1f0971c58b5bc83f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Velocity Financial Completes Acquisition of Toorak’s Operating Platform From KKR-Backed Funds - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1BoZ3U5SHVuS1pHVnM2c2VVSlNpQUVtcTdaZVVTZG5sNFo5aWRhQjhkdWdsNzhsbW9yRzQ4V0RIMmpXQzNMaGloV01OY1VXOFFobFNrQzBkNU1yTzNRNjVHWUYzLXU3bjlNV2NxYnhGMGVUZHNOcEs0Q2dJVzZVc1J5dTE4MXlOZlEtNjdCNThfNlJtWjFfOU1yZldrOGF2SThsQXEza0VOV3F6R3dyNURjcFl4cnBGMTM2ekp2VFNpcVdIMjdyNlpBbw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1BoZ3U5SHVuS1pHVnM2c2VVSlNpQUVtcTdaZVVTZG5sNFo5aWRhQjhkdWdsNzhsbW9yRzQ4V0RIMmpXQzNMaGloV01OY1VXOFFobFNrQzBkNU1yTzNRNjVHWUYzLXU3bjlNV2NxYnhGMGVUZHNOcEs0Q2dJVzZVc1J5dTE4MXlOZlEtNjdCNThfNlJtWjFfOU1yZldrOGF2SThsQXEza0VOV3",
-  "date": "2026-12-17T19:30:07.000Z",
-  "fetched": "2026-12-17T19:33:13.147Z",
-  "fromCloud": "2026-12-17T1933.json"
- },
- {
-  "id": "6494b93c769e98f9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Sysco completes Restaurant Depot acquisition after FTC investigation ends in deadlock - SeafoodSource",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG1MbFJpZVY4UE10R1YtYUhkcHlqajJhaW9vcU9mcHFCdVR3U0c0S0laMjNPTDIwd1M2Y29OeU9TOWtJbS1PdFY3VmxNNUtIN0R0RUFnWlZ5S05wNlJiUkVyTk5zcGJjVHRDUnJNZHpRdWdqYXVCQlRNWnd0ZmJvOXphLWlvajRQVGN4bHByYmxHQm1HUkZPSHlMb3c1SllUcko5c1BTQ1dKV0dhemZrMEE1b2hreE1mY09HQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG1MbFJpZVY4UE10R1YtYUhkcHlqajJhaW9vcU9mcHFCdVR3U0c0S0laMjNPTDIwd1M2Y29OeU9TOWtJbS1PdFY3VmxNNUtIN0R0RUFnWlZ5S05wNlJiUkVyTk5zcGJjVHRDUnJNZHpRdWdqYXVCQlRNWnd0ZmJvOXphLWlvajRQVGN4bHByYmxHQm1HUkZPSHlMb3c1SllUcko5c1BTQ1dKV0",
-  "date": "2026-12-17T19:29:16.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "d021207e5d81c37c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Couche-Tard closes on acquisition of Irving Oil’s retail fuel and cardlock assets in Canada - CSP Daily News",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGtBYWx6WDN2T3pBTHBxeUZSemRaWjREVE9YcWhLcnBBeVZKX0xRQzBYaHhHUUFyZUZ6bTE0ZjZOaFM5RjlKVl9ic1RBUHk4c2Y2V0dNQWJFTTg0S2dUNHhCeUFySUdVSWk1Wnd6ZUxpY3VKY3pnVWdNbkNqYmo1OGg2d3FidWNpTlN5RDJWQU5jYUZZVUNoUVVvdHBxZzV1WjA3SGpjVVhkenp5RE1LZnFPRngzeXNzd3ZHTQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGtBYWx6WDN2T3pBTHBxeUZSemRaWjREVE9YcWhLcnBBeVZKX0xRQzBYaHhHUUFyZUZ6bTE0ZjZOaFM5RjlKVl9ic1RBUHk4c2Y2V0dNQWJFTTg0S2dUNHhCeUFySUdVSWk1Wnd6ZUxpY3VKY3pnVWdNbkNqYmo1OGg2d3FidWNpTlN5RDJWQU5jYUZZVUNoUVVvdHBxZzV1WjA3SGpjVVhken",
-  "date": "2026-12-17T19:28:37.000Z",
-  "fetched": "2026-12-17T19:33:13.147Z",
-  "fromCloud": "2026-12-17T1933.json"
- },
- {
-  "id": "bd3b576438d97b1c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "פורמולה מגבילה את שכר המנהלים חוץ מאחד - למה גיא ברנשטיין שווה 30 מיליון דולר בשנה? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95SEpGbEc2M2hkNHpnLWxzMkp1bzMxRDRsd2JaZkYzclE0Wm5EWHRiQ0NnSU80THVzT0FzeEh0OFNQN3hyeTZ2RE04SmVydUhIamNNLXhCVmZ0ekxNMnU1OHpBMm50eTQ1YzRwMGpISDY?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE95SEpGbEc2M2hkNHpnLWxzMkp1bzMxRDRsd2JaZkYzclE0Wm5EWHRiQ0NnSU80THVzT0FzeEh0OFNQN3hyeTZ2RE04SmVydUhIamNNLXhCVmZ0ekxNMnU1OHpBMm50eTQ1YzRwMGpISDY?oc=5\" target=\"_blank\">פורמולה מגבילה את שכר המנהלים חוץ מאחד - למה גיא ברנשטיי",
-  "date": "2026-12-17T19:28:00.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "b1e5bf61914f5ce0",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "סיטי משדרגת את דולר ג'נרל לקנייה וצופה אפסייד של כ־20% - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNUxuYWItX1JGV1VwZHhJMm51ME5xRmcya3BFWWpOX0g5U2NidW9YdFpTM1p6Zm55Q3NuMkVGTDJMRThDVWlnUl9vTENWWWRGZXlZbjlNOUVUZXBZYXM2YUxlV1JDa2I2OUMzQ1VEeWQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNUxuYWItX1JGV1VwZHhJMm51ME5xRmcya3BFWWpOX0g5U2NidW9YdFpTM1p6Zm55Q3NuMkVGTDJMRThDVWlnUl9vTENWWWRGZXlZbjlNOUVUZXBZYXM2YUxlV1JDa2I2OUMzQ1VEeWQ?oc=5\" target=\"_blank\">סיטי משדרגת את דולר ג'נרל לקנייה וצופה אפסייד של כ־20%</",
-  "date": "2026-12-17T19:27:00.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "4117abe695d7f97b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Accenture (ACN) Completes Tokyo Cybersecurity Acquisition - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cE",
-  "date": "2026-12-17T19:22:39.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "5c7150e1a8452620",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "RxActuator Expands Wearable Mini-Infuser® Into Equine Care, Marks Progress Since Acquisition - Milwaukee Journal Sentinel",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejdNWmNBdkJoWXhRVGM0Q2RpTXNsVUFsUUZlY1hTeEVVSU5NSUpIZElvcUdkUDJfVWNnblFkVm9kTjdCWFppek1SdFdEN3J0R0tUN3F1UGR3cnZXaWdIVWdfUUtxZFRMaDNFcjZQTHJ3XzkyWU5PY1BaVnlGa2NjVVMtU1ZxS3Njc0JiMmNQUng1N19GR3Q0T2tzRlFmSEY5REhNa0otVTR3bURqcG5aWEdSUXF5RVlieTRrMkpCbWhMUDRPTkR2Q2s1dzA2ZWpBZTBWaTR5YzB3R0E?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejdNWmNBdkJoWXhRVGM0Q2RpTXNsVUFsUUZlY1hTeEVVSU5NSUpIZElvcUdkUDJfVWNnblFkVm9kTjdCWFppek1SdFdEN3J0R0tUN3F1UGR3cnZXaWdIVWdfUUtxZFRMaDNFcjZQTHJ3XzkyWU5PY1BaVnlGa2NjVVMtU1ZxS3Njc0JiMmNQUng1N19GR3Q0T2tzRlFmSEY5REhNa0otVTR3bU",
-  "date": "2026-12-17T19:22:29.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "38935052260f7c2e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Air Force Space Acquisition and Integration Leadership visits Vandenberg SFB [Image 5 of 5] - DVIDS",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3N5eUhodWJpWnJiRVBnSGhhRkkxQkxRdVZyczNnMFZ2RWdRV21EN0VLaHZWRUN1encwSDJaMElidTR1Q0pBZWRCakUtWkRWWmprSkdoOVR4Tm9tb0R2ejZYdm54S1Y3MjJERWxqU2ZqTG9kRXg1MzNkei1ybm9ZbkZDaGJ1SUl6YUlmSE9QZ2pDd3gxTkZZRmNtRFJYX0gxOHczTzdCajlINDVmNl90dWY3ZGk0QmM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3N5eUhodWJpWnJiRVBnSGhhRkkxQkxRdVZyczNnMFZ2RWdRV21EN0VLaHZWRUN1encwSDJaMElidTR1Q0pBZWRCakUtWkRWWmprSkdoOVR4Tm9tb0R2ejZYdm54S1Y3MjJERWxqU2ZqTG9kRXg1MzNkei1ybm9ZbkZDaGJ1SUl6YUlmSE9QZ2pDd3gxTkZZRmNtRFJYX0gxOHczTzdCajlIND",
-  "date": "2026-12-17T19:10:00.000Z",
-  "fetched": "2026-12-18T02:03:15.810Z",
-  "fromCloud": "2026-12-18T0203.json"
- },
- {
-  "id": "6b3f40201bc0838d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Mayer Brown Advises Banco Santander SA in the acquisition finance for the acquisition of Banmedicas Chilean and Colombian Operations | News - Mayer Brown",
-  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUTBidm03dlREZHhabFB4WWFlOEZWbHRQNkZDU0NOSFh5SklFbUVZM0RDQ3h5SU5OcVdfX0kyeFI2UERzSUdWOUpHaEpURHA0MXVWdllsOUVCMGJQU3A5YXExVHNJdjM2cWdZWkVvRlBoRUloUFVITjBBZEhUWDg5ZzFwVURqZzlFN0xfclU5RWVsdUJCZzlwZURWZVNBVHVETlgyRkxYb3I2TDk3M3U4dXlxLVBidzRyaERHdHlPNE54VUdNUmx0d1FmQ09sVGtZXzFpaXNTZzhrMW5rYjZBT2Vha2tIbHJUcDM4SXRrQ29vanpxOUV2ekkyVG81UnZiR1E?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxQUTBidm03dlREZHhabFB4WWFlOEZWbHRQNkZDU0NOSFh5SklFbUVZM0RDQ3h5SU5OcVdfX0kyeFI2UERzSUdWOUpHaEpURHA0MXVWdllsOUVCMGJQU3A5YXExVHNJdjM2cWdZWkVvRlBoRUloUFVITjBBZEhUWDg5ZzFwVURqZzlFN0xfclU5RWVsdUJCZzlwZURWZVNBVHVETlgyRkxYb3I2TD",
-  "date": "2026-12-17T19:09:08.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "1c9ec9ef81f2fbd4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "JLL arranges acquisition financing for Fairfield Plaza in Cypress, Texas - JLL",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFNQZG5aeVo5eTYtLWxzc1lPZWVienJhdkdwcldRcVpHRjN2cmxRX2JrUGVwNzZ4QzNYZ0pSZXR5N1ZJVnFFVEl2aklsU0hoMGVFOF9Hd3E5Z205aHljbVN2Y0tLci1LRWdfb2hvNHM5bFA1MzBwUXpFX2RKbEplSlJOVEdVYmtGWDJOaGRLSkNtQkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFNQZG5aeVo5eTYtLWxzc1lPZWVienJhdkdwcldRcVpHRjN2cmxRX2JrUGVwNzZ4QzNYZ0pSZXR5N1ZJVnFFVEl2aklsU0hoMGVFOF9Hd3E5Z205aHljbVN2Y0tLci1LRWdfb2hvNHM5bFA1MzBwUXpFX2RKbEplSlJOVEdVYmtGWDJOaGRLSkNtQkE?oc=5\" target=\"_blank\">JLL arra",
-  "date": "2026-12-17T19:09:06.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "b000597b262fa480",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "האוצר מאריך את העלאת דמי הביטוח הלאומי: עד 123 שקל בחודש - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xX3Jvbm03em9DLTNncUNpNnc5MzItamlmdWVTN0YtaTEwYTA2VU1WN1RDZzg2bVBTdlU5Vl9XNFRxUFhSNW1vb0ZlTHVGWUZSYmVYRHA5Wlh1SUVGdlZsdmVFYU53WXI0S1Rld1M1a2pJZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5xX3Jvbm03em9DLTNncUNpNnc5MzItamlmdWVTN0YtaTEwYTA2VU1WN1RDZzg2bVBTdlU5Vl9XNFRxUFhSNW1vb0ZlTHVGWUZSYmVYRHA5Wlh1SUVGdlZsdmVFYU53WXI0S1Rld1M1a2pJZw?oc=5\" target=\"_blank\">האוצר מאריך את העלאת דמי הביטוח הלאומי: עד 123 שקל בח",
-  "date": "2026-12-17T19:09:00.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "f8cbe73f776757fe",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Sterling Digital Plc – FWB:9IW - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUk5JSG9iT1FOYmRMbjBOaW5NaWtFUERaQ1BsbGtpRHc3ai1tRmx3dEhFdllVNC01SUJydTlzUUV0X1phcWwwdGhUT3FsS210OElDQ0pQaFlZYlY4RlU2VlFyc2NUZ2YzeTNfRDZTa2wzY1gwOWo4bnBrNWpIVVBkTndtVFdvbzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPUk5JSG9iT1FOYmRMbjBOaW5NaWtFUERaQ1BsbGtpRHc3ai1tRmx3dEhFdllVNC01SUJydTlzUUV0X1phcWwwdGhUT3FsS210OElDQ0pQaFlZYlY4RlU2VlFyc2NUZ2YzeTNfRDZTa2wzY1gwOWo4bnBrNWpIVVBkTndtVFdvbzA?oc=5\" target=\"_blank\">Free cash flow of Sterli",
-  "date": "2026-12-17T19:08:54.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "c92e4654bd97d6e3",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הפרסומת האהובה של השבוע: ביטוח 9 עם אודי כגן והאבא חובב המבצעים",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568038#utm_source=RSS",
-  "summary": "הזכורה מבין הפרסומות השבוע היא \"מחלקים בפעם השלישית מניות מתנה\" של בנק הפועלים, שירדה מהאוויר כבר לפני שבועיים, כך עולה מדירוג הפרסומות הזכורות והאהובות של גלובס וגיאוקרטוגרפיה",
-  "date": "2026-12-17T19:05:00.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
  }
 ]
