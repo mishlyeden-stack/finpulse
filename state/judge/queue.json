@@ -44,6 +44,83 @@
   "fromCloud": "2026-12-18T0503.json"
  },
  {
+  "id": "7e016ea36be67202",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "\"אין לביבות למכחישי שואה\": סילקה סטרימר אנטישמי ושברה שיאי הכנסות",
+  "link": "https://www.ynet.co.il/economy/article/s1bhkszbml",
+  "summary": "יוצר התוכן ניק פואנטס ניסה להזמין שולחן בשם בדוי במסעדה בשיקגו שבבעלות נכד לניצולת שואה, וסולק מהמקום. תומכיו הציפו את העסק בביקורות שליליות, פרצו למערכת ההזמנות ושלחו הודעות גזעניות לכ-500 לקוחות. אלא שתושבי העיר החליטו להצביע בארנק: המסעדה מלאה, ההכנסות זינקו והמלצרים מקבלים טי",
+  "date": "2026-12-18T05:00:49.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "12d1865e440c7adf",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "לקנות, למכור או לחכות? המלצות המומחים אחרי העליות חדות בוול סטריט",
+  "link": "https://www.ynet.co.il/economy/article/bjj6vmzw7x",
+  "summary": "אחרי חודשיים אכזריים לתעשיית ה-AI במסחר, יומיים של זינוקים במניות השבבים החזירו את נאסד\"ק ודאו ג'ונס לטריטוריה חיובית, ואת המשקיעים לדילמה: המומחים האופטימיים אומרים שהתמחורים נהיו אטרקטיביים, בעוד הספקנים מזהירים שעייפות הבינה המלאכותית עדיין מוטמעת בפסיכולוגיית המשקיעים, ושמעל ",
+  "date": "2026-12-18T05:00:37.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "8e86c1f6f26011a6",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "France set to adopt budget after Lecornu proposes more generous pensions",
+  "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+  "summary": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
+  "date": "2026-12-18T05:00:31.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "c25db6926cfc55e9",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "The fragmenting world order",
+  "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
+  "summary": "Global institutions are coming apart in the G2 age",
+  "date": "2026-12-18T05:00:23.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "b911524ccb41ef1a",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+  "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+  "summary": "There is an ideological contest over the technology that threatens to hobble international co-operation",
+  "date": "2026-12-18T05:00:23.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "0113951019cd7d6c",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Young people’s mental health is improving — why?",
+  "link": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+  "summary": "There are many theories but few are a neat fit for the evidence",
+  "date": "2026-12-18T05:00:22.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "687ffb2f7c4e9014",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US retail investors’ exposure to AI stocks grows to more than a third",
+  "link": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+  "summary": "Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
+  "date": "2026-12-18T05:00:13.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
   "id": "1c89614fb21094b3",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -97,6 +174,28 @@
   "date": "2026-12-18T05:00:00.000Z",
   "fetched": "2026-12-18T05:03:16.339Z",
   "fromCloud": "2026-12-18T0503.json"
+ },
+ {
+  "id": "1e64683c1bf72820",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "מישהו צריך להשגיח על ה-AI – ומוכנים לשלם לו הרבה כסף - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtelhXekx2OGxKVGt5MFdmWEdMNk84alI5QzV5OTdaY1NXRk5EVHh4QWdDQTZvS1Q2UTgxVU5aQU1KVkpTRzV3azN1N1h4SGt1OTBnR3hxQ2c5X2g1WXRTWUQtZ19jdlFrMTl4UA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBtelhXekx2OGxKVGt5MFdmWEdMNk84alI5QzV5OTdaY1NXRk5EVHh4QWdDQTZvS1Q2UTgxVU5aQU1KVkpTRzV3azN1N1h4SGt1OTBnR3hxQ2c5X2g1WXRTWUQtZ19jdlFrMTl4UA?oc=5\" target=\"_blank\">מישהו צריך להשגיח על ה-AI – ומוכנים לשלם לו הרבה כסף</a>&nbsp",
+  "date": "2026-12-18T05:00:00.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
+ },
+ {
+  "id": "5356a1d59f6d5e8f",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Asian stocks post modest gains after big Wall Street jump",
+  "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+  "summary": "Futures point to Nasdaq 100 moderating after best one-day performance in almost a month",
+  "date": "2026-12-18T04:51:37.000Z",
+  "fetched": "2026-12-18T05:33:15.723Z",
+  "fromCloud": "2026-12-18T0533.json"
  },
  {
   "id": "5fa0ce45e8b0d6b4",
