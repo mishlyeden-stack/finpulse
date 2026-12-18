@@ -352,6 +352,17 @@
   "fromCloud": "2026-12-18T0803.json"
  },
  {
+  "id": "d3613fefc85b8d5a",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "FAIR - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03d1dkLU1KaFM0b0QtN3hteDNkNHdqbWhyQ2lyNXFJNWlUb0x5dlA3MVdTOEFOSFYyUWFqT2lBeEZnYzJjX3VOOXpyYTFqUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE03d1dkLU1KaFM0b0QtN3hteDNkNHdqbWhyQ2lyNXFJNWlUb0x5dlA3MVdTOEFOSFYyUWFqT2lBeEZnYzJjX3VOOXpyYTFqUQ?oc=5\" target=\"_blank\">FAIR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">כלכליסט</font>",
+  "date": "2026-12-18T06:41:19.000Z",
+  "fetched": "2026-12-18T08:33:17.062Z",
+  "fromCloud": "2026-12-18T0833.json"
+ },
+ {
   "id": "011fa946d6ade4e3",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
