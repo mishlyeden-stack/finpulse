@@ -1,5 +1,27 @@
 [
  {
+  "id": "196649e3d41e7e5f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Strategic Student & Senior Housing Trust, Inc. (0001698538) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1698538/000119312526503081/0001193125-26-503081-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001193125-26-503081 <b>Size:</b> 367 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-18T19:51:07.000Z",
+  "fetched": "2026-12-18T19:51:42.918Z",
+  "fromCloud": "2026-12-18T1951.json"
+ },
+ {
+  "id": "9db9d024ea581a89",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Firm Advises Clement Therapeutics on Acquisition by GSK for up to $1.4 Billion - Wilson Sonsini",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejB6VUYxbzJRX1B3U19xUTg5Wms4TFpocXZZM29uUjczNGRyS0pKMEJhcFFGS2l2UktyOWNwTWZBdVVJX0xGWHhWR0NVZ003V1RsZkZfSzhSMTdHbHJ5N1ozSnlfS0NyTzBNNGRCNnAxbmUtZ2RoODRfZXd0QjdkLTd5Q0lZcGNMWjRneU54a1pkWm5mMXpfQlI1V3Nhb2E5elhad1JpenNWTkY2Y01oZ3VDV0pUNGo0Vm5YNw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNejB6VUYxbzJRX1B3U19xUTg5Wms4TFpocXZZM29uUjczNGRyS0pKMEJhcFFGS2l2UktyOWNwTWZBdVVJX0xGWHhWR0NVZ003V1RsZkZfSzhSMTdHbHJ5N1ozSnlfS0NyTzBNNGRCNnAxbmUtZ2RoODRfZXd0QjdkLTd5Q0lZcGNMWjRneU54a1pkWm5mMXpfQlI1V3Nhb2E5elhad1JpenNWTk",
+  "date": "2026-12-18T19:48:47.000Z",
+  "fetched": "2026-12-18T19:51:42.918Z",
+  "fromCloud": "2026-12-18T1951.json"
+ },
+ {
   "id": "9a033169a4cdcb33",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -440,6 +462,17 @@
   "fromCloud": "2026-12-18T1703.json"
  },
  {
+  "id": "f6df12b69248b3ae",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of TRINITY BIOTECH PLC SPON ADS EACH REP 600 ORD(R/S) – OTC:TRIBY - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkhlektqdHZYNHhEYTYxdlJDSW9iRldpMzhTQXpBTHZwUXlkVGNCRTRFMWNLUlNqQmFHTnRQTEVnSnlyOFpTZDQ5RkRncHBxQllRVTlJbG90eVpFSHVSaUhTSWp2Yjl3VXJWZXdnNVR4dHI2RnNIajN0TElyLUpaRG11cHNlTHRWbjI1UG1zSElvZUpEcEhYZEs3TjByWTRFTGxMc2FJNA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkhlektqdHZYNHhEYTYxdlJDSW9iRldpMzhTQXpBTHZwUXlkVGNCRTRFMWNLUlNqQmFHTnRQTEVnSnlyOFpTZDQ5RkRncHBxQllRVTlJbG90eVpFSHVSaUhTSWp2Yjl3VXJWZXdnNVR4dHI2RnNIajN0TElyLUpaRG11cHNlTHRWbjI1UG1zSElvZUpEcEhYZEs3TjByWTRFTGxMc2FJNA?oc=",
+  "date": "2026-12-18T16:56:51.000Z",
+  "fetched": "2026-12-18T19:51:42.918Z",
+  "fromCloud": "2026-12-18T1951.json"
+ },
+ {
   "id": "5c86dd607fac7c09",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -504,6 +537,17 @@
   "date": "2026-12-18T16:48:47.000Z",
   "fetched": "2026-12-18T17:03:16.185Z",
   "fromCloud": "2026-12-18T1703.json"
+ },
+ {
+  "id": "548be414e8fb2e2c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Iris Acquisition Corp II Class A Ordinary Shares (IRAB) Historical Data - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40aVdmUzVxNGVpVHFTcFp1NHFhc1ZoeXV5T1FNS2lrZ3NvTk9qTkV2dXQ4QVVEWGNvSGtxTGFYalZjaWdRQ2RGWjZOTGM4TW1TZTRucDNvTkxLTmNKaVRNZEFkUWY2bGFKUkpCTTlJM3FmWEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE40aVdmUzVxNGVpVHFTcFp1NHFhc1ZoeXV5T1FNS2lrZ3NvTk9qTkV2dXQ4QVVEWGNvSGtxTGFYalZjaWdRQ2RGWjZOTGM4TW1TZTRucDNvTkxLTmNKaVRNZEFkUWY2bGFKUkpCTTlJM3FmWEU?oc=5\" target=\"_blank\">Iris Acquisition Corp II Class A Ordinary Shares (IR",
+  "date": "2026-12-18T16:47:46.000Z",
+  "fetched": "2026-12-18T19:51:42.918Z",
+  "fromCloud": "2026-12-18T1951.json"
  },
  {
   "id": "a6af60291f85ee5d",
@@ -7522,115 +7566,5 @@
   "date": "2026-12-17T19:54:00.000Z",
   "fetched": "2026-12-17T20:33:15.200Z",
   "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "7da7b2f8611772a3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1 - Quantum Computing Report",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNXBIZzRCNFBpT0FqQlpKeVA4a1Z3bzdTcW9pTmxfaDN4cEFSMzY3OEJKb1l0czZNbjMtaW52RVRRaVNWS3JKaHVhYk1XUFNkSjAtTmVCcm56d2VKb25GX2NZWElsZllkS3Bhbnk3akkzbWhpWGtyVXNGaHlINVpYT3E1dW5pS1pCRUJJZGdpcHYxaV9WeXVobk9aY09EamJ2X0V2S0NNMldpbGdOUnlyYXBNMy1xZGg5cDVXN0tPSG5KclpybnAtSy1DUzExTVgtQjNMbmFWeXRCb3ZlZWhyb185aWpuZlVtdnI4N2lUZXTSAfYBQVVfeXFMT1Vhbk84UGl2ckg3N2Rldm0xSkJRdjFIQjBLM0VqTDRnOTdndFpzN015SVZxVHNJdXMwYUc2XzI3cEtoSUNWS3BCQUdVTGNtek1yTHRaVEtDaWkzY3FFWjdhT3g3NTZ5M213SnViSGFsNS13MkUzY0xEUUR5MDhVeVh3ek0wWWZXZkF2c1VqV1F2SmpVWHlZRkdyN1lnTTBiVmVSblFGRDBzN19pX1h3U3pfaVB6UW5JMXVzczRrOUN6amcyYWFPNEhkLUxmZ0dnOUdKeWttSXNfR0M2VVMwaVByVC1CQ294Y19SWDJrNXhDTEhPLXZn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNXBIZzRCNFBpT0FqQlpKeVA4a1Z3bzdTcW9pTmxfaDN4cEFSMzY3OEJKb1l0czZNbjMtaW52RVRRaVNWS3JKaHVhYk1XUFNkSjAtTmVCcm56d2VKb25GX2NZWElsZllkS3Bhbnk3akkzbWhpWGtyVXNGaHlINVpYT3E1dW5pS1pCRUJJZGdpcHYxaV9WeXVobk9aY09EamJ2X0V2S0NNMldpbG",
-  "date": "2026-12-17T19:49:06.000Z",
-  "fetched": "2026-12-17T21:33:11.718Z",
-  "fromCloud": "2026-12-17T2133.json"
- },
- {
-  "id": "e63b7d362436b808",
-  "source": "CFO Dive",
-  "group": "cfo",
-  "title": "Catena names first CFO after raising $30M",
-  "link": "https://www.cfodive.com/news/catena-names-first-cfo-after-raising-30m/886225/",
-  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/EYS_QZHmCXa2sHqxAWduId_mlVI2HNvaarBAdk6ocME/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdGFibGVjb2luLmpwZw==.webp\"/></div></figure><p>Catena named crypto industry alum Betsabe Botaitis as its first CFO as",
-  "date": "2026-12-17T19:48:55.000Z",
-  "fetched": "2026-12-17T22:03:16.346Z",
-  "fromCloud": "2026-12-17T2203.json"
- },
- {
-  "id": "d8edd7d54b24a2de",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Federal Home Loan Bank of Boston (0001331463) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000246/0001331463-26-000246-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-17 <b>AccNo:</b> 0001331463-26-000246 <b>Size:</b> 164 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-  "date": "2026-12-17T19:45:49.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "c3405ff0715b489a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of HYDROGENPRO ASA – OTC:HYPRQ - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzRMdnRiQmNnSXJuSGJucDhqSVloTDh6Mk9OaE5uNTBMWXdyak0zY1BBNFd2QUR6T01yRTNxejE5U2x6dXN1SU5HVnpkYlI3UWhBMlhQWXI4ZTNnTG5GdWExV1NPX3FfMzhIYUNxVU10Mm1HRktPYURqSXdoZWZPVDNCeGJObjQ1Ync?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzRMdnRiQmNnSXJuSGJucDhqSVloTDh6Mk9OaE5uNTBMWXdyak0zY1BBNFd2QUR6T01yRTNxejE5U2x6dXN1SU5HVnpkYlI3UWhBMlhQWXI4ZTNnTG5GdWExV1NPX3FfMzhIYUNxVU10Mm1HRktPYURqSXdoZWZPVDNCeGJObjQ1Ync?oc=5\" target=\"_blank\">Free cash flow of HY",
-  "date": "2026-12-17T19:42:22.000Z",
-  "fetched": "2026-12-17T21:03:11.901Z",
-  "fromCloud": "2026-12-17T2103.json"
- },
- {
-  "id": "1b62c79eac2d6d66",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Inszone eyes 14 more deals after record 56-acquisition year - Dealroom",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczBrQ3dFQURxN0FLbGMtaF9EQkE2VTJiclBiZUwwenhtMGpuNzhheGRzd3BPcVUzcHdUWjlVRzEySjByQ1FIUk9vVWVJeEpZcjNXLVNCZGw4bko4eTk0bzZaOS1jenFzLXZvaW5ObFFLcEI4NS1mMU05ODktWF9JRG9wYU05aEl5bVIzaDd1TlJNVFZaTGtSWg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOczBrQ3dFQURxN0FLbGMtaF9EQkE2VTJiclBiZUwwenhtMGpuNzhheGRzd3BPcVUzcHdUWjlVRzEySjByQ1FIUk9vVWVJeEpZcjNXLVNCZGw4bko4eTk0bzZaOS1jenFzLXZvaW5ObFFLcEI4NS1mMU05ODktWF9JRG9wYU05aEl5bVIzaDd1TlJNVFZaTGtSWg?oc=5\" target=\"_blank\">I",
-  "date": "2026-12-17T19:40:46.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "3b7490974ea02ae4",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הקונגרס אישר את החוק לאיסור מכירת רכבים סיניים בארה״ב החל מ־2027 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05V054NHhqTkd2cWN3UzVDRDJGX21HR041V2xqWUpWQmpJVjl0cDFQOGExSlByTEUxUkRPTXhBam81MlAyRy1IeFpwYlo5dkRnQ1ZRN1hrMUJQdENQaG9EbEg4YmFsc1FEbUtaS1RDRko?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE05V054NHhqTkd2cWN3UzVDRDJGX21HR041V2xqWUpWQmpJVjl0cDFQOGExSlByTEUxUkRPTXhBam81MlAyRy1IeFpwYlo5dkRnQ1ZRN1hrMUJQdENQaG9EbEg4YmFsc1FEbUtaS1RDRko?oc=5\" target=\"_blank\">הקונגרס אישר את החוק לאיסור מכירת רכבים סיניים בארה״ב הח",
-  "date": "2026-12-17T19:40:00.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "3d00e523839da5bf",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "FTC Prior Approval Rules for Health Care M&A - Epstein Becker Green",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSFoyaHNWWG5BNVVVcXhsTnlmMVI3MmkxQmszOVFLN0xqb3VIcFlsV2Q2VnZGRjZ1M1QtMy1vSXFLUHBpU05CQ21GdHlZSGJyd2FkdEI5Z0dqMnY4azFDXzdpMFNpd2Z6TVc5Zm5aTVcwV1hGYjlPWU1ROFJmWExSUGVRV2RqVTA0TTB4RjA1U3hBWVJTZUZzTWxna18xajlPOEp2OEY3Ti12d1FTWlY1RU41Q0NmRUZ2NzF0bzBsT3h4YXpQNW1IQWFteEFfQjhQY3k0QTRkNURFd20wRFBMeVRWWDJVZjEtazdwRlpyckQ0aGc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSFoyaHNWWG5BNVVVcXhsTnlmMVI3MmkxQmszOVFLN0xqb3VIcFlsV2Q2VnZGRjZ1M1QtMy1vSXFLUHBpU05CQ21GdHlZSGJyd2FkdEI5Z0dqMnY4azFDXzdpMFNpd2Z6TVc5Zm5aTVcwV1hGYjlPWU1ROFJmWExSUGVRV2RqVTA0TTB4RjA1U3hBWVJTZUZzTWxna18xajlPOEp2OEY3Ti12d1",
-  "date": "2026-12-17T19:37:04.000Z",
-  "fetched": "2026-12-17T21:03:11.901Z",
-  "fromCloud": "2026-12-17T2103.json"
- },
- {
-  "id": "59c2785549ba0fea",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Umios buys algae producer Mara Renwables; High Liner finalizes its acquisition - SeafoodSource",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1c3LXZINEx6UG1jcXdOMFcybFViUy1vS1lIMWlDRElHSHQxMWZNRUJoczluYzdfMldEYldHRzRscnVMSFluUWdsOE9rcmVEWXhaVEVmY0oySEZmMzVsUExJQmFWd3dPd2Y4SVQwektBRTZ3ZmlpbHFZN3pXWFl1c1p0R3NJSVd1aTd3Z3ZIbVg1UjJ1dy1NUlJ0b0dWbGVCd2lkSjYyUFF6MW1RVVpoU1JB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1c3LXZINEx6UG1jcXdOMFcybFViUy1vS1lIMWlDRElHSHQxMWZNRUJoczluYzdfMldEYldHRzRscnVMSFluUWdsOE9rcmVEWXhaVEVmY0oySEZmMzVsUExJQmFWd3dPd2Y4SVQwektBRTZ3ZmlpbHFZN3pXWFl1c1p0R3NJSVd1aTd3Z3ZIbVg1UjJ1dy1NUlJ0b0dWbGVCd2lkSjYyUFF6MW",
-  "date": "2026-12-17T19:37:03.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "ef32b75d12f1e446",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - COMMUNITY BANCORP /VT (0000718413) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-17 <b>AccNo:</b> 0001654954-26-010632 <b>Size:</b> 260 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-17T19:35:59.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "877ace28a2024a4d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Air Force Space Acquisition and Integration Leadership visits Vandenberg SFB - Vandenberg Space Force Base (.mil)",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSHlVODFCR3FtUDV5aVZnX21ETGlaNnpNekw5ZDd3TUIwa2R0UUhIU0VRaTRPVWNYRlFKR2tzcE9EMVdBUEE5SEJTczJ3M3A1SEhtYVJjYUhHSGRickNKVXBvQXFCUi00Ql9rdnBNWVJmUmkyZHc1NXRNYkVOYk1lWC0tYU41d0tSdzFxNDhjZjVnOXlpOWZROWxLSzAtQ2dzMEptLTFFV3pJSkFobm10TXA2aU9tZGY1VnJIelBoc0sxcVR3Q3hQdHJxVUJrQThJX282aTF6REk4X0VqZ1FiSlJ6LWM1ZEU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSHlVODFCR3FtUDV5aVZnX21ETGlaNnpNekw5ZDd3TUIwa2R0UUhIU0VRaTRPVWNYRlFKR2tzcE9EMVdBUEE5SEJTczJ3M3A1SEhtYVJjYUhHSGRickNKVXBvQXFCUi00Ql9rdnBNWVJmUmkyZHc1NXRNYkVOYk1lWC0tYU41d0tSdzFxNDhjZjVnOXlpOWZROWxLSzAtQ2dzMEptLTFFV3pJSk",
-  "date": "2026-12-17T19:34:58.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
  }
 ]
