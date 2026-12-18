@@ -1,5 +1,93 @@
 [
  {
+  "id": "0f827b48cdbafc38",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CATERPILLAR FINANCIAL SERVICES CORP (0000764764) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/764764/000110465926139046/0001104659-26-139046-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001104659-26-139046 <b>Size:</b> 837 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-18T18:55:54.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "49b6db69ba33ccd2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - SOUTHERN MISSOURI BANCORP, INC. (0000916907) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/916907/000110465926139045/0001104659-26-139045-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001104659-26-139045 <b>Size:</b> 564 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-18T18:54:50.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "3eadf08eba8104ec",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nextech3D.ai completes acquisition of ARway, consolidating AI event technology assets - Proactive financial news",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGlNcFlIQTJxdUFPZUJpQkdtejh4Z19nZ3NET0h5cFVzbUp5d1lSeURyc3JmMFdRT2g4VVZvc3JBbGt6VThTZm9XZVljcVNkZzVGXy1ZT1FBYWk4ODRtZFdGVHVpR2xqMlFpenpPVWw0bldMaW9xd1IyOHZnZGc5TXlyaE1kWjRyNG5SX2ZtcmpkN25kVlFicjV5X3JraVZ5MlVmbmlqQW5QOGZtek1mLThCNFk3TUpPV3FxRGV4a2poNTlFN000anp0b3ZrS2tiLWV4ZWdSZkYwTUJFdXVRWmVFbUNNQWx0SXdr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGlNcFlIQTJxdUFPZUJpQkdtejh4Z19nZ3NET0h5cFVzbUp5d1lSeURyc3JmMFdRT2g4VVZvc3JBbGt6VThTZm9XZVljcVNkZzVGXy1ZT1FBYWk4ODRtZFdGVHVpR2xqMlFpenpPVWw0bldMaW9xd1IyOHZnZGc5TXlyaE1kWjRyNG5SX2ZtcmpkN25kVlFicjV5X3JraVZ5MlVmbmlqQW5QOG",
+  "date": "2026-12-18T18:45:00.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "b7ea23d80aaf57e5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Yale New Haven Health CFO arrested on OUI charge in North Branford, officials say - WFSB",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFlKbWhWLWN2ZVNhUmJLWGpjeTJIRFlQOF9ONVNIU2lXS1VaYnYwR2VrX3Y0ZnREa3FtTVFadFlCV1E1Ql9XUFc3cXVJSHpDa3c2WWowZlhhcVA0Q29PWTloYW1BTVJscUUtMFFLQWt4MFJCaFFTZW5tZnJjV096dEtyZ28yRFpEeDVSUjVJWWRQbE9SRlNZbHdYeXp5ejZfOWhiRTVycno4a0YwbWw5d0J4Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFlKbWhWLWN2ZVNhUmJLWGpjeTJIRFlQOF9ONVNIU2lXS1VaYnYwR2VrX3Y0ZnREa3FtTVFadFlCV1E1Ql9XUFc3cXVJSHpDa3c2WWowZlhhcVA0Q29PWTloYW1BTVJscUUtMFFLQWt4MFJCaFFTZW5tZnJjV096dEtyZ28yRFpEeDVSUjVJWWRQbE9SRlNZbHdYeXp5ejZfOWhiRTVycno4a0",
+  "date": "2026-12-18T18:41:00.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "46df71c9172a2597",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TruStone Financial expanding local presence with acquisition - BizTimes - Milwaukee Business News",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEZQQzRHbVpTUDZKdF9SQzR5WjNfUjVpYkJJZHJOekh2dTFJWWRrdERfRFhHTTNQTFdFZEdJVE1GdXJzYVNJRUJScFNxSkE0TDYwSlRXMXpyNHVRcnhnY1lEd2pPRU5Ba3YxTzI5ZG5aZko4WXE1ZTFoNDlvUVgtdHVpb0Z4UHpET1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEZQQzRHbVpTUDZKdF9SQzR5WjNfUjVpYkJJZHJOekh2dTFJWWRrdERfRFhHTTNQTFdFZEdJVE1GdXJzYVNJRUJScFNxSkE0TDYwSlRXMXpyNHVRcnhnY1lEd2pPRU5Ba3YxTzI5ZG5aZko4WXE1ZTFoNDlvUVgtdHVpb0Z4UHpET1E?oc=5\" target=\"_blank\">TruStone Financial e",
+  "date": "2026-12-18T18:38:55.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "3a3f0c3d166168b7",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "בירה בחלל: כך מתכוונים היפנים לייצר את המשקה ללא כוח כבידה - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42dXd2UTE5WEt6YjJPY2tnXzlYcmQ1bTAyNUowbUlGZFZwVnlsLVZJckdWUzBxZVVkOXhsc3BRR1hqMVdaVjZqeV9PUWdEZzFxUFVUZnVHc3BBYmlRZ2JFM2o2aWIxR0xi?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE42dXd2UTE5WEt6YjJPY2tnXzlYcmQ1bTAyNUowbUlGZFZwVnlsLVZJckdWUzBxZVVkOXhsc3BRR1hqMVdaVjZqeV9PUWdEZzFxUFVUZnVHc3BBYmlRZ2JFM2o2aWIxR0xi?oc=5\" target=\"_blank\">בירה בחלל: כך מתכוונים היפנים לייצר את המשקה ללא כוח כבידה</a>&nbsp",
+  "date": "2026-12-18T18:38:00.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "8ab5497bf48820ea",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Robinhood users trading with Grok AI can opt out of human controls",
+  "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+  "summary": "Retail-focused brokerages are competing to make artificial intelligence available to traders",
+  "date": "2026-12-18T18:34:38.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
+  "id": "a72621987d9e1f38",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Southwest Airline’s hard-earned lessons from the nationwide ground stop - CFO Brew",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYnVrWl9lR3hlTUJ4WnlzZnR2MlNmYmNyeTlYejh5b0VNVGJLZTlYdm5wMWJxaW1lVWVzRDc0WUJydnl4UG5xZjdSc3RsRkJsWmZTYW1zRmpQSlZoWU1tQ3dHYzU4RVItRkpHRjdpY29xcmJrZmltN1BzSFVmMHlKVlZLNXFhMGV5TURQb0lBaXJaWkNndGkwQTdpdjBkbEFDZUh1bVhSTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQYnVrWl9lR3hlTUJ4WnlzZnR2MlNmYmNyeTlYejh5b0VNVGJLZTlYdm5wMWJxaW1lVWVzRDc0WUJydnl4UG5xZjdSc3RsRkJsWmZTYW1zRmpQSlZoWU1tQ3dHYzU4RVItRkpHRjdpY29xcmJrZmltN1BzSFVmMHlKVlZLNXFhMGV5TURQb0lBaXJaWkNndGkwQTdpdjBkbEFDZUh1bVhSTQ?oc=",
+  "date": "2026-12-18T18:15:56.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
+ },
+ {
   "id": "5d2af1651922cc27",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -2132,6 +2220,17 @@
   "date": "2026-12-18T12:47:24.000Z",
   "fetched": "2026-12-18T13:03:16.309Z",
   "fromCloud": "2026-12-18T1303.json"
+ },
+ {
+  "id": "7f5bf9f05987ae43",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טריוויה שבועית: אלביט, הדולר והנגיד: כמה מהשבוע נשאר לכם בראש? - Biz - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3ZUNWtzd1U0WGJRRUdCRWJIbENFTUpQNk9RZlFYbWk3a3dVTlBoZk5POGRRLTZ4eDVabWR2eHY5eEFfM3h1QUNkcVUwTnpCcmNFXzJpRk1wVWJMak5JOEx4Sng5T3JhNGZOd1lCVlgyS0FDbm56eXNDZlpSMUE0SURPUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3ZUNWtzd1U0WGJRRUdCRWJIbENFTUpQNk9RZlFYbWk3a3dVTlBoZk5POGRRLTZ4eDVabWR2eHY5eEFfM3h1QUNkcVUwTnpCcmNFXzJpRk1wVWJMak5JOEx4Sng5T3JhNGZOd1lCVlgyS0FDbm56eXNDZlpSMUE0SURPUQ?oc=5\" target=\"_blank\">טריוויה שבועית: אלביט, הדולר ",
+  "date": "2026-12-18T12:44:36.000Z",
+  "fetched": "2026-12-18T19:03:36.753Z",
+  "fromCloud": "2026-12-18T1903.json"
  },
  {
   "id": "acfb3997a530c041",
@@ -7566,192 +7665,5 @@
   "date": "2026-12-17T19:05:00.000Z",
   "fetched": "2026-12-17T19:25:08.832Z",
   "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "55e1ca1865821bed",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of HYDROGENPRO ASA – OTC:HYPRQ - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDd1VEVlbmxNWmxYVm1iaFpMendyYzI5ZEtzYlJmbnU1cVFSd2t2SHVTY3JRaEdnY2dqeTlaLVFDc3g0cFlRNmRJdDZTa1EwR3piZ2ZQU1l6bk16WkE3elBQWUd0T0gxMVVsdFVWSGxwRjhjTHRfTm9IbWF0alhOaDRRb2dxd3VzZGJadjBZa1N2ODFDNWtpUVA3bVI5OWtQRDdKeWw3TQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDd1VEVlbmxNWmxYVm1iaFpMendyYzI5ZEtzYlJmbnU1cVFSd2t2SHVTY3JRaEdnY2dqeTlaLVFDc3g0cFlRNmRJdDZTa1EwR3piZ2ZQU1l6bk16WkE3elBQWUd0T0gxMVVsdFVWSGxwRjhjTHRfTm9IbWF0alhOaDRRb2dxd3VzZGJadjBZa1N2ODFDNWtpUVA3bVI5OWtQRDdKeWw3TQ?oc=",
-  "date": "2026-12-17T19:03:09.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "bce950b2e8621849",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "CohnReznick Completes Aldrich Acquisition, Adding 500 Professionals and Wealth Advisory Business - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTJSdHRXZUpFNFJTVU5udzJ0Z3g1djQ4d2ZOWUFZVzZLOHJrdlpKUFRiVHZzamMtUnhJb0xiRG9Xd2UxTVk3dldiMWRtUkQ3N2tfS2dBWXhMWGFYYXJMX2t6M1hWeEFoeXBRdkhiYXhJRFZncHN4QU9zZ3NDM2gtQVJHWEV0UUdOUUpXZUlyZVN1Y2F3VU5XRno2a05pR09UNi1yb0tqUTUtSTl1THNzWkIyWEpZUGFzSjNwR1VkREllOFRmVVItaTc1c2FCRzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTJSdHRXZUpFNFJTVU5udzJ0Z3g1djQ4d2ZOWUFZVzZLOHJrdlpKUFRiVHZzamMtUnhJb0xiRG9Xd2UxTVk3dldiMWRtUkQ3N2tfS2dBWXhMWGFYYXJMX2t6M1hWeEFoeXBRdkhiYXhJRFZncHN4QU9zZ3NDM2gtQVJHWEV0UUdOUUpXZUlyZVN1Y2F3VU5XRno2a05pR09UNi1yb0tqUTUtST",
-  "date": "2026-12-17T19:02:56.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "f3362404378b1bc4",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ארם מזנקת ב־11%: משתפת פעולה עם אנתרופיק לחיבור סוכני AI לרובוטים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UVJiT0h6NXRnem9zNUhBMWVYQ0lISkpiZFBvMEJFMnBXSjZkWXhwN2xqd2V1cnowUHo3LXRGbWRPVXVkM09VRHFIZ1NXRFBiVDREbU54ZG1xaFdqeGd4d0JRaUsyd1RHRW5QNE55cTc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE44UVJiT0h6NXRnem9zNUhBMWVYQ0lISkpiZFBvMEJFMnBXSjZkWXhwN2xqd2V1cnowUHo3LXRGbWRPVXVkM09VRHFIZ1NXRFBiVDREbU54ZG1xaFdqeGd4d0JRaUsyd1RHRW5QNE55cTc?oc=5\" target=\"_blank\">ארם מזנקת ב־11%: משתפת פעולה עם אנתרופיק לחיבור סוכני AI",
-  "date": "2026-12-17T19:01:00.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "573a1ea639af5a6c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "DOW Seeks Acquisition Reform to Provide Industrial Base Stability - U.S. Department of War (.gov)",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGlqcEU0TWExQXphY190VjNhb3NaNmFYZ21xTnhWdk1KdXk4dm50RlEwTlJpSUswZTItczNxMUJ3cjdadGVXYjV1dUpkc3ZOdEVyZWR3enRGZEpxTUNtWEF5T2VzSlJ3VnAtcFVjZmdrS3dtVWctY1drRzVJZmEtbHE1NTNGSHlaS3AxY2psdGtUeFJkMkNsS01QV3FhU2NCeld2eFVvTVFjQ1kzV0x2ZUpVTkxnTURzVnV2YzF2UDNRemQ1TUhZ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGlqcEU0TWExQXphY190VjNhb3NaNmFYZ21xTnhWdk1KdXk4dm50RlEwTlJpSUswZTItczNxMUJ3cjdadGVXYjV1dUpkc3ZOdEVyZWR3enRGZEpxTUNtWEF5T2VzSlJ3VnAtcFVjZmdrS3dtVWctY1drRzVJZmEtbHE1NTNGSHlaS3AxY2psdGtUeFJkMkNsS01QV3FhU2NCeld2eFVvTVFjQ1",
-  "date": "2026-12-17T19:00:56.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "90f17a3efc3e9a4c",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הישראלית שמסעירה את איראן משוכנעת: יש קונספציה על משטר האייתוללות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568013#utm_source=RSS",
-  "summary": "אחרי שהריאיון שלה בפרסית עורר סערה ברשתות החברתיות באיראן, מסבירה ח\"כ דבורה שריפיאן בכר מדוע הפילוג האתני מונע מרי אזרחי אמיתי: \"אין דבר כזה עם איראני אחד\" &#8226; בשיחה עם גלובס היא משחזרת את ילדותה תחת משטר האייתוללות ואת ההחלטה לעלות לישראל",
-  "date": "2026-12-17T19:00:00.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "092fbfe2e53d6fcd",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - IB Acquisition Corp. (0001998781) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1998781/000149315226057194/0001493152-26-057194-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-17 <b>AccNo:</b> 0001493152-26-057194 <b>Size:</b> 274 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-17T18:58:39.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "a5a31e3fd5e27bc5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Iris Acquisition Corp II Class A Ordinary Shares (IRAB) News Headlines - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZ0VBaWNvaERsTV9jNV9oWmwtWWJpTUV1ZExLcUFyOE1TMGQyTzNtY2NGX2dmZUVZNGExR3Q0Uml5cmg5QW8zeEZVRTU4cGFPZ0ZQZllYa2xtdVVwemVUZ2RhbHI4SWVsSW9tZXVWZWZwSkhy?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZ0VBaWNvaERsTV9jNV9oWmwtWWJpTUV1ZExLcUFyOE1TMGQyTzNtY2NGX2dmZUVZNGExR3Q0Uml5cmg5QW8zeEZVRTU4cGFPZ0ZQZllYa2xtdVVwemVUZ2RhbHI4SWVsSW9tZXVWZWZwSkhy?oc=5\" target=\"_blank\">Iris Acquisition Corp II Class A Ordinary Shares (I",
-  "date": "2026-12-17T18:57:13.000Z",
-  "fetched": "2026-12-17T22:33:20.528Z",
-  "fromCloud": "2026-12-17T2233.json"
- },
- {
-  "id": "75f4fc548e3d94fa",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אלומה אפ 2 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdlBYNDlXcXR5NDgteHhWT3ViZDlfU1VYWDVmM0JUZk5MTmJmNHBNMkpzT29iYnBfLWdtNldtTU5SWG9ocTFfTDVKMVdDU1M4SVp4V1FQWFphc0dMaFk3ZVEwUVdadWdHODlDeg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdlBYNDlXcXR5NDgteHhWT3ViZDlfU1VYWDVmM0JUZk5MTmJmNHBNMkpzT29iYnBfLWdtNldtTU5SWG9ocTFfTDVKMVdDU1M4SVp4V1FQWFphc0dMaFk3ZVEwUVdadWdHODlDeg?oc=5\" target=\"_blank\">אלומה אפ 2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</fon",
-  "date": "2026-12-17T18:55:50.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "53c111942cefa214",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Five minutes with David Khalil, partner and CFO of saas.group - Raconteur",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBSWttYVJMTkJ1RHFvcDNRa3hhNHdRRjlQampGcGIxTVp1TFVqczBtZnZiQnhURzk4NVhxTkZJZHdnbHppLUw2N3duSE1oSW54Z3NETFBDVEwzWFUzRENPdFBCa2ZhRFNaVXY1eDFrZjJoUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBBSWttYVJMTkJ1RHFvcDNRa3hhNHdRRjlQampGcGIxTVp1TFVqczBtZnZiQnhURzk4NVhxTkZJZHdnbHppLUw2N3duSE1oSW54Z3NETFBDVEwzWFUzRENPdFBCa2ZhRFNaVXY1eDFrZjJoUQ?oc=5\" target=\"_blank\">Five minutes with David Khalil, partner and CFO of sa",
-  "date": "2026-12-17T18:53:25.000Z",
-  "fetched": "2026-12-17T21:33:11.718Z",
-  "fromCloud": "2026-12-17T2133.json"
- },
- {
-  "id": "01172738700dc6ee",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of KRAKacquisition Corp – NASDAQ:NTAQ - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVlyRTVBaUV4dElkelR6V0xaYzVlVkJ3OXBIVm1uYkpjZGxJc0xMQl93MDMwM1BiZngtZkw1cjcxTmhPWE5aOFJ3bTN4Ukd3cWFJdzFCVGdxOTlDWkFkMmFWS1NKVkVLdXZmVFBpbm45Wmg4YXB5UjZwMm9ISV9QMm9zclhwaXg0elRWWA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVlyRTVBaUV4dElkelR6V0xaYzVlVkJ3OXBIVm1uYkpjZGxJc0xMQl93MDMwM1BiZngtZkw1cjcxTmhPWE5aOFJ3bTN4Ukd3cWFJdzFCVGdxOTlDWkFkMmFWS1NKVkVLdXZmVFBpbm45Wmg4YXB5UjZwMm9ISV9QMm9zclhwaXg0elRWWA?oc=5\" target=\"_blank\">Free cash flow of",
-  "date": "2026-12-17T18:51:38.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "08d0450f228b0235",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "האוצר מבקש להשאיר את דמי הביטוח הלאומי גבוהים גם ב-2027",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568095#utm_source=RSS",
-  "summary": "האוצר מבקש להשאיר את דמי הביטוח הלאומי ברמתם המוגדלת גם ב-2027, במקום להחזירם לתעריף הקודם &#8226; המהלך צפוי להכניס לקופת המדינה כ-6 מיליארד שקל",
-  "date": "2026-12-17T18:45:00.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "fdd88b2288a5902f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Circle K Parent Finalizes Acquisition of Irving Oil - CStore Decisions",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVlJZ19GR01CSlNxVGJDLVRMbEU5QVRqSFBnYmg2Z2ZpUDlJaUpubkc5dlpTV05HdUpWakJmcDU5WUZJamlnNkJJSzJQQnJhZU94RGl2QzhGLWsybC14dXV1czBucEVETnEyMDZnd1BIV2U5cU5QdDdDYVlveTcybnZMS0hkOHM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVlJZ19GR01CSlNxVGJDLVRMbEU5QVRqSFBnYmg2Z2ZpUDlJaUpubkc5dlpTV05HdUpWakJmcDU5WUZJamlnNkJJSzJQQnJhZU94RGl2QzhGLWsybC14dXV1czBucEVETnEyMDZnd1BIV2U5cU5QdDdDYVlveTcybnZMS0hkOHM?oc=5\" target=\"_blank\">Circle K Parent Finalize",
-  "date": "2026-12-17T18:45:00.000Z",
-  "fetched": "2026-12-17T20:03:12.310Z",
-  "fromCloud": "2026-12-17T2003.json"
- },
- {
-  "id": "fba6a7576eb1952d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "New College of Florida secures full acquisition of USF Sarasota-Manatee - Florida Politics",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHNNSGpkR1UwQXhpQ0hmbE9oNlFHVUlpV3QwbThiQ2pUT2VsNlJJRFFKdkpIR1EyQ2RleXhZQ1ZlalR3UkFKcl9vbXcyMTJBMjd5YXdoVGpwTFFjak01MnpFclFXXzlpbkdyWHFBX1VRclg0QkdRWjh6cTFMSDVOcWZseEdoSEs5ZHRvVmNFcW02a2ZDTHJVYjlJOG54TEVMc09ybHJsNUloeUVRVGE1RmhmYU15SGM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHNNSGpkR1UwQXhpQ0hmbE9oNlFHVUlpV3QwbThiQ2pUT2VsNlJJRFFKdkpIR1EyQ2RleXhZQ1ZlalR3UkFKcl9vbXcyMTJBMjd5YXdoVGpwTFFjak01MnpFclFXXzlpbkdyWHFBX1VRclg0QkdRWjh6cTFMSDVOcWZseEdoSEs5ZHRvVmNFcW02a2ZDTHJVYjlJOG54TEVMc09ybHJsNUloeU",
-  "date": "2026-12-17T18:44:45.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "7139754aa7bdff55",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Carmila Completes €77.5 Million Acquisition of Albacenter Shopping Centre in Spain - citybiz",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmFhSDF3ZWQ2TFFPTWNlS3hCMmVYU1RLVTc5OE9JUDFJblBsMnJacVRCa2ZWVHIzOFptRDVhdi1nSHk2TkwwQmNZTFBORXc5bDBlQklyT1NyVGd3S2hTbEhkaGJ1VkFqRXhlNlpzNi1QdFV0dU5Jd0V3dHFERF9qeDRmZ3U5UU84ZlU2ME5Odnl0d3ZzUUhCZjhVMHo5bVlUNHplaU5TS0ptUHhuVzJ1blRnR1lJaHoxSVY4Z1NB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmFhSDF3ZWQ2TFFPTWNlS3hCMmVYU1RLVTc5OE9JUDFJblBsMnJacVRCa2ZWVHIzOFptRDVhdi1nSHk2TkwwQmNZTFBORXc5bDBlQklyT1NyVGd3S2hTbEhkaGJ1VkFqRXhlNlpzNi1QdFV0dU5Jd0V3dHFERF9qeDRmZ3U5UU84ZlU2ME5Odnl0d3ZzUUhCZjhVMHo5bVlUNHplaU5TS0ptUH",
-  "date": "2026-12-17T18:43:12.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
- },
- {
-  "id": "7878c59fd61b9a21",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "טרה־וולף תגייס 5.25 מיליארד דולר בריבית של 10.25% - אנתרופיק תשתתף בתשלום - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWkFsM2hRRlZCOTk5OE9ROHFJNUFLdUFyUXVsUnU2d2ZIN1o1dTdTNUZybzlfcklGemlXVll6TVRhdWdtN1NOOXY2R3RhbE5wLXhlLXJlWVEzaVExMzFpUEFHaW5RMVRWUFZLQ1U0LVo?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWkFsM2hRRlZCOTk5OE9ROHFJNUFLdUFyUXVsUnU2d2ZIN1o1dTdTNUZybzlfcklGemlXVll6TVRhdWdtN1NOOXY2R3RhbE5wLXhlLXJlWVEzaVExMzFpUEFHaW5RMVRWUFZLQ1U0LVo?oc=5\" target=\"_blank\">טרה־וולף תגייס 5.25 מיליארד דולר בריבית של 10.25% - אנתר",
-  "date": "2026-12-17T18:42:00.000Z",
-  "fetched": "2026-12-17T20:33:15.200Z",
-  "fromCloud": "2026-12-17T2033.json"
- },
- {
-  "id": "ca8f4bc3f4929b15",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ארבע מדינות בארה\"ב תבעו את חברות הבינה המלאכותית המובילות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSVFVHS0FuaF9UQ3AxbW1WTUgzcm5iY1NndXNOWWkzSVo4Z3pfeVZseEdYVE4xZS1VZElCblcwbDc5aFJXZldkQTNqZnk0Y2hiRE5DbHBsbXVhUWlzRlo1blhNai1EY2NKejFMNG1FMzg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBSVFVHS0FuaF9UQ3AxbW1WTUgzcm5iY1NndXNOWWkzSVo4Z3pfeVZseEdYVE4xZS1VZElCblcwbDc5aFJXZldkQTNqZnk0Y2hiRE5DbHBsbXVhUWlzRlo1blhNai1EY2NKejFMNG1FMzg?oc=5\" target=\"_blank\">ארבע מדינות בארה\"ב תבעו את חברות הבינה המלאכותית המובילו",
-  "date": "2026-12-17T18:37:00.000Z",
-  "fetched": "2026-12-17T19:25:08.832Z",
-  "fromCloud": "2026-12-17T1925.json"
- },
- {
-  "id": "1f016bd4d8b27df1",
-  "source": "SecurityWeek",
-  "group": "industry",
-  "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-  "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-  "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-  "date": "2026-12-17T18:35:51.000Z",
-  "fetched": "2026-12-17T19:03:18.129Z",
-  "fromCloud": "2026-12-17T1903.json"
  }
 ]
