@@ -1,5 +1,49 @@
 [
  {
+  "id": "23818dfb87b74045",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "התשובה של נובו נורדיסק לאלי לילי: אור ירוק בארה\"ב לזריקת ההרזיה החדשה שלה - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SZFdhNXdydllSb3hkcGJwQVJDekJQckkxU1RPOVY2ajd0N0hBSFFkbFZ4SXhibnJVMWdieUJaVDlQdUx1WHhreHZ1WU54a2haTi1MTFZOMzlXcWQzLWFxM2NB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SZFdhNXdydllSb3hkcGJwQVJDekJQckkxU1RPOVY2ajd0N0hBSFFkbFZ4SXhibnJVMWdieUJaVDlQdUx1WHhreHZ1WU54a2haTi1MTFZOMzlXcWQzLWFxM2NB?oc=5\" target=\"_blank\">התשובה של נובו נורדיסק לאלי לילי: אור ירוק בארה\"ב לזריקת ההרזיה החדשה שלה</",
+  "date": "2026-12-18T09:17:00.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
+  "id": "30a6eae75f08549f",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "הממונה על התקציבים לשעבר אודי ניסן צפוי להיות מנכ\"ל האוצר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03YVgtck1CNDU0Um5vbWtiNExxSWlpSm9IbnZNNnpNM0o2UU5hNXZzTXl2UllrTk5WNW02NndMZml2dF9uTFB1YUY2Ql84STF4bEpLaUxFUlVjWE5yMnJwOUlmWm53b2JH?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE03YVgtck1CNDU0Um5vbWtiNExxSWlpSm9IbnZNNnpNM0o2UU5hNXZzTXl2UllrTk5WNW02NndMZml2dF9uTFB1YUY2Ql84STF4bEpLaUxFUlVjWE5yMnJwOUlmWm53b2JH?oc=5\" target=\"_blank\">הממונה על התקציבים לשעבר אודי ניסן צפוי להיות מנכ\"ל האוצר</a>&nbsp;",
+  "date": "2026-12-18T09:13:00.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
+  "id": "ad4e33f9e9d76f03",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+  "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+  "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+  "date": "2026-12-18T09:12:30.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
+  "id": "8dd5a2defac949e1",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+  "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+  "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+  "date": "2026-12-18T09:06:31.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
   "id": "6f01335ae08c5ce7",
   "source": "ECB",
   "group": "global-official",
@@ -9,6 +53,17 @@
   "date": "2026-12-18T09:00:00.000Z",
   "fetched": "2026-12-18T09:03:16.219Z",
   "fromCloud": "2026-12-18T0903.json"
+ },
+ {
+  "id": "6e35e9a59808bcec",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "Palo Alto's Israeli shopping spree: 6 deals in 2026 and Nikesh Arora's strategy built around speed - CTech",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54cXJjYmcyMlVwZzRpb0kzbkRVY2ttWjNtcnY0YTVHQjlueG1YZlE3Z2sza1ozV1FEUjFfZGh5NkN6ZnNuMm5HUzk5cGFoUU1xMnFIcjJmN3FMU19leHZxRjZYallFREE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54cXJjYmcyMlVwZzRpb0kzbkRVY2ttWjNtcnY0YTVHQjlueG1YZlE3Z2sza1ozV1FEUjFfZGh5NkN6ZnNuMm5HUzk5cGFoUU1xMnFIcjJmN3FMU19leHZxRjZYallFREE?oc=5\" target=\"_blank\">Palo Alto's Israeli shopping spree: 6 deals in 2026 and Nikesh Arora",
+  "date": "2026-12-18T08:58:00.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
  },
  {
   "id": "305a424107ee3c36",
@@ -33,6 +88,28 @@
   "fromCloud": "2026-12-18T0903.json"
  },
  {
+  "id": "4f76f498744bcc2c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "\"מחירי הדיור בשנה הקרובה הולכים במגמה ברורה כלפי מטה\" - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHhneXlOR3lyRGZxYi1WVDVPazRfSDdVWFk2R1JKa09FRmhGS0hsSGxBSkRiLXloRi1lWGhNbkdOUFhxSEt5SnFMdkRaMWhUTDdEQlVDcGVhOWMyM2pXb2NIdWEzaTFjWm1XT01R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHhneXlOR3lyRGZxYi1WVDVPazRfSDdVWFk2R1JKa09FRmhGS0hsSGxBSkRiLXloRi1lWGhNbkdOUFhxSEt5SnFMdkRaMWhUTDdEQlVDcGVhOWMyM2pXb2NIdWEzaTFjWm1XT01R?oc=5\" target=\"_blank\">\"מחירי הדיור בשנה הקרובה הולכים במגמה ברורה כלפי מטה\"</a>&n",
+  "date": "2026-12-18T08:29:00.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
+  "id": "6499c78c31513a3e",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Japan approves sweeping defence overhaul to combat rising threats",
+  "link": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+  "summary": "Prime Minister Sanae Takaichi has already sought large increase in security spending",
+  "date": "2026-12-18T08:25:55.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
+ },
+ {
   "id": "c4b636a1e6de762e",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -53,6 +130,17 @@
   "date": "2026-12-18T08:23:58.000Z",
   "fetched": "2026-12-18T08:29:42.689Z",
   "fromCloud": "2026-12-18T0829.json"
+ },
+ {
+  "id": "7ac83fb83dd6d88d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Sinch appoints Sofia Ohlander as CFO - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnNZdDFpZ2NtNEIxOGpwbFdOZmZIdlFycElFM01qWGJsSkhaN1VhdnhIQ20wUmJ4V1NKdjhnOWEyb3hIT3F6c2ppak9NOXZqOWJXd2t6dnFWVm1FUXozemhySTlnd19mUlJKU3hZcVp2RmI4TGN1dDFQV2FLX1VlUlMzajgydFNjUWkxQkhYMkEzNHZhSFJ4cm44RlpSdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQWnNZdDFpZ2NtNEIxOGpwbFdOZmZIdlFycElFM01qWGJsSkhaN1VhdnhIQ20wUmJ4V1NKdjhnOWEyb3hIT3F6c2ppak9NOXZqOWJXd2t6dnFWVm1FUXozemhySTlnd19mUlJKU3hZcVp2RmI4TGN1dDFQV2FLX1VlUlMzajgydFNjUWkxQkhYMkEzNHZhSFJ4cm44RlpSdw?oc=5\" target=\"_",
+  "date": "2026-12-18T08:20:00.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
  },
  {
   "id": "a414e8b3c0fa9fe9",
@@ -130,6 +218,17 @@
   "date": "2026-12-18T07:47:00.000Z",
   "fetched": "2026-12-18T09:03:16.219Z",
   "fromCloud": "2026-12-18T0903.json"
+ },
+ {
+  "id": "4a58c62c32a79f53",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Oman Chromite Co. SAOG – MSX:OCCI - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFZQUHJpTTZOakR2VDU3OUxaMWxPdXlfTlVQdFRGSllpV2tfOEx4c3VZNFRnVWFuN2FlWEhLbEtmU1JYY09oZk9jTW1WUW9TczVFbkJOVWh5WDM0VFFsYU5sLVNKbzlOQmRBajZJaXcwbHJ1TXdrOUV3anNVbXVQRGh2RFZuSU41?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFZQUHJpTTZOakR2VDU3OUxaMWxPdXlfTlVQdFRGSllpV2tfOEx4c3VZNFRnVWFuN2FlWEhLbEtmU1JYY09oZk9jTW1WUW9TczVFbkJOVWh5WDM0VFFsYU5sLVNKbzlOQmRBajZJaXcwbHJ1TXdrOUV3anNVbXVQRGh2RFZuSU41?oc=5\" target=\"_blank\">Free cash flow of Oman ",
+  "date": "2026-12-18T07:45:43.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
  },
  {
   "id": "07232a785ea1c127",
@@ -460,6 +559,17 @@
   "date": "2026-12-18T06:38:00.000Z",
   "fetched": "2026-12-18T07:03:11.553Z",
   "fromCloud": "2026-12-18T0703.json"
+ },
+ {
+  "id": "529748183c189e75",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ניתוחים ודעות כתבות נוספות - עמוד 664 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ra0tjRFd2eHdqcUxqZEx3aFR3QVl3WGpOU3pMc01UaGhicmVaemtJakszbmlMdlBEczdVOEdkMGVrUDBpSlNMQWg0SlhPNkVEQmk2VDRTZlJkOFE1RHhmYV96WFV0VVU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ra0tjRFd2eHdqcUxqZEx3aFR3QVl3WGpOU3pMc01UaGhicmVaemtJakszbmlMdlBEczdVOEdkMGVrUDBpSlNMQWg0SlhPNkVEQmk2VDRTZlJkOFE1RHhmYV96WFV0VVU?oc=5\" target=\"_blank\">ניתוחים ודעות כתבות נוספות - עמוד 664</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-18T06:37:32.000Z",
+  "fetched": "2026-12-18T09:33:17.294Z",
+  "fromCloud": "2026-12-18T0933.json"
  },
  {
   "id": "d9636e229aa52111",
@@ -6422,16 +6532,5 @@
   "date": "2026-12-17T09:53:24.000Z",
   "fetched": "2026-12-17T22:03:16.346Z",
   "fromCloud": "2026-12-17T2203.json"
- },
- {
-  "id": "1c592c3ffda7e193",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון - YNET",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VTUFLR2IxVjdMQ090TnBXV0hPcS11cmswUWRWVVlMUVFDd0tIMFBKQWlqVF9LMHp2SUNLQWF4Q1NHbVZaa1kyMk5vWklBblhKS29LMWgtRExHYTdS?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VTUFLR2IxVjdMQ090TnBXV0hPcS11cmswUWRWVVlMUVFDd0tIMFBKQWlqVF9LMHp2SUNLQWF4Q1NHbVZaa1kyMk5vWklBblhKS29LMWgtRExHYTdS?oc=5\" target=\"_blank\">תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון</a>&nbsp;&n",
-  "date": "2026-12-17T09:22:02.000Z",
-  "fetched": "2026-12-17T18:03:39.978Z",
-  "fromCloud": "2026-12-17T1803.json"
  }
 ]
