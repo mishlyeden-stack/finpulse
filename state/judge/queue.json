@@ -1,5 +1,16 @@
 [
  {
+  "id": "deac6b631d361f9e",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "שר ההגנה האיטלקי לשעבר: \"העליונות הצבאית של ישראל וארה\"ב מול איראן לא תורגמה להישג מדיני\"",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567968#utm_source=RSS",
+  "summary": "ג'אמפאולו די פאולה, לשעבר שר ההגנה של איטליה וראש הוועדה הצבאית של נאט\"ו, משבח את צה\"ל ואת תעשיית הביטחון הישראלית, אבל לא חוסך ביקורת מההחלטה לצאת למלחמה באיראן &#8226; \"אירופה לא תצטרף למלחמה שיזמתם\", הוא מבהיר בראיון לגלובס, ומסביר מדוע חברותה של טורקיה בנאט\"ו דווקא מרסנת אותה",
+  "date": "2026-12-19T14:22:00.000Z",
+  "fetched": "2026-12-19T14:33:13.864Z",
+  "fromCloud": "2026-12-19T1433.json"
+ },
+ {
   "id": "a012996f2d7f78d2",
   "source": "Financial Times",
   "group": "global-press",
@@ -297,6 +308,17 @@
   "fromCloud": "2026-12-19T1333.json"
  },
  {
+  "id": "4b377b58da6f263c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שיכון ובינוי אגח 8 - בעל העניין באג\"ח ומובילי החברה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHZsLXJRV29rVTZoeldJWmxjM3BDTUFnc3pDVFRUZ3I2bUN0ZUJ1MzZnbmJUdVhzZ2lDckhHS0pNeFJySlFpNlZUcjJHZXhLUnFhTlRzZmgycUZ2ZDJwVGhYTTJKNDBVQ3lKUlZXdVY2ZVdSRXdCWFRmSFdmb3RSQjVWd2tENEtLaWNxSnE1dF9kZmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHZsLXJRV29rVTZoeldJWmxjM3BDTUFnc3pDVFRUZ3I2bUN0ZUJ1MzZnbmJUdVhzZ2lDckhHS0pNeFJySlFpNlZUcjJHZXhLUnFhTlRzZmgycUZ2ZDJwVGhYTTJKNDBVQ3lKUlZXdVY2ZVdSRXdCWFRmSFdmb3RSQjVWd2tENEtLaWNxSnE1dF9kZmc?oc=5\" target=\"_blank\">שיכון וב",
+  "date": "2026-12-19T10:45:45.000Z",
+  "fetched": "2026-12-19T14:33:13.864Z",
+  "fromCloud": "2026-12-19T1433.json"
+ },
+ {
   "id": "00372efe6fdaec9d",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -559,6 +581,17 @@
   "date": "2026-12-19T08:22:01.000Z",
   "fetched": "2026-12-19T12:03:17.615Z",
   "fromCloud": "2026-12-19T1203.json"
+ },
+ {
+  "id": "6c51257d285af200",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סמסונג - כל הכתבות והמידע הקשורים לסמסונג - עמוד 35 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdzZQTFE2cmlXUndGNWNGMU5McVotdU81dFNvUkp2V2R2ejVTWFI3d1NlQjZZX0hzUFgxLUxvZ04yNGZEVDhvSEV4RXlFTEJxOXp2WEREZVlFQmxjVmFuSw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdzZQTFE2cmlXUndGNWNGMU5McVotdU81dFNvUkp2V2R2ejVTWFI3d1NlQjZZX0hzUFgxLUxvZ04yNGZEVDhvSEV4RXlFTEJxOXp2WEREZVlFQmxjVmFuSw?oc=5\" target=\"_blank\">סמסונג - כל הכתבות והמידע הקשורים לסמסונג - עמוד 35</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-19T08:20:24.000Z",
+  "fetched": "2026-12-19T14:33:13.864Z",
+  "fromCloud": "2026-12-19T1433.json"
  },
  {
   "id": "72c4e7dc4e042205",
@@ -5080,148 +5113,5 @@
   "date": "2026-12-18T14:33:41.000Z",
   "fetched": "2026-12-18T15:03:39.643Z",
   "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "4c319c4a75e37a72",
-  "source": "SecurityWeek",
-  "group": "industry",
-  "title": "Fake Job Interview Led to 1Password Data Breach",
-  "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-  "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-  "date": "2026-12-18T14:31:09.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "6a3bbb87961f4535",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "LHV Group's own share acquisition transactions - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTURHUVp0eUh4eGlRUmtqSFVSSFp4WmJxUjZvMmJwRjdDNEhRMkxuVkt0UWdzSi12cm1PWHFlYlZ5b0lEb1ZST0dIY0dUX0IyRlV2UXY3WDVhNm9mb2w4VUNsb3pGb2VHMTdHS2Z2ckE0UnNUMDFIQTBvWnA3aFJINlIxcUhmZzdRNkswSEVqbWd6SUM4czcxeUhmWEItQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPTURHUVp0eUh4eGlRUmtqSFVSSFp4WmJxUjZvMmJwRjdDNEhRMkxuVkt0UWdzSi12cm1PWHFlYlZ5b0lEb1ZST0dIY0dUX0IyRlV2UXY3WDVhNm9mb2w4VUNsb3pGb2VHMTdHS2Z2ckE0UnNUMDFIQTBvWnA3aFJINlIxcUhmZzdRNkswSEVqbWd6SUM4czcxeUhmWEItQQ?oc=5\" target=\"_",
-  "date": "2026-12-18T14:30:00.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "d35150323132ab35",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Signet Jewelers begins search for new CFO - Chain Store Age",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92eEpvcGI4d09Gd2tHcFR5MEh6ZTc3b0NXZXpoRTdmN2ZFeEVZTmt5Q19JRTYtSGZJM04tV2FCYWJMcktlNXFDNTRiT2tUX0RHdFZUaFdieDRFb2p5eUpYQmRkVG9laWd1REZtSjlnVlk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE92eEpvcGI4d09Gd2tHcFR5MEh6ZTc3b0NXZXpoRTdmN2ZFeEVZTmt5Q19JRTYtSGZJM04tV2FCYWJMcktlNXFDNTRiT2tUX0RHdFZUaFdieDRFb2p5eUpYQmRkVG9laWd1REZtSjlnVlk?oc=5\" target=\"_blank\">Signet Jewelers begins search for new CFO</a>&nbsp;&nbsp",
-  "date": "2026-12-18T14:29:25.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "6ad14dd974eb8cf8",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "גיא טל - כל הכתבות והמידע הקשורים לגיא טל - עמוד 251 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fdXREXzJoMkNPeFNVVzB6SnhpRUVDeW1abWM3MHZ0SGl3cW5ONHI3eWhwXy1xbi1pa1lHWHVXRjk1d21OVWhUdkRhZUczWGM2SVlWcjktUHFFd1ROaDVhc0t3dlZKUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fdXREXzJoMkNPeFNVVzB6SnhpRUVDeW1abWM3MHZ0SGl3cW5ONHI3eWhwXy1xbi1pa1lHWHVXRjk1d21OVWhUdkRhZUczWGM2SVlWcjktUHFFd1ROaDVhc0t3dlZKUQ?oc=5\" target=\"_blank\">גיא טל - כל הכתבות והמידע הקשורים לגיא טל - עמוד 251</a>&nbsp;&nbsp;<",
-  "date": "2026-12-18T14:29:18.000Z",
-  "fetched": "2026-12-18T20:33:16.801Z",
-  "fromCloud": "2026-12-18T2033.json"
- },
- {
-  "id": "2a01daeafa7532a5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מתמטיקה - כל הכתבות והמידע הקשורים למתמטיקה - עמוד 2 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tRkxZSjJLdUZUTm5LeUpzcUVVbElDMjdjZk5wNWVtLWpjUDZUTkNuZy1MekFyVnJ6b2x0TGZNaU8zQjNxamp5aS1JaHlKV0dTMmRZZ2w3bWhxU2VVdGJB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tRkxZSjJLdUZUTm5LeUpzcUVVbElDMjdjZk5wNWVtLWpjUDZUTkNuZy1MekFyVnJ6b2x0TGZNaU8zQjNxamp5aS1JaHlKV0dTMmRZZ2w3bWhxU2VVdGJB?oc=5\" target=\"_blank\">מתמטיקה - כל הכתבות והמידע הקשורים למתמטיקה - עמוד 2</a>&nbsp;&nbsp;<font color",
-  "date": "2026-12-18T14:29:11.000Z",
-  "fetched": "2026-12-18T17:03:16.185Z",
-  "fromCloud": "2026-12-18T1703.json"
- },
- {
-  "id": "bd558e886b23e138",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Inszone enters Minnesota with acquisition of Empire Insurance Group - Insurance Business",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZFdTMDIzZUgtTHZhUnFyMnVoaTdGV1NCTVVlN0RYQVp1UkZQdk1Cajd0UzE2QUJPczVDVmxYYUpxLXJpOTc4UU9ySTZITmN2ZFFzMEJudXJZV2JfMF9fRGZFQnlPRmtsNjVzV0V5LTNFQnpxRVVvVFZOSTdVYmRuY3RGc3VPV1VnalhOc1pKanpOS2pkSDRhR2VGYXNKZHEzcVFTLWozc05NU01OcDlLdkJDQl9oZm50M2JBUEc2blZOcTQ4SjhNb2RUTnFWTUE2LU8zUEY3TXVlaTI3alE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZFdTMDIzZUgtTHZhUnFyMnVoaTdGV1NCTVVlN0RYQVp1UkZQdk1Cajd0UzE2QUJPczVDVmxYYUpxLXJpOTc4UU9ySTZITmN2ZFFzMEJudXJZV2JfMF9fRGZFQnlPRmtsNjVzV0V5LTNFQnpxRVVvVFZOSTdVYmRuY3RGc3VPV1VnalhOc1pKanpOS2pkSDRhR2VGYXNKZHEzcVFTLWozc05NU0",
-  "date": "2026-12-18T14:27:53.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "b319a8b2935173c1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Dentons advises Shopper Park Plus on the expansion of its Polish retail portfolio through the acquisition of a retail park in Tychy - Dentons",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck5STC1nbmFyN01ocmRCYzFCVFRyTkl1amdJdVFTdG80TU1IS09PZ0I0TmlyeGxKVUhEaEZ4eHRJS1p5VnBIQ01OZmxVSlFQZlFSckhRTkczVmR3SDF0SXdaNlRYZHUyU2pLbkF5Sy16Ykh4MXBBVU15OXZfRFRaZ0NJdFIyeU4yejF6ZTh2alhOaEd2MEtJeklNVTV0LUx1dGYtWXVZZWRUcFRMR3N4QUNCUzZZR0ZzVzVXRkRIbWNSN2ZOUVRrSDZ3T2FCUlcyajNpWWtpMmlLRjBIMkR4c1VPRQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck5STC1nbmFyN01ocmRCYzFCVFRyTkl1amdJdVFTdG80TU1IS09PZ0I0TmlyeGxKVUhEaEZ4eHRJS1p5VnBIQ01OZmxVSlFQZlFSckhRTkczVmR3SDF0SXdaNlRYZHUyU2pLbkF5Sy16Ykh4MXBBVU15OXZfRFRaZ0NJdFIyeU4yejF6ZTh2alhOaEd2MEtJeklNVTV0LUx1dGYtWXVZZWRUcF",
-  "date": "2026-12-18T14:27:24.000Z",
-  "fetched": "2026-12-18T16:03:14.360Z",
-  "fromCloud": "2026-12-18T1603.json"
- },
- {
-  "id": "044d61b7260c07f1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SURTECO GROUP SE (SUR) CFO Andreas Pötz Steps Down; Finance Duties Reassigned - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNzRCT1AzZnlYMHl0OVc1REF1REpzWklmVmpjRXJtYnBIbnhLbzlPTDdrRlpuc093cmpIV1pmWE5XTDQzeVpWdG4xalVPSFJ1T2JWdEs3Y0FfMXhzX01fRHl3TFBGV0ZUc1FYd0RaU1BSUHJoLXIwUUVlMVZ5WFJ4STZubDhreVVRV3lKUUZBSUFjOWozbUIwQkEzWmNpa3Z0bC1lV1UwWjFxSGtiaGtvSFpKRWplZWtvbW5vMjlaUnROOUJId08tRXRCWnF0OXZSZGc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNzRCT1AzZnlYMHl0OVc1REF1REpzWklmVmpjRXJtYnBIbnhLbzlPTDdrRlpuc093cmpIV1pmWE5XTDQzeVpWdG4xalVPSFJ1T2JWdEs3Y0FfMXhzX01fRHl3TFBGV0ZUc1FYd0RaU1BSUHJoLXIwUUVlMVZ5WFJ4STZubDhreVVRV3lKUUZBSUFjOWozbUIwQkEzWmNpa3Z0bC1lV1UwWjFxSG",
-  "date": "2026-12-18T14:26:23.000Z",
-  "fetched": "2026-12-18T15:17:29.376Z",
-  "fromCloud": "2026-12-18T1517.json"
- },
- {
-  "id": "c35401867eac942c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "למה סטרטג'י של סיילור כמעט הפסיקה לקנות ביטקוין? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWDNQLV9KWEJHa3UwcXA3YWhUU05VUkZzZUpoVURBTDdtdXZJNVFjOGhUQVVEZ053ZU9QRWZpdkg1aUlhYV9tTFZJbjlfU1pfQjNDYnVTSVJLLUtqSXRPZHI4SnFmeXBOQmFteQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWDNQLV9KWEJHa3UwcXA3YWhUU05VUkZzZUpoVURBTDdtdXZJNVFjOGhUQVVEZ053ZU9QRWZpdkg1aUlhYV9tTFZJbjlfU1pfQjNDYnVTSVJLLUtqSXRPZHI4SnFmeXBOQmFteQ?oc=5\" target=\"_blank\">למה סטרטג'י של סיילור כמעט הפסיקה לקנות ביטקוין?</a>&nbsp;&nb",
-  "date": "2026-12-18T14:26:00.000Z",
-  "fetched": "2026-12-18T16:33:17.001Z",
-  "fromCloud": "2026-12-18T1633.json"
- },
- {
-  "id": "50faf09db3175000",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels - Hotel Dive",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUDJoR19BanZvUVNMU09ZaDJDTnlNeUhIb1p4ZktPbGMyOTk2STRQTmhsckFHRk1KdU9RWW9DcVVCVThjcmQxQVhJOTVQUkhDSG9IdlotLUFYQW11b1hyYllXb0FCYk5EbHIyakc4ZG9JTG1ObHZOOF9ZRmxSRXFxeVdn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNUDJoR19BanZvUVNMU09ZaDJDTnlNeUhIb1p4ZktPbGMyOTk2STRQTmhsckFHRk1KdU9RWW9DcVVCVThjcmQxQVhJOTVQUkhDSG9IdlotLUFYQW11b1hyYllXb0FCYk5EbHIyakc4ZG9JTG1ObHZOOF9ZRmxSRXFxeVdn?oc=5\" target=\"_blank\">Lodging Lowdown: Aimbridge prom",
-  "date": "2026-12-18T14:25:49.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "377d0272a467da81",
-  "source": "DCD – Data Center Dynamics",
-  "group": "industry",
-  "title": "Apple files to build second data center in Waukee, Iowa",
-  "link": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/",
-  "summary": "<p data-block-key=\"ow5go\">Company expanding campus that launched in 2024</p>",
-  "date": "2026-12-18T14:24:14.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "9a6a312fdeb0096c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "וורן באפט: מהמכולת באומהה לפסגת ברקשייר האת'וויי - הביוגרפיה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZ2lGWm1nenVtX0ZBaHQtY2VDc2hjWHF5dUlsdmhDSEFVVWlZcThfMWJWNlA5Yk9yWGF5MndvbTBHQmppSGJlQmVmYjVkbjFERFVra0QtVkhxb2hMSHB5azZNR0RYRWs?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZ2lGWm1nenVtX0ZBaHQtY2VDc2hjWHF5dUlsdmhDSEFVVWlZcThfMWJWNlA5Yk9yWGF5MndvbTBHQmppSGJlQmVmYjVkbjFERFVra0QtVkhxb2hMSHB5azZNR0RYRWs?oc=5\" target=\"_blank\">וורן באפט: מהמכולת באומהה לפסגת ברקשייר האת'וויי - הביוגרפיה</a>&nbs",
-  "date": "2026-12-18T14:24:00.000Z",
-  "fetched": "2026-12-18T15:33:15.896Z",
-  "fromCloud": "2026-12-18T1533.json"
- },
- {
-  "id": "28848778ed75f6c5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אילון מאסק: מפרטוריה לטסלה, SpaceX והטריליון הראשון - מגה-ביוגרפיה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtVHdLX0l6eVZrZmczaWpxNFJITENZOEhlM1V5Vmc3bHJwaFpmOFdIaGwzLXphZHM4d1AyOEVxaElfZlVhRlNjVmVkYkM5eExOTmVna2kyOURJSnRHN3RFbTh6SjBuWnM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtVHdLX0l6eVZrZmczaWpxNFJITENZOEhlM1V5Vmc3bHJwaFpmOFdIaGwzLXphZHM4d1AyOEVxaElfZlVhRlNjVmVkYkM5eExOTmVna2kyOURJSnRHN3RFbTh6SjBuWnM?oc=5\" target=\"_blank\">אילון מאסק: מפרטוריה לטסלה, SpaceX והטריליון הראשון - מגה-ביוגרפיה</",
-  "date": "2026-12-18T14:24:00.000Z",
-  "fetched": "2026-12-18T20:33:16.801Z",
-  "fromCloud": "2026-12-18T2033.json"
  }
 ]
