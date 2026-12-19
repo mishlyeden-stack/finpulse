@@ -1,5 +1,16 @@
 [
  {
+  "id": "ef91c7aecc450921",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איך מודל ה-AI החדש של OpenAI ניחש קודים של טלפונים מוסתרים? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wUkYxdG1nMzBNRVUzOE9YUm8yS05Cc2YwSzlVWFVRSUctMy1YWHd6OGRvLVp3emRLRTlqOEx3N0l1OGYtVU8tNmNGcGZuRmZsOWJLUUNHOGp6cGd4bWZmdk9PejZqNUJa?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wUkYxdG1nMzBNRVUzOE9YUm8yS05Cc2YwSzlVWFVRSUctMy1YWHd6OGRvLVp3emRLRTlqOEx3N0l1OGYtVU8tNmNGcGZuRmZsOWJLUUNHOGp6cGd4bWZmdk9PejZqNUJa?oc=5\" target=\"_blank\">איך מודל ה-AI החדש של OpenAI ניחש קודים של טלפונים מוסתרים?</a>&nbs",
+  "date": "2026-12-19T00:02:00.000Z",
+  "fetched": "2026-12-19T00:33:16.985Z",
+  "fromCloud": "2026-12-19T0033.json"
+ },
+ {
   "id": "665406e2b1778b93",
   "source": "Financial Times",
   "group": "global-press",
@@ -1331,6 +1342,17 @@
   "fromCloud": "2026-12-18T2103.json"
  },
  {
+  "id": "dabd98919184a07e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "SAP - כל הכתבות והמידע הקשורים לSAP - עמוד 10 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEMEpUSFJoVWpzZUU3Z0tDQ1I0bExxNWNucjJVS3dVWXdLVW91RkJZS05Rc093ZlFsMzh5bEplX0FMbnNUcktOQXJQLVYxdldqWHFwdy1sOUdhTmdJdkZoQw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEMEpUSFJoVWpzZUU3Z0tDQ1I0bExxNWNucjJVS3dVWXdLVW91RkJZS05Rc093ZlFsMzh5bEplX0FMbnNUcktOQXJQLVYxdldqWHFwdy1sOUdhTmdJdkZoQw?oc=5\" target=\"_blank\">SAP - כל הכתבות והמידע הקשורים לSAP - עמוד 10</a>&nbsp;&nbsp;<font color=\"#6f",
+  "date": "2026-12-18T19:38:39.000Z",
+  "fetched": "2026-12-19T00:33:16.985Z",
+  "fromCloud": "2026-12-19T0033.json"
+ },
+ {
   "id": "9a033169a4cdcb33",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -1736,6 +1758,17 @@
   "date": "2026-12-18T17:29:00.000Z",
   "fetched": "2026-12-18T18:03:16.375Z",
   "fromCloud": "2026-12-18T1803.json"
+ },
+ {
+  "id": "0487be0e3e459094",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מדד BLUESTAR TRAVEL AND VACATION NTR: שער, הרכב וגרף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tNWsyU045T0FZLWw2bFU1cjZ1RE10aHl6NWw4MVBtTkFPRm1JMDZ6X0VOcHlUc05YTndDNTdpcVVmYVBEN1NtMnk0LWIwUUtuVUJhVEoxT1pJdjJiSDB3c05UTnkxa1NHOHdQQWljcFdmbXNaby1z?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1tNWsyU045T0FZLWw2bFU1cjZ1RE10aHl6NWw4MVBtTkFPRm1JMDZ6X0VOcHlUc05YTndDNTdpcVVmYVBEN1NtMnk0LWIwUUtuVUJhVEoxT1pJdjJiSDB3c05UTnkxa1NHOHdQQWljcFdmbXNaby1z?oc=5\" target=\"_blank\">מדד BLUESTAR TRAVEL AND VACATION NTR: שער, הרכב",
+  "date": "2026-12-18T17:28:24.000Z",
+  "fetched": "2026-12-19T00:33:16.985Z",
+  "fromCloud": "2026-12-19T0033.json"
  },
  {
   "id": "56397d13e1d19cd1",
@@ -2484,6 +2517,17 @@
   "date": "2026-12-18T15:29:06.000Z",
   "fetched": "2026-12-19T00:03:32.815Z",
   "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "149bf6176d8681e4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Boston Scientific gets conditional EU approval of $14.5 Penumbra acquisition - MLex",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbERSbzl1Ykd1QW5ObEptTDRUTTF3M1NYX1hHMlVhUW9TcHdBa1VqdWZKa0xJdkFsaWR4TUZ1TjM1N3g0bzZ3ZWYzajBzb0FfYmdMalhVczRQc1k0cFpSd295LXJOMXUtZG5RNGtFZHNKa083aG1TUXFDeldMZzBtRkJmYWdJa2QtSjEtWVVVVVl1THEzams4YVNMb0pSVVNfcGJaUVoxX3BQM0ZybVRxWHU0dUg2QVVHMU14OTc0WkY5MlZqd2fSAVpBVV95cUxOa3h4VkNGdzEtd1B2UXQyQ1B4X1FEMUwzanpTbExKYjliV1ZlUnh2eHFlanBPcDE5bW15UHh3bzQ0dk9CNHg2aTI4RU5BYmYwTzNyX1J3SHRFSGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNbERSbzl1Ykd1QW5ObEptTDRUTTF3M1NYX1hHMlVhUW9TcHdBa1VqdWZKa0xJdkFsaWR4TUZ1TjM1N3g0bzZ3ZWYzajBzb0FfYmdMalhVczRQc1k0cFpSd295LXJOMXUtZG5RNGtFZHNKa083aG1TUXFDeldMZzBtRkJmYWdJa2QtSjEtWVVVVVl1THEzams4YVNMb0pSVVNfcGJaUVoxX3BQM0",
+  "date": "2026-12-18T15:26:59.000Z",
+  "fetched": "2026-12-19T00:33:16.985Z",
+  "fromCloud": "2026-12-19T0033.json"
  },
  {
   "id": "ba2d2a21f0cf1b94",
@@ -7511,60 +7555,5 @@
   "date": "2026-12-18T00:38:47.000Z",
   "fetched": "2026-12-18T01:03:10.869Z",
   "fromCloud": "2026-12-18T0103.json"
- },
- {
-  "id": "afdd43ca30586ddd",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Oman United Insurance Co. SAOG – MSX:OUIC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDFnc2czWnBya1JJS2htMnpMdVphNl93MzBnbW9pQVF3STQ2dGd3bVFnb2hRS1RmVnhOaldzYlc0NUJqTV9MMXZ1S1E5TTV6Wjlwbmk1WDFTemZJdWZZNU01SmwxcmpDTkFuTG0zZjRyZkJXV2dZXzc4VjhRc1BQaEM1QlRHUVZz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDFnc2czWnBya1JJS2htMnpMdVphNl93MzBnbW9pQVF3STQ2dGd3bVFnb2hRS1RmVnhOaldzYlc0NUJqTV9MMXZ1S1E5TTV6Wjlwbmk1WDFTemZJdWZZNU01SmwxcmpDTkFuTG0zZjRyZkJXV2dZXzc4VjhRc1BQaEM1QlRHUVZz?oc=5\" target=\"_blank\">Free cash flow of Oman ",
-  "date": "2026-12-18T00:31:41.000Z",
-  "fetched": "2026-12-18T01:33:15.947Z",
-  "fromCloud": "2026-12-18T0133.json"
- },
- {
-  "id": "f501b465876e241c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ortus Minerals Announces Acquisition Of High-Grade, Low Impurity Beharra Project - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQm9KaTJ1c3VnMkU4Yk5fQ0NiRlliRnZvUDBUOWJVVjdJeW80UlV6dDVpOEtDM0xzTDYzNHYxVVMtQjZaX0s0SXg3c1RmQnlTMFRaM1EzOG5DTC1Ta1hSbHFYSzE0ZjkxeXBJUmNOejJicGFQZFFSb0ZwSC0wM0VydlNZWmY2aVg0Ym01U2ZGeldrNk5PaUprX3hUTVhjRFBiR0trXzNqU2xiVWd5OGdjYXE0dTM5ZXpSOGxDSVo3TkVxTVZPNEtsZGtnX05vbVZ3RlI2X0t2OGtmZkhOMmRWb3c3WQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQm9KaTJ1c3VnMkU4Yk5fQ0NiRlliRnZvUDBUOWJVVjdJeW80UlV6dDVpOEtDM0xzTDYzNHYxVVMtQjZaX0s0SXg3c1RmQnlTMFRaM1EzOG5DTC1Ta1hSbHFYSzE0ZjkxeXBJUmNOejJicGFQZFFSb0ZwSC0wM0VydlNZWmY2aVg0Ym01U2ZGeldrNk5PaUprX3hUTVhjRFBiR0trXzNqU2xiVW",
-  "date": "2026-12-18T00:26:00.000Z",
-  "fetched": "2026-12-18T01:33:15.947Z",
-  "fromCloud": "2026-12-18T0133.json"
- },
- {
-  "id": "6a0ce3f68bbc96a7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Micron (MU) Q1 2027 Call: 87% Margin, $36B Free Cash Flow - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMU1COW5FRUxqSHdoc1hReDgtUUp5Y2ZZOEduSVFuZ1dIc3g3b3MzZGNrSGJiNUtTZUdWNEVfY0I2NlFFN0pCSVg5SjdWUjEzQWZWMDhkS3FQdnRFTGNIajFFZHVFOXJPMXdnRk1TOTktd3luQnBIVEZhSHF0bktoT2lBX0xEeWtVNTFOWFBuZE0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNMU1COW5FRUxqSHdoc1hReDgtUUp5Y2ZZOEduSVFuZ1dIc3g3b3MzZGNrSGJiNUtTZUdWNEVfY0I2NlFFN0pCSVg5SjdWUjEzQWZWMDhkS3FQdnRFTGNIajFFZHVFOXJPMXdnRk1TOTktd3luQnBIVEZhSHF0bktoT2lBX0xEeWtVNTFOWFBuZE0?oc=5\" target=\"_blank\">Micron (MU) ",
-  "date": "2026-12-18T00:20:00.000Z",
-  "fetched": "2026-12-18T01:03:10.869Z",
-  "fromCloud": "2026-12-18T0103.json"
- },
- {
-  "id": "2f1a4f945a0543cd",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "The Pivot CFO: Reinventing Finance Leadership In A Volatile World - Legal 500",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ1pxck1sQUcwS3RGc3pOQ3M4OHJRS19BRFFnQ3V6Zk5PcmUzQ19TUS1BNTNpWXRqUlBkN2s3czk1aWR2Sk5zendRTFI0OHdnd2dOazdid2lpV0hxTHF4Si1zR3h0WjVIa1BYWGtCT2FfRmFSTkNfa3BYSlVRbHFuejZwLS16UXZOWGhMb1p5RlN1eGpJVmsyaFhCdm5xZXZYQTFtMVdTOWxUejZybmJ0SnN5SXZJODIxQWFuZ2pSbkxyb01QdGZFSkZFem5memtERFE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ1pxck1sQUcwS3RGc3pOQ3M4OHJRS19BRFFnQ3V6Zk5PcmUzQ19TUS1BNTNpWXRqUlBkN2s3czk1aWR2Sk5zendRTFI0OHdnd2dOazdid2lpV0hxTHF4Si1zR3h0WjVIa1BYWGtCT2FfRmFSTkNfa3BYSlVRbHFuejZwLS16UXZOWGhMb1p5RlN1eGpJVmsyaFhCdm5xZXZYQTFtMVdTOWxUej",
-  "date": "2026-12-18T00:13:37.000Z",
-  "fetched": "2026-12-18T06:33:10.670Z",
-  "fromCloud": "2026-12-18T0633.json"
- },
- {
-  "id": "1bf52e588e86bf9c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - VIRGINIA ELECTRIC & POWER CO (0000103682) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/103682/000119312526501702/0001193125-26-501702-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001193125-26-501702 <b>Size:</b> 147 KB <br>Item 3.02: Unregistered Sales of Equity Securities",
-  "date": "2026-12-18T00:11:45.000Z",
-  "fetched": "2026-12-18T11:03:25.777Z",
-  "fromCloud": "2026-12-18T1103.json"
  }
 ]
