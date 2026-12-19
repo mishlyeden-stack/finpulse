@@ -1,5 +1,27 @@
 [
  {
+  "id": "f21774d3d0d5f911",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "דירת מחיר למשתכן בכרמי גת: הזוכים קנו במיליון שקל, מכרו במיליון וחצי",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567571#utm_source=RSS",
+  "summary": "לאחר שעמדה על המדף כ-4 חודשים, דירת 3 חדרים בכרמי גת, בשטח של 80 מ\"ר עם מרפסת בשטח של 12 מ\"ר, נמכרה תמורת 1.53 מיליון שקל &#8226; \"בשנה האחרונה המחירים בעיר ירדו ב־5%־7% ובכרמי גת הם ירדו ב־5%־6%\" &#8226; ועוד עסקאות נדל\"ן מהשבוע האחרון",
+  "date": "2026-12-19T07:00:00.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
+ },
+ {
+  "id": "8b5b52a029f5ba3a",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "מועכים, נרגעים, מתרכזים? המדע מאחורי שיגעון הפידג'טים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568040#utm_source=RSS",
+  "summary": "הסקוושים לבדם מגלגלים כ־100 מיליון שקל בשנה בישראל, ומשפיענים וילדים הפכו אותם ללהיט &#8226; אבל האם הצעצועים האלו באמת מסייעים לוויסות חושי, להפחתת לחץ ולשיפור הקשב, או שהם בעיקר מסיחים את הדעת?",
+  "date": "2026-12-19T06:38:00.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
+ },
+ {
   "id": "2792396c2aa9324f",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -108,6 +130,17 @@
   "date": "2026-12-19T05:00:41.000Z",
   "fetched": "2026-12-19T05:33:14.162Z",
   "fromCloud": "2026-12-19T0533.json"
+ },
+ {
+  "id": "892a3447ec4d1caa",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Macquarie hands KCom to lenders after £500mn writedown",
+  "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+  "summary": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+  "date": "2026-12-19T05:00:40.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
  },
  {
   "id": "13d54a5c7664ed56",
@@ -451,6 +484,17 @@
   "fromCloud": "2026-12-19T0203.json"
  },
  {
+  "id": "055072d7ce3e9bdf",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "MTF מחקה Indxx Global Memory Chip Industry מנוטרלת דולר - גיוסים ופדיונות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mT2VUZjRfWFZJNllnVnBHbUFmQWFpbUhYM00wRXFRSkJlZWVnekVOUHBXTjAyZjN0d04wUDB5MkhRY3JJMy03SGdpTEZ3NXN5R1pidUVtWDJKV0xGWmJjVnVtYmc3cEpWcG1GNzFMZHBZQ0VkOVotVHBWVQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9mT2VUZjRfWFZJNllnVnBHbUFmQWFpbUhYM00wRXFRSkJlZWVnekVOUHBXTjAyZjN0d04wUDB5MkhRY3JJMy03SGdpTEZ3NXN5R1pidUVtWDJKV0xGWmJjVnVtYmc3cEpWcG1GNzFMZHBZQ0VkOVotVHBWVQ?oc=5\" target=\"_blank\">MTF מחקה Indxx Global Memory Chip Industr",
+  "date": "2026-12-19T01:17:14.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
+ },
+ {
   "id": "1ea21b8abdcb8092",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -482,6 +526,17 @@
   "date": "2026-12-19T01:06:12.000Z",
   "fetched": "2026-12-19T03:03:16.984Z",
   "fromCloud": "2026-12-19T0303.json"
+ },
+ {
+  "id": "f5a9e28d76eb1efc",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "40 שנות אל ניניו, ואף פעם הפחמן הדו-חמצני לא הצטבר מהר כל כך - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zbWF4cnk2ZnpSMF9HOUxQVFlUaktnNnQ3LUFEVGtMNWx4RV9ZQ05vRXU1S0xRUFVIYi1PYTFqWGJ6QnZxZTJjM3dYaFl5RmdTck9MOHI4ZXI2czJmM2Z1Mk03Z052bGdL?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zbWF4cnk2ZnpSMF9HOUxQVFlUaktnNnQ3LUFEVGtMNWx4RV9ZQ05vRXU1S0xRUFVIYi1PYTFqWGJ6QnZxZTJjM3dYaFl5RmdTck9MOHI4ZXI2czJmM2Z1Mk03Z052bGdL?oc=5\" target=\"_blank\">40 שנות אל ניניו, ואף פעם הפחמן הדו-חמצני לא הצטבר מהר כל כך</a>&nb",
+  "date": "2026-12-19T00:59:00.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
  },
  {
   "id": "00761603145157dd",
@@ -625,6 +680,17 @@
   "date": "2026-12-18T23:39:40.000Z",
   "fetched": "2026-12-19T03:33:15.209Z",
   "fromCloud": "2026-12-19T0333.json"
+ },
+ {
+  "id": "b00565dd52e020cd",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טריוויה שבועית: פרנקל, הריבית והזרים: כמה מהשבוע נשאר לכם בראש? - Biz - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9maHpPN0FDM1NqM3dON0lOTFhDcXdHLXY4WktxeHVndHVLd0tkNG5kYUdsZGJpZ0htc3pDVzR2RFVQdEd3T2NlMzBmU29ucHVxdEtRR0UzOEViazlsdnQ4ZEFjQkpPUVB4TzZPUHFjNEZ1UWduMFNB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9maHpPN0FDM1NqM3dON0lOTFhDcXdHLXY4WktxeHVndHVLd0tkNG5kYUdsZGJpZ0htc3pDVzR2RFVQdEd3T2NlMzBmU29ucHVxdEtRR0UzOEViazlsdnQ4ZEFjQkpPUVB4TzZPUHFjNEZ1UWduMFNB?oc=5\" target=\"_blank\">טריוויה שבועית: פרנקל, הריבית והזרים: כמה מהשבו",
+  "date": "2026-12-18T23:39:38.000Z",
+  "fetched": "2026-12-19T07:03:13.859Z",
+  "fromCloud": "2026-12-19T0703.json"
  },
  {
   "id": "3c596ac8360269c8",
@@ -6642,214 +6708,5 @@
   "date": "2026-12-18T07:04:00.000Z",
   "fetched": "2026-12-18T07:33:19.971Z",
   "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "9558a54ca72d2051",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Orexo AB (publ.) (ORX) Appoints Janne Laine Interim CFO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVBtTFpPOTRSVkFSODlFSzJwVzVNMDM0S3N4a1g4NURKTGpPQVlKSjNVZzMxdzNRcXlIbkFUdUh1aDZBYnBRQkRVT0ZjTVVSQzFUNFBmSDJmVjJLZXYteThteTVUNWphRmc2MEhiLUNZRHdBNHV2TDFvQVdKa0VaOEVoUnQ3WFhmZlo2NGhKMHhvb3p2M0Y4UkJ2R1lNQmkwWktzSkZDQVo2UFNGWGZIQWJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVBtTFpPOTRSVkFSODlFSzJwVzVNMDM0S3N4a1g4NURKTGpPQVlKSjNVZzMxdzNRcXlIbkFUdUh1aDZBYnBRQkRVT0ZjTVVSQzFUNFBmSDJmVjJLZXYteThteTVUNWphRmc2MEhiLUNZRHdBNHV2TDFvQVdKa0VaOEVoUnQ3WFhmZlo2NGhKMHhvb3p2M0Y4UkJ2R1lNQmkwWktzSkZDQVo2UF",
-  "date": "2026-12-18T07:00:00.000Z",
-  "fetched": "2026-12-18T07:33:19.971Z",
-  "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "80da18bcd13d2c2b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "REG - Spode Group PLC - Appointment Of CFO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlNyZU43WWdlYXNsWE9rTmo4VUZpclF5RHlHdHFsRnd6cDVsLVBJWVAwdTJsVmZ0dTNQMHJ3QlNMTUYwYWtFdm1TWWVqTFZiakZEeDNRdjNIVzB0V2RXaWlzMEJSNWhPb1liQk13dWFWZU9WWndCYjRVdmpoMlRRNlRDODA0d2tRXy14bXk3QzV4T0dMd0w5djBYUm5IV0toOWtDVFlRM3ZpZUwzbGtWdlhOclU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlNyZU43WWdlYXNsWE9rTmo4VUZpclF5RHlHdHFsRnd6cDVsLVBJWVAwdTJsVmZ0dTNQMHJ3QlNMTUYwYWtFdm1TWWVqTFZiakZEeDNRdjNIVzB0V2RXaWlzMEJSNWhPb1liQk13dWFWZU9WWndCYjRVdmpoMlRRNlRDODA0d2tRXy14bXk3QzV4T0dMd0w5djBYUm5IV0toOWtDVFlRM3ZpZU",
-  "date": "2026-12-18T07:00:00.000Z",
-  "fetched": "2026-12-18T07:33:19.971Z",
-  "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "a238705ddbf015a6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Orexo appoints Janne Laine as interim CFO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelZkc19vWFI1Tll5WTU0b2tqSWktT21yVTVuaDRUM21Pa1dUV2k2WUs1cUdaeG9DNG9CQmJsRllMMG9vUENRZzFyRjhJX25HS3U2cGZOdEZvdHoxdUgxekpLLVNESGtpOGszQ3NfZFlLbDVfSGFTSzVxdWx6MC1ham1WXzQ3dzNWYjEtUXBSTnFRS3RjejRuUHd6N2VRRkxGVEJhelY3aFViSlU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelZkc19vWFI1Tll5WTU0b2tqSWktT21yVTVuaDRUM21Pa1dUV2k2WUs1cUdaeG9DNG9CQmJsRllMMG9vUENRZzFyRjhJX25HS3U2cGZOdEZvdHoxdUgxekpLLVNESGtpOGszQ3NfZFlLbDVfSGFTSzVxdWx6MC1ham1WXzQ3dzNWYjEtUXBSTnFRS3RjejRuUHd6N2VRRkxGVEJhelY3aFViSl",
-  "date": "2026-12-18T07:00:00.000Z",
-  "fetched": "2026-12-18T08:29:42.689Z",
-  "fromCloud": "2026-12-18T0829.json"
- },
- {
-  "id": "a1e134f6b8ef9959",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "סלון ב־10,000 שקל? 70% מהישראלים לא מוותרים על מזומן | ד\"ר חזי גור מזרחי - מעריב",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lbHloZVQ2ejlFTHNnN2VFNzFscDYxckF3ckVsR1FhX1ZORkU2R3FHaGViWVhPSE8tYWJfaFJGZm9iRkNOS3FTUENaUV9nbVhDOWphbEpoX0gyZ0JPNkFRX0JLTV9aRlpFb3pGQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5lbHloZVQ2ejlFTHNnN2VFNzFscDYxckF3ckVsR1FhX1ZORkU2R3FHaGViWVhPSE8tYWJfaFJGZm9iRkNOS3FTUENaUV9nbVhDOWphbEpoX0gyZ0JPNkFRX0JLTV9aRlpFb3pGQQ?oc=5\" target=\"_blank\">סלון ב־10,000 שקל? 70% מהישראלים לא מוותרים על מזומן | ד\"ר חז",
-  "date": "2026-12-18T06:58:28.000Z",
-  "fetched": "2026-12-18T07:33:19.971Z",
-  "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "e8b12059d5a9639d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Golar LNG Secures $960m Refinancing for FLNG Hilli - Howl.Link",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13WEdKaEFLeVMwdmp5alRtbzZTT3lYQ2tUanhuVGNfcjZNN2ZWTWdXaUwxLUtfYkNRLUJV?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE13WEdKaEFLeVMwdmp5alRtbzZTT3lYQ2tUanhuVGNfcjZNN2ZWTWdXaUwxLUtfYkNRLUJV?oc=5\" target=\"_blank\">Golar LNG Secures $960m Refinancing for FLNG Hilli</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
-  "date": "2026-12-18T06:57:51.000Z",
-  "fetched": "2026-12-18T07:33:19.971Z",
-  "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "7fa17ecfe1017f25",
-  "source": "ynet כלכלה",
-  "group": "israel-press",
-  "title": "הגבלות על פינוי-בינוי: מתי לבקש דירה גדולה יותר?",
-  "link": "https://www.ynet.co.il/economy/article/b11qo4ww7l",
-  "summary": "עתירה בעניין מתחם דורה בנתניה העלתה שאלה חשובה: האם עירייה יכולה לקבוע אילו דירות יקבלו בעלי הנכסים? בית המשפט קבע שיש לברר את הסוגייה",
-  "date": "2026-12-18T06:55:59.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "726092e0f31fd6e0",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "משפחת מהמר בן 27 שהתאבד תובעת את מאסק בגלל עצות של גרוק - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zMi1lVktzc1hJN2tnbk44RU1HRzlGM3VHUHRqdUh5MVE3ZUpnVUNJNUVHWVFQSlc1MWN3SkNPNGJRR3RMM0xINGQwWXlqS2gyUkxqMmJaRFBnR3c5M2l4TFYzSVVjUFpR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zMi1lVktzc1hJN2tnbk44RU1HRzlGM3VHUHRqdUh5MVE3ZUpnVUNJNUVHWVFQSlc1MWN3SkNPNGJRR3RMM0xINGQwWXlqS2gyUkxqMmJaRFBnR3c5M2l4TFYzSVVjUFpR?oc=5\" target=\"_blank\">משפחת מהמר בן 27 שהתאבד תובעת את מאסק בגלל עצות של גרוק</a>&nbsp;&n",
-  "date": "2026-12-18T06:55:00.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "03a0b1b9035bc1fd",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "זה לא עניין סמנטי: ה-G20 אימץ את גישת טראמפ לרגולציה של AI - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41c0liU2hUNkdEWHFWYmlXaGd5Y3dHczA0WDRHa0hjNUdtWE84Tkw1ejJXLWs2Sm1zRGVfLXNwbmxMQ2JpZnlpS2pjTFJzQzJTQ3RvNFgweTRzNWlkQXFJZGw0UUF4eDlXOFhqVjE2eFo?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE41c0liU2hUNkdEWHFWYmlXaGd5Y3dHczA0WDRHa0hjNUdtWE84Tkw1ejJXLWs2Sm1zRGVfLXNwbmxMQ2JpZnlpS2pjTFJzQzJTQ3RvNFgweTRzNWlkQXFJZGw0UUF4eDlXOFhqVjE2eFo?oc=5\" target=\"_blank\">זה לא עניין סמנטי: ה-G20 אימץ את גישת טראמפ לרגולציה של ",
-  "date": "2026-12-18T06:55:00.000Z",
-  "fetched": "2026-12-18T13:03:16.309Z",
-  "fromCloud": "2026-12-18T1303.json"
- },
- {
-  "id": "58e4f0fcedb1502b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nexans Revised Financing Structure For Viakable Acquisition, Xignux To Become A Shareholder In Nexans - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDBwYU40MHNqS3pXNjdjNVppNlVmbk1paFZQb2EwejRNZThOaVptNm9Ma3lleTlmTElxeGZDT0VjYWhaWmNCX0syLUc1cHVIbWhqYWU3MkNVLXpJZDlpeWItQmEzOGUyT0JfdHBFT0lHM0htb0V4WVUzdW1YYVRKU21GWXVvZlpGbnI4eVZnTy1FTnItRFh4b1RDMWVGbHRqaWR1WUJaUkk1YlR2Z240YTNBX2RrWWE3dmpjeEVIWmhtc21zdDY0MzdHYkFzdGVCNnNVbjk3LVZDY2RQYVlYUTJPUmtyVmlONUl2d0JQY1VhWnlrUUpXVVJUUWh5TmM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDBwYU40MHNqS3pXNjdjNVppNlVmbk1paFZQb2EwejRNZThOaVptNm9Ma3lleTlmTElxeGZDT0VjYWhaWmNCX0syLUc1cHVIbWhqYWU3MkNVLXpJZDlpeWItQmEzOGUyT0JfdHBFT0lHM0htb0V4WVUzdW1YYVRKU21GWXVvZlpGbnI4eVZnTy1FTnItRFh4b1RDMWVGbHRqaWR1WUJaUkk1Yl",
-  "date": "2026-12-18T06:49:00.000Z",
-  "fetched": "2026-12-18T07:33:19.971Z",
-  "fromCloud": "2026-12-18T0733.json"
- },
- {
-  "id": "650f90daf2ecd581",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "קרפור בדרך למכירה, אבן קיסר בחדלות פירעון וסוף עידן בבנק לאומי - אייס",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNN1ZsOVZMTXhLeXhaeXZvUTVPWnlvams3a1ZNYVFpdkp6ZHAwZkthVU9feC12ZjNqN1VNa2VtMmVqU0FGMWNRRHd2X0hVa0gwLS1oQldfdGpPODl0UnpF?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNN1ZsOVZMTXhLeXhaeXZvUTVPWnlvams3a1ZNYVFpdkp6ZHAwZkthVU9feC12ZjNqN1VNa2VtMmVqU0FGMWNRRHd2X0hVa0gwLS1oQldfdGpPODl0UnpF?oc=5\" target=\"_blank\">קרפור בדרך למכירה, אבן קיסר בחדלות פירעון וסוף עידן בבנק לאומי</a>&nbsp;&nbsp;<",
-  "date": "2026-12-18T06:48:06.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "2ee1b7395cbef827",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "Claude Duet, Dots או Muse? המדריך המלא לסוכני ה-AI שאפשר להפעיל בישראל - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UQzZuTnd0UVJUMEhZd0hmSEZUYVMyRzQ0TFpzdWJNN3lPUW5rQ3c1dTQxN2JUWndudlhVRnBMd2JUc3ROblZ1SEt5U3ZRRmdqQjRJcy0xTHVNRHJfZEtfMXVxZ1VwNFB2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UQzZuTnd0UVJUMEhZd0hmSEZUYVMyRzQ0TFpzdWJNN3lPUW5rQ3c1dTQxN2JUWndudlhVRnBMd2JUc3ROblZ1SEt5U3ZRRmdqQjRJcy0xTHVNRHJfZEtfMXVxZ1VwNFB2?oc=5\" target=\"_blank\">Claude Duet, Dots או Muse? המדריך המלא לסוכני ה-AI שאפשר להפעיל ביש",
-  "date": "2026-12-18T06:46:00.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "b6a6dcddae510680",
-  "source": "ynet כלכלה",
-  "group": "israel-press",
-  "title": "בין הנוף הפנורמי לסכנות הנסתרות: מי שומר על הדיירים במגדלים?",
-  "link": "https://www.ynet.co.il/economy/article/h1bjehg11xe",
-  "summary": "השריפה במגדל העיר בירושלים וקריסת הקרקע ברעננה מציפות שאלות בנוגע לבטיחות הדיירים - משלב הבנייה ועד שנים לאחר האכלוס. מבדיקת ynet עולה כי ביקורות בטיחות האש עשויות להתבצע אחת ל-5 שנים בלבד וענף התחזוקה והניהול טרם הוסדר בחקיקה. מי אחראי לבטיחות המבנים, אילו סימני אזהרה מדליקים נו",
-  "date": "2026-12-18T06:43:06.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "5aa126d5d8f8a37f",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ניסאן סקייליין GTR - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUYzWDJkUFZsMDN4cVFSUzFtXzVlUmt5bWMxQng0U0IzRllIMHpacVRzX1VjUm9CQ3VPWkJRZm5PYXowaVdZa3MtaDdIV3FQc2YyNlgzY0pVUzRnSUw5OEJvRmhlT215R1c1ZzlHQUtiQ3NZaWNWWUVHeFRTaFhHTUd6SHl5a0FUSENlRnlVMWlfUWlCQzhJdzJmTU5zbnVBZG5FTXVnalg4MjFDaVMtS0ZqZVlFaVE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUYzWDJkUFZsMDN4cVFSUzFtXzVlUmt5bWMxQng0U0IzRllIMHpacVRzX1VjUm9CQ3VPWkJRZm5PYXowaVdZa3MtaDdIV3FQc2YyNlgzY0pVUzRnSUw5OEJvRmhlT215R1c1ZzlHQUtiQ3NZaWNWWUVHeFRTaFhHTUd6SHl5a0FUSENlRnlVMWlfUWlCQzhJdzJmTU5zbnVBZG5FTXVnalg4Mj",
-  "date": "2026-12-18T06:41:19.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "029f2a702a37ce10",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מריה סולר - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkh4MjRWVGNWcnM1b0lmcHhMYzV1VDdDdTZrTG0wdmUwSVRaeG4wVDFub1VhUmtBckFvd2RJcVVWMXRxaTQ1bE1JQlhTRE1Td2FrSE5DcHFmTkotR05HenRYRVZKQTVwNWJ6aGc4bzFCSDZxeGZ2c0dPUzA4c1RYak1BXy01UFg4VUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkh4MjRWVGNWcnM1b0lmcHhMYzV1VDdDdTZrTG0wdmUwSVRaeG4wVDFub1VhUmtBckFvd2RJcVVWMXRxaTQ1bE1JQlhTRE1Td2FrSE5DcHFmTkotR05HenRYRVZKQTVwNWJ6aGc4bzFCSDZxeGZ2c0dPUzA4c1RYak1BXy01UFg4VUE?oc=5\" target=\"_blank\">מריה סולר</a>&nbsp;&",
-  "date": "2026-12-18T06:41:19.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "d3613fefc85b8d5a",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "FAIR - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03d1dkLU1KaFM0b0QtN3hteDNkNHdqbWhyQ2lyNXFJNWlUb0x5dlA3MVdTOEFOSFYyUWFqT2lBeEZnYzJjX3VOOXpyYTFqUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE03d1dkLU1KaFM0b0QtN3hteDNkNHdqbWhyQ2lyNXFJNWlUb0x5dlA3MVdTOEFOSFYyUWFqT2lBeEZnYzJjX3VOOXpyYTFqUQ?oc=5\" target=\"_blank\">FAIR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">כלכליסט</font>",
-  "date": "2026-12-18T06:41:19.000Z",
-  "fetched": "2026-12-18T08:33:17.062Z",
-  "fromCloud": "2026-12-18T0833.json"
- },
- {
-  "id": "011fa946d6ade4e3",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "דור אבנעים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnhaSDFqVEZVYzg1ZjFtdlZ4bzg0TUU1dzIwWF9EUGVCSGJodTFlby1HQW9nYWFqSXNIMVlTUHZSSHFuemtSbW15RmFFaERsblVjUXJXR2s4YW5BOEVqNkpBaUdPeUlFdXJLYnRlLVhITmNHQnFMQXlOTlRzOURCcHU2ajYzOWdNdXRtaXdpRE9HUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnhaSDFqVEZVYzg1ZjFtdlZ4bzg0TUU1dzIwWF9EUGVCSGJodTFlby1HQW9nYWFqSXNIMVlTUHZSSHFuemtSbW15RmFFaERsblVjUXJXR2s4YW5BOEVqNkpBaUdPeUlFdXJLYnRlLVhITmNHQnFMQXlOTlRzOURCcHU2ajYzOWdNdXRtaXdpRE9HUQ?oc=5\" target=\"_blank\">דור אבנעי",
-  "date": "2026-12-18T06:41:17.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "741e117e2a178a09",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הריבאונד הגדול בוול סטריט מגיע לת\"א. מה מצנן את החגיגה? חמישה דברים לקראת יום המסחר",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568033#utm_source=RSS",
-  "summary": "המניות הדואליות צפויות לתמוך בבורסה בפתח יום המסחר &#8226; אחרי הראלי הענק בוול סטריט: תחזית מאכזבת של ענקית השבבים מיקרון מפילה את החוזים על הנאסד\"ק &#8226; מגמה מעורבת באסיה, אחרי שהריבית ביפן עלתה לרמתה הגבוהה מזה שלושה עשורים &#8226; השקל זינק אתמול בחדות מול הדולר &#8226; וג",
-  "date": "2026-12-18T06:40:00.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "cb5a99432208e1af",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nexans announces revised financing structure for the Viakable acquisition, Xignux to become a shareholder in Nexans - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0ZsMFBVbWVMUG9aSFVCNkplZm41QlI3MFVhbVhPLVZsWDY3TXJkWDJxOTg5bWpsTnQ4TkhyUmhpcU9ScXE0WlVhM2JvSVRWTzFlY0Jfd29HcWF4RXcyUVNjVUwwdEFOR0h4RlE4TGFnNjkySEdQX1JSZGs5d0E2T244Y2VDZzE3dEtJM0l2STRIamNZVE1LZFYzazhHdDhXU1I1RVJ3ZlNpVWNTWXc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0ZsMFBVbWVMUG9aSFVCNkplZm41QlI3MFVhbVhPLVZsWDY3TXJkWDJxOTg5bWpsTnQ4TkhyUmhpcU9ScXE0WlVhM2JvSVRWTzFlY0Jfd29HcWF4RXcyUVNjVUwwdEFOR0h4RlE4TGFnNjkySEdQX1JSZGs5d0E2T244Y2VDZzE3dEtJM0l2STRIamNZVE1LZFYzazhHdDhXU1I1RVJ3ZlNpVW",
-  "date": "2026-12-18T06:38:00.000Z",
-  "fetched": "2026-12-18T07:03:11.553Z",
-  "fromCloud": "2026-12-18T0703.json"
- },
- {
-  "id": "529748183c189e75",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ניתוחים ודעות כתבות נוספות - עמוד 664 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ra0tjRFd2eHdqcUxqZEx3aFR3QVl3WGpOU3pMc01UaGhicmVaemtJakszbmlMdlBEczdVOEdkMGVrUDBpSlNMQWg0SlhPNkVEQmk2VDRTZlJkOFE1RHhmYV96WFV0VVU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ra0tjRFd2eHdqcUxqZEx3aFR3QVl3WGpOU3pMc01UaGhicmVaemtJakszbmlMdlBEczdVOEdkMGVrUDBpSlNMQWg0SlhPNkVEQmk2VDRTZlJkOFE1RHhmYV96WFV0VVU?oc=5\" target=\"_blank\">ניתוחים ודעות כתבות נוספות - עמוד 664</a>&nbsp;&nbsp;<font color=\"#6",
-  "date": "2026-12-18T06:37:32.000Z",
-  "fetched": "2026-12-18T09:33:17.294Z",
-  "fromCloud": "2026-12-18T0933.json"
  }
 ]
