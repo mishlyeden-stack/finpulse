@@ -1,5 +1,16 @@
 [
  {
+  "id": "bc9e60bda5ad5379",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "China pulls first screenings of ‘Dune: Part Three’",
+  "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+  "summary": "Cancellations linked to interview with costume designer who said outfits worn by the film’s protagonist were inspired by the Dalai Lama’s robes",
+  "date": "2026-12-19T11:39:02.000Z",
+  "fetched": "2026-12-19T12:03:17.615Z",
+  "fromCloud": "2026-12-19T1203.json"
+ },
+ {
   "id": "e27c31428df76fee",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -9,6 +20,17 @@
   "date": "2026-12-19T11:15:00.000Z",
   "fetched": "2026-12-19T11:33:22.684Z",
   "fromCloud": "2026-12-19T1133.json"
+ },
+ {
+  "id": "9347278333f17f6b",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+  "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+  "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+  "date": "2026-12-19T11:00:00.000Z",
+  "fetched": "2026-12-19T12:03:17.615Z",
+  "fromCloud": "2026-12-19T1203.json"
  },
  {
   "id": "57de4f34cbbc40ea",
@@ -86,6 +108,17 @@
   "date": "2026-12-19T10:02:00.000Z",
   "fetched": "2026-12-19T10:33:14.353Z",
   "fromCloud": "2026-12-19T1033.json"
+ },
+ {
+  "id": "d85c0e5fb413a446",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מג'יק - כל הכתבות והמידע הקשורים למג'יק - עמוד 7 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NbUQ2b0x6T3VVc3g0eVhYZnlza3ROdE5wZHpQeFNENF9rOUpGaVJqczVQTzZzNXdHSDlLOG02aFZkdVpuTXlYVGgzUURheE1UUWZGSnF1bVJWUzdaOUdr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NbUQ2b0x6T3VVc3g0eVhYZnlza3ROdE5wZHpQeFNENF9rOUpGaVJqczVQTzZzNXdHSDlLOG02aFZkdVpuTXlYVGgzUURheE1UUWZGSnF1bVJWUzdaOUdr?oc=5\" target=\"_blank\">מג'יק - כל הכתבות והמידע הקשורים למג'יק - עמוד 7</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-19T10:01:45.000Z",
+  "fetched": "2026-12-19T12:03:17.615Z",
+  "fromCloud": "2026-12-19T1203.json"
  },
  {
   "id": "04a8d3818bbf76a5",
@@ -196,6 +229,17 @@
   "date": "2026-12-19T08:30:00.000Z",
   "fetched": "2026-12-19T08:33:19.110Z",
   "fromCloud": "2026-12-19T0833.json"
+ },
+ {
+  "id": "5ebefb60a33ec0bd",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אקזיט - כל הכתבות והמידע הקשורים לאקזיט - עמוד 15 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PczZGVWh6MDB4R1d0ZVIzazVGUldFY3ZHN2I3YXVPbWdxa3UtWVZnaVFOWHIyaWZ4NkZ1clhuOXJTeUZ3WWF2UDNTaGVNZnNPbUFMTHRTN0dKYkx3dWxXcA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PczZGVWh6MDB4R1d0ZVIzazVGUldFY3ZHN2I3YXVPbWdxa3UtWVZnaVFOWHIyaWZ4NkZ1clhuOXJTeUZ3WWF2UDNTaGVNZnNPbUFMTHRTN0dKYkx3dWxXcA?oc=5\" target=\"_blank\">אקזיט - כל הכתבות והמידע הקשורים לאקזיט - עמוד 15</a>&nbsp;&nbsp;<font color=",
+  "date": "2026-12-19T08:22:01.000Z",
+  "fetched": "2026-12-19T12:03:17.615Z",
+  "fromCloud": "2026-12-19T1203.json"
  },
  {
   "id": "72c4e7dc4e042205",
@@ -1318,6 +1362,17 @@
   "date": "2026-12-19T00:58:34.000Z",
   "fetched": "2026-12-19T01:03:28.942Z",
   "fromCloud": "2026-12-19T0103.json"
+ },
+ {
+  "id": "2827a375a41030e0",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מדד המחירים לצרכן - כל הכתבות והמידע הקשורים למדד המחירים לצרכן - עמוד 70 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tSjFMZ3c3WkVfLXBDQlB1a1Rnd05LRkIyVzlMa2dua3NhT19QX1dkMmlxeXQxbEFUajhLTjBVaUlQSWNVekRjdVd3MGItbWlsVEEzN1E5azVETllERkpuZA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tSjFMZ3c3WkVfLXBDQlB1a1Rnd05LRkIyVzlMa2dua3NhT19QX1dkMmlxeXQxbEFUajhLTjBVaUlQSWNVekRjdVd3MGItbWlsVEEzN1E5azVETllERkpuZA?oc=5\" target=\"_blank\">מדד המחירים לצרכן - כל הכתבות והמידע הקשורים למדד המחירים לצרכן - עמוד 70</a>",
+  "date": "2026-12-19T00:51:32.000Z",
+  "fetched": "2026-12-19T12:03:17.615Z",
+  "fromCloud": "2026-12-19T1203.json"
  },
  {
   "id": "e7a8d753952de1eb",
@@ -6015,291 +6070,5 @@
   "date": "2026-12-18T12:04:04.000Z",
   "fetched": "2026-12-18T13:33:15.310Z",
   "fromCloud": "2026-12-18T1333.json"
- },
- {
-  "id": "26c58a0403b72416",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Refinancing agreed for Uruguay rail P3 - Partnerships Bulletin",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGZaLWZRcm1OaTNmMGRYVE5SSnJwUHpXTXhrd3l6TThpYWdxV1k3TzRERjFCUFhlZ1lpVkZGM0FiTzdwRjlRTE5yOWV4Wm1SYmtHVXNKRW5qMWtySWtWU0c2aU9SZ29RdnJXZWRsT2N5Q2pzUHJidkJfU09pVFhJVm9jVUNWdmFqYllXZ2hPVjE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGZaLWZRcm1OaTNmMGRYVE5SSnJwUHpXTXhrd3l6TThpYWdxV1k3TzRERjFCUFhlZ1lpVkZGM0FiTzdwRjlRTE5yOWV4Wm1SYmtHVXNKRW5qMWtySWtWU0c2aU9SZ29RdnJXZWRsT2N5Q2pzUHJidkJfU09pVFhJVm9jVUNWdmFqYllXZ2hPVjE?oc=5\" target=\"_blank\">Refinancing ",
-  "date": "2026-12-18T12:03:26.000Z",
-  "fetched": "2026-12-18T13:33:15.310Z",
-  "fromCloud": "2026-12-18T1333.json"
- },
- {
-  "id": "23fee024ba7157d8",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5\" target=\"_blank\">Palo Al",
-  "date": "2026-12-18T12:02:47.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "2b82dc801bb727d0",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001493152-26-057289 <b>Size:</b> 236 KB <br>Item 1.01: Entry into a Material Definitive Agreement",
-  "date": "2026-12-18T12:00:41.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "0160cf88668fe1a5",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - AB Private Lending Fund (0001982701) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1982701/000119312526502098/0001193125-26-502098-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001193125-26-502098 <b>Size:</b> 358 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
-  "date": "2026-12-18T12:00:41.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "9ec4f1f617b2ccfa",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Mayville Engineering Company, Inc. (0001766368) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1766368/000110465926138850/0001104659-26-138850-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001104659-26-138850 <b>Size:</b> 150 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
-  "date": "2026-12-18T12:00:25.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "8b008582caef9db7",
-  "source": "CNBC Business",
-  "group": "global-press",
-  "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-  "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-  "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-  "date": "2026-12-18T12:00:01.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "f46a877ff9a7d843",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "The Recent Acquisition Of A National Landlord Could Have Consequences For Oklahoma Mobile Home Tenants - Oklahoma Watch",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3d0QzZzSklMbm9OX1JFcEpKSEdOUFJnREtwSTFUSWNGYzNXVE5yWnZubzN2RHNsUVItTjlIU0hSeXZhSlJCTHhnYUV4NzhZWUsxb3NRWmZBMlB5emYwb0xTaG1hTEt1N2tIaU5Eb0F4Vm84ZUY4VFVyZk04Rkk2cFRBcGRSc1F5NTIxdWVIWWU2bG02M0g4TWprYy1xWE5GZDVESXRERllJd2daLVVQR3RDck1rYkthOUp3dDd4WS0wTzZfVDIzYnhjalFXNDMzSnVWbUxjOA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3d0QzZzSklMbm9OX1JFcEpKSEdOUFJnREtwSTFUSWNGYzNXVE5yWnZubzN2RHNsUVItTjlIU0hSeXZhSlJCTHhnYUV4NzhZWUsxb3NRWmZBMlB5emYwb0xTaG1hTEt1N2tIaU5Eb0F4Vm84ZUY4VFVyZk04Rkk2cFRBcGRSc1F5NTIxdWVIWWU2bG02M0g4TWprYy1xWE5GZDVESXRERllJd2",
-  "date": "2026-12-18T12:00:00.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "06e7d56fe679bbfe",
-  "source": "AV Network",
-  "group": "industry",
-  "title": "SCN Stocking Stuffers: Cobalt SAPPHIRE BBG-2110 Mini Converters",
-  "link": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cobalt-sapphire-bbg-2110-mini-converters",
-  "summary": "Bring legacy and IP-based systems together for the holidays.",
-  "date": "2026-12-18T12:00:00.000Z",
-  "fetched": "2026-12-18T12:33:16.824Z",
-  "fromCloud": "2026-12-18T1233.json"
- },
- {
-  "id": "f855eeb9b9bd877a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Smiley returns to Boerne ISD as new CFO - Boerne Star",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTdmZ3VQRjE0a05kdHpYc1cxbFdOQVBTVVZodzRCOVZBTGhlRFVnQVNfUVlsV0lDUzdOLV9kMlNGQTBmNnNMWVFjNm5odUZ5eUlqSVNUTGFWdjRyY2R1STJZUWhZeTNvd1dRdWsyZXpxcG1rRjFPbE14VzNkb29uOGcwWk9aaE0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxObTdmZ3VQRjE0a05kdHpYc1cxbFdOQVBTVVZodzRCOVZBTGhlRFVnQVNfUVlsV0lDUzdOLV9kMlNGQTBmNnNMWVFjNm5odUZ5eUlqSVNUTGFWdjRyY2R1STJZUWhZeTNvd1dRdWsyZXpxcG1rRjFPbE14VzNkb29uOGcwWk9aaE0?oc=5\" target=\"_blank\">Smiley returns to Boerne",
-  "date": "2026-12-18T12:00:00.000Z",
-  "fetched": "2026-12-18T21:33:18.196Z",
-  "fromCloud": "2026-12-18T2133.json"
- },
- {
-  "id": "74766be2e6da6445",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Affiliated Managers Group, Inc. (AMG) Names Jeffrey W. Parker CFO, Effective Jan. 4 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUnNqT2g2XzA3QlJwWlpPeFpyZmxwN0NibXJNUFViQnNHODFtZHN5Uld4VmEyNl9IVndaUXRMeGF3QTk2MXJNTDFPaVZJQ3NpRlgzUGRZR19tVGp3c2thZU5EWTlkODZxMi1jYVhWLU9WSTc5VHF0aXl3cXBzQngtZ0FrVVlCV1VDb3d5ZXV6azlhaEVMVWx2OGZUTzhubVFrNUtmZ0pmUXhiaUZXM3NOc0s4MGF6XzhXVzd5R0JzMEtWZ3ZaVEsxajU4RlJaYXFObFFHeg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUnNqT2g2XzA3QlJwWlpPeFpyZmxwN0NibXJNUFViQnNHODFtZHN5Uld4VmEyNl9IVndaUXRMeGF3QTk2MXJNTDFPaVZJQ3NpRlgzUGRZR19tVGp3c2thZU5EWTlkODZxMi1jYVhWLU9WSTc5VHF0aXl3cXBzQngtZ0FrVVlCV1VDb3d5ZXV6azlhaEVMVWx2OGZUTzhubVFrNUtmZ0pmUXhiaU",
-  "date": "2026-12-18T11:59:00.000Z",
-  "fetched": "2026-12-18T13:33:15.310Z",
-  "fromCloud": "2026-12-18T1333.json"
- },
- {
-  "id": "78603e26e00ea8e0",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "בית המשפט מחק 18 חודשי ארנונה על וילה עם בריכה בהוד השרון - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nenJvY0FhUXBDOVRtLUNsQ2F3YXpLMHJvcm9YRG5XS0UyMlZYVXNEUVM5VC1ZRXpiWHFCSHRfQUltaDZRa2NvZzlfSENVSlNaNWlYamV0a0Q2QzVCS1FTTWFBUm5PRHM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nenJvY0FhUXBDOVRtLUNsQ2F3YXpLMHJvcm9YRG5XS0UyMlZYVXNEUVM5VC1ZRXpiWHFCSHRfQUltaDZRa2NvZzlfSENVSlNaNWlYamV0a0Q2QzVCS1FTTWFBUm5PRHM?oc=5\" target=\"_blank\">בית המשפט מחק 18 חודשי ארנונה על וילה עם בריכה בהוד השרון</a>&nbsp;&",
-  "date": "2026-12-18T11:58:00.000Z",
-  "fetched": "2026-12-18T13:03:16.309Z",
-  "fromCloud": "2026-12-18T1303.json"
- },
- {
-  "id": "3ba99a2e19be4724",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "לקראת הפגישה עם טראמפ: רה\"מ איזנקוט מבהיר - לא ניסוג מהקו הצהוב בעזה - וואלה",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JdUpEU0pLOV9sYkUzQ1pTcDNiWlRiZWNVZHNLRFZCRDhPdHoyRmExZjIzR0w4VDAyWW8zaE82aGhEVjI4bEVILWJhQVVfWGZzTms4a01mcHM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JdUpEU0pLOV9sYkUzQ1pTcDNiWlRiZWNVZHNLRFZCRDhPdHoyRmExZjIzR0w4VDAyWW8zaE82aGhEVjI4bEVILWJhQVVfWGZzTms4a01mcHM?oc=5\" target=\"_blank\">לקראת הפגישה עם טראמפ: רה\"מ איזנקוט מבהיר - לא ניסוג מהקו הצהוב בעזה</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-18T11:56:47.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "42513d1046f7de35",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Deal Roundup: GI Partners signs agreement to sell Aras, P5 Infra concludes acquisition of Hudson Tank Terminal - AltAssets Private Equity News",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcXJ1a1JSZjJJSFo4Sk84OF9xTU95ems5c1JGNllXcngzVDBTd1l4b0FXM1R6VFRmTnZLUEl5UFlmWjltaC1QTE9lWkRhUjdsczB1N2d2eDNQMG1FZXBNUzNHSHlEZ1BLVFUzelZNNWhxZlRSOEdHeFd0X3hMdlJHbTVuUjFhTkc5UkhCZUViXzNneXF5am9FYXZjSElBRkdqS0kwdGhfY0pPazlxS2d0amlQdURkY3RWSTd0eDFhTUQzSjRfazVYTUQ5aDN0M0RSM29xR3I5Vjhmd3owSTVTcQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcXJ1a1JSZjJJSFo4Sk84OF9xTU95ems5c1JGNllXcngzVDBTd1l4b0FXM1R6VFRmTnZLUEl5UFlmWjltaC1QTE9lWkRhUjdsczB1N2d2eDNQMG1FZXBNUzNHSHlEZ1BLVFUzelZNNWhxZlRSOEdHeFd0X3hMdlJHbTVuUjFhTkc5UkhCZUViXzNneXF5am9FYXZjSElBRkdqS0kwdGhfY0pPaz",
-  "date": "2026-12-18T11:56:07.000Z",
-  "fetched": "2026-12-18T12:33:16.824Z",
-  "fromCloud": "2026-12-18T1233.json"
- },
- {
-  "id": "fe54e9ba51efa3eb",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אליזבת הולמס מבקשת לבטל את הרשעתה בפרשת תראנוס - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uSnZlaUEwekIzSDdLd3JXa1pEME1XRko5VG1JREhfblVsYlhGVmgwbWR2dXhvcE5RZjZldk5FMGUyay1TMGtUUjB2S2ZTb0Q5UWxZTk5pR0xyRjFvZWk3SDh3TUlqX0NScHdKUDJPN0Q?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9uSnZlaUEwekIzSDdLd3JXa1pEME1XRko5VG1JREhfblVsYlhGVmgwbWR2dXhvcE5RZjZldk5FMGUyay1TMGtUUjB2S2ZTb0Q5UWxZTk5pR0xyRjFvZWk3SDh3TUlqX0NScHdKUDJPN0Q?oc=5\" target=\"_blank\">אליזבת הולמס מבקשת לבטל את הרשעתה בפרשת תראנוס</a>&nbsp;",
-  "date": "2026-12-18T11:55:00.000Z",
-  "fetched": "2026-12-18T18:03:16.375Z",
-  "fromCloud": "2026-12-18T1803.json"
- },
- {
-  "id": "0802aa422202422b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "Thinking Machines של מוראטי פתחה לניסיון מודל AI שמקשיב ומדבר בו-זמנית - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3QjZSVmlfSS1pVnpkYjMwZktmTzdCV2RZVjRvVk5GaGZDYXdXOEJsWjN4Wkp6YjVrS3ZTSmttQ3hLZHBhdTlQS0F5NVRmYTZqRTZ4UnFKSVB1SHA1MjFmZGd3aWwyVUU5?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3QjZSVmlfSS1pVnpkYjMwZktmTzdCV2RZVjRvVk5GaGZDYXdXOEJsWjN4Wkp6YjVrS3ZTSmttQ3hLZHBhdTlQS0F5NVRmYTZqRTZ4UnFKSVB1SHA1MjFmZGd3aWwyVUU5?oc=5\" target=\"_blank\">Thinking Machines של מוראטי פתחה לניסיון מודל AI שמקשיב ומדבר בו-זמ",
-  "date": "2026-12-18T11:54:00.000Z",
-  "fetched": "2026-12-18T15:33:15.896Z",
-  "fromCloud": "2026-12-18T1533.json"
- },
- {
-  "id": "4c7e9ec8527eaa6b",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Target Hospitality Corp. (0001712189) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1712189/000110465926138847/0001104659-26-138847-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001104659-26-138847 <b>Size:</b> 497 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 8.01: Other Events <br>Item 9.",
-  "date": "2026-12-18T11:52:42.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "f7a82153e2d519d0",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Rupiafin Technologies Appoints Neha Puri Farswan As CFO Effective December 18, 2026 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYkVhZzFmZVZ6UGFTbHBpT2lpSlY1WERrSkNFUlh2bnE3TERZWlg0Ni1pZHVOZXVTYnNCOHJyUU5RSXZYdExSV2g2RENNanFvb3FscHN0M3ppRUNMRUMtY05SY2xWNWQ4VG9JRHN6QnBIR0gyelJON2dzMGZ2X1FBWFh6amtTQkZXMlc5YzNmTjFSY2RJX3VvUU5iakxhcTdvSEV2dGY2aG1neGVTaGdjYnBHc0N1c3pmaS1jMWNyZk1fTDNjV21KaU4wZjVmUEo5b1Z6eEpXc0d0cjZFVlVfajZYNFBOY3c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYkVhZzFmZVZ6UGFTbHBpT2lpSlY1WERrSkNFUlh2bnE3TERZWlg0Ni1pZHVOZXVTYnNCOHJyUU5RSXZYdExSV2g2RENNanFvb3FscHN0M3ppRUNMRUMtY05SY2xWNWQ4VG9JRHN6QnBIR0gyelJON2dzMGZ2X1FBWFh6amtTQkZXMlc5YzNmTjFSY2RJX3VvUU5iakxhcTdvSEV2dGY2aG1neG",
-  "date": "2026-12-18T11:45:56.000Z",
-  "fetched": "2026-12-18T12:33:16.824Z",
-  "fromCloud": "2026-12-18T1233.json"
- },
- {
-  "id": "4a0de79b479d4572",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Inszone expands employee benefits reach with Minnesota acquisition - Insurance Business",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnUwZkwxUFpEeWxYVFdrTXlxcGtfajF4MG1CSUlLaXFyZUt0ZGdzbmk2U1NYeWZka3JkT3Z5OF8yVlJ4YjBfN2hqNlFleE9NWDlYcWhDSEJFQ3dfc254d1hVSVVEbFB5d0ZibzhjNHlzZ254OHBiMDNCY280cktlY1d0NzdhSHd0MEdLbDkwZUo2eGRpQnJUU1VNakpSaU5KMXZPbVdSc1FFZzZhc0UxajZtRG9rd2NyWWVLYl96YkVBSklUeU5DRk96RWU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnUwZkwxUFpEeWxYVFdrTXlxcGtfajF4MG1CSUlLaXFyZUt0ZGdzbmk2U1NYeWZka3JkT3Z5OF8yVlJ4YjBfN2hqNlFleE9NWDlYcWhDSEJFQ3dfc254d1hVSVVEbFB5d0ZibzhjNHlzZ254OHBiMDNCY280cktlY1d0NzdhSHd0MEdLbDkwZUo2eGRpQnJUU1VNakpSaU5KMXZPbVdSc1FFZz",
-  "date": "2026-12-18T11:42:00.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "52eb28b41ea437e9",
-  "source": "SecurityWeek",
-  "group": "industry",
-  "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-  "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-  "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-  "date": "2026-12-18T11:41:57.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "b935299f2246e797",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "First Capital Partner Publishes Offer Document For Voluntary Partial Acquisition Of Patrizia SE - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeXJDOFQtNkJBQ1VPRnI5R0wtMjlkOUNJNTN6RHdtWnNlSVJZazlCdkpHM29wNFV4M1FBRkRxSFc2WU52R2d1YzJ1dnhCcEJsc2otVTI3UTVKdTJrX2VMeVN0YUtHWGlwZXVQZTlUNU9yY2hMRkhqaHpYTUJ3WkVOUGlJSXhtY2tMQWQ0Ry1JdGNYRjZrcDVSRThtSEdMbkpubDZ0NVpWczNpTUZ6bUptQVQ5WUMzREUzdnhnYnppZEtpRnZIQnlaUVA0bmxEWDNVa1BzcldFOUZVVVVlaG9LZ2pQajlDZTdMeGYydjBZUGhoaHcyLWt5NA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeXJDOFQtNkJBQ1VPRnI5R0wtMjlkOUNJNTN6RHdtWnNlSVJZazlCdkpHM29wNFV4M1FBRkRxSFc2WU52R2d1YzJ1dnhCcEJsc2otVTI3UTVKdTJrX2VMeVN0YUtHWGlwZXVQZTlUNU9yY2hMRkhqaHpYTUJ3WkVOUGlJSXhtY2tMQWQ0Ry1JdGNYRjZrcDVSRThtSEdMbkpubDZ0NVpWczNpTU",
-  "date": "2026-12-18T11:41:38.000Z",
-  "fetched": "2026-12-18T12:33:16.824Z",
-  "fromCloud": "2026-12-18T1233.json"
- },
- {
-  "id": "5e603ad2a7972bac",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Velocity Financial, Inc. Completes Acquisition of Toorak Operating Platform - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWtNZlk4R3NneUJ2NW96ZUNfdDJxcUN4Z0ZuY1dOLVVJeWdoZDhQanMtS0VnVDFsS2xuQnlLLUZYV0hlbVYyeklNcWhtRUl6a2hZRXZBV1VTS1hCRUxWMnRNbHBXTWpzMWs0V2JZTjhob0FBa1RvcDNleVk2WmpnNnVkTlhTSk1YYS1XSmlHRm5aV0hIQUk3MENtenVuRVk0RkJSUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWtNZlk4R3NneUJ2NW96ZUNfdDJxcUN4Z0ZuY1dOLVVJeWdoZDhQanMtS0VnVDFsS2xuQnlLLUZYV0hlbVYyeklNcWhtRUl6a2hZRXZBV1VTS1hCRUxWMnRNbHBXTWpzMWs0V2JZTjhob0FBa1RvcDNleVk2WmpnNnVkTlhTSk1YYS1XSmlHRm5aV0hIQUk3MENtenVuRVk0RkJSUQ?oc=5\" t",
-  "date": "2026-12-18T11:39:00.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "028647c344cede7d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "RTPR advises Telelink Business Services Group on the acquisition of Linksoft BSD, Cloud Perform Software and Beedigital Solutions - CEE Legal Matters",
-  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbkFCMGN5TmRDdDVLMVVncTZVZm1fU3NpaTNQcEU3ZzVMMG5rS0ZWemN2d1dyeGlKSGplcDBEa2Nzb0R4aTQxQVVSM2hCeDBYWGpRVGg3b3JVX0tOOUF0Tl9WWkJPcE1JX1k1S0NjRWRBSzItM2I1RkFrQVVGdGpnNFhkemhtV1ZkRnFUV2RQbkpNVFFDNHc4RzlySWxndE5jMzNNZ2d0MS1WUThNZC1MRmtJRGxLUVlrVGVoUWVjT1lGOTVRZUU2cmhVY0dCNjQtaWRoM2kxakdNTWF1b2VDWmx1MC00X3l6SDZlRzZjc3lvVGpXNXJJa0tja2F1WUdwcjVUUjF5SQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxQbkFCMGN5TmRDdDVLMVVncTZVZm1fU3NpaTNQcEU3ZzVMMG5rS0ZWemN2d1dyeGlKSGplcDBEa2Nzb0R4aTQxQVVSM2hCeDBYWGpRVGg3b3JVX0tOOUF0Tl9WWkJPcE1JX1k1S0NjRWRBSzItM2I1RkFrQVVGdGpnNFhkemhtV1ZkRnFUV2RQbkpNVFFDNHc4RzlySWxndE5jMzNNZ2d0MS1WUT",
-  "date": "2026-12-18T11:35:34.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "e0f945182fdfaa8c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - PINNACLE WEST CAPITAL CORP (0000764622) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/0000764622-26-000059-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000764622-26-000059 <b>Size:</b> 199 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-18T11:35:04.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "de0b44e96c8e74ca",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - ARIZONA PUBLIC SERVICE CO (0000007286) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/7286/000076462226000059/0000764622-26-000059-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000764622-26-000059 <b>Size:</b> 199 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-18T11:35:04.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
- },
- {
-  "id": "b1cddf7f4bd2bab6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "First Capital Partner GmbH Publishes Offer Document for Voluntary Partial Acquisition Offer to the Shareholders of PATRIZIA SE – Acceptance Period Begins - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSGxwNTdtdjk0X09LNGJ5VTBHV0dQZklUREItc2NuMlRjeG40TmpkN1o1TEJEWTZZU19TTEd1Y0o0ZEI2OTNfeXdWZWpUb0RTQnlBaFFYN01VcU9CQ1RYdjR1cm55WmFNa3BITENnSmdaUFp2XzRMQ25zVHVyYVZIaXdrVWxyQnFnRmVjd256dUFvbWRmTTNOVGNjRFZiYnpwME9Wazcxb3F6Y0g3a3k0NE1xcHBBeVV4Z0x5ZFd2QWhSamd5MWRsNTdKaFJCck5pOTVRdGp4U3hZdG9FUXlYc3FSTWZrUjZMTnRjUFZuX01rUWwtVHY1MXRydnNWYklIZmh6ZjJWV2kzSVp4VW5TYXhmYjJ0bHBUQnZrSFJ4NGJZeFJLX1NRX2FnbzhVUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxQSGxwNTdtdjk0X09LNGJ5VTBHV0dQZklUREItc2NuMlRjeG40TmpkN1o1TEJEWTZZU19TTEd1Y0o0ZEI2OTNfeXdWZWpUb0RTQnlBaFFYN01VcU9CQ1RYdjR1cm55WmFNa3BITENnSmdaUFp2XzRMQ25zVHVyYVZIaXdrVWxyQnFnRmVjd256dUFvbWRmTTNOVGNjRFZiYnpwME9Wazcxb3F6Y0",
-  "date": "2026-12-18T11:35:03.000Z",
-  "fetched": "2026-12-18T12:33:16.824Z",
-  "fromCloud": "2026-12-18T1233.json"
- },
- {
-  "id": "a23eb0cb302aeaed",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מי באמת נעדר מטקס הכניסה של שרת האוצר? - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CeUdKc1FnMVk1ajZJcTdEajBoeS1OZFZ3QnhwdmsyN3JlZTVzTkNSVTB5MEhNWDZqZGFmUjR4N0FKcjJxSGNVa0JaR1l6al95S0dyREk5T3NCS1BvSURXTjF6UDc3eHdm?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CeUdKc1FnMVk1ajZJcTdEajBoeS1OZFZ3QnhwdmsyN3JlZTVzTkNSVTB5MEhNWDZqZGFmUjR4N0FKcjJxSGNVa0JaR1l6al95S0dyREk5T3NCS1BvSURXTjF6UDc3eHdm?oc=5\" target=\"_blank\">מי באמת נעדר מטקס הכניסה של שרת האוצר?</a>&nbsp;&nbsp;<font color=\"",
-  "date": "2026-12-18T11:35:00.000Z",
-  "fetched": "2026-12-18T12:03:15.816Z",
-  "fromCloud": "2026-12-18T1203.json"
  }
 ]
