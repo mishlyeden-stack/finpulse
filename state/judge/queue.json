@@ -1,5 +1,49 @@
 [
  {
+  "id": "cb0276162b75b717",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "פתאום זה נוגע לו: איך לידת בת ראשונה משנה החלטות של מנהלים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567960#utm_source=RSS",
+  "summary": "מחקר חדש בדנמרק מצא כי אחרי לידת בת ראשונה, מנהלים מגייסים יותר נשים ושכרן היחסי בעסק עולה &#8226; ההסבר: בראיון עבודה, האב מדמיין את עתיד בתו ומשתחרר מסטריאוטיפים &#8226; עם זאת, ד\"ר אורלי ברקת מסייגת: \"שוויון שתלוי בשאלה אם לבוס נולדה בת הוא לא יציב\" &#8226; בישראל, המתח בין שו",
+  "date": "2026-12-19T08:00:00.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
+  "id": "839f6d0befe8d810",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "BizTech כתבות נוספות - עמוד 310 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qWldMem1iWGY3Y1dhWmZFNlI2U3RhYjFtMXJxMk1GTmhlRlJfRjVLWk5UZGMzTmt1WnpRNVUxT01hTks3NzZHWDhhU29Ea2lKNkotMnpkSFE3Y1RHYmc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qWldMem1iWGY3Y1dhWmZFNlI2U3RhYjFtMXJxMk1GTmhlRlJfRjVLWk5UZGMzTmt1WnpRNVUxT01hTks3NzZHWDhhU29Ea2lKNkotMnpkSFE3Y1RHYmc?oc=5\" target=\"_blank\">BizTech כתבות נוספות - עמוד 310</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</f",
+  "date": "2026-12-19T07:51:18.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
+  "id": "bf558b50a4d4080d",
+  "source": "Calcalist Tech (Google News)",
+  "group": "israel-press",
+  "title": "\"Companies will start in Israel, but will move very quickly to the main market in the US.\" - www.calcalistech.com",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RTQxYjZZMEliVnVXVzJZZXBGdldQOUVTMDN4QUpWdWlLZ2Zwa0VpRmp6VUYzWU5zQUhKM2JWOWhyd2ZCZExxYzBkcFRUamhUZXpGaWZUX0NrUGt6aTFCcFFZQ0NwdEk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RTQxYjZZMEliVnVXVzJZZXBGdldQOUVTMDN4QUpWdWlLZ2Zwa0VpRmp6VUYzWU5zQUhKM2JWOWhyd2ZCZExxYzBkcFRUamhUZXpGaWZUX0NrUGt6aTFCcFFZQ0NwdEk?oc=5\" target=\"_blank\">\"Companies will start in Israel, but will move very quickly to the m",
+  "date": "2026-12-19T07:46:00.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
+  "id": "20f02d9d33f11f26",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "המדינה מציעה הטבת מס על תרומות. למה רוב הישראלים לא מנצלים אותה?",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001567662#utm_source=RSS",
+  "summary": "ישראלים תורמים לעמותות, אבל רובם המוחלט מוותרים על הטבת המס שיכולה לחסוך להם מאות שקלים &bull; מחקר חדש חושף כי חוסר מודעות, חשש מרשות המסים ובירוקרטיה הם החסמים המרכזיים &bull; הפתרון עשוי להיות טמון לא בהגדלת ההטבה, אלא בשינוי האופן שבו הציבור תופס אותה",
+  "date": "2026-12-19T07:30:00.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
   "id": "2699e56d142a5867",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -53,6 +97,17 @@
   "date": "2026-12-19T06:58:00.000Z",
   "fetched": "2026-12-19T07:33:28.328Z",
   "fromCloud": "2026-12-19T0733.json"
+ },
+ {
+  "id": "2f1768c423e7126a",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "בדרך לסופר ספרטה: כך נרגיש בכיס את תקציב הביטחון של 185 מיליארד שקל - וואלה כסף",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvb3FNWFdfd1VYaGZubHBBQUhjdWxWQ01xUFJyeGM0cmFKcXF3UDY2M09pem1MZG1QUi1BM3NBQUtaejhLNTFrcXlrRzBrU3hiUHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvb3FNWFdfd1VYaGZubHBBQUhjdWxWQ01xUFJyeGM0cmFKcXF3UDY2M09pem1MZG1QUi1BM3NBQUtaejhLNTFrcXlrRzBrU3hiUHc?oc=5\" target=\"_blank\">בדרך לסופר ספרטה: כך נרגיש בכיס את תקציב הביטחון של 185 מיליארד שקל</a>&nbsp;&nbsp;<font color=\"",
+  "date": "2026-12-19T06:52:00.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
  },
  {
   "id": "8b5b52a029f5ba3a",
@@ -407,6 +462,28 @@
   "fromCloud": "2026-12-19T0533.json"
  },
  {
+  "id": "ab3c7027d313fd00",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בורסות העולם - כל הכתבות והמידע הקשורים לבורסות העולם - עמוד 9 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WakxHUkRPVVZHN2ZFQWp2SXZIRzRIWncwNEp3T3lCckJ2U09RbkpoQlZjaG8wV3lMeG94dUVjXzdjTGlraWZRcEFicFlGTW5GWThLN2VpNnBraVVqTFVF?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WakxHUkRPVVZHN2ZFQWp2SXZIRzRIWncwNEp3T3lCckJ2U09RbkpoQlZjaG8wV3lMeG94dUVjXzdjTGlraWZRcEFicFlGTW5GWThLN2VpNnBraVVqTFVF?oc=5\" target=\"_blank\">בורסות העולם - כל הכתבות והמידע הקשורים לבורסות העולם - עמוד 9</a>&nbsp;&nbsp;<",
+  "date": "2026-12-19T03:16:21.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
+  "id": "c8328c42920c5254",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Range International Limited TEMP – CHIXAU:RANN - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVJoTkFSWXNMTHFFRTlISmprRUpWSXFyVW1aLVJwZWFCeW5JRjRDbUtBZUQtZkIxdHo4SkgxR2FxZV9rX3MxdVItX2NjTXZ5ck5iRzJlNk5JLUtQY0hoOHA5N3p6bjNNQmppcXUyc1VwbTB6QmFVLVpreHlZYUppcEtUZUtjRlMtbFdKOFQ3dngwcDdudGQyWTNOVTdvMm53cE5HaTJwMFdhdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVJoTkFSWXNMTHFFRTlISmprRUpWSXFyVW1aLVJwZWFCeW5JRjRDbUtBZUQtZkIxdHo4SkgxR2FxZV9rX3MxdVItX2NjTXZ5ck5iRzJlNk5JLUtQY0hoOHA5N3p6bjNNQmppcXUyc1VwbTB6QmFVLVpreHlZYUppcEtUZUtjRlMtbFdKOFQ3dngwcDdudGQyWTNOVTdvMm53cE5HaTJwMFdhdw",
+  "date": "2026-12-19T02:57:09.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
+ },
+ {
   "id": "2a5ecffbf9dc703d",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -537,6 +614,17 @@
   "date": "2026-12-19T01:48:26.000Z",
   "fetched": "2026-12-19T07:33:28.328Z",
   "fromCloud": "2026-12-19T0733.json"
+ },
+ {
+  "id": "bc70a7191b1a606b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בקר טיסה ותיק מזהיר שמערכת ה-AI בשמי ארה\"ב מגדילה את הסיכון להתנגשות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDMnBieXRCMDNRZ0l1VFlQZnREYmI0YUxDaWtRaE5jZU02c2lHZzJCLXNOWWpXX19mM0U1dXd0bm82dkZ6TTNoQnRXUjRhWnFrdnJkeWcxWVJPVFdYbGFSbTNEeXMxc05a?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDMnBieXRCMDNRZ0l1VFlQZnREYmI0YUxDaWtRaE5jZU02c2lHZzJCLXNOWWpXX19mM0U1dXd0bm82dkZ6TTNoQnRXUjRhWnFrdnJkeWcxWVJPVFdYbGFSbTNEeXMxc05a?oc=5\" target=\"_blank\">בקר טיסה ותיק מזהיר שמערכת ה-AI בשמי ארה\"ב מגדילה את הסיכון להתנגשו",
+  "date": "2026-12-19T01:37:00.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
  },
  {
   "id": "ade732a5c7794b0e",
@@ -2594,6 +2682,17 @@
   "date": "2026-12-18T18:00:46.000Z",
   "fetched": "2026-12-18T18:03:16.375Z",
   "fromCloud": "2026-12-18T1803.json"
+ },
+ {
+  "id": "ec47a3d373c7f418",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "It is back to basics for investors",
+  "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+  "summary": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
+  "date": "2026-12-18T18:00:10.000Z",
+  "fetched": "2026-12-19T08:03:23.985Z",
+  "fromCloud": "2026-12-19T0803.json"
  },
  {
   "id": "e31b2478327eab95",
@@ -6532,93 +6631,5 @@
   "date": "2026-12-18T08:05:00.000Z",
   "fetched": "2026-12-18T08:29:42.689Z",
   "fromCloud": "2026-12-18T0829.json"
- },
- {
-  "id": "1a0e210311cd040e",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "במה יהיו שונים מטוסי ה-F-35 של סעודיה מהאדיר הישראלי? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NG1hckFzY0JKTjgwV2hpUnU0bjBXWmUyc3RWaFd3QUFjN3g1cUIzRkd2bl83UjdUQXlsQ3pLTE1lRWp1c3lwYnpnTVdIT3JobVhkWXBjZmZSQ3pVeUxESS1zN0VaXzZpd2kyNmQyYmY?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NG1hckFzY0JKTjgwV2hpUnU0bjBXWmUyc3RWaFd3QUFjN3g1cUIzRkd2bl83UjdUQXlsQ3pLTE1lRWp1c3lwYnpnTVdIT3JobVhkWXBjZmZSQ3pVeUxESS1zN0VaXzZpd2kyNmQyYmY?oc=5\" target=\"_blank\">במה יהיו שונים מטוסי ה-F-35 של סעודיה מהאדיר הישראלי?</a",
-  "date": "2026-12-18T07:59:00.000Z",
-  "fetched": "2026-12-18T22:33:15.932Z",
-  "fromCloud": "2026-12-18T2233.json"
- },
- {
-  "id": "6be2ed364bec6e74",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "7.6 טריליון דולר בבת אחת: היכונו לפקיעת האופציות הגדולה אי‏־פעם - בעולם - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjc4NTUtb1lmR3FZRGFHQVphWVdESldZSnZjSjEyOVBGZUhjamQ1M1lMNTNnUFNfVkJIX1J2Z0lBYTJnWlN4R2hXRVJvRGdnWEdlclhCajE0ZXlmdzFxUWV4Y25zV0FYcDFDblNsLU96X0dCc09lUkJiQWZwUDJnTWt4bHhUOEF1UXpRN3o5M2hPVXczaTQxcG1wdEJMSEE2T3UyQkhrOA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjc4NTUtb1lmR3FZRGFHQVphWVdESldZSnZjSjEyOVBGZUhjamQ1M1lMNTNnUFNfVkJIX1J2Z0lBYTJnWlN4R2hXRVJvRGdnWEdlclhCajE0ZXlmdzFxUWV4Y25zV0FYcDFDblNsLU96X0dCc09lUkJiQWZwUDJnTWt4bHhUOEF1UXpRN3o5M2hPVXczaTQxcG1wdEJMSEE2T3UyQkhrOA?oc=",
-  "date": "2026-12-18T07:58:00.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "d46bb6ae7c35e70a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Osborne Clarke advises re:cap on acquisition of two battery storage projects for the FP Lux European Battery Storage Fund - Osborne Clarke",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFdhZFUxRTdFYWpZTk1hQkJMN2dWOXJva3dqSmE0dFdvZGh3T3F4NFNnWTBNVFdQcDJmUHZqcmk0Z2FUQlNoM1JkczZQTjBUVmRSQ0RGdGZWNjhZQUQ3ZHhLWUl1REY4THZEdEtoQzRkQWZsQkhtbHdFS01vaGxNRzFhcEJOa3BFeXZVRGhSXzdWbDJhYU1ZcXE4NVN1cjFxREhzdnZqaGRhQ20yakxkMU9Idy1Qd2Q5bEJ1WmdsdmlzVVQ5Sk9B?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFdhZFUxRTdFYWpZTk1hQkJMN2dWOXJva3dqSmE0dFdvZGh3T3F4NFNnWTBNVFdQcDJmUHZqcmk0Z2FUQlNoM1JkczZQTjBUVmRSQ0RGdGZWNjhZQUQ3ZHhLWUl1REY4THZEdEtoQzRkQWZsQkhtbHdFS01vaGxNRzFhcEJOa3BFeXZVRGhSXzdWbDJhYU1ZcXE4NVN1cjFxREhzdnZqaGRhQ2",
-  "date": "2026-12-18T07:54:34.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "16e27c0bc53d3d5a",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מגה אור וביג יקימו דאטה סנטר במונטנגרו בהשקעה של 2.4 מיליארד אירו - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZW5pa0RNbGh1VDJscS0tODV6TmFnLW85OTVuaUl1bjFPcDR6Y2U3QU1GQV9yUXZvVU10SjFUenp5bU5jUFZoMDQ3b0twa2JZUWg3SnRZZW1yVXFaS0dac2VVU1FNLXVZYUh6ZDkyTUY?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZW5pa0RNbGh1VDJscS0tODV6TmFnLW85OTVuaUl1bjFPcDR6Y2U3QU1GQV9yUXZvVU10SjFUenp5bU5jUFZoMDQ3b0twa2JZUWg3SnRZZW1yVXFaS0dac2VVU1FNLXVZYUh6ZDkyTUY?oc=5\" target=\"_blank\">מגה אור וביג יקימו דאטה סנטר במונטנגרו בהשקעה של 2.4 מיל",
-  "date": "2026-12-18T07:47:00.000Z",
-  "fetched": "2026-12-18T09:03:16.219Z",
-  "fromCloud": "2026-12-18T0903.json"
- },
- {
-  "id": "4a58c62c32a79f53",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Oman Chromite Co. SAOG – MSX:OCCI - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFZQUHJpTTZOakR2VDU3OUxaMWxPdXlfTlVQdFRGSllpV2tfOEx4c3VZNFRnVWFuN2FlWEhLbEtmU1JYY09oZk9jTW1WUW9TczVFbkJOVWh5WDM0VFFsYU5sLVNKbzlOQmRBajZJaXcwbHJ1TXdrOUV3anNVbXVQRGh2RFZuSU41?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFZQUHJpTTZOakR2VDU3OUxaMWxPdXlfTlVQdFRGSllpV2tfOEx4c3VZNFRnVWFuN2FlWEhLbEtmU1JYY09oZk9jTW1WUW9TczVFbkJOVWh5WDM0VFFsYU5sLVNKbzlOQmRBajZJaXcwbHJ1TXdrOUV3anNVbXVQRGh2RFZuSU41?oc=5\" target=\"_blank\">Free cash flow of Oman ",
-  "date": "2026-12-18T07:45:43.000Z",
-  "fetched": "2026-12-18T09:33:17.294Z",
-  "fromCloud": "2026-12-18T0933.json"
- },
- {
-  "id": "b0fee69e336de28a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Snowflake Promotes Brad Floering to CFO After Nearly a Decade on Its Finance Team - The Software Report",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWNhdFZKOGxzU3VrVlZIcG9HWVdINF9sZnhJblNlWF95Sk1ZcmdzS0lGVkQ4dUZyOXVGQV82b21xbnRRV2dXaXZFSUhFRXRrazA3RUhDejhScElaRWs3aUxwdkRDdlUyU1E5eVhVT2NlenZPRFBtWXlrRk9tald0QkE3bm5jSEFhR08yZDNEY0U4ajdzanVXbzRZNFA4b09DTWpad01pNDNzMUtlRl9tVHVETHE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWNhdFZKOGxzU3VrVlZIcG9HWVdINF9sZnhJblNlWF95Sk1ZcmdzS0lGVkQ4dUZyOXVGQV82b21xbnRRV2dXaXZFSUhFRXRrazA3RUhDejhScElaRWs3aUxwdkRDdlUyU1E5eVhVT2NlenZPRFBtWXlrRk9tald0QkE3bm5jSEFhR08yZDNEY0U4ajdzanVXbzRZNFA4b09DTWpad01pNDNzMU",
-  "date": "2026-12-18T07:41:15.000Z",
-  "fetched": "2026-12-18T10:33:15.888Z",
-  "fromCloud": "2026-12-18T1033.json"
- },
- {
-  "id": "07232a785ea1c127",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "\"An AI correction will separate companies with real moats from those riding the narrative\" - CTech",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zVmlxbnl5c0RfcGQ0U2lObm5GR0xRZjVFeW5iVnR4N0E5NExNZU9Ka2xHX05nSnlLanl6T1dhdGx4MTltZ2EzZDRuYi1Oc2o1Z0pIeG9tb3ZRbWFWOW8zS0tmdGN2Z0k?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zVmlxbnl5c0RfcGQ0U2lObm5GR0xRZjVFeW5iVnR4N0E5NExNZU9Ka2xHX05nSnlLanl6T1dhdGx4MTltZ2EzZDRuYi1Oc2o1Z0pIeG9tb3ZRbWFWOW8zS0tmdGN2Z0k?oc=5\" target=\"_blank\">\"An AI correction will separate companies with real moats from those",
-  "date": "2026-12-18T07:39:00.000Z",
-  "fetched": "2026-12-18T08:03:18.141Z",
-  "fromCloud": "2026-12-18T0803.json"
- },
- {
-  "id": "4ca32762bdee9676",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "6K to go public in $550M merger with D. Boral Acquisition - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFgwRmdLSF8wa2tCVTlBTU9KekI2MGhxZTBJSGtEVlJ4RXZTT1MwNDlrOE91blNEaE95RVA0SFQ4cVpWVXJONkE1YkxUcENGYnV4bHRGSGlvS1Y3bGdZbEJyMmdESjVUNVVFWWFVM2ZIOEFOYUZqdi03Y0JuTzk0dUIzQjNKajZvX09oRENRVXJra2VGR2R6bHRfLTA2TFYyWFM3T3djVlBtQ3Z6dnR0YU52ZEdTRm5KOWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFgwRmdLSF8wa2tCVTlBTU9KekI2MGhxZTBJSGtEVlJ4RXZTT1MwNDlrOE91blNEaE95RVA0SFQ4cVpWVXJONkE1YkxUcENGYnV4bHRGSGlvS1Y3bGdZbEJyMmdESjVUNVVFWWFVM2ZIOEFOYUZqdi03Y0JuTzk0dUIzQjNKajZvX09oRENRVXJra2VGR2R6bHRfLTA2TFYyWFM3T3djVlBtQ3",
-  "date": "2026-12-18T07:36:00.000Z",
-  "fetched": "2026-12-18T10:03:15.335Z",
-  "fromCloud": "2026-12-18T1003.json"
  }
 ]
