@@ -231,6 +231,17 @@
   "fromCloud": "2026-12-18T2333.json"
  },
  {
+  "id": "2abc77090d157d99",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פוני מא - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wSUFDRmtUUXgzTVBiT1FfUTF0REhIbG1SYlhJNUZRSW4wOVFiWkJPUG03T0FSeXlXRG9rODJUbmJLQ3djbFRLQjJnYTlGaWt1QU5TeFhn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wSUFDRmtUUXgzTVBiT1FfUTF0REhIbG1SYlhJNUZRSW4wOVFiWkJPUG03T0FSeXlXRG9rODJUbmJLQ3djbFRLQjJnYTlGaWt1QU5TeFhn?oc=5\" target=\"_blank\">פוני מא</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2026-12-18T23:10:04.000Z",
+  "fetched": "2026-12-19T02:33:16.691Z",
+  "fromCloud": "2026-12-19T0233.json"
+ },
+ {
   "id": "1940703fab6131a2",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -7467,16 +7478,5 @@
   "date": "2026-12-18T02:42:00.000Z",
   "fetched": "2026-12-18T06:03:15.605Z",
   "fromCloud": "2026-12-18T0603.json"
- },
- {
-  "id": "7bb3d015ecf0d99f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נובו נורדיסק קיבלה אישורFDA לזריקת השמנה חדשה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kUVlTdG1nT0YtdTh2a2MyVWF1ek5hYWljQjhWWmlmTjFmX2E1SXRCTDZhSEZmMjQzcHBhal9wZVhrNWd3bmhNSGRCMXZhczhxZUFhdF8yT1o1clVVQnhlaE9wVDJRdDc0a0RySlQxY20?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1kUVlTdG1nT0YtdTh2a2MyVWF1ek5hYWljQjhWWmlmTjFmX2E1SXRCTDZhSEZmMjQzcHBhal9wZVhrNWd3bmhNSGRCMXZhczhxZUFhdF8yT1o1clVVQnhlaE9wVDJRdDc0a0RySlQxY20?oc=5\" target=\"_blank\">נובו נורדיסק קיבלה אישורFDA לזריקת השמנה חדשה</a>&nbsp;&",
-  "date": "2026-12-18T02:33:00.000Z",
-  "fetched": "2026-12-18T03:33:22.496Z",
-  "fromCloud": "2026-12-18T0333.json"
  }
 ]
