@@ -1,5 +1,16 @@
 [
  {
+  "id": "a012996f2d7f78d2",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+  "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+  "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+  "date": "2026-12-19T14:00:00.000Z",
+  "fetched": "2026-12-19T14:22:34.943Z",
+  "fromCloud": "2026-12-19T1422.json"
+ },
+ {
   "id": "5050025b86c0935b",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -187,6 +198,17 @@
   "fromCloud": "2026-12-19T1133.json"
  },
  {
+  "id": "7aee857f8a10772b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Form 4 Applied Optoelectronics, Inc: Stefan J. Murry (CFO) For: 16 December By Investing.com - Investing.com South Africa",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHBaSmN2endwX1doSHd0NnBnQndxcmFNLVJNRmtiRnJwTUhnd3NqRjJjWDNnQ3ZfTWF3RHpaQk12enVvZ2tmUWlRSXVTcGQ4d3JEVzcwTWtCZnNIaE5pUWRBUTNTaTlTbkI1dlVFVUxnaFRzeVRob2VvaDFfSkw5M0FEQmhxZk5kalRtVXV1U01WcXBoTVZmdVZCOE4yUm5QdkpPbGJ1a09seElGR3RKM0Z4MGF0TDUwd1hmRThIQlNBd0l4ckE3REJ3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHBaSmN2endwX1doSHd0NnBnQndxcmFNLVJNRmtiRnJwTUhnd3NqRjJjWDNnQ3ZfTWF3RHpaQk12enVvZ2tmUWlRSXVTcGQ4d3JEVzcwTWtCZnNIaE5pUWRBUTNTaTlTbkI1dlVFVUxnaFRzeVRob2VvaDFfSkw5M0FEQmhxZk5kalRtVXV1U01WcXBoTVZmdVZCOE4yUm5QdkpPbGJ1a09seE",
+  "date": "2026-12-19T11:13:20.000Z",
+  "fetched": "2026-12-19T14:22:34.943Z",
+  "fromCloud": "2026-12-19T1422.json"
+ },
+ {
   "id": "844746fbcd611338",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -218,6 +240,17 @@
   "date": "2026-12-19T11:00:00.000Z",
   "fetched": "2026-12-19T12:03:17.615Z",
   "fromCloud": "2026-12-19T1203.json"
+ },
+ {
+  "id": "933e7f9a396b897f",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מיזוגים ורכישות - כל הכתבות והמידע הקשורים למיזוגים ורכישות - עמוד 51 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMWhxd2xtMFpSWGVnMXBGZnF5anE1QUVvallmSmtJZVVnZnRqV2ZOZTFpZEh3X0sxWnBpSlBYS2RId0VwZXJqY3dfQVp0eVZHNDZmSFhWbk5VVFNTSG5oLQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMWhxd2xtMFpSWGVnMXBGZnF5anE1QUVvallmSmtJZVVnZnRqV2ZOZTFpZEh3X0sxWnBpSlBYS2RId0VwZXJqY3dfQVp0eVZHNDZmSFhWbk5VVFNTSG5oLQ?oc=5\" target=\"_blank\">מיזוגים ורכישות - כל הכתבות והמידע הקשורים למיזוגים ורכישות - עמוד 51</a>&nbs",
+  "date": "2026-12-19T10:55:51.000Z",
+  "fetched": "2026-12-19T14:22:34.943Z",
+  "fromCloud": "2026-12-19T1422.json"
  },
  {
   "id": "57de4f34cbbc40ea",
@@ -548,6 +581,17 @@
   "date": "2026-12-19T08:11:00.000Z",
   "fetched": "2026-12-19T08:33:19.110Z",
   "fromCloud": "2026-12-19T0833.json"
+ },
+ {
+  "id": "596137eda8094084",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Leah Hamblin Chriss Elevated to Senior Director, Global Talent Acquisition at Dentsply Sirona - https://hrtoday.in/",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFMzaEhBVjBrcFJCOWxNS0F1alZyQ3plbDEwcUgyV3g3M25BY3ljLTR5Y0xqTnV0SDREOTl1N2VRWWtYOW92Z2ZkS19jQlRrakpjVXl1RkZKa3VMMDh5RmZZdTgtTDhpUzJ3UFRBWG5vM0FsbXpNUFdXeGUtdXY3WVlVWmhQN3hpQUVkVTJFRklqYW9JTlRXVjJGYkt4UlhuSkY5TncwMHJZQkY0SVJHUVNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFMzaEhBVjBrcFJCOWxNS0F1alZyQ3plbDEwcUgyV3g3M25BY3ljLTR5Y0xqTnV0SDREOTl1N2VRWWtYOW92Z2ZkS19jQlRrakpjVXl1RkZKa3VMMDh5RmZZdTgtTDhpUzJ3UFRBWG5vM0FsbXpNUFdXeGUtdXY3WVlVWmhQN3hpQUVkVTJFRklqYW9JTlRXVjJGYkt4UlhuSkY5TncwMHJZQk",
+  "date": "2026-12-19T08:01:50.000Z",
+  "fetched": "2026-12-19T14:22:34.943Z",
+  "fromCloud": "2026-12-19T1422.json"
  },
  {
   "id": "2b8068b5ee9b43b9",
@@ -1692,6 +1736,17 @@
   "date": "2026-12-19T01:06:12.000Z",
   "fetched": "2026-12-19T03:03:16.984Z",
   "fromCloud": "2026-12-19T0303.json"
+ },
+ {
+  "id": "f48a647cdedca05d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of First Scandium Limited – ASX:FSD - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXMxZ29uTzlQRlRZUk9YNm90eGJJMFBWbW8tczZOZ3JDanNBNnZ6RURNV2owbFNZYWRvQVo2bm1FTGw2cXlTNzVYWGxabHRSV3c2SkdYUm9MYmVlei1JSEpvMkRtUzhuT2N3RlNaQ2ZvbXRURnVNMjdGX29lUlVmT21WTnF3RFU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXMxZ29uTzlQRlRZUk9YNm90eGJJMFBWbW8tczZOZ3JDanNBNnZ6RURNV2owbFNZYWRvQVo2bm1FTGw2cXlTNzVYWGxabHRSV3c2SkdYUm9MYmVlei1JSEpvMkRtUzhuT2N3RlNaQ2ZvbXRURnVNMjdGX29lUlVmT21WTnF3RFU?oc=5\" target=\"_blank\">Free cash flow of First ",
+  "date": "2026-12-19T01:02:34.000Z",
+  "fetched": "2026-12-19T14:22:34.943Z",
+  "fromCloud": "2026-12-19T1422.json"
  },
  {
   "id": "f5a9e28d76eb1efc",
@@ -5168,192 +5223,5 @@
   "date": "2026-12-18T14:24:00.000Z",
   "fetched": "2026-12-18T20:33:16.801Z",
   "fromCloud": "2026-12-18T2033.json"
- },
- {
-  "id": "accf8a1073f76d2b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building - REBusinessOnline",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORG9MaEVnNnNKMU93TmluVERmWk9uUlZZUHJxRkN2U1g1b2g3VmxCNnR3bjNjWnNDQXhNbndPdEo5b19fZHdUWXp3NkRDTXc2RzVUY3JDdWc2MkZocDhldUxHV0hmTDIyUXg5MnYzVGpmZkRsQzh5LVA4cFhMMU9TWDdhMWhSR09nYWtWdkJtaEF2R1NwVVVhMTJ4M3d3ZGZPdGxqeUFYQUp3UktO?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxORG9MaEVnNnNKMU93TmluVERmWk9uUlZZUHJxRkN2U1g1b2g3VmxCNnR3bjNjWnNDQXhNbndPdEo5b19fZHdUWXp3NkRDTXc2RzVUY3JDdWc2MkZocDhldUxHV0hmTDIyUXg5MnYzVGpmZkRsQzh5LVA4cFhMMU9TWDdhMWhSR09nYWtWdkJtaEF2R1NwVVVhMTJ4M3d3ZGZPdGxqeUFYQUp3Uk",
-  "date": "2026-12-18T14:22:35.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "63a3a559754ff979",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "The best advice on AI we heard in 2026 - CFO Brew",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sU1RBeUtJNkpibEhremlaUzYyU2hGWDJOTkpiT2RXODhsZEkxbkM1d1JqQTlxQkt4X3VwZUhIdW01VTJmdzhLNDRnWlZwZjM1d3JZM1J4ZWFhMUE4d3dKT3pzZWg2Sk9JcUNRbnJCTXdXNUJIVGdiaWpn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5sU1RBeUtJNkpibEhremlaUzYyU2hGWDJOTkpiT2RXODhsZEkxbkM1d1JqQTlxQkt4X3VwZUhIdW01VTJmdzhLNDRnWlZwZjM1d3JZM1J4ZWFhMUE4d3dKT3pzZWg2Sk9JcUNRbnJCTXdXNUJIVGdiaWpn?oc=5\" target=\"_blank\">The best advice on AI we heard in 2026</a>&",
-  "date": "2026-12-18T14:20:26.000Z",
-  "fetched": "2026-12-18T18:33:16.296Z",
-  "fromCloud": "2026-12-18T1833.json"
- },
- {
-  "id": "5a0266452cd6376f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "RTPR and Wolf Theiss Advise on Telelink Business Services Group's Acquisition of Linksoft, Cloud Perform Software, and Beedigital Solutions - CEE Legal Matters",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUFhIQzNWbmc3MUdaQVF5NkNBM0Z0TlBFeUhUMEVhTUlwUkhueWJPaGw2WjljODlRQi1YdzJmSXBvVnNkWW1qTGVMR3dMME9oTHAtSXdoZzdFZFRvWnAyRU0takJua1dhMjhDT2xpVDZsQXM3QkZicndNTldwZm1oME41VDFWOEllVTlSUkJ4R0xNT3M2dklia0MzMWlwZVJwX045MW9ZbFBqem14MDM5OG9QV0xUQ3hEY0xzSEgwMXdQRnhpc0FHU1hjZjUyWGZScmo0NEFQWEk3QnJKWGNNaWlwX3U5cXU1VENmM0hBVFdscm11ejUzTHRYT1VzNHlUY09Ia3BpdThINlVPYlhFTQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxPUFhIQzNWbmc3MUdaQVF5NkNBM0Z0TlBFeUhUMEVhTUlwUkhueWJPaGw2WjljODlRQi1YdzJmSXBvVnNkWW1qTGVMR3dMME9oTHAtSXdoZzdFZFRvWnAyRU0takJua1dhMjhDT2xpVDZsQXM3QkZicndNTldwZm1oME41VDFWOEllVTlSUkJ4R0xNT3M2dklia0MzMWlwZVJwX045MW9ZbFBqem",
-  "date": "2026-12-18T14:18:21.000Z",
-  "fetched": "2026-12-18T15:17:29.376Z",
-  "fromCloud": "2026-12-18T1517.json"
- },
- {
-  "id": "e138ba9122e70571",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Intercontinental Exchange, Inc. completes acquisition of MarketAxess Holdings Inc. - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1d5djdtRUo3R2F1RU5sbXFHNzRac0V0Nm93OEFQcmEyekhGdlphcUZYN1ZiaXBLUFlqVzNjUDBxbDlQTl9PLV9qS0RZd1JpOVlZOXZWUmRmeF92RV9vbWdxYmdoWjBGa2ZzUEJSVFh1cnRjdklIaXF0bGNDUG5rYU9hMXVxR1I5UDBhRDBBSlBGVUVkUUxmdFQ0bGtkNlpDUnQyY2ZNVkdocmNL?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1d5djdtRUo3R2F1RU5sbXFHNzRac0V0Nm93OEFQcmEyekhGdlphcUZYN1ZiaXBLUFlqVzNjUDBxbDlQTl9PLV9qS0RZd1JpOVlZOXZWUmRmeF92RV9vbWdxYmdoWjBGa2ZzUEJSVFh1cnRjdklIaXF0bGNDUG5rYU9hMXVxR1I5UDBhRDBBSlBGVUVkUUxmdFQ0bGtkNlpDUnQyY2ZNVkdocm",
-  "date": "2026-12-18T14:18:00.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "6a2a6c4d1e86829e",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "למה בבנק אוף אמריקה רואים בירידות של דצמבר אות קנייה? - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVER5dGtNbTBTWU1SNXRFRGlPcFU2ZC1fX3Q5dERsUkxDeEZGMXM0clBkbDcwdFo0V1JJOWhobWxRS2cwekRqMFRtNFRTVVFJX0dzME04NTFlWmwtWTN6VmxYWi1zeHd4Q3ZnaA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVER5dGtNbTBTWU1SNXRFRGlPcFU2ZC1fX3Q5dERsUkxDeEZGMXM0clBkbDcwdFo0V1JJOWhobWxRS2cwekRqMFRtNFRTVVFJX0dzME04NTFlWmwtWTN6VmxYWi1zeHd4Q3ZnaA?oc=5\" target=\"_blank\">למה בבנק אוף אמריקה רואים בירידות של דצמבר אות קנייה?</a>&nbs",
-  "date": "2026-12-18T14:17:00.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "547b5f3ee25d31aa",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Behind Palo Alto Networks’ Clutch Acquisition for Shadow AI - Cyber Magazine",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnVnRFl6dzZPNWFmVUhFV1ZWdnJJM3JldkNCUl95Q3Y1RnE1SHVFRGxCZHJXaFlxR1lucXpZM1RvcE41bGUxTFVCcGx6bnQ0blRJNG4xdl9lNHlSTHBKM2duR1NMbGhJVWtsaXlWN09vd2Jsc2NGNjdEUXlad0Vad0E4YjdCSlU2cTJoVjByc0FOSVk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnVnRFl6dzZPNWFmVUhFV1ZWdnJJM3JldkNCUl95Q3Y1RnE1SHVFRGxCZHJXaFlxR1lucXpZM1RvcE41bGUxTFVCcGx6bnQ0blRJNG4xdl9lNHlSTHBKM2duR1NMbGhJVWtsaXlWN09vd2Jsc2NGNjdEUXlad0Vad0E4YjdCSlU2cTJoVjByc0FOSVk?oc=5\" target=\"_blank\">Behind P",
-  "date": "2026-12-18T14:15:16.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "a0ecd89a19815481",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "How a tax exec built an AI platform to spot risks before deals are signed - Fortune",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3BydWs4R2NPQmtQNGY3dTlwZXNHdXpzX3FTeS1CLW92dGw1N2QzSU03RE1VWHhWdTI0aXZEeGk1d2diNlNmMGFvU3V0bnd0Y254TUR1U2Q3STlQaWw1S2stVU04SzB5bDRCMlJST3BNSFA0S0F0QU9TbUxwMkZBZzZPZk5RX01YSngxWmV5ekJkWUFrbGxOQWstTXJ0ak5lSnZz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3BydWs4R2NPQmtQNGY3dTlwZXNHdXpzX3FTeS1CLW92dGw1N2QzSU03RE1VWHhWdTI0aXZEeGk1d2diNlNmMGFvU3V0bnd0Y254TUR1U2Q3STlQaWw1S2stVU04SzB5bDRCMlJST3BNSFA0S0F0QU9TbUxwMkZBZzZPZk5RX01YSngxWmV5ekJkWUFrbGxOQWstTXJ0ak5lSnZz?oc=5\" tar",
-  "date": "2026-12-18T14:14:00.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "6e0d5ce3a8d8623a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Steadfast unit gets green light for Axiom acquisition - Business Insurance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmVHOWFNd0VfeHdSWVFDclQ5R0hzY0RWN3JLM2NITVpsMzJFM2M4dGRuUFRLMG53cDhyNGk0b3hPVzBITUtadFlYNmU5SGE4T0lxWFZHdklnOV9LNzJ2cEZGV2NQWlJKZUF5VnA4LVBhOFlpeTIydmVRUmlQTzZxV3JXazJZeng0QXlXSDVhSWFjZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxONmVHOWFNd0VfeHdSWVFDclQ5R0hzY0RWN3JLM2NITVpsMzJFM2M4dGRuUFRLMG53cDhyNGk0b3hPVzBITUtadFlYNmU5SGE4T0lxWFZHdklnOV9LNzJ2cEZGV2NQWlJKZUF5VnA4LVBhOFlpeTIydmVRUmlQTzZxV3JXazJZeng0QXlXSDVhSWFjZw?oc=5\" target=\"_blank\">Steadfast",
-  "date": "2026-12-18T14:12:57.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "c97a6f6f796ec100",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K/A - SOUTHSIDE BANCSHARES INC (0000705432) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/705432/000070543226000127/0000705432-26-000127-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0000705432-26-000127 <b>Size:</b> 213 KB <br>Item 5.04: Temporary Suspension of Trading Under Registrant's Employee Benefit Plans <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-18T14:12:17.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "4459955ed7303502",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Intercontinental Exchange Completes Acquisition of MarketAxess - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlV0NUJ3a1dJT3ZGM0VNdVNENmFkZk1KZnNYdWttZkF5OWhUYnBaYkp6cmpVWDRTbEdiRDdPdTF4dWlQUWFWeXZJVlRpNWZXVnhURFRxd2RxVlhxRWFNdVRRSDNXOWdzbXF5OWJtaUlrMFJORTkzcjZ0U3RHa0NMZlNNdlU3SjRZeUpFY0pfa2tCSlZvejJCeXYyVGhTYnVxNG1ock5CbFpwdFN4TG1TdnlTLVZ1QXhNc1RRS2tqS2JiWTVXaU80ekgxR1M?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlV0NUJ3a1dJT3ZGM0VNdVNENmFkZk1KZnNYdWttZkF5OWhUYnBaYkp6cmpVWDRTbEdiRDdPdTF4dWlQUWFWeXZJVlRpNWZXVnhURFRxd2RxVlhxRWFNdVRRSDNXOWdzbXF5OWJtaUlrMFJORTkzcjZ0U3RHa0NMZlNNdlU3SjRZeUpFY0pfa2tCSlZvejJCeXYyVGhTYnVxNG1ock5CbFpwdF",
-  "date": "2026-12-18T14:12:15.000Z",
-  "fetched": "2026-12-18T15:17:29.376Z",
-  "fromCloud": "2026-12-18T1517.json"
- },
- {
-  "id": "5d0fc6a54af7441d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Yale New Haven Health CFO arrested on DUI charge in North Branford, officials say - WFSB",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3lZQ1FzLWNzWGVidXJ2enBNbFVPaGxJZEhlNlZUZU5xaXVHZGJteGFWQ0psX0hrQ1lTZ1dSYTJtR2ZHWVN1SFdRSkZ6YlZ4Xy1FSVhFdWRnejExNlE4RF8wemVZYzBPVEhTZXZrM2ZoUkVPQnhrNjE5bUd3SzRxaTc0QTJ2Z3M4MTkxdkFWbTZ5MTRZd1ZvODdUVGlLNmRlX2t5bDBDWUhVaVXSAb8BQVVfeXFMTmNmSE9NRW5hZDM2X0k0NnFKZ21TYkEyT24yT1FZMVp0WXBJQ0xkWDYzcnNfMFBWZHMtODg1VEtuTWxxTWc1clpKSGZTT1YtZEYtOE90REU3bmxtTTVpdnNEbjdCckFPZlNJZ25ZLTRXTS1hLTdpc1YtZms4b21oWDZLUzI1ZEFLUVplUnItTVdaREU1Rlkxb3VteTZuNGFZU1lYS29mTk9QQlNiN1hYV3hoNlRVTWVFOVhOSGNQTm8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3lZQ1FzLWNzWGVidXJ2enBNbFVPaGxJZEhlNlZUZU5xaXVHZGJteGFWQ0psX0hrQ1lTZ1dSYTJtR2ZHWVN1SFdRSkZ6YlZ4Xy1FSVhFdWRnejExNlE4RF8wemVZYzBPVEhTZXZrM2ZoUkVPQnhrNjE5bUd3SzRxaTc0QTJ2Z3M4MTkxdkFWbTZ5MTRZd1ZvODdUVGlLNmRlX2t5bDBDWUhVaV",
-  "date": "2026-12-18T14:09:00.000Z",
-  "fetched": "2026-12-18T16:33:17.001Z",
-  "fromCloud": "2026-12-18T1633.json"
- },
- {
-  "id": "e7607aa839d47919",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "האוצר מסיט כ-8 מיליארד שקל מעודפי הגבייה לקרן הפיצויים - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxZlhHVjhzdXd4VllfV0ZRaWJROEw3RXA4a0MzbHlNUEpqczV2UEx3bU0zZUY3Z1VLSUlMaXUzZHNDMVlqOVF0bml3dC1EMThOS0RGSjBvTWZIRG9VdlhWM0M5WnVsR2V1?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxZlhHVjhzdXd4VllfV0ZRaWJROEw3RXA4a0MzbHlNUEpqczV2UEx3bU0zZUY3Z1VLSUlMaXUzZHNDMVlqOVF0bml3dC1EMThOS0RGSjBvTWZIRG9VdlhWM0M5WnVsR2V1?oc=5\" target=\"_blank\">האוצר מסיט כ-8 מיליארד שקל מעודפי הגבייה לקרן הפיצויים</a>&nbsp;&nb",
-  "date": "2026-12-18T14:08:00.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "4189d6d87262c0c4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkdJbDZ2Z3VSdm9MSUxlamlBVHNDaGxwMU81bDVLNnFPcDNMeEpDMUZSSy02QlI1bWduSXRBbGdQVWdVeThpNy0zakNTTXl3b3MzSGRiMmp6TmRSS3IzdW9YTk13UGNic1M1SEFNYTVDUjkwYjZ3SFdIUGZVU2dKaExfckxLQzd0YnpiMnIxSkFwS0N3dVI0Mg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkdJbDZ2Z3VSdm9MSUxlamlBVHNDaGxwMU81bDVLNnFPcDNMeEpDMUZSSy02QlI1bWduSXRBbGdQVWdVeThpNy0zakNTTXl3b3MzSGRiMmp6TmRSS3IzdW9YTk13UGNic1M1SEFNYTVDUjkwYjZ3SFdIUGZVU2dKaExfckxLQzd0YnpiMnIxSkFwS0N3dVI0Mg?oc=5\" target=\"_blank\">P",
-  "date": "2026-12-18T14:07:57.000Z",
-  "fetched": "2026-12-18T15:03:39.643Z",
-  "fromCloud": "2026-12-18T1503.json"
- },
- {
-  "id": "1ec0edc4c907b00b",
-  "source": "DCD – Data Center Dynamics",
-  "group": "industry",
-  "title": "IT distributor Serial Achieva signs MoU for data center in Japan",
-  "link": "https://www.datacenterdynamics.com/en/news/it-distributor-serial-achieva-signs-mou-for-data-center-in-japan/",
-  "summary": "<p data-block-key=\"xyqfs\">Company eyes 15MW project in Mimasaka</p>",
-  "date": "2026-12-18T14:06:03.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "9f567f64c7f37d00",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "אובר רולינג באברות: שכר המנכ\"ל יעלה למרות התנגדות בעלי המניות - שוק ההון - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajJ6RGlsQ2ZfOGNFeTBiWU9RaVNDalJ1LWxoSnRmMEhkdGJYSDAxb1hCQUh1OVFSQm0wa3V4U2lLako4a2lONS1zZV9vZ0RFOGYzYzlQbE9fMm1iY0RZRE40WXpSbkRfRnpacy0wUlhCTDhZWVlZRWlyX1l3ZW43UFBiQlBTbnlNZ0tfaENGRjB5R2hNbDJ5Wm1FRFVaY1J2d25j?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQajJ6RGlsQ2ZfOGNFeTBiWU9RaVNDalJ1LWxoSnRmMEhkdGJYSDAxb1hCQUh1OVFSQm0wa3V4U2lLako4a2lONS1zZV9vZ0RFOGYzYzlQbE9fMm1iY0RZRE40WXpSbkRfRnpacy0wUlhCTDhZWVlZRWlyX1l3ZW43UFBiQlBTbnlNZ0tfaENGRjB5R2hNbDJ5Wm1FRFVaY1J2d25j?oc=5\" tar",
-  "date": "2026-12-18T14:06:00.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "bd018f47d68cc70c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "קוואלקום תפטר כ-5% מעובדי אלפאוויב, שנה אחרי שרכשה אותה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qc0ZPc05WLWVHXzh2Z2FOOTVpM3RpZkVPOHlhaFdndnFuLUZYRXZTQk1tODU4QkF4d1FNazh4YzlkZ3duMi1UMWxOa0Uyb0RSajFoamtveDRENTAzVmZxLTAyS0pwaXExZDRCdA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5qc0ZPc05WLWVHXzh2Z2FOOTVpM3RpZkVPOHlhaFdndnFuLUZYRXZTQk1tODU4QkF4d1FNazh4YzlkZ3duMi1UMWxOa0Uyb0RSajFoamtveDRENTAzVmZxLTAyS0pwaXExZDRCdA?oc=5\" target=\"_blank\">קוואלקום תפטר כ-5% מעובדי אלפאוויב, שנה אחרי שרכשה אותה</a>&n",
-  "date": "2026-12-18T14:06:00.000Z",
-  "fetched": "2026-12-18T18:03:16.375Z",
-  "fromCloud": "2026-12-18T1803.json"
- },
- {
-  "id": "96cdcf3cd66809d6",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "2026 was the most dangerous year for global shipping in decades",
-  "link": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
-  "summary": "More than 500 ships struck amid conflicts from the Gulf to the Black Sea",
-  "date": "2026-12-18T14:03:57.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
  }
 ]
