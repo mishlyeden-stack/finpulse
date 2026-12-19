@@ -1,5 +1,60 @@
 [
  {
+  "id": "665406e2b1778b93",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+  "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+  "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+  "date": "2026-12-18T23:46:30.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "c29ece55e39c0178",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מה מתכננת ממשלת איזנקוט לשוק הדירות ולתוכנית דירה בהנחה? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00cDlxSEtwbDdNQUdIQXNsV0xzNWxuRHowWURkc3BlWnQwWC14NGd1dTlJRlhtMWl6aGtfY2x2Q0lHUkdhRmVSX1BaR2h5M1FIUWpQMGthdjdzUHNRakhaX21wSFFBSHpFV0xXWVR3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE00cDlxSEtwbDdNQUdIQXNsV0xzNWxuRHowWURkc3BlWnQwWC14NGd1dTlJRlhtMWl6aGtfY2x2Q0lHUkdhRmVSX1BaR2h5M1FIUWpQMGthdjdzUHNRakhaX21wSFFBSHpFV0xXWVR3?oc=5\" target=\"_blank\">מה מתכננת ממשלת איזנקוט לשוק הדירות ולתוכנית דירה בהנחה?</a",
+  "date": "2026-12-18T23:38:00.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "2fd0545838260853",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Signet's CFO Joan Hilson Leaving To Pursue A Role Outside Jewelry - WWD",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzJrdGRhN0pqZTZFSjF0dzRTZkQ2R3RTdFNxSnYxbW5SSDE4RXN3dGEzWXVRVElqN0xEVnJjUEJhWUZHcVNSWm9JeF9Sb2V5a050ZlRNQnFjREFPTlpEa2JVa2R2NS1JaS1vS3A4Qm43UnVRU0x0Z3dQVFZDVTVtZkFIa0VheGdpak5JS3lHd2kwalZDaS1lLVU3TjdxZjJ2QUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxONzJrdGRhN0pqZTZFSjF0dzRTZkQ2R3RTdFNxSnYxbW5SSDE4RXN3dGEzWXVRVElqN0xEVnJjUEJhWUZHcVNSWm9JeF9Sb2V5a050ZlRNQnFjREFPTlpEa2JVa2R2NS1JaS1vS3A4Qm43UnVRU0x0Z3dQVFZDVTVtZkFIa0VheGdpak5JS3lHd2kwalZDaS1lLVU3TjdxZjJ2QUE?oc=5\" targ",
+  "date": "2026-12-18T23:34:24.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "2c73b1d54e95129e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RTB Digital - Enters Independent Contractor Agreement With Bff And CFO Aly Madhavji - SEC Filing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmlfOHlDcVMtR0p0NmdzdTBZUGFaSEZqanF4SHQ5Q0xkRGlhQmxZYkh5YWI5cnRuNFM3Y2s4TU5kUmM2ZTNGYVhVeEdVS1NsX2RLS3JoRHBWQkVxOXUwR3I2Y3JhV25fRFhqcjczejkydE1uR0lqYUtoVHNDaXItSjRHNWVGSFp4UjNFbFB5SDBPWVZnYmQ1aUdCMFhTd1MzWVhMbENvSUFXeTQ1aDEzY2t3cWxuVUN4dk9VdE5odlowTTFlMWIwdXl4b0ZUS05hZmRlVW1iNEZDdVlTeF8wcjByYUdvNVFHTGRESUdNOVFuU1hX?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmlfOHlDcVMtR0p0NmdzdTBZUGFaSEZqanF4SHQ5Q0xkRGlhQmxZYkh5YWI5cnRuNFM3Y2s4TU5kUmM2ZTNGYVhVeEdVS1NsX2RLS3JoRHBWQkVxOXUwR3I2Y3JhV25fRFhqcjczejkydE1uR0lqYUtoVHNDaXItSjRHNWVGSFp4UjNFbFB5SDBPWVZnYmQ1aUdCMFhTd1MzWVhMbENvSUFXeT",
+  "date": "2026-12-18T23:23:52.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "38d63bbd406eb7f2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Aterian - David E. Lazar Resigns As CEO, Interim CFO, Director And Chairman Effective Immediately - SEC Filing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWWNQV00tYUxlVHZTRHpVUkZHV04wSkNROFBMcVNCbjZTRTJOUTJyS3ZJdGJ1XzFLNXIzeS1JSHN5TnNIRVhrWXh3RmRLOE9pNHJOX1pPNG5SSTVhR3JUVEVaMHh1TWhkN1dDMnRsVTdVRHFoMmlEQlZjNDlPdzJUdFI2MFI3ZVlfM2FRdzlBVDNkYUE0emx5X1ZPOEVIT3IwWVdfTzNMZW5lUGgzc0R4cXJfbmxyQ3F1anFwX3M0THcwb1ljVGxvLXZaU2ozZWtCd3VjcmV5M3pLNEJQUXdxMWZQMlNnYUltR1ZXeUd5cGNJb0ZwN2RvcTNLZVNTcE16Wkw0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPWWNQV00tYUxlVHZTRHpVUkZHV04wSkNROFBMcVNCbjZTRTJOUTJyS3ZJdGJ1XzFLNXIzeS1JSHN5TnNIRVhrWXh3RmRLOE9pNHJOX1pPNG5SSTVhR3JUVEVaMHh1TWhkN1dDMnRsVTdVRHFoMmlEQlZjNDlPdzJUdFI2MFI3ZVlfM2FRdzlBVDNkYUE0emx5X1ZPOEVIT3IwWVdfTzNMZW5lUG",
+  "date": "2026-12-18T23:22:02.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
   "id": "e27df13dae253be5",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -9,6 +64,39 @@
   "date": "2026-12-18T23:20:13.000Z",
   "fetched": "2026-12-18T23:33:14.860Z",
   "fromCloud": "2026-12-18T2333.json"
+ },
+ {
+  "id": "308fb0085f94ad14",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Powerus Corporation - ED Jordan To Retire As CFO Effective December 31, 2026 - SEC Filing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcl9LSDlrWmREMlg2bDllNHlLR3FMd01qVFRKZkkzbWxjOXViaHR4VDdpa2ZaUERqNnFfWEZILWpseWlIUGhuX2hKTEtlRzBIT0NqZWV0ZnNJbkNKLS1TRDRUM0ZBLWVreDZCVGVjYl9MSkhldTVIN1VTd3ZfeXFCTUswWU9xWmNYanU1QnppdmhUY0xlOFFTS3NfOFd5N0VsUU5Xb1dBSVZ1dkw3bjJuSVhqajk1ZU9zUS1tUmtQdE1xVVV2V2hEdHFROU9OSlU4OW5qU0dVanJfRkY4cFVyeTFyWTBsdHcxY1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcl9LSDlrWmREMlg2bDllNHlLR3FMd01qVFRKZkkzbWxjOXViaHR4VDdpa2ZaUERqNnFfWEZILWpseWlIUGhuX2hKTEtlRzBIT0NqZWV0ZnNJbkNKLS1TRDRUM0ZBLWVreDZCVGVjYl9MSkhldTVIN1VTd3ZfeXFCTUswWU9xWmNYanU1QnppdmhUY0xlOFFTS3NfOFd5N0VsUU5Xb1dBSVZ1dk",
+  "date": "2026-12-18T23:16:57.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "802ade74e4b40670",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Silvercrest Asset Management Group - Enters New Employment Agreements With CEO, CFO, General Counsel, And Managing Director - SEC Filing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPTXJVajNaNnZYc29BUkl5UGFrUXdqbUdVd3l2UUhjZlB0WE10dTZmZS1nTE16RS14R0VPNnBYNkx6dkRqRlJNRzB2VGJYV3FLa0JFTU94T19QSXloa0VZak9HWFRmdU5YbXJ0eFFHU3d5Q1Yyd3JoTjM3dTdxbTFoQVp2bXczN0ZTUVdOVm16NHpxWmtRdmsxdkNYcEFyc19QcDNySHk2UWlpQXhVRnlFTGtTdHZBVnFMSUVhWHB3bXV0cHJJanBPbmREdDZNV2R0b1ZVQWhNWUhYWEhzdjdaclQ1d2cxOWFYa1lGYTk0SjFpX2hUcGM2Y3NWVzZBMDhTc1MxNUhjRVBVUTQ2eGtWSFNVcUxqMnhWb1JlaGNtVUFiUnNIN0E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxPTXJVajNaNnZYc29BUkl5UGFrUXdqbUdVd3l2UUhjZlB0WE10dTZmZS1nTE16RS14R0VPNnBYNkx6dkRqRlJNRzB2VGJYV3FLa0JFTU94T19QSXloa0VZak9HWFRmdU5YbXJ0eFFHU3d5Q1Yyd3JoTjM3dTdxbTFoQVp2bXczN0ZTUVdOVm16NHpxWmtRdmsxdkNYcEFyc19QcDNySHk2UWlpQX",
+  "date": "2026-12-18T23:16:51.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
+  "id": "73ad0d9d42de6d52",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Everli Global - Ethan Walfish Resigns As CFO Effective December 15, 2026 - SEC Filing - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbF8wMWlqV3A4T0dpWmdrZG5ieUtacUx0X044aUJ4WmY3S3B2UDBDWG1pSUVtVHJyUHVXSXFoWUw0cmFfUGhteHZueVc1WDVha1hHZ3o1dDhFSi04bldDT3MzSG1oVUI5T1pBNURGY05Fd0pncmF4enlXc1Y3NjlDaGtFbmc5bzZ2ekxnMUFCLWl0cG9jWFhvdUM5QlY5cTc2bEI5YTRDTWpBdFlHRlVGV1Nzc0drVXhPeW5DaFZhSklPWklHZjBTUWY4MTZRTWt5Wk5vcEVPeFVDSmhZaExzR2RUU0M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbF8wMWlqV3A4T0dpWmdrZG5ieUtacUx0X044aUJ4WmY3S3B2UDBDWG1pSUVtVHJyUHVXSXFoWUw0cmFfUGhteHZueVc1WDVha1hHZ3o1dDhFSi04bldDT3MzSG1oVUI5T1pBNURGY05Fd0pncmF4enlXc1Y3NjlDaGtFbmc5bzZ2ekxnMUFCLWl0cG9jWFhvdUM5QlY5cTc2bEI5YTRDTWpBdF",
+  "date": "2026-12-18T23:15:03.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
  },
  {
   "id": "e349d5efc38315dd",
@@ -396,6 +484,17 @@
   "fromCloud": "2026-12-18T2316.json"
  },
  {
+  "id": "90e3d9c017369cc6",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חושף השחיתות ברשות המסים יקבל 80 אלף שקל על 20 תגובות בפייסבוק - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR1JCc2F0TTRFSW5ZT1JNeWJ6b3JXU19EUjVZaDFsR1dNQWxpaXEzeVBhMG5OWFFvNjNDN29jVUM3NTdLenZWNWpRM3ZxVGdsTE4tUDBGbXlOUmhLTy1NNDQwWUs4Mjg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR1JCc2F0TTRFSW5ZT1JNeWJ6b3JXU19EUjVZaDFsR1dNQWxpaXEzeVBhMG5OWFFvNjNDN29jVUM3NTdLenZWNWpRM3ZxVGdsTE4tUDBGbXlOUmhLTy1NNDQwWUs4Mjg?oc=5\" target=\"_blank\">חושף השחיתות ברשות המסים יקבל 80 אלף שקל על 20 תגובות בפייסבוק</a>&n",
+  "date": "2026-12-18T21:56:00.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
   "id": "608197dcd69c9f30",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -427,6 +526,17 @@
   "date": "2026-12-18T21:48:00.000Z",
   "fetched": "2026-12-18T22:33:15.932Z",
   "fromCloud": "2026-12-18T2233.json"
+ },
+ {
+  "id": "a0c572a6894d355d",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "עובד שלא מוכן לעבוד בשבת לא צריך לשרוף ימי חופשה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SMTNIWG0tWkRXV3dobEhpWkg2VTZhNmMyWnVkQ2hpSE9mN0NDVVVUVzhuT3JLOHRGU1IyelctVkNDTjBqSUVyMWxGRnNubHFLOUdKTXdRcjFkSnIzdlVFSUk0TzhvLUU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SMTNIWG0tWkRXV3dobEhpWkg2VTZhNmMyWnVkQ2hpSE9mN0NDVVVUVzhuT3JLOHRGU1IyelctVkNDTjBqSUVyMWxGRnNubHFLOUdKTXdRcjFkSnIzdlVFSUk0TzhvLUU?oc=5\" target=\"_blank\">עובד שלא מוכן לעבוד בשבת לא צריך לשרוף ימי חופשה</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-18T21:48:00.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
  },
  {
   "id": "ec335b243367303a",
@@ -803,6 +913,17 @@
   "fromCloud": "2026-12-18T2103.json"
  },
  {
+  "id": "29a7c3e49c9a3b9c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אחרי הצניחה של אוגוסט, ביטוח הרכב מתייקר שלושה חודשים ברציפות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sdWVqaWxYdWJqNnlaejlqSGVuaXBPVDVQYTI2MkNKZjJSUkhHaGJZYTd1dU5yNWZyanhvLXhuVlJjemt5cDhhRHhLQVc4UjV5NnVnVWRWb2ZEeFpXbGFPbEtlbVVMRWtCUjUw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1sdWVqaWxYdWJqNnlaejlqSGVuaXBPVDVQYTI2MkNKZjJSUkhHaGJZYTd1dU5yNWZyanhvLXhuVlJjemt5cDhhRHhLQVc4UjV5NnVnVWRWb2ZEeFpXbGFPbEtlbVVMRWtCUjUw?oc=5\" target=\"_blank\">אחרי הצניחה של אוגוסט, ביטוח הרכב מתייקר שלושה חודשים ברציפות</",
+  "date": "2026-12-18T20:48:00.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
   "id": "453acf7f4b332d6c",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -966,6 +1087,17 @@
   "date": "2026-12-18T20:13:00.000Z",
   "fetched": "2026-12-18T22:33:15.932Z",
   "fromCloud": "2026-12-18T2233.json"
+ },
+ {
+  "id": "6f8ff6c63d6ccf2a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "למה נשיא הפד של ניו יורק צופה ריבית גבוהה יותר בגלל ה-AI? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tMGI2Y3gzd2dLZkoyVk1EcnNpcUNRMVYzSVVjZmJYZXEtdmdYOGdYVk1RbFBTcTRIb2xYSWlFaDBmSHEwanhveDBUOFQtOTFNUkxsYUlOYWxwQUFramloWUtBUUViVV92Qk9uWFVfRlA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5tMGI2Y3gzd2dLZkoyVk1EcnNpcUNRMVYzSVVjZmJYZXEtdmdYOGdYVk1RbFBTcTRIb2xYSWlFaDBmSHEwanhveDBUOFQtOTFNUkxsYUlOYWxwQUFramloWUtBUUViVV92Qk9uWFVfRlA?oc=5\" target=\"_blank\">למה נשיא הפד של ניו יורק צופה ריבית גבוהה יותר בגלל ה-AI",
+  "date": "2026-12-18T20:13:00.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
  },
  {
   "id": "337f372c19ae17da",
@@ -1683,6 +1815,17 @@
   "fromCloud": "2026-12-18T1733.json"
  },
  {
+  "id": "ac1c2bb68f2cb110",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Governance - kpmg.com",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uNDZiTEFZa3pTMlE2OUFzRkpIeUh2UDJxX3BIaDRkMEd3WDNkVGpCeFctY2RmQjdIcmMxYWNDejhpUEF4ZmFaa1BuRnU4NmpnUTZKOXJaaGNMblB4bFFYVDYtWG8wY1k5QzlkLS1QbldXcXRaV2c5eGxYNA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1uNDZiTEFZa3pTMlE2OUFzRkpIeUh2UDJxX3BIaDRkMEd3WDNkVGpCeFctY2RmQjdIcmMxYWNDejhpUEF4ZmFaa1BuRnU4NmpnUTZKOXJaaGNMblB4bFFYVDYtWG8wY1k5QzlkLS1QbldXcXRaV2c5eGxYNA?oc=5\" target=\"_blank\">Governance</a>&nbsp;&nbsp;<font color=\"#6",
+  "date": "2026-12-18T17:05:47.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
+ },
+ {
   "id": "580dac4d359370dd",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -2330,6 +2473,17 @@
   "date": "2026-12-18T15:30:00.000Z",
   "fetched": "2026-12-18T16:03:14.360Z",
   "fromCloud": "2026-12-18T1603.json"
+ },
+ {
+  "id": "a22f8ece542e5aa7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Boston Scientific gains EU approval for Penumbra acquisition - MLex",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLTZfdm1Lak1EMkFPN3dEMTRRMlI2R1AzNHRMRWhoT0E4R0V5dHVaYmRNcnpuWUVlNzR0Zko1YXZ2T0V6YUNDRzhmRXNtVFNYZmZqbS1sdnJZYXJtdGlmYUpiSzRzVnJtbzlwNk0yNHFmRGRDeV8zNEVDdE1qX3FUWktuLXM3dDNOWjdqamRwTnd3SW5YWTR2Q3JGWHhSWUhWVlVzSFg0dnlzVFR3OHNtMnRB0gFaQVVfeXFMTXgwVWZjblF2S2YzZ3RrTmNXZ3E3a2VBbEVKYmJsVTB0Q3VvbjEwemYwTDhhQXJnT25TalJvUDBac2d0LThyYU02cFo4dXQ3UElDbjZ0SlZjam5n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQLTZfdm1Lak1EMkFPN3dEMTRRMlI2R1AzNHRMRWhoT0E4R0V5dHVaYmRNcnpuWUVlNzR0Zko1YXZ2T0V6YUNDRzhmRXNtVFNYZmZqbS1sdnJZYXJtdGlmYUpiSzRzVnJtbzlwNk0yNHFmRGRDeV8zNEVDdE1qX3FUWktuLXM3dDNOWjdqamRwTnd3SW5YWTR2Q3JGWHhSWUhWVlVzSFg0dnlzVF",
+  "date": "2026-12-18T15:29:06.000Z",
+  "fetched": "2026-12-19T00:03:32.815Z",
+  "fromCloud": "2026-12-19T0003.json"
  },
  {
   "id": "ba2d2a21f0cf1b94",
@@ -7412,170 +7566,5 @@
   "date": "2026-12-18T00:11:45.000Z",
   "fetched": "2026-12-18T11:03:25.777Z",
   "fromCloud": "2026-12-18T1103.json"
- },
- {
-  "id": "643c159c40bcdac1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Blue Jays First Acquisition Post-Lockout Needs To Be One of These Outfielders - Sports Illustrated",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY3RyeTIzNWRENEg3dUs0bVVkRWhfR0c5cHpoREVzR1hRMzM3dzB4aXd6TjN3V3NCNWx4VVZuT0Iwb3FwMlgtaENLUkktcUllRkswVGEtQW9WeVljd1JIZHNVUDU1U2xpbWlDVkFxdDRMaGhmRTBZRzBZR0VvZWMwQ2lhVS1SQlJORk5iRUZRSjR3Ti1ZOXJfZWFJNnh4cGZsaUZaRW9tLTJJMk5uNEd5WE9oM3U?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNY3RyeTIzNWRENEg3dUs0bVVkRWhfR0c5cHpoREVzR1hRMzM3dzB4aXd6TjN3V3NCNWx4VVZuT0Iwb3FwMlgtaENLUkktcUllRkswVGEtQW9WeVljd1JIZHNVUDU1U2xpbWlDVkFxdDRMaGhmRTBZRzBZR0VvZWMwQ2lhVS1SQlJORk5iRUZRSjR3Ti1ZOXJfZWFJNnh4cGZsaUZaRW9tLTJJMk",
-  "date": "2026-12-18T00:00:00.000Z",
-  "fetched": "2026-12-18T01:33:15.947Z",
-  "fromCloud": "2026-12-18T0133.json"
- },
- {
-  "id": "da0b89398d96f4fa",
-  "source": "McKinsey Insights",
-  "group": "cfo",
-  "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-  "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-  "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
-  "date": "2026-12-18T00:00:00.000Z",
-  "fetched": "2026-12-18T03:03:14.386Z",
-  "fromCloud": "2026-12-18T0303.json"
- },
- {
-  "id": "1b3c459f5e89652e",
-  "source": "McKinsey Insights",
-  "group": "cfo",
-  "title": "Economic conditions outlook, December 2026",
-  "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
-  "summary": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
-  "date": "2026-12-18T00:00:00.000Z",
-  "fetched": "2026-12-18T14:33:15.560Z",
-  "fromCloud": "2026-12-18T1433.json"
- },
- {
-  "id": "ee5721852e57677d",
-  "source": "McKinsey Insights",
-  "group": "cfo",
-  "title": "Leading change at a legacy institution: Lessons from the World Bank",
-  "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-  "summary": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
-  "date": "2026-12-18T00:00:00.000Z",
-  "fetched": "2026-12-18T20:33:16.801Z",
-  "fromCloud": "2026-12-18T2033.json"
- },
- {
-  "id": "15a363e666d51b0f",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - REVELATION BIOSCIENCES, INC. (0001810560) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1810560/000119312526501678/0001193125-26-501678-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001193125-26-501678 <b>Size:</b> 5 MB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-17T23:56:27.000Z",
-  "fetched": "2026-12-18T11:03:25.777Z",
-  "fromCloud": "2026-12-18T1103.json"
- },
- {
-  "id": "e05c08043708c81e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of IG Holdings Corporation – TSE:686A - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWgza3hXT3A3Qkh4VDhVVE1wN1JPQ3JYZFlFU0YxUlNqSm1ueERLVHhxanFhQ2FGdlU1VlRjYXk1eDM1aUtDQjBUbEQxSXRRQklhYzVPVTh1RTdORWdnM3FHUHltT1pfRzZ6Vkk3all6NzZQeGIyX1dCcFI5bnJrdUFZUGtLWm9jeFJnZnZ1SDd4WVVIRWNoYkRfWGdxdU9XeEJPbWl3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWgza3hXT3A3Qkh4VDhVVE1wN1JPQ3JYZFlFU0YxUlNqSm1ueERLVHhxanFhQ2FGdlU1VlRjYXk1eDM1aUtDQjBUbEQxSXRRQklhYzVPVTh1RTdORWdnM3FHUHltT1pfRzZ6Vkk3all6NzZQeGIyX1dCcFI5bnJrdUFZUGtLWm9jeFJnZnZ1SDd4WVVIRWNoYkRfWGdxdU9XeEJPbWl3?oc=5\"",
-  "date": "2026-12-17T23:54:22.000Z",
-  "fetched": "2026-12-18T02:03:15.810Z",
-  "fromCloud": "2026-12-18T0203.json"
- },
- {
-  "id": "d457b7273dd5df58",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Long term debt to total equity ratio of First Digital Acquisition Corp Ltd. – NASDAQ:FDGXW - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSThIdDl0RXNUOER3d3BKTWl3QVk0bmd1LUxvcDlWNENpenJCYnJ4Ymdkb2Z1bjM1NkVYRzJOMHBQRHZkdm5nV3FKV3VWT0xZN0ZtNExKenJlWkNsNENnU3BENkFqTWY4aEVhWGN2ZU9EaGlCbUNSWUFIamhnYUxkaGdnRHQzOGhyMG50YXZNb3RFNlBxTDdsdFktcUVKanhZdmdjQjllSDAyTzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSThIdDl0RXNUOER3d3BKTWl3QVk0bmd1LUxvcDlWNENpenJCYnJ4Ymdkb2Z1bjM1NkVYRzJOMHBQRHZkdm5nV3FKV3VWT0xZN0ZtNExKenJlWkNsNENnU3BENkFqTWY4aEVhWGN2ZU9EaGlCbUNSWUFIamhnYUxkaGdnRHQzOGhyMG50YXZNb3RFNlBxTDdsdFktcUVKanhZdmdjQjllSDAyTz",
-  "date": "2026-12-17T23:50:36.000Z",
-  "fetched": "2026-12-18T02:03:15.810Z",
-  "fromCloud": "2026-12-18T0203.json"
- },
- {
-  "id": "308db84d4b2b50e1",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Trio Petroleum Corp. Enters Employment Agreement with CFO Greg Overholtzer and Amends CEO Robin Ross Employment Agreement - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThsLVg2Q0JqbllYektTT3d0Tmlsb2trbTZVb1dqYndXYXdIa2hHNzFPU1hTbkJrTzlCU3ZfVWZ3ekFFZ0x6V21nSVdVX3c0Q29EUVdVcXk3c3BZdUF5LWRseHFfM2VQUzZwNURVRk1ieVphZEhxc0tLZmlpMVZCVTl3LVhnT3ZBeWpvd2V1bmhweGU2NmhvWjVQdWdoLWZjeS1heG1aUUZtcG9fS0FNVGpBNHd5Tzk4WjZ6aW1n?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThsLVg2Q0JqbllYektTT3d0Tmlsb2trbTZVb1dqYndXYXdIa2hHNzFPU1hTbkJrTzlCU3ZfVWZ3ekFFZ0x6V21nSVdVX3c0Q29EUVdVcXk3c3BZdUF5LWRseHFfM2VQUzZwNURVRk1ieVphZEhxc0tLZmlpMVZCVTl3LVhnT3ZBeWpvd2V1bmhweGU2NmhvWjVQdWdoLWZjeS1heG1aUUZtcG",
-  "date": "2026-12-17T23:49:00.000Z",
-  "fetched": "2026-12-18T00:03:17.338Z",
-  "fromCloud": "2026-12-18T0003.json"
- },
- {
-  "id": "d8bbd1015f5973b4",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Forefront Tech Holdings Acquisition Corp (0002097986) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/2097986/000121390026130612/0001213900-26-130612-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-18 <b>AccNo:</b> 0001213900-26-130612 <b>Size:</b> 341 KB <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-17T23:44:55.000Z",
-  "fetched": "2026-12-18T11:03:25.777Z",
-  "fromCloud": "2026-12-18T1103.json"
- },
- {
-  "id": "4c6916b8ca857698",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Tsuji Hongo IT Consulting Co.,Ltd. – TSE:476A - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjhvWndmWjg2RDVOcTZJV2I5WV8wTUoySWJPNWRRY2FXOGdVTHk5TG1ibUZMY3phTHN3aUxIeHN1OXdyZkYya2Njd09JWlZNVVk0SEVSdDk3WWRvQlBvdFVyemE0eFIwOU9ZeTNXV21wbGdzYkJsZDJxbFBhd2R1NGZReTBvaWFoWWV6S0hOcjdMSTFncTA1LXdfY0otTUFDMEpYX0RB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjhvWndmWjg2RDVOcTZJV2I5WV8wTUoySWJPNWRRY2FXOGdVTHk5TG1ibUZMY3phTHN3aUxIeHN1OXdyZkYya2Njd09JWlZNVVk0SEVSdDk3WWRvQlBvdFVyemE0eFIwOU9ZeTNXV21wbGdzYkJsZDJxbFBhd2R1NGZReTBvaWFoWWV6S0hOcjdMSTFncTA1LXdfY0otTUFDMEpYX0RB?oc=5\"",
-  "date": "2026-12-17T23:44:51.000Z",
-  "fetched": "2026-12-18T00:33:16.875Z",
-  "fromCloud": "2026-12-18T0033.json"
- },
- {
-  "id": "d813b7dd5e32d4f9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Count Targets Wealth Management Growth with Acquisition of Fitzpatricks Financial Group - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGFGX0c4OVgwaHZtVWdiOE5lQUtLZDI5cUtUdUlFWEZyR1BDVFM3Yks2blF4VG5lLTh0MXM5TFJkUFNnRWYxVFpRZ2lDbVd6N1EzbTVBUWo4RURZQzFOSElXV29peF8wenJwUVl4V1otWEdUXzMwLXd6U0F3bWVvaWpfazFVNFdJX2Q5djdhR1JvUUlFUzBGNFI5RzlHT0lKNmtmTlllV3hJRENGTDFJVnRaM284MVJsV0txZlBfblROdkhXZHgxTjVCY3l6MmJ3blJTZHdDUkZFRUFEZFhoTA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGFGX0c4OVgwaHZtVWdiOE5lQUtLZDI5cUtUdUlFWEZyR1BDVFM3Yks2blF4VG5lLTh0MXM5TFJkUFNnRWYxVFpRZ2lDbVd6N1EzbTVBUWo4RURZQzFOSElXV29peF8wenJwUVl4V1otWEdUXzMwLXd6U0F3bWVvaWpfazFVNFdJX2Q5djdhR1JvUUlFUzBGNFI5RzlHT0lKNmtmTlllV3hJRE",
-  "date": "2026-12-17T23:44:25.000Z",
-  "fetched": "2026-12-18T00:33:16.875Z",
-  "fromCloud": "2026-12-18T0033.json"
- },
- {
-  "id": "7c952ca1e1161424",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Culpepper CPA expands into Tri-Cities with Kingsport CPA firm acquisition - Kingsport Times News",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR01oNEJVQTUxSDJQR3AtODRGdDJ0bUtmTDZWaUFLaDliVFRXY3RmcHU1SGZYdzJ3VXZkYWVIQXprVVN3RHdmSzNXX0Y0ZWtTU0pydExveFl3Z00teXBLeFJsQlRUQUFWQy1QZlM5WFNTR2xvZ05saWZxV2xrZm9HeFpvUGZQTzJIb29kdlY2T1hLSlJtTElmTGVwY1lSdUludEJHTS1LdWNnWXhn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQR01oNEJVQTUxSDJQR3AtODRGdDJ0bUtmTDZWaUFLaDliVFRXY3RmcHU1SGZYdzJ3VXZkYWVIQXprVVN3RHdmSzNXX0Y0ZWtTU0pydExveFl3Z00teXBLeFJsQlRUQUFWQy1QZlM5WFNTR2xvZ05saWZxV2xrZm9HeFpvUGZQTzJIb29kdlY2T1hLSlJtTElmTGVwY1lSdUludEJHTS1LdWNnWX",
-  "date": "2026-12-17T23:42:25.000Z",
-  "fetched": "2026-12-18T00:03:17.338Z",
-  "fromCloud": "2026-12-18T0003.json"
- },
- {
-  "id": "3991ff128978dc03",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of KRAKacquisition Corp – BOATS:NTAQW - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTZxOV9RUWdaMVU3cHF5R0x5VGhuMGdBY2c3c2Q1XzdIa29VMlROM016QXhmdDBmOFhfaFQwTmhLSjVZTVV3cjBpcTBvcjd2a3lwbUtKTG9WNUxYaEtLTFZnUFlvR084OGI1Ujg5QUtjVUtlNHZHRG9VRHlmeVBkS21pQkh1eDdxZlhKd3g5Unl3alV0ZDFmbHdBR0U5enNlRHBJTDZQNGNPQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTZxOV9RUWdaMVU3cHF5R0x5VGhuMGdBY2c3c2Q1XzdIa29VMlROM016QXhmdDBmOFhfaFQwTmhLSjVZTVV3cjBpcTBvcjd2a3lwbUtKTG9WNUxYaEtLTFZnUFlvR084OGI1Ujg5QUtjVUtlNHZHRG9VRHlmeVBkS21pQkh1eDdxZlhKd3g5Unl3alV0ZDFmbHdBR0U5enNlRHBJTDZQNGNPQQ",
-  "date": "2026-12-17T23:41:59.000Z",
-  "fetched": "2026-12-18T00:33:16.875Z",
-  "fromCloud": "2026-12-18T0033.json"
- },
- {
-  "id": "588407b161d6e101",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "USDA reorganizes acquisition shop to meet FAR overhaul, offset staff cuts - Federal News Network",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVJJQmpibkloV0hic2NhUWNGQ09uWlFlOTZTSUZCcGpMQVVOUEVuU1phVlo0bGc1N3pjVU1QYjZvVkNtTDBaeTVheUhqeUhWb2c3UDVfSG9tNkU4OWtpSExCNmNad211R0tCZTJjeXlJcGlrV3RudTNvN1lnT29sSzExWDNmYndjVk1aTVJ0RHI4eEM5Q3BaVUlZZk5rNG5MZW5qT25tYUhsekRTQ2FzeDJPUmdFZkJFWThmSEZQR1kxdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVJJQmpibkloV0hic2NhUWNGQ09uWlFlOTZTSUZCcGpMQVVOUEVuU1phVlo0bGc1N3pjVU1QYjZvVkNtTDBaeTVheUhqeUhWb2c3UDVfSG9tNkU4OWtpSExCNmNad211R0tCZTJjeXlJcGlrV3RudTNvN1lnT29sSzExWDNmYndjVk1aTVJ0RHI4eEM5Q3BaVUlZZk5rNG5MZW5qT25tYUhsek",
-  "date": "2026-12-17T23:41:52.000Z",
-  "fetched": "2026-12-18T00:03:17.338Z",
-  "fromCloud": "2026-12-18T0003.json"
- },
- {
-  "id": "7bc17a61cc0b5320",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Yale New Haven Health CFO on leave after DUI arrest in North Branford - CT Insider",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQdHEyb0swa19pbDBkaXZfLVRGVjlTbXZIcjFMSERlMVlCSFlTVmxNSHkzMV9jN1FfcTh1ZHVoUUlyZDhLcmplaDBfRnU4NUZwUnZzMThpd0NDYXJQaEE3bVJsRTQ1MnJGcUs0N2xUWkM4aVdSQmZfYi1WNVE1QlZjT0JCQUo4b1l0OW5CNWxkY2x6ZkxvdnBxMjF4U05LZw?oc=5\" target=\"_",
-  "date": "2026-12-17T23:38:40.000Z",
-  "fetched": "2026-12-18T00:03:17.338Z",
-  "fromCloud": "2026-12-18T0003.json"
  }
 ]
