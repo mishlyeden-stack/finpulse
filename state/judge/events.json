@@ -1,26 +1,5 @@
 [
  {
-  "key": "ישראל / רישום חברות היי-טק / חסמים ומגמות / דצמבר 2026",
-  "level": "learn",
-  "first": 1796560553342,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AV / חוזה חיל אוויר אמריקאי 99.8 מיליון דולר / טכנולוגיות חלל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796560553342,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פנטגון / סייבר למערכות נשק ותשתיות קריטיות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796560553343,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / שכר מאיץ מול האטת שוק עבודה ארה״ב / דצמבר 2026",
   "level": "yellow",
   "first": 1796564203789,
@@ -3272,6 +3251,41 @@
   "key": "טבע / שביתת עובדים + הפסקת ייצור אקמול / דצמבר 2026",
   "level": "yellow",
   "first": 1797766566825,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר / מינוי מנכ״ל חדש פרופ׳ אודי ניסן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797770229817,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבן קיסר / צו הקפאת הליכים ישראל + צ׳פטר 11 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797770229817,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Cato Networks / תמחור IPO עד 9 מיליארד דולר / 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797770229817,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / ציפיות אינפלציה / פער כלכלנים-שוק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797770229817,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פינלנד / רכישת תותחי ATMOS של אלביט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797770229817,
   "sentLive": false,
   "candidate": true
  }
