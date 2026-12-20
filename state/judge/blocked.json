@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 204
+  "blocked": 206
  },
  "news.google.com": {
   "ok": 0,
@@ -40,19 +40,19 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 75,
+  "ok": 76,
   "blocked": 92
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 308
+  "blocked": 309
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 122,
+  "ok": 124,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 179,
+  "ok": 180,
   "blocked": 0
  },
  "ptnow.co.il": {

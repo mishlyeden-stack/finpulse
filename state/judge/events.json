@@ -1,19 +1,5 @@
 [
  {
-  "key": "אנבידיה / חשיפת חולשות פנימיות + TSMC חוגגת בפיניקס / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796556949462,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / F-16 הופל מעל מיצר הורמוז / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796556949462,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / רישום חברות היי-טק / חסמים ומגמות / דצמבר 2026",
   "level": "learn",
   "first": 1796560553342,
@@ -3258,6 +3244,34 @@
   "key": "אנדוריל / גיוס היסטורי 105-120 מיליארד דולר / Q1 2027 / דצמבר 2026",
   "level": "yellow",
   "first": 1797764754180,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שיא מיזוגים ורכישות 95.4 מיליארד דולר / וויז וסייברארק / 2026",
+  "level": "yellow",
+  "first": 1797766566824,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow / אזהרת נשיא החברה על סוכני AI / שבירת כללים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797766566825,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שחיקת שקל מייקרת ייבוא טכנולוגיה / אייפון 18 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797766566825,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טבע / שביתת עובדים + הפסקת ייצור אקמול / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797766566825,
   "sentLive": false,
   "candidate": true
  }
