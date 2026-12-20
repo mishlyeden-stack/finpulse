@@ -1,5 +1,38 @@
 [
  {
+  "id": "9df9613417c672c2",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מניית נייקי בשפל של 13 שנה כשהחזרה לצמיחה נדחית ל-2029 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9venhQa0lmMUVuSEdzaGhNS2lncUVqY2w3dXRFblc0MEdZZFJxWHlMcWRRQVRpZkI3MTEtRU16eTFlOHRhTl8wd0pDcUdsS2d5ckNJWXE5cG5pcjJKcDdMSDc0WUF6Wmk2OE1jS3gwdnc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9venhQa0lmMUVuSEdzaGhNS2lncUVqY2w3dXRFblc0MEdZZFJxWHlMcWRRQVRpZkI3MTEtRU16eTFlOHRhTl8wd0pDcUdsS2d5ckNJWXE5cG5pcjJKcDdMSDc0WUF6Wmk2OE1jS3gwdnc?oc=5\" target=\"_blank\">מניית נייקי בשפל של 13 שנה כשהחזרה לצמיחה נדחית ל-2029</",
+  "date": "2026-12-20T19:47:00.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
+ },
+ {
+  "id": "1e13d27bade12d4e",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+  "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+  "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+  "date": "2026-12-20T19:36:20.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
+ },
+ {
+  "id": "e23c5b97b0d791b0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Acclime boosts private markets prowess via acquisition - Financial Newswire",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWRxeGNLaS1pSF90bDRXRVl6YUx3TEZZaVZ4cUxocG1XdXFkWTZxU0hGUXZXaXZXZkNxZ1BOX1lqQ3p4M2FYb0o1WHlSZ1lKRzREbnlTcGRiRE9tMWtvQk80NmxEaS1TblZaeHNWUVViX2VQUHk5UE15QXFCSll3X1hMclFHU0NhV255REMwcE1CVGtacjdQZmxRV2R1SkJkNU5ZNkRrRFY?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWRxeGNLaS1pSF90bDRXRVl6YUx3TEZZaVZ4cUxocG1XdXFkWTZxU0hGUXZXaXZXZkNxZ1BOX1lqQ3p4M2FYb0o1WHlSZ1lKRzREbnlTcGRiRE9tMWtvQk80NmxEaS1TblZaeHNWUVViX2VQUHk5UE15QXFCSll3X1hMclFHU0NhV255REMwcE1CVGtacjdQZmxRV2R1SkJkNU5ZNkRrRFY?oc",
+  "date": "2026-12-20T19:33:11.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
+ },
+ {
   "id": "e23bb846ff9f7399",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -20,6 +53,17 @@
   "date": "2026-12-20T19:03:00.000Z",
   "fetched": "2026-12-20T19:33:28.061Z",
   "fromCloud": "2026-12-20T1933.json"
+ },
+ {
+  "id": "b69bcfd74ae76c38",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Spanish corporate chiefs face uncertain future under new PM",
+  "link": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1",
+  "summary": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+  "date": "2026-12-20T19:00:01.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
  },
  {
   "id": "66cdc64b26947f26",
@@ -132,6 +176,17 @@
   "fromCloud": "2026-12-20T1833.json"
  },
  {
+  "id": "bc77054b7bcd4781",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "גואדיקור - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUpEVHZDZFNrNXBzXzlWb2NrdGVQWl9qRDkzN1dMUVhndi1OTkF6ck5lNVdZM3NhaDNlcU1DSzRHQmxMWnhVb1U4RXBSWEtEMHJseDRQdlJlWmplcVFlbnpCS3NRTEFNMUZ6cHVzSWJacnRucm5IbDJVSENqSDQwYTFFeklsOElv?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUpEVHZDZFNrNXBzXzlWb2NrdGVQWl9qRDkzN1dMUVhndi1OTkF6ck5lNVdZM3NhaDNlcU1DSzRHQmxMWnhVb1U4RXBSWEtEMHJseDRQdlJlWmplcVFlbnpCS3NRTEFNMUZ6cHVzSWJacnRucm5IbDJVSENqSDQwYTFFeklsOElv?oc=5\" target=\"_blank\">גואדיקור</a>&nbsp;&nbsp",
+  "date": "2026-12-20T18:20:31.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
+ },
+ {
   "id": "8dc40916389c3f74",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -141,6 +196,17 @@
   "date": "2026-12-20T18:20:00.000Z",
   "fetched": "2026-12-20T19:33:28.061Z",
   "fromCloud": "2026-12-20T1933.json"
+ },
+ {
+  "id": "1b1dced74bfb6d06",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "לוקסנבורג בוחן מכירת אפריקה מגורים, ולוטש עיניים לכאל - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNMMjhmc0dJUjY4Q2R3UUJMS2ZKRGU4TzJiODZ4Tm5hWXU3TWNfUmgyRkZfeG8ta3NwZWNGaF9hZHhrclB1b0J2Sm1nZHk3cjF1RG1HZHh1aUFJYjQ3czNSQkM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNMMjhmc0dJUjY4Q2R3UUJMS2ZKRGU4TzJiODZ4Tm5hWXU3TWNfUmgyRkZfeG8ta3NwZWNGaF9hZHhrclB1b0J2Sm1nZHk3cjF1RG1HZHh1aUFJYjQ3czNSQkM?oc=5\" target=\"_blank\">לוקסנבורג בוחן מכירת אפריקה מגורים, ולוטש עיניים לכאל</a>&nbsp;&nbsp;<fo",
+  "date": "2026-12-20T18:15:00.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
  },
  {
   "id": "69129a14ac9d9566",
@@ -1010,6 +1076,17 @@
   "date": "2026-12-20T13:54:58.000Z",
   "fetched": "2026-12-20T15:03:15.038Z",
   "fromCloud": "2026-12-20T1503.json"
+ },
+ {
+  "id": "4e0014e5f7a02840",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "100 לירות זהב עות'מאניות: המוהר לא יופחת מאיזון המשאבים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaXdmNEZNdHRhSUk3cUlRUkRERVMyUDYxaUpqWlNtV0o3dkxKdE1MenRDRmRkVmw5cmpwcFQySm5aLWpsS1VaQmdlMzFIbDFoXy1JLTJfYkI5NzFTTzFZSHZKXzFjUGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByaXdmNEZNdHRhSUk3cUlRUkRERVMyUDYxaUpqWlNtV0o3dkxKdE1MenRDRmRkVmw5cmpwcFQySm5aLWpsS1VaQmdlMzFIbDFoXy1JLTJfYkI5NzFTTzFZSHZKXzFjUGc?oc=5\" target=\"_blank\">100 לירות זהב עות'מאניות: המוהר לא יופחת מאיזון המשאבים</a>&nbsp;&nb",
+  "date": "2026-12-20T13:53:00.000Z",
+  "fetched": "2026-12-20T19:58:29.122Z",
+  "fromCloud": "2026-12-20T1958.json"
  },
  {
   "id": "82fe9485e07dcf3a",
