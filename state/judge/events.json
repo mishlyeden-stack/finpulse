@@ -1,12 +1,5 @@
 [
  {
-  "key": "ישראל / שכר מאיץ מול האטת שוק עבודה ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796564203789,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "סנטינל וואן / שווי שוק חוצה 11 מיליארד דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796567722401,
@@ -3286,6 +3279,34 @@
   "key": "פינלנד / רכישת תותחי ATMOS של אלביט / דצמבר 2026",
   "level": "yellow",
   "first": 1797770229817,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר / עקרונות אבטחה לתאגידי מים ישראל / לקחים מארה״ב ואירופה / דצמבר 2026",
+  "level": "learn",
+  "first": 1797773864701,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "TAT Technologies / רכישת TurbineAero 264 מיליון דולר / התרחבות אסיה-פסיפיק / דצמבר 2026",
+  "level": "learn",
+  "first": 1797773864701,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רדוור / שווי שוק חצה 2 מיליארד דולר לראשונה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797773864701,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Google Cloud / תוכנית שותפות 10 סטארטאפי סייבר ישראליים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797773864701,
   "sentLive": false,
   "candidate": true
  }
