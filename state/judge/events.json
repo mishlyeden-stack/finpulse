@@ -1,26 +1,5 @@
 [
  {
-  "key": "Analog Devices / תחזית 2027 חזקה + תזרים שיא + גידול הוצאות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796538886103,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גוטו / הפסד שנתי צפוי + מימוש נכסים / דצמבר 2026",
-  "level": "learn",
-  "first": 1796540685180,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / אזהרת אוצר על מחירי נדל״ן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796540685180,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "הייטק ישראלי / שינוי מכפילי M&A / עידן ARR מול רווחיות / דצמבר 2026",
   "level": "learn",
   "first": 1796542645881,
@@ -3349,6 +3328,13 @@
   "key": "וול סטריט / שלושה ימי עלייה אחרי חודשים שליליים / דצמבר 2026",
   "level": "yellow",
   "first": 1797741898098,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ג'י סיטי / מכירת נכסים לארי נדל״ן 800 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797750309946,
   "sentLive": false,
   "candidate": true
  }
