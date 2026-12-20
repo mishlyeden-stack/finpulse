@@ -1,33 +1,5 @@
 [
  {
-  "key": "ביל גייטס / אזהרת סייבר בנקים / 5-6 שנות הגנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796549812882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות החברות הממשלתיות / מעבר למשרד הכלכלה / מרידור / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796549812882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פנטגון / פיקוד לוחמה אוטונומית חדש / האצה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796549812882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / יחידות מניה מואצות לעובדים / צניחת מניה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796549812882,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "סנטינל וואן + קוונטום X לאבס + קמטק / מניות ישראליות בוול סטריט / דצמבר 2026",
   "level": "yellow",
   "first": 1796553363142,
@@ -3272,6 +3244,27 @@
   "key": "מאגוס ישראל / אבטחת בתי מיליארדרים / רדאר ביטחוני / דצמבר 2026",
   "level": "yellow",
   "first": 1797755755205,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / ג׳נסן הואנג / קשרים עם נשים זרות / חקירת ביטחון לאומי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797762958130,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה שיבא / מרכז מחקר AI בשדרות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797762958130,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מניות ישראליות וול סטריט / רדוור שיא + סולאראדג׳ +20% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797762958130,
   "sentLive": false,
   "candidate": true
  }
