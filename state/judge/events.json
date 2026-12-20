@@ -1,131 +1,5 @@
 [
  {
-  "key": "JPMorgan / מינוי CFO חדש Bregje De Best / דצמבר 2026",
-  "level": "learn",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סמסונג / רכישת Modexus קירור מרכזי נתונים 15 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ביטקוין / קריסה על רקע חולשות הצפנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אבישר בן חורין / ניגודי עניינים / שרת אוצר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "BOE / סקר CFO / ציפיות אינפלציה + העלאת ריבית דצמבר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "כלל / רכישת מניות הפניקס 1.1 מיליארד שקל / עסקת בלוק / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוצר / נדל״ן / מחירי דיור מנותקים מדוחות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וול סטריט / תחזיות S&P 500 לשנה חמישית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פלייסטודיוס / קיצוץ 22% כוח אדם / תל אביב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530142549,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד / העלאת ריבית צפויה + ת״א 35 זינוק 6.3% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530360667,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תעשייה האווירית / חוב ממשלתי מיליארדים + תכנון הנפקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530360667,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Teads / קיצוץ 17% כוח אדם + חוב + ירידת הכנסות / דצמבר 2026",
-  "level": "learn",
-  "first": 1796530360667,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נטפים / רכישה 70% / MatHolding ספרד / שווי 1.2 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530360667,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סלברייט / קרן לונדון 5.4% + לחץ לבחון מכירה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530360667,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / נתוני תעסוקה נובמבר שליליים + שינוי תחזיות ריבית / דצמבר 2026",
-  "level": "red",
-  "first": 1796530532701,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "בורסה ת״א / שיא 3.2 טריליון שקל + ציפיות ממשלה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530532701,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וול סטריט / מסחר 23 שעות / נאסד״ק + NYSE Arca / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530532702,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Mastercard / מינוי CFO חדש ל-Transfer Solutions / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530532702,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Warner Bros / קיצוצי כוח אדם 2027 / חוב רכישת סקיידנס 87 מיליארד דולר / דצמבר 2026",
   "level": "learn",
   "first": 1796530754434,
@@ -3349,6 +3223,125 @@
   "key": "ביזפורטל / עלות גיוס אג״ח בבורסה מול הלוואה בנקאית / דצמבר 2026",
   "level": "learn",
   "first": 1797518581031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Signet Jewelers / CFO עוזב מרץ 2027 / דצמבר 2026",
+  "level": "learn",
+  "first": 1797739590622,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sambu Construction / רכישה ממונפת + אזהרת מבקר / דצמבר 2026",
+  "level": "learn",
+  "first": 1797739590622,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כנסת / 32 ועדות מיותרות / עלות 24 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739590622,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אגף התקציבים / חוות דעת נגד מתווה גיוס חרדים / הפסד כפול / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Elad Gil / תחזית AI 2027 / סוכנים חזקים יותר וסיכוני סייבר גדולים יותר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFOs / דו״ח AI Leverage / תקציבים ROI ואישור פיננסי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Cognition AI / הרחבה לישראל / 78 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / F-35 לטורקיה וסעודיה / דאגה ביטחונית-ביטחונית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "DIB / רכישת Emirates Islamic Bank / אישור בעלי מניות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס רכישה למשקיעים / דיון הפחתה מ-8% ל-5% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860163,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Anthropic / שווי מייסדים 260 מיליארד דולר / עליית ערך / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797739860164,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ZoomInfo / לקוחות חוזרים אחרי vibe-coding / האם איום AI הוגזם / דצמבר 2026",
+  "level": "learn",
+  "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מרכזי נתונים של אנבידיה / סיכונים לאומיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Okta CFO / מכירת מניות לפני עליית מניות סייבר / תזמון ואתיקה / דצמבר 2026",
+  "level": "learn",
+  "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה\"ב / חבילת נשק 7 מיליארד דולר לישראל / בואינג ודומה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / יתרון ביטחוני תחרותי בטכנולוגיה / תנאי שטח אמיתיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Tesla / CFO לשעבר Deepak Ahuja חוזר / Wheeler עוזב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797740171973,
   "sentLive": false,
   "candidate": true
  }

@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 573,
+  "ok": 577,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 447
+  "blocked": 449
  },
  "en.globes.co.il": {
   "ok": 104,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 196
+  "blocked": 197
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 561
+  "blocked": 567
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 231
+  "blocked": 232
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 121,
+  "ok": 122,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 168,
+  "ok": 173,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 38
+  "blocked": 40
  },
  "techtarget.com": {
   "ok": 1,
@@ -364,7 +364,7 @@
   "blocked": 0
  },
  "247wallst.com": {
-  "ok": 3,
+  "ok": 5,
   "blocked": 0
  },
  "remio.ai": {
@@ -1061,7 +1061,7 @@
  },
  "smartkarma.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "saasrise.com": {
   "ok": 1,
@@ -1228,6 +1228,30 @@
   "blocked": 0
  },
  "20il.co.il": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "ouispeakfashion.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "newsfield.net": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "business-standard.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "superpowerdaily.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "tradearabia.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "teslarati.com": {
   "ok": 1,
   "blocked": 0
  }
