@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 586,
+  "ok": 587,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 454
+  "blocked": 456
  },
  "en.globes.co.il": {
   "ok": 104,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 201
+  "blocked": 202
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 571
+  "blocked": 572
  },
  "13tv.co.il": {
   "ok": 0,
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 175,
+  "ok": 176,
   "blocked": 0
  },
  "ptnow.co.il": {
