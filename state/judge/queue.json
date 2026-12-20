@@ -231,6 +231,17 @@
   "fromCloud": "2026-12-20T1833.json"
  },
  {
+  "id": "e36d14ac1a2591b2",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Record numbers of people fly home for Christmas",
+  "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+  "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+  "date": "2026-12-20T18:00:01.000Z",
+  "fetched": "2026-12-20T20:33:33.420Z",
+  "fromCloud": "2026-12-20T2033.json"
+ },
+ {
   "id": "461cc00bab7b4abf",
   "source": "גלובס – ראשי",
   "group": "israel-press",
