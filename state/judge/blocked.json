@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 592,
+  "ok": 594,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 458
+  "blocked": 460
  },
  "en.globes.co.il": {
   "ok": 105,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 237
+  "blocked": 239
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -1137,7 +1137,7 @@
  },
  "scanx.trade": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "vettimes.com": {
   "ok": 1,

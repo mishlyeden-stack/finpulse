@@ -1,12 +1,5 @@
 [
  {
-  "key": "סנטינל וואן / שווי שוק חוצה 11 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796567722401,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "סלקום / רכישת אייקון גרופ / חצי מיליארד שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1796616418156,
@@ -3307,6 +3300,20 @@
   "key": "Google Cloud / תוכנית שותפות 10 סטארטאפי סייבר ישראליים / דצמבר 2026",
   "level": "yellow",
   "first": 1797773864701,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות ני\"ע / עצירת פיקדון מובנה לאומי / עוקף רפורמת בכר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797777395166,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פניקס וסיגמא / תביעה ייצוגית נגד וויקס / הטעיית משקיעים AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797777395167,
   "sentLive": false,
   "candidate": true
  }
