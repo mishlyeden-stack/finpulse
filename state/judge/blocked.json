@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 587,
+  "ok": 588,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 307
+  "blocked": 308
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 176,
+  "ok": 178,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -572,7 +572,7 @@
   "blocked": 0
  },
  "theglobeandmail.com": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "idnfinancials.com": {
@@ -1049,7 +1049,7 @@
  },
  "startupfortune.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "en.fnnews.com": {
   "ok": 1,
