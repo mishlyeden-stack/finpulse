@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 577,
+  "ok": 584,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 449
+  "blocked": 452
  },
  "en.globes.co.il": {
   "ok": 104,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 197
+  "blocked": 201
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 567
+  "blocked": 570
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 232
+  "blocked": 234
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 304
+  "blocked": 306
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 147,
-  "blocked": 8
+  "blocked": 10
  },
  "ice.co.il": {
   "ok": 30,
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 173,
+  "ok": 175,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 22,
+  "ok": 23,
   "blocked": 25
  },
  "govconwire.com": {
@@ -380,7 +380,7 @@
   "blocked": 0
  },
  "finance.walla.co.il": {
-  "ok": 7,
+  "ok": 8,
   "blocked": 0
  },
  "tech-insider.org": {
@@ -641,7 +641,7 @@
  },
  "app.dealroom.co": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "ticketnews.com": {
   "ok": 1,
@@ -684,7 +684,7 @@
   "blocked": 2
  },
  "briefs.co": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "admiralmarkets.com": {
@@ -1252,6 +1252,14 @@
   "blocked": 0
  },
  "teslarati.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "techpowerup.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "themachinemaker.com": {
   "ok": 1,
   "blocked": 0
  }

@@ -1,75 +1,5 @@
 [
  {
-  "key": "Warner Bros / קיצוצי כוח אדם 2027 / חוב רכישת סקיידנס 87 מיליארד דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דיסני / העלאת דיבידנד 33% אחרי השעיה ב-2020 / דצמבר 2026",
-  "level": "learn",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "OpenAI / מעבר ממדד משתמשים להכנסות לקראת הנפקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנקים בריטניה / דרישה ממטא לשלם על הונאות סוכן AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "IBM / תעשייה לא מוכנה לשדרוג הצפנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארמקו / מחיר נפט אסיה / שפל מאז 2003 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שוק עבודה עולמי / התערערות / דוח תעסוקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796530754434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / יבוא ביטחוני מגרמניה / שיא היסטורי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796531914809,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / עיכוב דוח רבעוני + עדות הואנג נחשפת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796532017352,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טידס / פיטורים 17% + חיסכון 60 מיליון דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796532017352,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אבישר בן חורין / שרת אוצר + ניגוד עניינים / דצמבר 2026",
   "level": "yellow",
   "first": 1796535398190,
@@ -3342,6 +3272,104 @@
   "key": "Tesla / CFO לשעבר Deepak Ahuja חוזר / Wheeler עוזב / דצמבר 2026",
   "level": "yellow",
   "first": 1797740171973,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות ני\"ע / גופים מוסדיים 10 טריליון שקל + ריכוזיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741490869,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנתרופיק / שווי 2 טריליון + כניסה לנאסד\"ק 100 / נייקי שפל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741490869,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל ביטחון / תערוכה וייטנאם + גידול תקציבים אסיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741490869,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AMD / השלמת רכישת World Labs / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741490869,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הכנסות מדינה / מיסוי רכב דצמבר זינוק + סייבר אירופי על סינים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741490869,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נייקי / תוכנית התייעלות + הצהרת CFO פנימית / דצמבר 2026",
+  "level": "learn",
+  "first": 1797741626571,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלעד גיל / תחזית AI פי עשרה ב-2027 / וירגול מאסק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741626572,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ICE / השלמת רכישת MarketAxess 167 דולר למניה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741626572,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Calcalist / כשעלויות יורדות מי שומר על החיסכון / דצמבר 2026",
+  "level": "learn",
+  "first": 1797741788450,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Orange / רכישת SFR תמורת 20.4 מיליארד אירו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741788450,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / חברות מתחילות בישראל ועוברות מהר לשוק האמריקאי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741788450,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Qualcomm / השלמת רכישת aiMotive / AI לרכב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741788450,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תקציב ביטחון 185 מיליארד שקל / השפעה על הציבור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741898098,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / שלושה ימי עלייה אחרי חודשים שליליים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797741898098,
   "sentLive": false,
   "candidate": true
  }
