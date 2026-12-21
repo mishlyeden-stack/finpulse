@@ -1,1 +1,167 @@
-[]
+[
+ {
+  "id": "0f2ef4410aafca4a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Corebridge Financial, Inc. (0001889539) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048932/0001140361-26-048932-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001140361-26-048932 <b>Size:</b> 285 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-21T12:30:56.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "73e885f3d6a60525",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Equitable Holdings, Inc. (0001333986) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0000950142-26-003343 <b>Size:</b> 302 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-21T12:30:24.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "2a0c57cf4c39f894",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - FrontView REIT, Inc. (0001988494) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1988494/000119312526504110/0001193125-26-504110-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001193125-26-504110 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
+  "date": "2026-12-21T12:30:17.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "1afc1a06ca816495",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "The Trump presidency could implode",
+  "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+  "summary": "His control of the Republican Party is slipping away",
+  "date": "2026-12-21T12:13:20.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "fe5dd2eb5fb705ce",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blackstone Digital Infrastructure Trust Inc. (0002100161) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/0001193125-26-503991-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001193125-26-503991 <b>Size:</b> 293 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation un",
+  "date": "2026-12-21T12:07:09.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "1c027f3f728644a9",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PACIFIC BIOSCIENCES OF CALIFORNIA, INC. (0001299130) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1299130/000129913026000149/0001299130-26-000149-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001299130-26-000149 <b>Size:</b> 163 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-21T12:06:24.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "133e30f3b6d69f13",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Mineralys Therapeutics, Inc. (0001933414) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/0001933414-26-000146-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001933414-26-000146 <b>Size:</b> 638 KB <br>Item 5.05: Amendments to the Registrant's Code of Ethics, or Waiver of a Provision of the Code of Ethics <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financia",
+  "date": "2026-12-21T12:06:23.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "fd2ae867dc29b011",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Airship AI Holdings, Inc. (0001842566) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426010674/0001654954-26-010674-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001654954-26-010674 <b>Size:</b> 223 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 5.07: Submission of Matters to",
+  "date": "2026-12-21T12:04:58.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "db8cf718b11470ce",
+  "source": "אנשים ומחשבים",
+  "group": "industry",
+  "title": "עקב סקנדל אנבידיה: הסנאט אישר חבילת חוקים להגבלת יצוא שבבי AI",
+  "link": "https://www.pc.co.il/news/%d7%91%d7%99%d7%a0%d7%94-%d7%9e%d7%9c%d7%90%d7%9b%d7%95%d7%aa%d7%99%d7%aa/463892/",
+  "summary": "ה סנאט האמריקני אישר אתמול (א') לפנות בוקר חבילת חוקי בקרת יצוא, שנועדה לעצור את זרימת שבבי הבינה המלאכותית המתקדמים ביותר ליריבותיה של ארצות הברית, ובראשן סין. החבילה עברה בתמיכה דו-מפלגתית רחבה, בישיבת לילה שבה סיכמו הסנאטורים את עבודתם לשנה זו, והיא עוברת כעת ל בית הנבחרים האמ",
+  "date": "2026-12-21T12:03:37.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "3692bf4c04372334",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Core Scientific, Inc./tx (0001839341) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/0001839341-26-000037-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001839341-26-000037 <b>Size:</b> 197 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+  "date": "2026-12-21T12:03:12.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "090c42a2bdff87f1",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "שפל חדש: וול סטריט סוגרת שנה ללא הנפקות חדשות מישראל",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568248#utm_source=RSS",
+  "summary": "רק שתי חברות ישראליות החלו להיסחר השנה בוול סטריט, וגם הן עברו לרישום כפול &#8226; מנגד, הבורסה בתל אביב רשמה שיא של 22 הנפקות וגיוסים בהיקף 8.8 מיליארד שקל, על רקע הקושי של חברות ישראליות להגיע לשוק האמריקאי והאכזבה מהתשואות של הנפקות קודמות",
+  "date": "2026-12-21T12:02:00.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "873ad1b2bbc37d3c",
+  "source": "AV Network",
+  "group": "industry",
+  "title": "SCN Stocking Stuffers: iFi Audio UP Play Max",
+  "link": "https://www.avnetwork.com/news/scn-stocking-stuffers-ifi-audio-up-play-max",
+  "summary": "Upgrade your smartphones wireless audio with this small but mighty dongle. And check out our mini-review below.",
+  "date": "2026-12-21T12:00:00.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "e8f1e2d5b463b413",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+  "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+  "summary": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
+  "date": "2026-12-21T11:12:20.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "6b9215b8d6380da9",
+  "source": "Globes English",
+  "group": "israel-press",
+  "title": "As shekel weakens, foreign residents buy more Jerusalem homes",
+  "link": "https://en.globes.co.il/en/article-1001568310#utm_source=RSS",
+  "summary": "While Israelis are reluctant to buy homes at the moment, foreign residents are increasing their presence in the Jerusalem real estate market.",
+  "date": "2026-12-21T08:57:14.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ },
+ {
+  "id": "060f879c6ad7a91e",
+  "source": "CNBC Business",
+  "group": "global-press",
+  "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+  "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+  "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+  "date": "2026-12-20T18:18:29.000Z",
+  "fetched": "2026-12-21T12:33:31.525Z",
+  "fromCloud": "2026-12-21T1233.json"
+ }
+]
