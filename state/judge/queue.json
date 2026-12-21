@@ -1,5 +1,104 @@
 [
  {
+  "id": "6f19e04cc6e14957",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PGIM Private Credit Fund (0001923622) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526504756/0001193125-26-504756-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001193125-26-504756 <b>Size:</b> 215 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-12-21T17:01:22.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "2bca77dedabf60d7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Church’s Chicken Names Marc Munson CFO - QSR Magazine",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnpLU0d3dTFLRlJmN1NOdDBjaEY2bTktdjVESV9Rd1FucjY0RUY2MlJKWm1yWEc2VGluYkxwS2dWTW92S25xTVVNczRwTDFZdDR4cUxqeGliWS1FQ21kekN2SkwtbmtMU3FHbFdjU2NqSFdkVFVfdnpmZExVcHdvdnRtYVJybVU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnpLU0d3dTFLRlJmN1NOdDBjaEY2bTktdjVESV9Rd1FucjY0RUY2MlJKWm1yWEc2VGluYkxwS2dWTW92S25xTVVNczRwTDFZdDR4cUxqeGliWS1FQ21kekN2SkwtbmtMU3FHbFdjU2NqSFdkVFVfdnpmZExVcHdvdnRtYVJybVU?oc=5\" target=\"_blank\">Church’s Chicken Names M",
+  "date": "2026-12-21T16:49:55.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "aa49cdcf4831135d",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "שוק ההנפקות הצטנן: יבואנית דרימי וחברת ה-AI שדחו גיוס הון בת\"א",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568386#utm_source=RSS",
+  "summary": "הפדיונות בקרנות הנאמנות והתנודתיות בוול סטריט מובילות לגל דחיות של הנפקות בבורסה בתל אביב &#8226; בין הביטולים הבולטים: יבואנית השואבים הרובוטיים קריסטלינו וחברת הטכנולוגיה ברידג'ווייז &#8226; \"השוק לא לוקח כל דבר, הוא הפך לסלקטיבי מאוד\"",
+  "date": "2026-12-21T16:46:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "446e84d88df7a05b",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "הנתונים מאחורי מהלך חלוקת המניות של בנק הפועלים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568400#utm_source=RSS",
+  "summary": "בנק הפועלים השלים את המהלך השלישי של \"מניה במתנה\", שבמסגרתו חולקו כ־424 אלף מניות ללקוחות הבנק &#8226; מספר הבוחרים במניה גדל ב־50% לעומת המהלך הקודם, וכ־127 אלף לקוחות העדיפו לראשונה מניה על פני מענק כספי &#8226; אירועים ומינויים",
+  "date": "2026-12-21T16:45:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "d7f92951edf301a6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Stone Point Credit Income Fund (0002031283) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2031283/000110465926139498/0001104659-26-139498-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001104659-26-139498 <b>Size:</b> 181 KB <br>Item 3.02: Unregistered Sales of Equity Securities",
+  "date": "2026-12-21T16:42:07.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "ef6663e2001adfb6",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "שרת האוצר בכנסת: \"גיליתי בור תקציבי גדול. התנהלות מסוכנת כמו בעולם השלישי\" - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaTJkNHotbHdOMmdqQ3o5THpMTE5aRnhaa0YzYmJadGVNT21aU1hqNzhfcHRBdDE2Wnd3VmxtQXdnLXJGNUY2Z3NHRGhhSGp4WFRUYllUem5MT2NHSUtra0g2SmEtN0hU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaTJkNHotbHdOMmdqQ3o5THpMTE5aRnhaa0YzYmJadGVNT21aU1hqNzhfcHRBdDE2Wnd3VmxtQXdnLXJGNUY2Z3NHRGhhSGp4WFRUYllUem5MT2NHSUtra0g2SmEtN0hU?oc=5\" target=\"_blank\">שרת האוצר בכנסת: \"גיליתי בור תקציבי גדול. התנהלות מסוכנת כמו בעולם ",
+  "date": "2026-12-21T16:41:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "29289cb15b8ab69e",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "שרת האוצר: גיליתי בור תקציבי גדול שפרץ בחוסר אחריות את תקציב המדינה - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEtybzNPRndleWhoclQtY0ZxcjVvMmZUMzdBMktIM2haVWx6S1pJcE00Zi03eGNvaUpOV1czWmxYaG9fRTFsY0hzNm55WHBkNXlQdHczYnN2LXFpdURPWjI1UlVEb3BYUlpCdldtYUhrLTJ2Y1RVQ1A5ckVtcFAzX2JheGNONDdjUkZ5ZFRockU3bXNjeGdtY21PcEdvRjZHMjAyQU9yYw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEtybzNPRndleWhoclQtY0ZxcjVvMmZUMzdBMktIM2haVWx6S1pJcE00Zi03eGNvaUpOV1czWmxYaG9fRTFsY0hzNm55WHBkNXlQdHczYnN2LXFpdURPWjI1UlVEb3BYUlpCdldtYUhrLTJ2Y1RVQ1A5ckVtcFAzX2JheGNONDdjUkZ5ZFRockU3bXNjeGdtY21PcEdvRjZHMjAyQU9yYw?oc=",
+  "date": "2026-12-21T16:37:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "96841517aab750f5",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "שרת האוצר טוענת: מחדל ענק בניהול התקציב",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568421#utm_source=RSS",
+  "summary": "\"בדיון הראשון באוצר גיליתי בור תקציבי גדול\", אמרה לירן אבישר בן־חורין במליאת הכנסת, וטענה כי מדובר בעבירה על חוק התקציב &#8226; לדבריה, המשימה הראשונה של מנכ\"ל משרד האוצר תהיה לבחון כיצד נפער הבור בתקציב הביטחון &#8226; השרה הזהירה מפני הידרדרות הכלכלה הישראלית לעשור אבוד",
+  "date": "2026-12-21T16:35:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "ada96b4db7ad2d9c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TGS secures 4D streamer seismic acquisition contract in the North Sea for 2027 summer season - Energies Media",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VndFdTBLTXA5WjJkcVZCQkRDQll5RGVUMUpKSVpzMGVNMmdDZTRralowczd5RXptYlJzdUxQMUItUWJPSU81ajNEUFdaN1diZWtQVGNnVlVrZVJob2xHMS1VTlExRkVr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VndFdTBLTXA5WjJkcVZCQkRDQll5RGVUMUpKSVpzMGVNMmdDZTRralowczd5RXptYlJzdUxQMUItUWJPSU81ajNEUFdaN1diZWtQVGNnVlVrZVJob2xHMS1VTlExRkVr?oc=5\" target=\"_blank\">TGS secures 4D streamer seismic acquisition contract in the North S",
+  "date": "2026-12-21T16:33:18.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
   "id": "3041a20bce21880d",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -33,6 +132,17 @@
   "fromCloud": "2026-12-21T1633.json"
  },
  {
+  "id": "698b257c33f768df",
+  "source": "אנשים ומחשבים",
+  "group": "industry",
+  "title": "ביפורום רוכשת את הסטארט-אפ הישראלי פניקס הלת&#039;",
+  "link": "https://www.pc.co.il/featured/463926/",
+  "summary": "חברת ביופורום (Bioforum), המספקת שירותי ניהול נתונים בניסויים קליניים לחברות תרופות, ביוטכנולוגיה ומכשור רפואי, רוכשת את הטכנולוגיה של פניקס הלת' (Fenix Health) תמורת כמה מילוני דולרים. החברה הוקמה לפני כחצי שנה על ידי דורון לוי , יזם סדרתי, שפיתח את המערכת לבדו בתוך כחצי שנה ולל",
+  "date": "2026-12-21T16:18:51.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
   "id": "cb88080aee739af6",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -64,6 +174,17 @@
   "date": "2026-12-21T16:15:55.000Z",
   "fetched": "2026-12-21T16:33:36.109Z",
   "fromCloud": "2026-12-21T1633.json"
+ },
+ {
+  "id": "1fe1be07933eaa1e",
+  "source": "אנשים ומחשבים",
+  "group": "industry",
+  "title": "בגלל חשש ממצבה הפיננסי: המלווים ל-OpenAI רוצים לקצר את זמן ההחזר",
+  "link": "https://www.pc.co.il/featured/463925/",
+  "summary": "המלווים ל- OpenAI רוצים לקצר את זמן החזרי ההלוואות שהם נתנו לחברה מחמש לשלוש שנים &#8211; כך דווח אתמול (א') הפייננשל טיימס . זאת, מחשש לאיתנות האשראי שלה, כלומר ליכולתה להחזיר את ההלוואות בפרק הזמן המקורי. הדרישה באה ממלווים ששמותיהם לא פורסמו. OpenAI לקחה הלוואות בין היתר כדי ל",
+  "date": "2026-12-21T16:10:54.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
  },
  {
   "id": "11ebc05d74f2cfa5",
@@ -535,6 +656,17 @@
   "date": "2026-12-21T15:16:00.000Z",
   "fetched": "2026-12-21T15:33:16.343Z",
   "fromCloud": "2026-12-21T1533.json"
+ },
+ {
+  "id": "4480a7717c3cd249",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ההצבעה בבזק חושפת מה חושבים המוסדיים על תגמול הבכירים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybDNYZXhpQzEtSXRFT0wxaFhxWWVPQUdoNkNIbDk5OVZJOGZvVlZySE8xNUR2Y3J3VmROdi1NRE8yZ0h4aUFpdzY2dDBVZWVsR3FkOUUyY3BfajhpMVVRX2FuTWtYX1R2SmV4Vkczd1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybDNYZXhpQzEtSXRFT0wxaFhxWWVPQUdoNkNIbDk5OVZJOGZvVlZySE8xNUR2Y3J3VmROdi1NRE8yZ0h4aUFpdzY2dDBVZWVsR3FkOUUyY3BfajhpMVVRX2FuTWtYX1R2SmV4Vkczd1E?oc=5\" target=\"_blank\">ההצבעה בבזק חושפת מה חושבים המוסדיים על תגמול הבכירים</a",
+  "date": "2026-12-21T15:16:00.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
  },
  {
   "id": "f60d223812ab5e3a",
@@ -1063,6 +1195,17 @@
   "fromCloud": "2026-12-21T1503.json"
  },
  {
+  "id": "b2107b96f718fca9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ביל אקמן: המשקיע שלא מפחד להפסיד בקול רם | הספרייה של ביזפורטל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xQ2xQQ2E4YVFEREZwMG9tYVdRWk1pZEF5ZFdZRUdNM0QxVHBRQjdBYUk4enZsd3VRSE1lU3V1OFZBbllfRTRjM2VtejRWZFNmMWJrNmxiVQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xQ2xQQ2E4YVFEREZwMG9tYVdRWk1pZEF5ZFdZRUdNM0QxVHBRQjdBYUk4enZsd3VRSE1lU3V1OFZBbllfRTRjM2VtejRWZFNmMWJrNmxiVQ?oc=5\" target=\"_blank\">ביל אקמן: המשקיע שלא מפחד להפסיד בקול רם | הספרייה של ביזפורטל</a>&nbsp;&nbsp;<font color",
+  "date": "2026-12-21T14:19:24.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
   "source": "rAVe Publications",
   "group": "industry",
   "title": "AtlasIED Aimline Series and Atmosphere Help Restore Clarity and Connection at Historic St. Mary Catholic Church",
@@ -1194,6 +1337,17 @@
   "fromCloud": "2026-12-21T1503.json"
  },
  {
+  "id": "03d99443bc79a51f",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "The woeful role of AI in Britain’s 10-year plan",
+  "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+  "summary": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
+  "date": "2026-12-21T13:37:48.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
+ },
+ {
   "id": "bc72166fede9397b",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1291,6 +1445,17 @@
   "date": "2026-12-21T13:09:00.000Z",
   "fetched": "2026-12-21T16:03:15.850Z",
   "fromCloud": "2026-12-21T1603.json"
+ },
+ {
+  "id": "ae41ee17e74c23b0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - The Courier-Journal",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeXNGQjVJMTdTX1ZOV212Qko3b0JMbGJpem8xNGlZNHNiQlg3R1hoeHJMZnNsTGlTYnB5YXNuWWRtVkhyNHFTZExJeHdkaEl0Z2FOUnRRUnBjTU5CWm9ZN1ZzVWwtQUI3MXItbUQ4UmxsUHNlVWMyZU1GOThVNUk2TjNHTy1JTURCcGZwQjh4a1RGR2dHcC1aTnpTdnFFOWVJQ1FYbjdBTVBtOTR5Z091ZlpfSENjdGFsM2ZXN0NnejFrYzc3c1Q1c3J4cVZNa1ZIZDdXQUx1TzM3dHV0Q3RQRjh1ZlB0eVVJOXdF?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeXNGQjVJMTdTX1ZOV212Qko3b0JMbGJpem8xNGlZNHNiQlg3R1hoeHJMZnNsTGlTYnB5YXNuWWRtVkhyNHFTZExJeHdkaEl0Z2FOUnRRUnBjTU5CWm9ZN1ZzVWwtQUI3MXItbUQ4UmxsUHNlVWMyZU1GOThVNUk2TjNHTy1JTURCcGZwQjh4a1RGR2dHcC1aTnpTdnFFOWVJQ1FYbjdBTVBtOT",
+  "date": "2026-12-21T13:08:12.000Z",
+  "fetched": "2026-12-21T17:03:17.226Z",
+  "fromCloud": "2026-12-21T1703.json"
  },
  {
   "source": "Israel Defense",
