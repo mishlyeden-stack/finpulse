@@ -1,5 +1,137 @@
 [
  {
+  "id": "83b4bffa8eb7e441",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - COMMUNITY FINANCIAL SYSTEM, INC. (0000723188) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/723188/000110465926139699/0001104659-26-139699-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001104659-26-139699 <b>Size:</b> 491 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 8.01: Other Events <br>Item 9.",
+  "date": "2026-12-21T22:00:59.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "7058f24c18202848",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - EQT Infrastructure Co LLC (0002032019) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2032019/000119312526505450/0001193125-26-505450-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001193125-26-505450 <b>Size:</b> 361 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-21T22:00:15.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "d73909839ecbe5a6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVn",
+  "date": "2026-12-21T21:54:06.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "ecd8a8d06bf62d17",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CNL Strategic Capital, LLC (0001684682) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1684682/000199937126028166/0001999371-26-028166-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001999371-26-028166 <b>Size:</b> 240 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-21T21:52:18.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "210a992f3917da72",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Chiron Real Estate Inc. (0001533615) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026080710/0001628280-26-080710-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0001628280-26-080710 <b>Size:</b> 287 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-21T21:51:44.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "5fc4d45af4afc2ea",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Samba Names Arthur Stein as CFO - TVTechnology",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnRFRWpSUElfVFp4amRBWlFSbmRhSVYtOTJ4Sy15MEZ6MjgzeDJaX0xQZy0tRGdVN0VKU0YzRjhKNWdIUEZuMHFtN0hYOWo5bFNSV3hLU0tkY0xkajVxQ2k0NFpsR0lBblZaNG5jbFpxSjJmLTVGYlZQd01sMWFLQjJB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnRFRWpSUElfVFp4amRBWlFSbmRhSVYtOTJ4Sy15MEZ6MjgzeDJaX0xQZy0tRGdVN0VKU0YzRjhKNWdIUEZuMHFtN0hYOWo5bFNSV3hLU0tkY0xkajVxQ2k0NFpsR0lBblZaNG5jbFpxSjJmLTVGYlZQd01sMWFLQjJB?oc=5\" target=\"_blank\">Samba Names Arthur Stein as CFO",
+  "date": "2026-12-21T21:51:10.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "573ef11ec5e9d420",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Borrowers Who Refinanced Car Loans Saved Big in 2026 -- Find Out How - MoneyLion",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2NUNkpZRE9NR0daNDh2eEo0SHlFeDZWZE9TUFBOUWdVTmhNM1dydWVtbEFidTRRdTMzNGk1ak9zNGQxSHB1a1ZIeTFtdmluR0xoaGFHSTlDQlI0R2JCLWxqSk5zUWRkVXlhQUlhUE5lS3UyNE1GaG01N2Y3V2NKc0VOZlo4MnQ2ZkRJYTVKZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2NUNkpZRE9NR0daNDh2eEo0SHlFeDZWZE9TUFBOUWdVTmhNM1dydWVtbEFidTRRdTMzNGk1ak9zNGQxSHB1a1ZIeTFtdmluR0xoaGFHSTlDQlI0R2JCLWxqSk5zUWRkVXlhQUlhUE5lS3UyNE1GaG01N2Y3V2NKc0VOZlo4MnQ2ZkRJYTVKZw?oc=5\" target=\"_blank\">Borrowers Who",
+  "date": "2026-12-21T21:48:24.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "79adf42217e4844a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Comtech appoints Richard Nyren CFO, succeeding Michael Bondi - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWlxSlBabjRDMFVWazhRVjl1R0hRU211Sl9FbVQySkUyX3BLWHVGcy1Pakk2SGxkT2dNRWNtNjdnUjlsa0xOVTR5WUVId3JVRVYydjdhU0NqSGlUVEZSbEFjLVExejhVYU5sSno3M0Mxc2wyVUhCREpDa2U0YURneXFBYVd1cU85WUgzQVJoN212UU5mNndZMG1uRWtUM21fblg0d0dPZmhUSXpsbTdUTkRmZTFUUTNMb0g5bnBn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWlxSlBabjRDMFVWazhRVjl1R0hRU211Sl9FbVQySkUyX3BLWHVGcy1Pakk2SGxkT2dNRWNtNjdnUjlsa0xOVTR5WUVId3JVRVYydjdhU0NqSGlUVEZSbEFjLVExejhVYU5sSno3M0Mxc2wyVUhCREpDa2U0YURneXFBYVd1cU85WUgzQVJoN212UU5mNndZMG1uRWtUM21fblg0d0dPZmhUSX",
+  "date": "2026-12-21T21:47:11.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "955823fce6a9b63b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - COMTECH TELECOMMUNICATIONS CORP /DE/ (0000023197) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000138/0000023197-26-000138-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-21 <b>AccNo:</b> 0000023197-26-000138 <b>Size:</b> 338 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-21T21:46:28.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "b16adc1cbb0a81f7",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+  "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+  "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+  "date": "2026-12-21T21:40:20.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "f44dc29d58f51fb2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "AIB Data Centers appoints Danion Fielding as CFO; Jolienne Halisky to resign - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamYtWjJpYWpPb2JFVzdTd3hiZi1qWGhuNGtJeDhjTTV4RkJOd3hyTEdVWEpwMjJ0Mk5CT1pyMGxzWUxSRkV1Y1I1bmltRjRPOFVDMTJtdGQzSXJERHJ6cVR4S185TnlmSlVHZGowMEVaZzI1YW5jcTJxaGNXVTZLNzdRODVpWmFtUU14Q1dRaVNBeHBCWGlZZGNfZjYxdm85NDFTUHlQS2ZreGRhOVNzMUtjT1hUcmFnaS1feV9xTWFBTlJHNUNBRmlvRG5tc1dHZm1R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamYtWjJpYWpPb2JFVzdTd3hiZi1qWGhuNGtJeDhjTTV4RkJOd3hyTEdVWEpwMjJ0Mk5CT1pyMGxzWUxSRkV1Y1I1bmltRjRPOFVDMTJtdGQzSXJERHJ6cVR4S185TnlmSlVHZGowMEVaZzI1YW5jcTJxaGNXVTZLNzdRODVpWmFtUU14Q1dRaVNBeHBCWGlZZGNfZjYxdm85NDFTUHlQS2ZreG",
+  "date": "2026-12-21T21:39:14.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "cfc0fc2466c40764",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הנספח לבנק מחק דמי שכירות של 4,000 שקל בחודש בפרויקט תמ\"א 38 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xUGpYelNTLWFBY0VveG9yU29jQU1qNEluajBRTzBwLXNvOVZqay1pTXMyWUdYWndmSTQ2OFdWNkRQYUNfY1VuUWVxT3pMMVEzaUJDQUlGQUltNmQ5ZG96R0dUU1VObm8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xUGpYelNTLWFBY0VveG9yU29jQU1qNEluajBRTzBwLXNvOVZqay1pTXMyWUdYWndmSTQ2OFdWNkRQYUNfY1VuUWVxT3pMMVEzaUJDQUlGQUltNmQ5ZG96R0dUU1VObm8?oc=5\" target=\"_blank\">הנספח לבנק מחק דמי שכירות של 4,000 שקל בחודש בפרויקט תמ\"א 38</a>&nbs",
+  "date": "2026-12-21T21:37:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
   "id": "697a1da010f9663c",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -20,6 +152,17 @@
   "date": "2026-12-21T21:30:15.000Z",
   "fetched": "2026-12-21T21:33:15.852Z",
   "fromCloud": "2026-12-21T2133.json"
+ },
+ {
+  "id": "8d2ad2bee6e43ab9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "AIB Data Centers Inc. (AIB) Names Danion Fielding CFO Effective Jan. 1 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1hSYWdlLWxLXzZvbjVjQzFXSUdJUkdtWFJhanpSRlF0U0J3VVd3bk1IclczSnpvaVFqenZTR3R1dUZoSzE2UFA2VXZ2V013OGthNTlTcWVGRkFua0hvTHJham56M2R6SUVQRE1pZjFjNDVJOHlFRnhrdUVuel9MYWRHQW81Ym1SNXBNejJiQlR2ZUM0ekhMQ3lPLVZMQTlIbVhubWpRQU83YzFPS1ppWWpGaF9oMkJPbjVRTHpJSWZDNVM1VDlJ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1hSYWdlLWxLXzZvbjVjQzFXSUdJUkdtWFJhanpSRlF0U0J3VVd3bk1IclczSnpvaVFqenZTR3R1dUZoSzE2UFA2VXZ2V013OGthNTlTcWVGRkFua0hvTHJham56M2R6SUVQRE1pZjFjNDVJOHlFRnhrdUVuel9MYWRHQW81Ym1SNXBNejJiQlR2ZUM0ekhMQ3lPLVZMQTlIbVhubWpRQU83Yz",
+  "date": "2026-12-21T21:30:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "49b2378275c54386",
@@ -53,6 +196,17 @@
   "date": "2026-12-21T21:24:23.000Z",
   "fetched": "2026-12-21T21:33:15.852Z",
   "fromCloud": "2026-12-21T2133.json"
+ },
+ {
+  "id": "6d42913d4cf182a2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Fidelity National Information Services appoints Peter Walker CFO - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaEJ2VzY2RlEyd3ZQN3VfS3M3RERwTzhfbEFzNFV3TTJlcVo0Y3dERVRiOGlhSWVVRExLbFZNYm9kcDJSQU82MTJsN2hHV24yS1plcUFSM3h4ZjhvZk1qVldIM1FSV2ZBR25XYm51LVlPTWc1Ym9LUW95RlBrX1pNRjM3b2RRbXZKOGM4cjFzLTBfbXprM05WS1gxc3ZkdlVVbENfRnd6N2xSR2JnQ2xvbGU2bWVLZUV1YURUOWtVLUxSV3dI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNaEJ2VzY2RlEyd3ZQN3VfS3M3RERwTzhfbEFzNFV3TTJlcVo0Y3dERVRiOGlhSWVVRExLbFZNYm9kcDJSQU82MTJsN2hHV24yS1plcUFSM3h4ZjhvZk1qVldIM1FSV2ZBR25XYm51LVlPTWc1Ym9LUW95RlBrX1pNRjM3b2RRbXZKOGM4cjFzLTBfbXprM05WS1gxc3ZkdlVVbENfRnd6N2xSR2",
+  "date": "2026-12-21T21:24:14.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "4cd967281dcf19fd",
@@ -110,6 +264,17 @@
   "fromCloud": "2026-12-21T2133.json"
  },
  {
+  "id": "89a06b8dd312999b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Mountain Capital Partners Expands Portfolio With Kirkwood Village Real Estate Acquisition - The Journal News | lohud.com",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGtFMGIxdXE3U3ZNOXRlS0VJUGRid3I4M0JSV3p3YmVHLXJ2WllLblR2NmpsR0Y0NnhMbUxyM1dha2pOZ0pIR2pFQWYwdmgyZFNFSVJseXVHN3pROGpBWFF4UmYxOWpYLXBhWlU5QzctanRTU1BpUE1wTW1mZVAwNDNBZmh1MlZtVG5uVlRvSGwtTDRrLWxsUU5IWjZHR1JJYVZCeHkyanpqckhxMVliOHBOV0NPc0JHVDJ1aTdpY0llRU0zOWFpMlhsRlRCRF85TGhGUFdB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGtFMGIxdXE3U3ZNOXRlS0VJUGRid3I4M0JSV3p3YmVHLXJ2WllLblR2NmpsR0Y0NnhMbUxyM1dha2pOZ0pIR2pFQWYwdmgyZFNFSVJseXVHN3pROGpBWFF4UmYxOWpYLXBhWlU5QzctanRTU1BpUE1wTW1mZVAwNDNBZmh1MlZtVG5uVlRvSGwtTDRrLWxsUU5IWjZHR1JJYVZCeHkyanpqck",
+  "date": "2026-12-21T21:20:22.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
   "id": "4961212fd5986655",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -141,6 +306,17 @@
   "date": "2026-12-21T21:04:00.000Z",
   "fetched": "2026-12-21T21:33:15.852Z",
   "fromCloud": "2026-12-21T2133.json"
+ },
+ {
+  "id": "36d0e6abd9e54465",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition - The Hill",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVB0NXo2YjBxcVRCSi1SWV9vMElmWHVHSnFFRDM0ZjlmNm03TkVlQkhnX2ZtLVhGR2N4bXR5TDQ1Q0VfM09SSjVxYUNEX25jWk5QTkw3SGNaeUZXYnVJSjFNUVJjZU41VVBRRlRheHMyU3NtMHdTdF8ya1R3Qkpub3Vna084OWRXdUM3ekVJelIzYTFBcFlhdUh1dlRBTFdmZ0RqZ3I5UFjSAa4BQVVfeXFMT2ZLYm5Hd2lsaDJ4QU5rOG1vM0RTZlNHSVhOVjByNEIwb0tubWZVdTI0WUhWM0ZjU283a1pnczM2d0xzMi1RTHY3ZkpyUEtKWUVSWVNKb0N4b21VV2VaNjBIWTNxN1dFSC0wanpxR29iNW9Nd0pualhXdEpmV3NubVFpT01LT2hPTTZNTUU5eHlfV0ZKTHVHUGlkbUhHY0ctSVphVVE0U3NqNkJheHVR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVB0NXo2YjBxcVRCSi1SWV9vMElmWHVHSnFFRDM0ZjlmNm03TkVlQkhnX2ZtLVhGR2N4bXR5TDQ1Q0VfM09SSjVxYUNEX25jWk5QTkw3SGNaeUZXYnVJSjFNUVJjZU41VVBRRlRheHMyU3NtMHdTdF8ya1R3Qkpub3Vna084OWRXdUM3ekVJelIzYTFBcFlhdUh1dlRBTFdmZ0RqZ3I5UFjSAa",
+  "date": "2026-12-21T21:04:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "7e3b18b9b8d21bcc",
@@ -231,6 +407,17 @@
   "fromCloud": "2026-12-21T2103.json"
  },
  {
+  "id": "77410c3093735a4e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מניות ספייסX נכנסות ל-9.2 מיליון חשבונות טראמפ במתנה של 20 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHM1pjMnZUQjNxZFI1WTdsbTRZVHNhNDZSajlxU2tFblBfVHVLbFU3ZUJaa3dmcWx1d2ZyeEM3cG4wWDhsbEE4cFZna0NIUHV2aWw3LW4tQVpWamRqaFJ3bE0zQmZBOEFhTzJTN3BjMjc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBHM1pjMnZUQjNxZFI1WTdsbTRZVHNhNDZSajlxU2tFblBfVHVLbFU3ZUJaa3dmcWx1d2ZyeEM3cG4wWDhsbEE4cFZna0NIUHV2aWw3LW4tQVpWamRqaFJ3bE0zQmZBOEFhTzJTN3BjMjc?oc=5\" target=\"_blank\">מניות ספייסX נכנסות ל-9.2 מיליון חשבונות טראמפ במתנה של ",
+  "date": "2026-12-21T20:52:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
   "id": "5f0a5e21b840c5bc",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -306,6 +493,28 @@
   "date": "2026-12-21T20:44:03.000Z",
   "fetched": "2026-12-21T21:33:15.852Z",
   "fromCloud": "2026-12-21T2133.json"
+ },
+ {
+  "id": "8b56707717ca8b47",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אנתרופיק משיקה את קלוד 5.6 בצל ירידה ביום הראשון בנאסד\"ק 100 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43Rng0UU5GbWE1aVN3eFpDR0l1dUxJSDlkYnJYYjktUXlVRzNUNHJNYThIVnJJRDRzUjZjUms2N3BjR1RPZlhTNE5lQi0yYTFpcloxWmtPNi1UX09IUjhJWElHRjRnaDEzRGJVdDJKd2M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE43Rng0UU5GbWE1aVN3eFpDR0l1dUxJSDlkYnJYYjktUXlVRzNUNHJNYThIVnJJRDRzUjZjUms2N3BjR1RPZlhTNE5lQi0yYTFpcloxWmtPNi1UX09IUjhJWElHRjRnaDEzRGJVdDJKd2M?oc=5\" target=\"_blank\">אנתרופיק משיקה את קלוד 5.6 בצל ירידה ביום הראשון בנאסד\"ק",
+  "date": "2026-12-21T20:42:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
+  "id": "9e8751e2daee2007",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Bartlett Tree Experts expands into Alabama with latest acquisition - Pro Landscaper",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTRrY0pjekVyS0lHeDI4SWtZemdMTGtaTExpZHZhSFVVbk01UEdLbW00Uk5nVFAweXVLWnNrbzh2bFhMQlg3bHZET2NFeUlhNFpzZ0dkWlE4RDl1emx3OThEWUcxRTltSzh3aDd6T2hDcjhyYkF2M1BHWWlRSjl6MV91UU1wWnd2MnVuS1JMU0dxMlJwYi1SYWVqMlNlWkFIT00yaGlWVzlLSENwVmR4c0VhUTJxWTB5YlhV?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTRrY0pjekVyS0lHeDI4SWtZemdMTGtaTExpZHZhSFVVbk01UEdLbW00Uk5nVFAweXVLWnNrbzh2bFhMQlg3bHZET2NFeUlhNFpzZ0dkWlE4RDl1emx3OThEWUcxRTltSzh3aDd6T2hDcjhyYkF2M1BHWWlRSjl6MV91UU1wWnd2MnVuS1JMU0dxMlJwYi1SYWVqMlNlWkFIT00yaGlWVzlLSE",
+  "date": "2026-12-21T20:37:28.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "3ddc3c9bcb4c01c3",
@@ -1034,6 +1243,17 @@
   "fromCloud": "2026-12-21T1833.json"
  },
  {
+  "id": "41f4abca3bbb5ee1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GM steps up electrification drive with acquisition of Ceará plant - Valor International",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXUyMXVESXlSZlVIaWZsUGhzd2RyV18xNkJJaTlkdjdrNXJPLTM1aVotR1pHSEs2VnBDYjlWTkptejNMUW5qU0ltQ2MyaWd5bnRYdUFhbHA2SGpmQ3FVbmdMNkdIZ3JNSkpJRktZaW1fNWJwRDllMkVVSTRmU3hRa1RBcTVUOFV5UmFEUWpsODI4NU0zSjZQaUdqMWxSenJlZ3hoZUZLMlNDU3hRbHVwb1pkX2ZNTTdPYjJqbTRjQ1YwZE8zNENEbGZqc3dHZ9IB3AFBVV95cUxNZE9JZ3RqUlltdnBnSzZldm94U1UwSWRXQ3NxeXE2R0JtT2RYUkFrSHpTY0xPcEFXTmNQcEVneHNIaUxQWWFLOEhzaDVBakJFbldHNmhpTDhyLTMwUV9LOU1iZmo2M3dyYVlWenMtWU5BRTRIb0ZPQW5lYmI0c01lTU9jQ08xMG5XM2czeTctOWVSWUI5ODE5NWlsNWpxdDFBM3FYeG1JNlUzck9ZN1hDTGxIV3JvLV9BYTB5UzFrdkdYaVh0UUxPeVNObTItQ25XejA4WEFMRnl1OVl4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXUyMXVESXlSZlVIaWZsUGhzd2RyV18xNkJJaTlkdjdrNXJPLTM1aVotR1pHSEs2VnBDYjlWTkptejNMUW5qU0ltQ2MyaWd5bnRYdUFhbHA2SGpmQ3FVbmdMNkdIZ3JNSkpJRktZaW1fNWJwRDllMkVVSTRmU3hRa1RBcTVUOFV5UmFEUWpsODI4NU0zSjZQaUdqMWxSenJlZ3hoZUZLMlNDU3",
+  "date": "2026-12-21T18:00:01.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
   "id": "607fed8f575bee75",
   "source": "Calcalist Tech (Google News)",
   "group": "israel-press",
@@ -1626,6 +1846,17 @@
   "date": "2026-12-21T16:46:00.000Z",
   "fetched": "2026-12-21T17:03:17.226Z",
   "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "731195e33d51866a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נייקי בשפל של 13 שנה, ובוול-סטריט צופים דאונסייד של 34% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04X2d6ODI0V2xjWUVMM010cG1pYTYxTkJ3ZVRqd1REQi1BdmVhRy1jSUUzbDNUMTJoYURSUmFSSkZGYWwteDFyMEE4NVRqa3E4a2ZGbUd4MVVhelBfejdvd0kzR1MyNUxHN0QzUG9hZ2c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE04X2d6ODI0V2xjWUVMM010cG1pYTYxTkJ3ZVRqd1REQi1BdmVhRy1jSUUzbDNUMTJoYURSUmFSSkZGYWwteDFyMEE4NVRqa3E4a2ZGbUd4MVVhelBfejdvd0kzR1MyNUxHN0QzUG9hZ2c?oc=5\" target=\"_blank\">נייקי בשפל של 13 שנה, ובוול-סטריט צופים דאונסייד של 34%<",
+  "date": "2026-12-21T16:46:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "446e84d88df7a05b",
@@ -3496,6 +3727,17 @@
   "fromCloud": "2026-12-21T1803.json"
  },
  {
+  "id": "395e862f86d29637",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "החות'ים תקפו את נמל ג'אזאן בערב הסעודית ליד בית הזיקוק של ארמקו - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HZkRTRHBvemlKNDlFNkt0U1pxWWluSFF0SHJXQVJsU19ZeVpxU0RkWk1ieWlCamZEUmFJV3I5elZ5UVRRdm5zQ1M0QVRpNE9VNEdEUnZyVDN6aU1RR0FfY2RwcG5aNGhnLUc4d0QzUjg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9HZkRTRHBvemlKNDlFNkt0U1pxWWluSFF0SHJXQVJsU19ZeVpxU0RkWk1ieWlCamZEUmFJV3I5elZ5UVRRdm5zQ1M0QVRpNE9VNEdEUnZyVDN6aU1RR0FfY2RwcG5aNGhnLUc4d0QzUjg?oc=5\" target=\"_blank\">החות'ים תקפו את נמל ג'אזאן בערב הסעודית ליד בית הזיקוק ש",
+  "date": "2026-12-21T09:35:00.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
+ },
+ {
   "id": "c3ebc1fcce9e7451",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -3516,6 +3758,17 @@
   "date": "2026-12-21T09:03:00.000Z",
   "fetched": "2026-12-21T15:33:16.343Z",
   "fromCloud": "2026-12-21T1533.json"
+ },
+ {
+  "id": "1499234611e62dc5",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מחשבון מזונות ילדים 2026: הערכה לפי הכנסות וזמני שהות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CdlIzbFhNUUt5RkVqNm42eGhHMF81NERlQkVGM3B2SHhUWVQ3RXpzX2ZFWFhkbnVNOHkzelZESDBSTVM3ZndkSHpYbmZDR2EzOXBqc3IyYkwxMzhXWTZldnV6RnhuUTdmdDRGanNPQ0VDdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1CdlIzbFhNUUt5RkVqNm42eGhHMF81NERlQkVGM3B2SHhUWVQ3RXpzX2ZFWFhkbnVNOHkzelZESDBSTVM3ZndkSHpYbmZDR2EzOXBqc3IyYkwxMzhXWTZldnV6RnhuUTdmdDRGanNPQ0VDdw?oc=5\" target=\"_blank\">מחשבון מזונות ילדים 2026: הערכה לפי הכנסות וזמני שהות",
+  "date": "2026-12-21T08:50:58.000Z",
+  "fetched": "2026-12-21T22:03:17.164Z",
+  "fromCloud": "2026-12-21T2203.json"
  },
  {
   "id": "4ad2a2d1664840f2",
@@ -3578,16 +3831,5 @@
   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wSXJBZHRRRnpuUXZSa3N2WVIzbUtnQVhoT3ZPclBHc0pQRFNFLWhZdzd2eElhWmNhTTZ2OWhBdHhIb1o1OWpGV3l4YzEwVHhSblFtYVJRM0FQQ2N3eWI0NA?oc=5\" target=\"_blank\">מזרחי טפחות - כל הכתבות והמידע הקשורים למזרחי טפחות - עמוד 58</a>&nbsp;&nbsp;",
   "date": "2026-12-21T00:22:44.000Z",
   "id": "76dadf1c657b6c31"
- },
- {
-  "id": "d7749733f66177f4",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שוק ההון כתבות נוספות - עמוד 4085 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0weHlfYVk2SEFzaFlYZDR3dF96UmRSMDR3MGVNamJNNXVIY2cyeE53bUlrOThmbVZfSnVoSy1zUFZuUXdSdGJFaDBTU1ozMHRELWk2WHIzZEtnNHJ2cnNyZGlvY3llLU0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0weHlfYVk2SEFzaFlYZDR3dF96UmRSMDR3MGVNamJNNXVIY2cyeE53bUlrOThmbVZfSnVoSy1zUFZuUXdSdGJFaDBTU1ozMHRELWk2WHIzZEtnNHJ2cnNyZGlvY3llLU0?oc=5\" target=\"_blank\">שוק ההון כתבות נוספות - עמוד 4085</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-  "date": "2026-12-20T21:34:46.000Z",
-  "fetched": "2026-12-21T18:03:16.660Z",
-  "fromCloud": "2026-12-21T1803.json"
  }
 ]
