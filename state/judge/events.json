@@ -1,26 +1,5 @@
 [
  {
-  "key": "בנק אוף אמריקה / תחזית דולר 3.15 שקל + ריבית לא תרד שנים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796645263491,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AV / אינטגרטורים 2026 / דרישות סייבר בהצעות Pro AV / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796645263491,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CISA / Azure API Management חולשה מנוצלת / KEV / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796645263491,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק ישראל / פרוטוקול ריבית / כל חברי הוועדה נגד הפחתה / דצמבר 2026",
   "level": "yellow",
   "first": 1796648780267,
@@ -3230,6 +3209,20 @@
   "key": "בנק אש esh / רישיון מלא מבנק ישראל / פתיחה לציבור / דצמבר 2026",
   "level": "yellow",
   "first": 1797851246313,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מייטרוניקס / פימי / ירידה משווי 9.1 מיליארד ל-400 מיליון שקל / דצמבר 2026",
+  "level": "learn",
+  "first": 1797854859849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק אש / פתיחה לציבור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797854859849,
   "sentLive": false,
   "candidate": true
  }

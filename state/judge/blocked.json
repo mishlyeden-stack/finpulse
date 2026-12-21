@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 472
+  "blocked": 475
  },
  "en.globes.co.il": {
   "ok": 107,
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 596
+  "blocked": 597
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 131,
+  "ok": 132,
   "blocked": 1
  },
  "securityweek.com": {
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 127
+  "blocked": 128
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 189,
+  "ok": 190,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -173,7 +173,7 @@
  },
  "streetinsider.com": {
   "ok": 0,
-  "blocked": 8
+  "blocked": 9
  },
  "cnbc.com": {
   "ok": 32,
