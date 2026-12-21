@@ -1,7 +1,7 @@
 {
- "lastResult": "probe-failed",
- "lastError": "claude exit 1 success: You're out of extra u age · re et  11:10am (A ia/Jeru ale",
+ "lastResult": "probe-ok",
+ "lastError": "",
  "queue": 68,
- "at": "2026-12-21T09:04:07.660Z",
- "okAt": "2026-12-21T07:04:05.741Z"
+ "at": "2026-12-21T09:33:41.273Z",
+ "okAt": "2026-12-21T09:33:41.272Z"
 }
