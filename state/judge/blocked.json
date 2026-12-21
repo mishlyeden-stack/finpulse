@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 598,
+  "ok": 601,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -8,16 +8,16 @@
   "blocked": 466
  },
  "en.globes.co.il": {
-  "ok": 105,
+  "ok": 107,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 219
+  "blocked": 225
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 589
+  "blocked": 591
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,14 +33,14 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 242
+  "blocked": 243
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 78,
+  "ok": 80,
   "blocked": 93
  },
  "ft.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 185,
+  "ok": 186,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 18
+  "blocked": 19
  },
  "einpresswire.com": {
   "ok": 1,
@@ -364,7 +364,7 @@
   "blocked": 0
  },
  "247wallst.com": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "remio.ai": {
@@ -668,7 +668,7 @@
   "blocked": 1
  },
  "futurumgroup.com": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "defense.info": {
@@ -741,7 +741,7 @@
  },
  "marketscreener.com": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "keif.co.il": {
   "ok": 2,

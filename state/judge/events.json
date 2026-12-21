@@ -1,68 +1,5 @@
 [
  {
-  "key": "סנטינל וואן / זינוק 20% אחרי דוחות + רכישת AI סייבר ישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שלמה קרמר / אזהרה עידן סייבר חדש / שנתיים בלבד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד / העלאת ריבית השבוע + אותות ל-2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "נס / מכרז IT / ועדת הבחירות המרכזית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר / קורלציה לנאסד״ק / תחזית ירידה נוספת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארמיית ארה״ב / Industry Day תחמושת מתקדמת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618241787,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלביט / אספקת ATMOS לארגנטינה / 2027",
-  "level": "yellow",
-  "first": 1796618385921,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Datadog / CFO על ביקוש ענן חזק למרות עלויות AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618385921,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלדד תמיר / משבר נדל״ן ישראלי עוד בחיתולים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796618385921,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלטשולר שחם / ווישור / צניחת מניה 25% אחרי הכרזת עסקה / דצמבר 2026",
   "level": "learn",
   "first": 1796621807745,
@@ -3258,6 +3195,69 @@
   "key": "בנק לאומי / תביעה נגד מטא הונאות פיננסיות / בית משפט דחה צו זמני / דצמבר 2026",
   "level": "yellow",
   "first": 1797827360533,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Cloudflare CFO / הצפנה פוסט-קוונטית מרץ 2027 / AI מאיץ / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797827930320,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קבוצת שבלת / גיוס אג\"ח 80 מיליון שקל + הלוואה לאח הבעלים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797827930321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל-ארה\"ב / עסקת נשק 7 מיליארד דולר לפני החלפת קונגרס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797827930321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גוגל / מודל ג'מיני הליום / מהיר וזול יותר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797827930321,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Akamai Guardicore / פריצה סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797828124766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "EY ו-Workiva / AI Trust לCFO / דצמבר 2026",
+  "level": "learn",
+  "first": 1797828124766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / ריבאונד + ג׳יי פי מורגן דובי + PCE / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797828124766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד התקשורת / מינוי מנכ״לית יעל מזוז הרפז / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797828124766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / קיצוץ תעריפי פנלים סולאריים על גגות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797828124766,
   "sentLive": false,
   "candidate": true
  }
