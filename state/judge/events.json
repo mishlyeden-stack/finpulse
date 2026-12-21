@@ -3253,5 +3253,33 @@
   "first": 1797858921819,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "Fortune / The AI-Ready CFO / מעבר מניסוי לאחריות / דצמבר 2026",
+  "level": "learn",
+  "first": 1797863934353,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איילנד / מכירת מניות עובדים 100 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797863934353,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Quest Diagnostics / פרצת נתונים 2.45 מיליון איש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797863934353,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Blackstone BXDC / רכישת AWS Data Center Ventures / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797864102326,
+  "sentLive": false,
+  "candidate": true
  }
 ]

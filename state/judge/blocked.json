@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 610,
+  "ok": 611,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 234
+  "blocked": 236
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 607
+  "blocked": 608
  },
  "13tv.co.il": {
   "ok": 0,
@@ -56,8 +56,8 @@
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 147,
-  "blocked": 13
+  "ok": 148,
+  "blocked": 14
  },
  "ice.co.il": {
   "ok": 33,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 130
+  "blocked": 131
  },
  "funder.co.il": {
   "ok": 0,
@@ -184,7 +184,7 @@
   "blocked": 0
  },
  "fortune.com": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "mckinsey.com": {
@@ -289,7 +289,7 @@
  },
  "citybiz.co": {
   "ok": 2,
-  "blocked": 2
+  "blocked": 3
  },
  "breakingthenews.net": {
   "ok": 0,
@@ -325,7 +325,7 @@
  },
  "benzinga.com": {
   "ok": 0,
-  "blocked": 8
+  "blocked": 9
  },
  "washingtontechnology.com": {
   "ok": 2,
@@ -772,7 +772,7 @@
   "blocked": 0
  },
  "unite.ai": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "davar1.co.il": {
@@ -1282,5 +1282,9 @@
  "theindustry.fashion": {
   "ok": 1,
   "blocked": 0
+ },
+ "msspalert.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }
