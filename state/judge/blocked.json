@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 484
+  "blocked": 488
  },
  "en.globes.co.il": {
   "ok": 107,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 230
+  "blocked": 234
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 601
+  "blocked": 607
  },
  "13tv.co.il": {
   "ok": 0,
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 129
+  "blocked": 130
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 192,
+  "ok": 193,
   "blocked": 0
  },
  "ptnow.co.il": {
