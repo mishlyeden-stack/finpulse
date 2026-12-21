@@ -1,47 +1,5 @@
 [
  {
-  "key": "אלטשולר שחם / ווישור / צניחת מניה 25% אחרי הכרזת עסקה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796621807745,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / גל התייקרויות חדש / שקל מתאושש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796621807745,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סלקום / מנכ״ל מכר מניות 16 מיליון שקל / יום הכרזת העסקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796621807745,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אירפורט סיטי / חוות שרתים מבוזרת / עד 40 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796621807745,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / בורסת טייוואן נופלת 4% / מניות שבבים דואליות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796621807746,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סנטינל וואן / רכישת Prompt Security / מומנטום עסקי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796625393397,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / מס קרנות השתלמות עצמאים / חזרה לשולחן / דצמבר 2026",
   "level": "yellow",
   "first": 1796629016322,
@@ -3279,6 +3237,20 @@
   "key": "דן / הסכם שכר חדש נהגים 92 שקל לשעה + מענק 40 אלף / דצמבר 2026",
   "level": "yellow",
   "first": 1797831405211,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / יצוא כולל 178 מיליארד דולר / שיא + אזהרת שר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797834993852,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הוט / אלטיס / דרהי עלול לאבד שליטה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797834993852,
   "sentLive": false,
   "candidate": true
  }

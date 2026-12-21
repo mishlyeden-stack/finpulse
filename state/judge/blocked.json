@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 602,
+  "ok": 603,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 591
+  "blocked": 593
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 243
+  "blocked": 244
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -1266,5 +1266,9 @@
  "leadersleague.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "israelnews.co.il": {
+  "ok": 1,
+  "blocked": 0
  }
 }
