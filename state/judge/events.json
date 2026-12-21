@@ -1,68 +1,5 @@
 [
  {
-  "key": "ישראל / מס קרנות השתלמות עצמאים / חזרה לשולחן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796629016322,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בני מנשה / רכישת פלאנט / 600 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796629016323,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Microsoft / Exchange Zero-Day מנוצל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796632668944,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נקסט ויז'ן / הזמנה 64 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796632668944,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / סייבר AI / סימני התחממות יתר בהשקעות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796632668944,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בורסה ת״א / תגובה להרכבת ממשלה + ירידות אחר כך / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796632668944,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מרכזי נתונים AI / חיסכון 40% בהוצאות עד 2030 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796636157621,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טבע / סכסוך עבודה / סגירת מו'פ גנרי כפר סבא / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796636157622,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מספנות ישראל / הזמנה ראשונה יירוט רחפנים אירונאוס / 37 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796636157622,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "OpenAI + Anthropic / אישור חולשות הצפנה P-256 / דצמבר 2026",
   "level": "yellow",
   "first": 1796639577128,
@@ -3251,6 +3188,69 @@
   "key": "הוט / אלטיס / דרהי עלול לאבד שליטה / דצמבר 2026",
   "level": "yellow",
   "first": 1797834993852,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלת איזנקוט / תקציב דו-שנתי 2027-2028 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767436,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות התחרות / הכרזת בנקים כקבוצת ריכוז / 245 עמודים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767436,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "האקונומיסט / דירוג ישראל מקום 6 / בורסה בפסגה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767436,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / מנכ״ל Arora / הזדמנות בשוק מאיחוד CrowdStrike-Zscaler / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767437,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / גיוסים 17 מיליארד דולר 2026 / מגה-סבבים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767437,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ת״א / פתיחה חיובית + פאלו אלטו +6% + שקל מתחזק 3.31 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797847767437,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פימי / רכישת שליטה במיטרוניקס לפי 200 מיליון שקל / דצמבר 2026",
+  "level": "learn",
+  "first": 1797848008657,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מיקרוסופט נדלה / סייבר AI / האש כבר בוערת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797848008657,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בוקינג / פריצת צד שלישי / חשיפת מסמכי זיהוי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797848008657,
   "sentLive": false,
   "candidate": true
  }
