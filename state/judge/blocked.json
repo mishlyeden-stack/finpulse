@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 594,
+  "ok": 598,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 460
+  "blocked": 466
  },
  "en.globes.co.il": {
   "ok": 105,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 208
+  "blocked": 219
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 583
+  "blocked": 589
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,26 +33,26 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 239
+  "blocked": 242
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 77,
+  "ok": 78,
   "blocked": 93
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 309
+  "blocked": 310
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 126,
+  "ok": 127,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 183,
+  "ok": 185,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -85,7 +85,7 @@
  },
  "bloomberg.com": {
   "ok": 1,
-  "blocked": 15
+  "blocked": 16
  },
  "fortworthinc.com": {
   "ok": 0,
@@ -285,7 +285,7 @@
  },
  "fourweekmba.com": {
   "ok": 2,
-  "blocked": 2
+  "blocked": 3
  },
  "citybiz.co": {
   "ok": 2,
@@ -1145,7 +1145,7 @@
  },
  "kalkine.com.au": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "kotakneo.com": {
   "ok": 0,
@@ -1262,5 +1262,9 @@
  "themachinemaker.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "leadersleague.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }
