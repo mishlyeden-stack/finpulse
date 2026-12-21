@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 601,
+  "ok": 602,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 466
+  "blocked": 468
  },
  "en.globes.co.il": {
   "ok": 107,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 310
+  "blocked": 311
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 127,
+  "ok": 130,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,7 +60,7 @@
   "blocked": 11
  },
  "ice.co.il": {
-  "ok": 31,
+  "ok": 32,
   "blocked": 16
  },
  "datacenterdynamics.com": {
