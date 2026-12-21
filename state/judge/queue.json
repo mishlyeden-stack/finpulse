@@ -1,5 +1,137 @@
 [
  {
+  "id": "27812b8508420e91",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "המיליארדר שעקף את המלחמה, ואת הבחירות",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568354#utm_source=RSS",
+  "summary": "מדי יום אנחנו בגלובס מקבלים מאות החלטות עריכתיות: אילו סיפורים להביא בפניכם, אילו תופעות לחקור, אילו שאלות לשאול ואת מי לראיין &#8226; אבל לצד הבחירות שלנו, גם אתם הקוראים מכוונים אותנו באמצעות הבחירה מה לקרוא, ומה לשתף עם אחרים &#8226; עד סוף השנה האזרחית נחשוף כאן מדי יום נתון ",
+  "date": "2026-12-21T17:28:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "270ec9f07307fc13",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "What is the right size for AI in the UK?",
+  "link": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+  "summary": "<p data-block-key=\"0p45b\">Looking at large-scale new-builds vs legacy retrofits in old Blighty</p>",
+  "date": "2026-12-21T17:26:09.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "a10d80bf7ebe00ab",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "\"עסקה של פעם בחיים\": האג\"ח של כצמן רשמו אנחת רווחה קלה בגלל צחי אבו - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHA3YlRmbXU2cnFRT014RkVVZVhHbWthQlh6aXd4YnhBOXRaa3NIMXVnT1V3Z3lXQ3ZSUVRBVm1PWWRkR1Z6MjNjWUhWX1VrUWw1emFqY2pucXJDZkw5VGxGUERleVJ4VHdYX0VFVlRfQXJQZjM4ZmVEakJBTzFiZC1ZNVZuZ1JIZWwtZzdzM1FFaTh3VG1OSWQ4VzhYamJVN0hr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHA3YlRmbXU2cnFRT014RkVVZVhHbWthQlh6aXd4YnhBOXRaa3NIMXVnT1V3Z3lXQ3ZSUVRBVm1PWWRkR1Z6MjNjWUhWX1VrUWw1emFqY2pucXJDZkw5VGxGUERleVJ4VHdYX0VFVlRfQXJQZjM4ZmVEakJBTzFiZC1ZNVZuZ1JIZWwtZzdzM1FFaTh3VG1OSWQ4VzhYamJVN0hr?oc=5\" tar",
+  "date": "2026-12-21T17:25:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "d818ac550a684f16",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "CPI | Nvidia’s $13 Billion Hugging Face Deal Faces EU Antitrust Review - PYMNTS.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdW1uZU9tckN5VWpHZW9IeU9XNWc3OThKOVYyZ1B4b0NRQUkzSVlUc1JpOUozWWhoUjBxV2xOUk1ZNndkY0NudFJneGJYUDluVXpsWDNuajV5WUVTR3ZvY2MtUkNpMlVOckZWeHZEeFplaVlISU5uSERfOEhFNkR3dVlDSU85MVVYT1RPSk82eDR5VEtVcm5aX1pzNVI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOdW1uZU9tckN5VWpHZW9IeU9XNWc3OThKOVYyZ1B4b0NRQUkzSVlUc1JpOUozWWhoUjBxV2xOUk1ZNndkY0NudFJneGJYUDluVXpsWDNuajV5WUVTR3ZvY2MtUkNpMlVOckZWeHZEeFplaVlISU5uSERfOEhFNkR3dVlDSU85MVVYT1RPSk82eDR5VEtVcm5aX1pzNVI?oc=5\" target=\"_bla",
+  "date": "2026-12-21T17:24:22.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "5cf2de0f98930872",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Webb City, East Newton Schools receive CFO education grant - KOAM News Now",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVC03TmJfTnU2VUcwR1NtQmQwdk5xNzEzeU9aNklEUFVzbVQ1cjREQXp6cFhVT05CR0lxT1hNTk1vWF9IZmxVUWc0MTN1RU54ellDdXotZmViMlBmM2x3bUh1bG1PSDBtUE5BYmRmWkJrcUhRWlJpVV82cmp4N1hxSEo2TTg2T0ZIZFRlRW44a3JSTzFiWmxfYnVWSFM1OEJ6eTdORWgxT19lcndrLWJQOGVYb1UtdXVCdUZXNFc4OGRSVU1ZU0pxZ0RtZHhyTXl2QW9CdXFPd0ZUVWNjX0hxYnEyWTU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVC03TmJfTnU2VUcwR1NtQmQwdk5xNzEzeU9aNklEUFVzbVQ1cjREQXp6cFhVT05CR0lxT1hNTk1vWF9IZmxVUWc0MTN1RU54ellDdXotZmViMlBmM2x3bUh1bG1PSDBtUE5BYmRmWkJrcUhRWlJpVV82cmp4N1hxSEo2TTg2T0ZIZFRlRW44a3JSTzFiWmxfYnVWSFM1OEJ6eTdORWgxT19lcn",
+  "date": "2026-12-21T17:14:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "7bc82a67717f2e86",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "United Pacific Names New CEO, CFO - CStore Decisions",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTVd1ZXNJRVNSaWt2alBkOXF6ZmZNaWhJY1otUERJel9TN1ZHR21IQm5vNUdvYkRXaXQ3SDROY3hJMnlyd3o3X2F2enlwVzdkVl9UYUxfRTMya3JUS0RvRVlqdlU3eHBvenhxcWt3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTVd1ZXNJRVNSaWt2alBkOXF6ZmZNaWhJY1otUERJel9TN1ZHR21IQm5vNUdvYkRXaXQ3SDROY3hJMnlyd3o3X2F2enlwVzdkVl9UYUxfRTMya3JUS0RvRVlqdlU3eHBvenhxcWt3?oc=5\" target=\"_blank\">United Pacific Names New CEO, CFO</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-21T17:12:39.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "3523d06985cd7d20",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "דירוג האקונומיסט 2026: סלובניה במקום ה-1 בביצועי הכלכלה, ישראל ירדה לשישי - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01T3kwTGpKWmhnbUo4WnJJUGh5cmJRNXpZT0JoVEdlODVuTDlEWE9vT0NEOFluTTVjLS1IVG1xODZoTF9RbFBhUTFNTWNmY0JXYldfOGtPSWtIdkVnYlk2TFhXNVU4cXJo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE01T3kwTGpKWmhnbUo4WnJJUGh5cmJRNXpZT0JoVEdlODVuTDlEWE9vT0NEOFluTTVjLS1IVG1xODZoTF9RbFBhUTFNTWNmY0JXYldfOGtPSWtIdkVnYlk2TFhXNVU4cXJo?oc=5\" target=\"_blank\">דירוג האקונומיסט 2026: סלובניה במקום ה-1 בביצועי הכלכלה, ישראל ירדה",
+  "date": "2026-12-21T17:12:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "947cf0c0492110dc",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שנת שיא במשכנתאות: הציבור ברח מהמסלול הצמוד - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Tlp2STdoOENLYVBGdk9XR015Yk1aUUY4aHBQcC13VkVzU3N4Vml5YTVLY0J3MkRCck1KVGJnWDlSVGtOZGNxa0lhbDlGNUhnX1d2VGtVRHN5OEF6enlQOFVnY1kxSkI0VERYNlNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE91Tlp2STdoOENLYVBGdk9XR015Yk1aUUY4aHBQcC13VkVzU3N4Vml5YTVLY0J3MkRCck1KVGJnWDlSVGtOZGNxa0lhbDlGNUhnX1d2VGtVRHN5OEF6enlQOFVnY1kxSkI0VERYNlNn?oc=5\" target=\"_blank\">שנת שיא במשכנתאות: הציבור ברח מהמסלול הצמוד</a>&nbsp;&nbsp;",
+  "date": "2026-12-21T17:11:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "4140f324ee59542a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Hy-Vee to buy 10 McKeever's Price Chopper stores in the Kansas City metro - KMBC",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcldKWThpYmNJcUptcUJhTFRCTEdqcHplS25aV2VlNDNINUpmdk1uMWZpMC1ZdFBHTURTc2Y3Vy1fZ1BnenI4VUdOV0RKbzBQRlYybWdlRS1aU2NSclhkcVNMZ2lCNGdQM1lwTFAxTjhoLTV4dDA1RnRrcElSemI4ZHcwQkVNUXhua2E0VFhyV3M1SzZZcFRZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQcldKWThpYmNJcUptcUJhTFRCTEdqcHplS25aV2VlNDNINUpmdk1uMWZpMC1ZdFBHTURTc2Y3Vy1fZ1BnenI4VUdOV0RKbzBQRlYybWdlRS1aU2NSclhkcVNMZ2lCNGdQM1lwTFAxTjhoLTV4dDA1RnRrcElSemI4ZHcwQkVNUXhua2E0VFhyV3M1SzZZcFRZ?oc=5\" target=\"_blank\">Hy-",
+  "date": "2026-12-21T17:09:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "59120836b4d01804",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "DCD Magazine issue 63 out now: The Virginia demand dilemma",
+  "link": "https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/",
+  "summary": "<p data-block-key=\"grkkg\">How the world's busiest data center market is evolving as we head into 2027</p>",
+  "date": "2026-12-21T17:07:41.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "2793930934f16a8a",
+  "source": "CFO Dive",
+  "group": "cfo",
+  "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+  "link": "https://www.cfodive.com/news/4-in-10-us-workers-say-theyre-eyeing-the-door-going-into-2027/886442/",
+  "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/FctuEQutUTATEj7JmD_L15EuXavd0VCR2yMkp2tVo-s/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy05NjkyODM5MC5qcGc=.webp\"/></div></figure><p>More than half of people surveyed said they felt stuck in ",
+  "date": "2026-12-21T17:03:38.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "daa3536205ab9a4e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מודי'ס משפרת את התחזית לאג\"ח לוויתן אחרי פדיון של 600 מיליון דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdlFfQXpXcEQ1Nm92dUNRQld2QVIxLVhpVFBvNkMtOFdLNzJqcVMwdF9Obmd1SXZ6RnF2QTBWTHpvaG5WRlBIZHpwbmlHRzQxTHRsSGpIOTFnUVVaY1RxVmUyRW03UHZTM292Q3h5SWo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdlFfQXpXcEQ1Nm92dUNRQld2QVIxLVhpVFBvNkMtOFdLNzJqcVMwdF9Obmd1SXZ6RnF2QTBWTHpvaG5WRlBIZHpwbmlHRzQxTHRsSGpIOTFnUVVaY1RxVmUyRW03UHZTM292Q3h5SWo?oc=5\" target=\"_blank\">מודי'ס משפרת את התחזית לאג\"ח לוויתן אחרי פדיון של 600 מי",
+  "date": "2026-12-21T17:03:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
   "id": "6f19e04cc6e14957",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +141,39 @@
   "date": "2026-12-21T17:01:22.000Z",
   "fetched": "2026-12-21T17:03:17.226Z",
   "fromCloud": "2026-12-21T1703.json"
+ },
+ {
+  "id": "293aa2531df69160",
+  "source": "אנשים ומחשבים",
+  "group": "industry",
+  "title": "מהפך: ה-AI הדיחה את הסייבר מצמרת האקזיטים של חברות ישראליות",
+  "link": "https://www.pc.co.il/news/money/463937/",
+  "summary": "2026 סימנה מהפך באקזיטים ובהנפקות בהיי-טק הישראלי: הבינה המלאכותית והענן הדיחו את הסייבר מהמקום הראשון, הן במספר והן בהיקף של העסקאות &#8211; כך עולה מנתונים שפירמת רואי החשבון PwC ישראל פרסמה היום (ב'). יתרה מזאת, בעוד שבשנה שעברה הסייבר הגיע למקום הראשון בדירוג, השנה הוא ירד למ",
+  "date": "2026-12-21T17:00:16.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "a9305b21338ca334",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+  "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+  "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+  "date": "2026-12-21T16:59:49.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
+  "id": "21e8977bcd705b50",
+  "source": "אנשים ומחשבים",
+  "group": "industry",
+  "title": "320 משקיעים ונציגים של 70 קרנות הון סיכון אמריקנים נפגשו עם חדשנות ישראלית",
+  "link": "https://www.pc.co.il/general/463933/",
+  "summary": "55 חברות היי-טק וסטארט-אפים ישראליים הציגו בפני מאות משקיעים אמריקנים טכנולוגיות חדשניות בכנס ההשקעות הבינלאומי GoforIsrael שהתקיים באחרונה במיאמי ביץ'. הכנס השנתי, שמארגנים בית ההשקעות קוקירמן וקרן קטליסט הישראליים, מתקיים בדרך כלל בתל-אביב כבר יותר משלושה עשורים. הפעם הוא נערך ",
+  "date": "2026-12-21T16:54:47.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
  },
  {
   "id": "2bca77dedabf60d7",
@@ -383,6 +548,17 @@
   "date": "2026-12-21T15:52:17.000Z",
   "fetched": "2026-12-21T16:03:15.850Z",
   "fromCloud": "2026-12-21T1603.json"
+ },
+ {
+  "id": "ae248d874a8bed2f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "VersiCare Group expands Michigan footprint with acquisition of M&R Home Assistance and 3 Doves Home Assistance - The Courier-Journal",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVTBQcXZud2Ffek5wSmF4QmRDdmlGWWJjRUJxMU96OVZuc1VWMW9DU2h1Sk0tX2stX3ZBSE53bWVGOTluQ3ZhSTRJS25Ya3QzemQ3VEkzMTJPaHlrMjljeFp2aDhoVUo1TXRYU0Q3S3ZjNG1URkowZGFQeGRYWlRhTHdkZHRsTnRfdnZzcTFWSzdPWjNjTzdnQklZakhUX2dOTWluY2FERUc2SG81MjFKd0ZrUHlXUUJnT3ZhUGkwa1d1LTlPYVcxcnBMMXRpdS00TVVRSDFFbWk1UzVvekNvYnRtZld3a0NEbUxmRWlfbGIwQkxmUFEyV195QkFkdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVTBQcXZud2Ffek5wSmF4QmRDdmlGWWJjRUJxMU96OVZuc1VWMW9DU2h1Sk0tX2stX3ZBSE53bWVGOTluQ3ZhSTRJS25Ya3QzemQ3VEkzMTJPaHlrMjljeFp2aDhoVUo1TXRYU0Q3S3ZjNG1URkowZGFQeGRYWlRhTHdkZHRsTnRfdnZzcTFWSzdPWjNjTzdnQklZakhUX2dOTWluY2FERUc2SG",
+  "date": "2026-12-21T15:52:10.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
  },
  {
   "id": "d30c6a8a21208863",
@@ -1082,6 +1258,17 @@
   "fromCloud": "2026-12-21T1533.json"
  },
  {
+  "id": "e86f9d193a8a13ad",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "From startup to success: How Greenville-based ChartSpan became a healthcare industry leader - upstate business journal",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzdjX0kzbmJ2Y0V0aFpXODQtei1jMFpxcU5VQ1RScDRBLTBiYVdDYTFsY1ZvZ2Q2NW9uZW0ydGp5ajlqWlV4cUVaMkk1Rkw0TkNGeFNnbnFHWUw1ZTY2YkUzSmdzMUJTLWFoc2s3bHUzVjBKTFFPemdzS0wyOGdRYVVlNW5ObkUzbXlvTThPbzhZU0hKMVJHS2VKM1BkbmllenlwZU93QWx3WGlzWjB5dFN5SXZUWVZRSlduaFdoMWloZ1dqNjBFNFJtYS1lLVRSckViRmM0Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzdjX0kzbmJ2Y0V0aFpXODQtei1jMFpxcU5VQ1RScDRBLTBiYVdDYTFsY1ZvZ2Q2NW9uZW0ydGp5ajlqWlV4cUVaMkk1Rkw0TkNGeFNnbnFHWUw1ZTY2YkUzSmdzMUJTLWFoc2s3bHUzVjBKTFFPemdzS0wyOGdRYVVlNW5ObkUzbXlvTThPbzhZU0hKMVJHS2VKM1BkbmllenlwZU93QWx3WG",
+  "date": "2026-12-21T14:31:52.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
   "source": "rAVe Publications",
   "group": "industry",
   "title": "TAFE NSW Students Train on Brompton LED Processing in New Virtual Production Studio",
@@ -1458,6 +1645,17 @@
   "fromCloud": "2026-12-21T1703.json"
  },
  {
+  "id": "3b2d883952ff6232",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "עיראק מציעה לענקיות הנפט האמריקאיות חוזים נדיבים יותר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BRXBpY2tqNHVpMno5ZEl4SlBmZGNTdnUyQlBPaEFrSjlpLVMydnA4bkF2VkhUcGpVSEVrZ09vRWNqQThzajc5SFc1Sl9TNnhKNW93c0RramJpVEtvU2tKQUhqc0h2SEU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BRXBpY2tqNHVpMno5ZEl4SlBmZGNTdnUyQlBPaEFrSjlpLVMydnA4bkF2VkhUcGpVSEVrZ09vRWNqQThzajc5SFc1Sl9TNnhKNW93c0RramJpVEtvU2tKQUhqc0h2SEU?oc=5\" target=\"_blank\">עיראק מציעה לענקיות הנפט האמריקאיות חוזים נדיבים יותר</a>&nbsp;&nbsp",
+  "date": "2026-12-21T13:08:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
+ },
+ {
   "source": "Israel Defense",
   "group": "industry",
   "title": "Babcock and Leonardo to Offer M-346 Master Trainer to the UK",
@@ -1622,6 +1820,17 @@
   "date": "2026-12-21T07:10:40.000Z",
   "fetched": "2026-12-21T16:33:36.109Z",
   "fromCloud": "2026-12-21T1633.json"
+ },
+ {
+  "id": "c6f5d0e9b56815d0",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "דליפת דלק עצרה את שיגור סטארשיפ: SpaceX תנסה להשיג לראשונה שימוש חוזר מלא בטיל הענק - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OemN1aTVqdVZlT2lacVA1NzNBdUo2WC1rVmUxNEVQNGUwWVRrYnQ3Nkpoenc4WDBlb3l4RHVqTU1oWnRtWERKRks0Ynp4YVNOTTRsX3U4c3NCd1dUWkFsVWxnMjltcTNJV09YMF82QlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1OemN1aTVqdVZlT2lacVA1NzNBdUo2WC1rVmUxNEVQNGUwWVRrYnQ3Nkpoenc4WDBlb3l4RHVqTU1oWnRtWERKRks0Ynp4YVNOTTRsX3U4c3NCd1dUWkFsVWxnMjltcTNJV09YMF82QlE?oc=5\" target=\"_blank\">דליפת דלק עצרה את שיגור סטארשיפ: SpaceX תנסה להשיג לראשו",
+  "date": "2026-12-21T05:43:00.000Z",
+  "fetched": "2026-12-21T17:33:20.940Z",
+  "fromCloud": "2026-12-21T1733.json"
  },
  {
   "source": "בנק ישראל ומשק (Google News)",
