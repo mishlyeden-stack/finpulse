@@ -1,40 +1,5 @@
 [
  {
-  "key": "OpenAI + Anthropic / אישור חולשות הצפנה P-256 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796639577128,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / משקיעים זרים מתחילים לנסוג מהייטק / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796639577128,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מספנות ישראל / כניסה לשוק נגד-רחפנים / עסקה 11 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796639577128,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מזרחי טפחות / שקילת עזיבת משרד יח״צ בן חורין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796641581015,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "PingIDM / פגיעויות קריטיות מנוצלות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796641581015,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק אוף אמריקה / תחזית דולר 3.15 שקל + ריבית לא תרד שנים / דצמבר 2026",
   "level": "yellow",
   "first": 1796645263491,
@@ -3251,6 +3216,20 @@
   "key": "בוקינג / פריצת צד שלישי / חשיפת מסמכי זיהוי / דצמבר 2026",
   "level": "yellow",
   "first": 1797848008657,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / מיזוגים ורכישות טק חצו 35 מיליארד דולר 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797851246312,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק אש esh / רישיון מלא מבנק ישראל / פתיחה לציבור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797851246313,
   "sentLive": false,
   "candidate": true
  }
