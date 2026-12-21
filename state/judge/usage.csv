@@ -937,3 +937,4 @@ time,kind,claude_calls,input_tokens,output_tokens,cache_read_tokens,cache_write_
 2026-12-21 09:04,judge,0,0,0,0,0,0.0000,0,0,0,0,0,0,0,0,0,16,0,
 2026-12-21 09:34,judge,1,0,0,0,0,0.0000,0,0,42,0,0,0,0,0,0,42,1,claude exit 1 success: You're out of extra u age · re et  11:10am (A ia/Jeru ale
 2026-12-21 10:03,judge,1,0,0,0,0,0.0000,0,0,60,0,0,0,0,0,0,68,1,claude exit 1 success: You're out of extra u age · re et  11:10am (A ia/Jeru ale
+2026-12-21 10:33,probe,1,0,0,0,0,0.0000,0,0,0,0,0,0,0,0,0,0,1,
