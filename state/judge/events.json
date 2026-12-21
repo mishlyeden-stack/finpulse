@@ -1,19 +1,5 @@
 [
  {
-  "key": "בנק ישראל / פרוטוקול ריבית / כל חברי הוועדה נגד הפחתה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796648780267,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פורטינט / קריאה למעבר הצפנה פוסט-קוונטית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796648780268,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / פעולות מס לפני סוף שנה / הטבות שפוקעות / דצמבר 2026",
   "level": "yellow",
   "first": 1796702885849,
@@ -3223,6 +3209,48 @@
   "key": "בנק אש / פתיחה לציבור / דצמבר 2026",
   "level": "yellow",
   "first": 1797854859849,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ועדת כספים / 41 מיליון אבטחה + 8.2 מיליארד ביטחון מסווג / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797858410988,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / שפל הנפקות ישראליות + שיא בורסת ת״א / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797858633416,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הראל / רכישת Cover פינטק / 600 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797858633416,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Hyperscalers / האטת CapEx AI / תזרים חופשי מתדרדר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797858921818,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Rheinmetall / CFO חדש פיליפ מולר / CFO קיים עוזב מוקדם / דצמבר 2026",
+  "level": "learn",
+  "first": 1797858921819,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נייקי / קפאת גיוס + CFO מזהיר על אובדן נתח שוק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797858921819,
   "sentLive": false,
   "candidate": true
  }

@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 609,
+  "ok": 610,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 475
+  "blocked": 484
  },
  "en.globes.co.il": {
   "ok": 107,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 228
+  "blocked": 230
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 597
+  "blocked": 601
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 255
+  "blocked": 257
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 81,
-  "blocked": 93
+  "blocked": 94
  },
  "ft.com": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 132,
+  "ok": 133,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,19 +60,19 @@
   "blocked": 13
  },
  "ice.co.il": {
-  "ok": 32,
+  "ok": 33,
   "blocked": 16
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 128
+  "blocked": 129
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 190,
+  "ok": 192,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -105,11 +105,11 @@
  },
  "seekingalpha.com": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "investing.com": {
   "ok": 0,
-  "blocked": 11
+  "blocked": 12
  },
  "sadanews.ps": {
   "ok": 1,
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 33,
+  "ok": 34,
   "blocked": 2
  },
  "visionmonday.com": {
@@ -148,8 +148,8 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 24,
-  "blocked": 25
+  "ok": 25,
+  "blocked": 27
  },
  "govconwire.com": {
   "ok": 0,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 17
+  "blocked": 18
  },
  "newsquawk.com": {
   "ok": 1,
@@ -741,7 +741,7 @@
  },
  "marketscreener.com": {
   "ok": 0,
-  "blocked": 8
+  "blocked": 11
  },
  "keif.co.il": {
   "ok": 2,
@@ -785,7 +785,7 @@
  },
  "c14.co.il": {
   "ok": 0,
-  "blocked": 7
+  "blocked": 8
  },
  "thedefiant.io": {
   "ok": 0,
@@ -1165,7 +1165,7 @@
  },
  "nasdaq.com": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "biztimes.com": {
   "ok": 1,
@@ -1268,6 +1268,18 @@
   "blocked": 1
  },
  "israelnews.co.il": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "ieu-monitoring.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "rheinmetall.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "theindustry.fashion": {
   "ok": 1,
   "blocked": 0
  }
