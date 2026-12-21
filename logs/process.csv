@@ -1032,3 +1032,4 @@ time_local,source,cloud_batches,cloud_items,already_seen,new_to_queue,claude_rou
 2026-12-21 09:04,cloud-judge,1,16,0,16,0,0,0,0,0,0,0,0,16,0,,0,0,0
 2026-12-21 09:34,cloud-judge,1,26,0,26,1,42,0,0,0,0,0,0,42,0,claude exit 1 success: You're out of extra u age · re et  11:10am (A ia/Jeru ale,0,0,0
 2026-12-21 10:03,cloud-judge,1,26,0,26,1,60,0,0,0,0,0,0,68,0,claude exit 1 success: You're out of extra u age · re et  11:10am (A ia/Jeru ale,0,0,0
+2026-12-21 10:30,pc-takeover,2,52,27,52,1,60,0,0,0,0,0,0,120,0,claude exit 1 ,55,0,27
