@@ -3217,7 +3217,7 @@
   "level": "red",
   "first": 1797914926676,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "OpenAI / מלווים דורשים קיצור החזר הלוואות מ-5 ל-3 שנים / דצמבר 2026",
@@ -3300,6 +3300,69 @@
   "key": "מלונות דן / אירוע אבטחת מידע / דצמבר 2026",
   "level": "yellow",
   "first": 1797928626392,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רכישת כוח מחשוב AI מנביוס / 2.6 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930455365,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלות / התפשטות מתקפות סייבר אוטונומיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930455365,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "האיחוד האירופי / תקצוב מיליארד אירו לפרויקטי ביטחון מתקדמים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930455365,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גרמניה / עסקאות ביטחון במיליארדי דולרים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930455365,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שינוי נטו לעובדים ב-2027 / מחשבון שינויי מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930455365,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר / תחקיר חריגה 20 מיליארד ביטחון + מאבק תקציב 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930608623,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / רכישת Hugging Face 13 מיליארד דולר / בחינה אנטי-טראסט אירופית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930850100,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה'ב / הגבלות על AI סיני לקבלני ביטחון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930850100,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חיל הנחתים האמריקאי / חוזי תחמושת רחפנת שוהה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797930850100,
   "sentLive": false,
   "candidate": true
  }
