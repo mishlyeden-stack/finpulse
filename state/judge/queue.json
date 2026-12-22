@@ -1,5 +1,49 @@
 [
  {
+  "id": "b7afdc843fa722b6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NexPoint Capital, Inc. (0001588272) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1588272/000119312526506722/0001193125-26-506722-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001193125-26-506722 <b>Size:</b> 280 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-22T19:58:48.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "3afd1000e0b9c9b9",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "היורו מציג: הצניחה החדה ביותר בעשור - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XanZUQTBZS3k5Y3pEekxuNGt4THZReXdoS0ZjX1cyeXJDclc3SGUxVkczVzVMYnZwakdrRnkzcmU5REg5RWN4X2w5akVDXzZfcHJ6UVVUamlYZ2JYZFFJc0wtZ243bGtN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XanZUQTBZS3k5Y3pEekxuNGt4THZReXdoS0ZjX1cyeXJDclc3SGUxVkczVzVMYnZwakdrRnkzcmU5REg5RWN4X2w5akVDXzZfcHJ6UVVUamlYZ2JYZFFJc0wtZ243bGtN?oc=5\" target=\"_blank\">היורו מציג: הצניחה החדה ביותר בעשור</a>&nbsp;&nbsp;<font color=\"#6f",
+  "date": "2026-12-22T19:41:00.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "981ed8e6dba14c98",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Silver Point Private Credit Fund (0002033382) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2033382/000119312526506704/0001193125-26-506704-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001193125-26-506704 <b>Size:</b> 131 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events",
+  "date": "2026-12-22T19:38:41.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "23a0deec2fee4c79",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "סוכנות דירוג האשראי S&P הורידה את דירוג האשראי של אנבידיה - בעולם - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDBfNXFITW9zY3VrQkd1Qjdtc2MtaHYwbWVIUWN5eFVRRUFlN3owN0NBbGNrck5oREZRdVh4aTFhTk04a1d5b21BY1Y2N1AxdVZyQ0FfRzJsSzBkRDhHclFjUTNyWHA0eTQ4ZXMxM2JUY2hncG1TaWlHbDkzQzJob0ZDbnBvRFRHYm5pUklod1F4ejRGZ2FrU1dramNjbC1RT2k5YkJmZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDBfNXFITW9zY3VrQkd1Qjdtc2MtaHYwbWVIUWN5eFVRRUFlN3owN0NBbGNrck5oREZRdVh4aTFhTk04a1d5b21BY1Y2N1AxdVZyQ0FfRzJsSzBkRDhHclFjUTNyWHA0eTQ4ZXMxM2JUY2hncG1TaWlHbDkzQzJob0ZDbnBvRFRHYm5pUklod1F4ejRGZ2FrU1dramNjbC1RT2k5YkJmZw?oc=",
+  "date": "2026-12-22T19:36:00.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
   "id": "70448c3a409261a3",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +53,39 @@
   "date": "2026-12-22T19:31:53.000Z",
   "fetched": "2026-12-22T19:33:15.540Z",
   "fromCloud": "2026-12-22T1933.json"
+ },
+ {
+  "id": "eb4201898e84ce7d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Quantum sensor firm Rydberg is Infleqtion’s first acquisition - BizWest",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjMzaG84MWJJb1RVTEdjVXVsTHlxaDZkNmczbERvUW5qeEF0U2dyWG5rZThKYkp0THhYRXpWb1pueEZjSDd1VWdyVnZVTzNPNnFlSDAxTm92ek5wcGg0X3ZrRmwyUDdzazZiOWhqNURKcEZhMVJuUmppUGRfZGZ1X1o3cS1qaTBQeGtGOFF3dHo3dzZST3E0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjMzaG84MWJJb1RVTEdjVXVsTHlxaDZkNmczbERvUW5qeEF0U2dyWG5rZThKYkp0THhYRXpWb1pueEZjSDd1VWdyVnZVTzNPNnFlSDAxTm92ek5wcGg0X3ZrRmwyUDdzazZiOWhqNURKcEZhMVJuUmppUGRfZGZ1X1o3cS1qaTBQeGtGOFF3dHo3dzZST3E0?oc=5\" target=\"_blank\">Qua",
+  "date": "2026-12-22T19:30:10.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "7d5bd17343f40105",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Samba hires Arthur Stein as CFO to help scale media intelligence globally - USA Today",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcS16NkotYmRnYm8zWWRxSDFMUHRCbUZscTduNk9xeER3ai03c2MtSzN4MWRERjZQVE0yMzRBT2FYbWREMDN0Z1dBS2Z6bTF2ak1ZS1ZvdnlxSWlKLUc5cllVZGlYanpsSHZyTTRsNnNCN0N4MmtlTUJBblNtX1IyV3VMZC1uWWVkOVl1SE5NRnlwNVhGejVTY3VIOTBOSjZrcUFIVzNzWVRDZDNhdTV6MEZnMHdoQVoyVndLdnJqNHd5ejg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcS16NkotYmRnYm8zWWRxSDFMUHRCbUZscTduNk9xeER3ai03c2MtSzN4MWRERjZQVE0yMzRBT2FYbWREMDN0Z1dBS2Z6bTF2ak1ZS1ZvdnlxSWlKLUc5cllVZGlYanpsSHZyTTRsNnNCN0N4MmtlTUJBblNtX1IyV3VMZC1uWWVkOVl1SE5NRnlwNVhGejVTY3VIOTBOSjZrcUFIVzNzWVRDZD",
+  "date": "2026-12-22T19:29:02.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "9ac284142bd5a51a",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "נתיב בן-אור - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWRLdHM1R3JtNWZVWEQ1ZHhqOFg3RFJicEdxbE1Qc0RIZjFmR1d6YVNWTFpqTDVGbDgxRThzeXdLeWVmeExlLU9IZXNBMDh0a093cThSU1l5NDMwV3RtcXdFSXFVMVhTU3FRTDdEU18zZ1ZlN3JHYlo0XzNtWXVsYkpXUEIzd3JqaG1BeTlMdFJhRTA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWRLdHM1R3JtNWZVWEQ1ZHhqOFg3RFJicEdxbE1Qc0RIZjFmR1d6YVNWTFpqTDVGbDgxRThzeXdLeWVmeExlLU9IZXNBMDh0a093cThSU1l5NDMwV3RtcXdFSXFVMVhTU3FRTDdEU18zZ1ZlN3JHYlo0XzNtWXVsYkpXUEIzd3JqaG1BeTlMdFJhRTA?oc=5\" target=\"_blank\">נתיב בן-",
+  "date": "2026-12-22T19:27:32.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
  },
  {
   "id": "e076b6a71fda19e7",
@@ -187,6 +264,39 @@
   "fromCloud": "2026-12-22T1903.json"
  },
  {
+  "id": "700fa2fe97213fa6",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טרייד דסק במבחן: בבנק אוף אמריקה צופים דאונסייד של 29% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fLVBacHBIbVNGMkZWN2JFd3F4UXZfVzVXejByNlBZQURQNlJvWmlsWVpZSGtudy1qU3hINThELU5pVGl0bmIzbUpiY0poOXNheXI4ajJ4R2UyOGR3RkxlS0VNS0gtcWxwR1lEbTByT2I?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1fLVBacHBIbVNGMkZWN2JFd3F4UXZfVzVXejByNlBZQURQNlJvWmlsWVpZSGtudy1qU3hINThELU5pVGl0bmIzbUpiY0poOXNheXI4ajJ4R2UyOGR3RkxlS0VNS0gtcWxwR1lEbTByT2I?oc=5\" target=\"_blank\">טרייד דסק במבחן: בבנק אוף אמריקה צופים דאונסייד של 29%</",
+  "date": "2026-12-22T18:47:00.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "6443c82a1986aad8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SUMA Acquisition Corporation Market Cap – NASDAQ:SUMA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MZmlTSjE0UUt3dTRfY1ozQzJ4N3JMOGZJb3hKRmpBekFHQ1M3VUk5cTlvc0VhZFRxRTFkRVh4elJpQS1lREFjVGw1R2pqS3RBVEpfbkxVall5OGdKSnJoN2Q4S1IwaHpkdzQwNnA4WWRqNURKdTRkcENB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9MZmlTSjE0UUt3dTRfY1ozQzJ4N3JMOGZJb3hKRmpBekFHQ1M3VUk5cTlvc0VhZFRxRTFkRVh4elJpQS1lREFjVGw1R2pqS3RBVEpfbkxVall5OGdKSnJoN2Q4S1IwaHpkdzQwNnA4WWRqNURKdTRkcENB?oc=5\" target=\"_blank\">SUMA Acquisition Corporation Market Cap – N",
+  "date": "2026-12-22T18:46:30.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
+  "id": "40f66fd409776602",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000243/0001331451-26-000243-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001331451-26-000243 <b>Size:</b> 200 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+  "date": "2026-12-22T18:41:04.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
   "id": "a0e89ce893d00667",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -251,6 +361,17 @@
   "date": "2026-12-22T18:34:46.000Z",
   "fetched": "2026-12-22T19:03:16.647Z",
   "fromCloud": "2026-12-22T1903.json"
+ },
+ {
+  "id": "8cff8d9cec67989f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Alchemy Investments Acquisition Corp 1 Market Cap – OTC:ALCYF - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VTmVZTTQ0YW9WOEVBeF9wdVVaRE1pNEk5R1ZDNE1nZlp4X3liRXF3UHNBQU5SY1lwM1RPNWtXeHdEbmY2VHVScDZ0dlZXd3NrdzdGT0FWM2FBY2tQakhkODdNMkFjVGtRN05MLTVzZy0wdGgtUl8w?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5VTmVZTTQ0YW9WOEVBeF9wdVVaRE1pNEk5R1ZDNE1nZlp4X3liRXF3UHNBQU5SY1lwM1RPNWtXeHdEbmY2VHVScDZ0dlZXd3NrdzdGT0FWM2FBY2tQakhkODdNMkFjVGtRN05MLTVzZy0wdGgtUl8w?oc=5\" target=\"_blank\">Alchemy Investments Acquisition Corp 1 Market C",
+  "date": "2026-12-22T18:31:37.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
  },
  {
   "id": "a5b50703a1db6f2f",
@@ -328,6 +449,17 @@
   "date": "2026-12-22T18:17:54.000Z",
   "fetched": "2026-12-22T19:03:16.647Z",
   "fromCloud": "2026-12-22T1903.json"
+ },
+ {
+  "id": "4f1a1071dda7ca7e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of LEDJR AI INC – OTC:LDJR - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0dZd185WHNJRWlQOEd5U0pWN2N6TUh1Uk0yMi0wempteE9wMml0Rm11RzJ0dk95UHFVT1JHZEp3bVVlQ09fQjViYU1LdkpQOFVTT3lNVGNfaHlIdmE5YjlGMnlCazQ2RkNtRDFNUTloZEFOS1RCd0lsNnphUUVwd2V0UEVqbnRa?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0dZd185WHNJRWlQOEd5U0pWN2N6TUh1Uk0yMi0wempteE9wMml0Rm11RzJ0dk95UHFVT1JHZEp3bVVlQ09fQjViYU1LdkpQOFVTT3lNVGNfaHlIdmE5YjlGMnlCazQ2RkNtRDFNUTloZEFOS1RCd0lsNnphUUVwd2V0UEVqbnRa?oc=5\" target=\"_blank\">Free cash flow of LEDJR",
+  "date": "2026-12-22T18:14:06.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
  },
  {
   "id": "9932dbe696e91a60",
@@ -1780,6 +1912,17 @@
   "fromCloud": "2026-12-22T1903.json"
  },
  {
+  "id": "75878b1e365a3145",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "WPP Taps Dentsu Vet Priday As CFO 12/22/2026 - MediaPost",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3dNanNMSTFWRlZncm05ZEcxM1lBZllSdkNNUE5wV1VqaXl5d2dVSHpDM0hmTG5nMEk4bG5uRXcyVlp6cEp2aGl6ZG0wbUM3aHlPTl9BU01mUmEtVGJZTVJQRzdybWRpbHNBMkVsR3BFT3hJNmp0QlRkUUVWaU04dFJTZGk2a2xtaXNNdXRSM3QtLWdFSHNUVW9nQnFXY2tXQkZ4SFRGXzRMVFU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3dNanNMSTFWRlZncm05ZEcxM1lBZllSdkNNUE5wV1VqaXl5d2dVSHpDM0hmTG5nMEk4bG5uRXcyVlp6cEp2aGl6ZG0wbUM3aHlPTl9BU01mUmEtVGJZTVJQRzdybWRpbHNBMkVsR3BFT3hJNmp0QlRkUUVWaU04dFJTZGk2a2xtaXNNdXRSM3QtLWdFSHNUVW9nQnFXY2tXQkZ4SFRGXzRMVF",
+  "date": "2026-12-22T14:55:50.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
+ },
+ {
   "id": "87c7eff0e5693341",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2372,6 +2515,17 @@
   "date": "2026-12-22T10:44:00.000Z",
   "fetched": "2026-12-22T17:03:14.868Z",
   "fromCloud": "2026-12-22T1703.json"
+ },
+ {
+  "id": "dab6cb3416739815",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בעל הבית השתגע? מעל חצי מיליארד שקל בארבע עונות תחת עופר ינאי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JWXhkS0pUbERKS0dnN0Y2R0JieWxCWFFvTFV3VGJsRVRpVjZwOXp6SjNFeDZTelhSQnk4TF8tZVVGdkRQZE1SQ1J3R2JxdmNPbkpkN2xBUUtsVXI3MXVrekF3dFB3Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JWXhkS0pUbERKS0dnN0Y2R0JieWxCWFFvTFV3VGJsRVRpVjZwOXp6SjNFeDZTelhSQnk4TF8tZVVGdkRQZE1SQ1J3R2JxdmNPbkpkN2xBUUtsVXI3MXVrekF3dFB3Zw?oc=5\" target=\"_blank\">בעל הבית השתגע? מעל חצי מיליארד שקל בארבע עונות תחת עופר ינאי</a>&nbs",
+  "date": "2026-12-22T09:36:00.000Z",
+  "fetched": "2026-12-22T20:03:15.812Z",
+  "fromCloud": "2026-12-22T2003.json"
  },
  {
   "id": "2f9f5f429d16a057",
