@@ -1,40 +1,5 @@
 [
  {
-  "key": "אלביט / חוזי תקשורת טקטית 150 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796727232495,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / גירעון 3.3% + הכנסות מסים +10% / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796729845252,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "LG Energy Solution / מתקפת סייבר / עצירת ייצור / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796729845253,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AV / אינטגרטורים 2026 / שירותים מנוהלים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796729845253,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בורסה ת״א / עליות חדות + ממשלה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796729845253,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוצר ורשות מסים / גזירות 30 מיליארד שקל / דצמבר 2026",
   "level": "red",
   "first": 1796733502321,
@@ -3363,6 +3328,13 @@
   "key": "בנק ישראל / תוכנית אסטרטגית לממשלה / העלאות מסים ורפורמות / דצמבר 2026",
   "level": "yellow",
   "first": 1797935808116,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / תוכנית כלכלית מקיפה / העלאת מסים 30 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797939471517,
   "sentLive": false,
   "candidate": true
  }
