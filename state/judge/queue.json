@@ -1,5 +1,115 @@
 [
  {
+  "id": "7fb0fc0d71cc4415",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Millrose Properties, Inc. (0002017206) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/0001193125-26-506922-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001193125-26-506922 <b>Size:</b> 188 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-22T21:32:05.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "0318a65c1b10b3c0",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Quetta Acquisition Corp (0001978528) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226057897/0001493152-26-057897-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001493152-26-057897 <b>Size:</b> 251 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-22T21:30:34.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "223e81297100c35f",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PDS Biotechnology Corp (0001472091) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126049248/0001140361-26-049248-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001140361-26-049248 <b>Size:</b> 163 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-22T21:30:24.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "e56d0737529c130b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Antlerless deer permits fund habitat acquisition and management - Bar Harbor Story | Carrie Jones | Substack",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zNlNLZVFqeGZYN1pWTW9Nc1IwZ3B0eE5oRWtmUERrNEVZLTVieVVUUi1IUzFiaHlpS3RGYnJBa3RtTVhEQ205NExrak1ULW5id3FTR0tMTjA4dFhnRUlTQ2VoTnNsZks1dVByakdONHVCTjZ6akFMbEF5UnRydlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE8zNlNLZVFqeGZYN1pWTW9Nc1IwZ3B0eE5oRWtmUERrNEVZLTVieVVUUi1IUzFiaHlpS3RGYnJBa3RtTVhEQ205NExrak1ULW5id3FTR0tMTjA4dFhnRUlTQ2VoTnNsZks1dVByakdONHVCTjZ6akFMbEF5UnRydlE?oc=5\" target=\"_blank\">Antlerless deer permits fund habitat",
+  "date": "2026-12-22T21:29:57.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "a613ae480fc9425e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - American Water Works Company, Inc. (0001410636) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1410636/000141063626000179/0001410636-26-000179-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001410636-26-000179 <b>Size:</b> 554 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-22T21:29:26.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "a7a3c3ebea8d10b5",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Amplify Energy Corp. (0001533924) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926140115/0001104659-26-140115-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001104659-26-140115 <b>Size:</b> 190 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-22T21:28:23.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "93c68f8910666d28",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - UFP TECHNOLOGIES INC (0000914156) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/914156/000162828026080918/0001628280-26-080918-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001628280-26-080918 <b>Size:</b> 2 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 7.01: ",
+  "date": "2026-12-22T21:27:43.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "a685fd04e636c88f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Boost Run Appoints Kathryn Benesh and CFO Erik Guckel to Board - citybiz",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3BmZmlhY2w1Wk9rcXprRlZHRFR5R0JyV2wxcFkyYThFR2RxRHZYblhLS2VJcXNqUmhkOWJPeGJRc1V5X2FtcTd4Rnh5cTJUR2F6NTBrYzhnNkNSOThLWjhJdDdCM1pPWGRncVgzNWFFSE5yaVpZY20xbDZLSlBXcEN4NU1tYWZUcDAxNXN3R18wdEhMa2xNaXQxUVRYOUZNemRN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3BmZmlhY2w1Wk9rcXprRlZHRFR5R0JyV2wxcFkyYThFR2RxRHZYblhLS2VJcXNqUmhkOWJPeGJRc1V5X2FtcTd4Rnh5cTJUR2F6NTBrYzhnNkNSOThLWjhJdDdCM1pPWGRncVgzNWFFSE5yaVpZY20xbDZLSlBXcEN4NU1tYWZUcDAxNXN3R18wdEhMa2xNaXQxUVRYOUZNemRN?oc=5\" tar",
+  "date": "2026-12-22T21:26:02.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "0b04cf53b4477c31",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - First Eagle Credit Opportunities Fund (0001818416) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1818416/000093041326003693/0000930413-26-003693-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0000930413-26-003693 <b>Size:</b> 132 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-22T21:24:50.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
+  "id": "3e6323538589ad87",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Yale New Haven Health CFO resigns after DUI arrest - News-Times",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDFVcDZlMEk5ZkpJbkwxNXhWdDk4UWZOQWtKZk1tNnBybXRIY0xWRVktZUhzSE9seG92S3c4VHUyaXpId0FiVHRmVVRoaEdlVjloNGlLRVNfd1AyU3lDWmZDaWZrUUVrNm1NTE9WMXd5ZVc2alliQ0dwel95U1EtQWFNVTNnNllHaWMzbG5FcG84SXVMUUluc2tKdkg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDFVcDZlMEk5ZkpJbkwxNXhWdDk4UWZOQWtKZk1tNnBybXRIY0xWRVktZUhzSE9seG92S3c4VHUyaXpId0FiVHRmVVRoaEdlVjloNGlLRVNfd1AyU3lDWmZDaWZrUUVrNm1NTE9WMXd5ZVc2alliQ0dwel95U1EtQWFNVTNnNllHaWMzbG5FcG84SXVMUUluc2tKdkg?oc=5\" target=\"_bla",
+  "date": "2026-12-22T21:23:53.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
   "id": "fcc53535f217c6de",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -75,6 +185,17 @@
   "date": "2026-12-22T21:19:05.000Z",
   "fetched": "2026-12-22T21:24:29.215Z",
   "fromCloud": "2026-12-22T2124.json"
+ },
+ {
+  "id": "b51bdea789d2003c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ranger Energy Services, Inc. Files Form 8-K/A Amendment Describing Completed Acquisition and Financial Statements - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3EtNmM2M1JTMXV0QUxBcm92dExpTGxPZGh6NTQtUXRFR2hjTHdOMVp4S19TNFA3Q0NjUFdvQlJLbDBabTJZU2Z5NUgxNVl3cnZEYXQ1dy1HMFh2Vi14RXZLYWk1WHRBU2ZYQ3hYSHozUlNHX1ZILW1pekRzT2tCVmpuSEJIRjByZi13YjJLQzRsbm80MTRTcDFNN2ZnNElUMDVBMWJmNUpGODZmWVM1ZTJvT3RxNzcwalh0bA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3EtNmM2M1JTMXV0QUxBcm92dExpTGxPZGh6NTQtUXRFR2hjTHdOMVp4S19TNFA3Q0NjUFdvQlJLbDBabTJZU2Z5NUgxNVl3cnZEYXQ1dy1HMFh2Vi14RXZLYWk1WHRBU2ZYQ3hYSHozUlNHX1ZILW1pekRzT2tCVmpuSEJIRjByZi13YjJLQzRsbm80MTRTcDFNN2ZnNElUMDVBMWJmNUpGOD",
+  "date": "2026-12-22T21:19:00.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
  },
  {
   "id": "de64a2d485332e5d",
@@ -275,6 +396,17 @@
   "fromCloud": "2026-12-22T2103.json"
  },
  {
+  "id": "ce0a18b300b26fe9",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "צ'יינה סטייט קונסטרקשן - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc0dtYk1qT094NURnbjB3d0lndE4zRXBXakF0ekU5OUN5TXk3SElmU3hYaFl1bmhTUjZwbHBUazlXWHBJNDNITDhld0NScWk2aEp1cEJ4RDAtcmZaMW5ibzZkZU13YUxaelRqQkxPZmdmWFM0Wk1hcDIycDRGc1pKOXRsbldOQXEteUMtWXZnM1psMEJyZjY2VTRsUFBoN29LX0Rnamc5X1NURHVzRTh5U3hnY0FJdDNmUXNsN0s5UU9rZXpFbVlwdmpnN2Ffcng5N0VNYXcwLTM5SnZPWmNQTFBkQ1k?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc0dtYk1qT094NURnbjB3d0lndE4zRXBXakF0ekU5OUN5TXk3SElmU3hYaFl1bmhTUjZwbHBUazlXWHBJNDNITDhld0NScWk2aEp1cEJ4RDAtcmZaMW5ibzZkZU13YUxaelRqQkxPZmdmWFM0Wk1hcDIycDRGc1pKOXRsbldOQXEteUMtWXZnM1psMEJyZjY2VTRsUFBoN29LX0Rnamc5X1NURH",
+  "date": "2026-12-22T20:23:33.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
   "id": "c385483b57a0831b",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -284,6 +416,17 @@
   "date": "2026-12-22T20:23:20.000Z",
   "fetched": "2026-12-22T21:24:29.215Z",
   "fromCloud": "2026-12-22T2124.json"
+ },
+ {
+  "id": "d92c17b280bd35a5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of SKF Vertevo AB Class A – OMXSTO:SKFVER_A - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGg5R0lLdmZxQmRzdHJDOGRydlNSa1lldTdzS3h6dnd0cjZPOFpqVzNqOWw3TVp1aW0zQVRjQzRYSU5HT0JQVW9kV1c2UTN0WXBaTnU1RGtqY1JKdjFRTWhValdLYkNYbnJDbFhNem1xMUNNV0FEWGxrOFNrZUhpVEI2OFNkbmhuVWh6T2xsWHRWeHlGR2hQdm0zTElNaDE3elgtaEJ3SmFPOUp3Qml3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGg5R0lLdmZxQmRzdHJDOGRydlNSa1lldTdzS3h6dnd0cjZPOFpqVzNqOWw3TVp1aW0zQVRjQzRYSU5HT0JQVW9kV1c2UTN0WXBaTnU1RGtqY1JKdjFRTWhValdLYkNYbnJDbFhNem1xMUNNV0FEWGxrOFNrZUhpVEI2OFNkbmhuVWh6T2xsWHRWeHlGR2hQdm0zTElNaDE3elgtaEJ3SmFPOU",
+  "date": "2026-12-22T20:14:06.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
  },
  {
   "id": "d3809921510c0408",
@@ -306,6 +449,17 @@
   "date": "2026-12-22T20:08:19.000Z",
   "fetched": "2026-12-22T21:24:29.215Z",
   "fromCloud": "2026-12-22T2124.json"
+ },
+ {
+  "id": "4114f23f1cd9f114",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "LightWave Acquisition Corp. Postpones Annual Meeting to December 23 - The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQWpOY0RBOGFFZ0l2RjRRak1fU2t0d2RHZ1Z5MXhkZll3bWRrWkVTaV9qVUR4MUpUaWRUWGtsYThRa3NaejlWWm9ySmJOaUpKLXdGNklzZnVDTkMyRTYxdy15ZDNMVF9DSGl6Umt0MkdtS29NUUFDUXZGNDVlYmNrN2hOYXppSXZObFpCeTI0TmdTQTV3OEFWSVF6RG1PWWIzdmJHcTdMTGNVVjh1QUs4Q21aSGRCMGoydWNxZkx4cDVSdktxeklWeGlfWnNpRkVvRXhUUlhEVU5MRXNHWDRfSQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQWpOY0RBOGFFZ0l2RjRRak1fU2t0d2RHZ1Z5MXhkZll3bWRrWkVTaV9qVUR4MUpUaWRUWGtsYThRa3NaejlWWm9ySmJOaUpKLXdGNklzZnVDTkMyRTYxdy15ZDNMVF9DSGl6Umt0MkdtS29NUUFDUXZGNDVlYmNrN2hOYXppSXZObFpCeTI0TmdTQTV3OEFWSVF6RG1PWWIzdmJHcTdMTGNVVj",
+  "date": "2026-12-22T20:08:06.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
  },
  {
   "id": "57cab4d51ef3fe18",
@@ -352,6 +506,17 @@
   "fromCloud": "2026-12-22T2103.json"
  },
  {
+  "id": "0de54bd458c43536",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Office Properties Income Trust – FWB:KC5 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ01yMGJScmRtcXdXZUhod1F3bmtMZ1lqSzBnWHRKdnpHNDlQLXg5WU1KS0t6TEpSSXVYM0VPRWhIMjc5NGRFVHVpaWNFNFhTcHlldXoyWUE5d1dQVkRXR0JhT24wN0VwSW94TFM4cUpyRHE0QVlDSzBvWXZodll6XzgzWnI2cThpZmdkOFlVY0V4WUZvU25qOEVDa1J0ZkFDOV9vUw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ01yMGJScmRtcXdXZUhod1F3bmtMZ1lqSzBnWHRKdnpHNDlQLXg5WU1KS0t6TEpSSXVYM0VPRWhIMjc5NGRFVHVpaWNFNFhTcHlldXoyWUE5d1dQVkRXR0JhT24wN0VwSW94TFM4cUpyRHE0QVlDSzBvWXZodll6XzgzWnI2cThpZmdkOFlVY0V4WUZvU25qOEVDa1J0ZkFDOV9vUw?oc=5\" t",
+  "date": "2026-12-22T20:01:03.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
   "id": "b7afdc843fa722b6",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -383,6 +548,17 @@
   "date": "2026-12-22T19:52:22.000Z",
   "fetched": "2026-12-22T21:24:29.215Z",
   "fromCloud": "2026-12-22T2124.json"
+ },
+ {
+  "id": "25c7c4437bfec1c1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "התייקרות החשמל בינואר: כמה תוסיף לחשבון שלכם, ומה קרה לו מאז 2015; מחשבון - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TT1FEUl9kV3hqcUs3ZThMUDZlVmxlV0VfQTFCQTgyRUpzVHlnSTB0bmFYbWtPaFdqNTI5VmM3aWNib19YVDJCbEpQeXcwaTlGRkNLM2pITEhSLXdqR0pRTjRoTExpdGp1RjVfc1k0WWNxR0VFd1k5S29B?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1TT1FEUl9kV3hqcUs3ZThMUDZlVmxlV0VfQTFCQTgyRUpzVHlnSTB0bmFYbWtPaFdqNTI5VmM3aWNib19YVDJCbEpQeXcwaTlGRkNLM2pITEhSLXdqR0pRTjRoTExpdGp1RjVfc1k0WWNxR0VFd1k5S29B?oc=5\" target=\"_blank\">התייקרות החשמל בינואר: כמה תוסיף לחשבון שלכ",
+  "date": "2026-12-22T19:51:00.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
  },
  {
   "id": "1fde3421a58210be",
@@ -3023,6 +3199,17 @@
   "fromCloud": "2026-12-22T1533.json"
  },
  {
+  "id": "77e451160206daf2",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "חדשות 04 - העלאות מסים, תשלום על נסיעות וקיצוץ בהטבות: התוכנית הדרמטית של בנק ישראל - חדשות 04",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZVzB4WlpkcVd5TkYwYXZnT2w0N19IdHA2eHhGS2puMFI5Z3hVZU1zRzdfY29FaHZscG11MTB1VE8wX3BpTkFaRlJn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZVzB4WlpkcVd5TkYwYXZnT2w0N19IdHA2eHhGS2puMFI5Z3hVZU1zRzdfY29FaHZscG11MTB1VE8wX3BpTkFaRlJn?oc=5\" target=\"_blank\">חדשות 04 - העלאות מסים, תשלום על נסיעות וקיצוץ בהטבות: התוכנית הדרמטית של בנק ישראל</a>&nbsp;&nbsp;<font co",
+  "date": "2026-12-22T12:15:12.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
   "id": "7c048207a6422c03",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -3177,6 +3364,17 @@
   "fromCloud": "2026-12-22T2103.json"
  },
  {
+  "id": "df8fdba67309eb03",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כמה יעלה לשו\"ב אנרגיה להחכיר מהמדינה שטח בגודל של 13 מגרשי כדורגל? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42bzdnUmhjM0RyY25yNkUzRXgwT3JXYW9ESkhRZGR4VFE5ckt2Tk1nYjhSWEpMMU53Z0poX0ZjMHpJcnhzQmVTMEVuRHZadXh5U1VoV3REajVoNTB2eFBOd0lmbC1CSHM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42bzdnUmhjM0RyY25yNkUzRXgwT3JXYW9ESkhRZGR4VFE5ckt2Tk1nYjhSWEpMMU53Z0poX0ZjMHpJcnhzQmVTMEVuRHZadXh5U1VoV3REajVoNTB2eFBOd0lmbC1CSHM?oc=5\" target=\"_blank\">כמה יעלה לשו\"ב אנרגיה להחכיר מהמדינה שטח בגודל של 13 מגרשי כדורגל?</",
+  "date": "2026-12-22T10:02:00.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
+ },
+ {
   "id": "dc71cbe9894d0dfe",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -3285,6 +3483,17 @@
   "date": "2026-12-22T08:09:00.000Z",
   "fetched": "2026-12-22T19:03:16.647Z",
   "fromCloud": "2026-12-22T1903.json"
+ },
+ {
+  "id": "d581d4d3e55f61f0",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אנתרופיק צופה מודלים שמשפרים את עצמם כבר באמצע 2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5SUhZM0I0S0lSX1hoemhJNmttQXdQNVp6YnJuUzRYdENfZ3VaWEE4RTQzTEZGYmVfa01ReFB5ZkJpbHBDTWxXeFNNS2pPYXlvNlJVMjhkZzhUMElHTnpMRld3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5SUhZM0I0S0lSX1hoemhJNmttQXdQNVp6YnJuUzRYdENfZ3VaWEE4RTQzTEZGYmVfa01ReFB5ZkJpbHBDTWxXeFNNS2pPYXlvNlJVMjhkZzhUMElHTnpMRld3?oc=5\" target=\"_blank\">אנתרופיק צופה מודלים שמשפרים את עצמם כבר באמצע 2027</a>&nbsp;&nbsp;<font co",
+  "date": "2026-12-22T08:06:00.000Z",
+  "fetched": "2026-12-22T21:33:14.916Z",
+  "fromCloud": "2026-12-22T2133.json"
  },
  {
   "id": "395326a1f5ba858b",
