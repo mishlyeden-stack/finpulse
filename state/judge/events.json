@@ -3365,5 +3365,26 @@
   "first": 1797930850100,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / גל סייבר עולמי + אזהרת מערך סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797932259517,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI agents / פריסה ב-10 דקות / כלי מודיעיניים לכולם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797932259517,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Valar Atomics / כור גרעיני מאושר לתפעול / מספק חשמל לאנבידיה AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797932259517,
+  "sentLive": false,
+  "candidate": true
  }
 ]
