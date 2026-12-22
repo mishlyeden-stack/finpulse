@@ -1,19 +1,5 @@
 [
  {
-  "key": "תעשיית הנשק העולמית / הכנסות שיא 766 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796717172540,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "יוון / מתקפת סייבר / פורטל מס ממשלתי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796717172540,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "CFO Dive / בניית מחסנית פיננסית AI פנימית / דצמבר 2026",
   "level": "learn",
   "first": 1796724429316,
@@ -3307,6 +3293,13 @@
   "key": "אינטל / מכירות שבבי AI לסין 22 מיליארד דולר / אנבידיה מושהת / דצמבר 2026",
   "level": "yellow",
   "first": 1797924896475,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מלונות דן / אירוע אבטחת מידע / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797928626392,
   "sentLive": false,
   "candidate": true
  }
