@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 611,
+  "ok": 614,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 488
+  "blocked": 492
  },
  "en.globes.co.il": {
-  "ok": 107,
+  "ok": 108,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 236
+  "blocked": 248
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 608
+  "blocked": 612
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 257
+  "blocked": 260
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 312
+  "blocked": 315
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 133,
+  "ok": 134,
   "blocked": 1
  },
  "securityweek.com": {
@@ -148,8 +148,8 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 25,
-  "blocked": 27
+  "ok": 27,
+  "blocked": 28
  },
  "govconwire.com": {
   "ok": 0,
@@ -160,7 +160,7 @@
   "blocked": 1
  },
  "avnetwork.com": {
-  "ok": 25,
+  "ok": 26,
   "blocked": 0
  },
  "prnewswire.com": {
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 18
+  "blocked": 19
  },
  "newsquawk.com": {
   "ok": 1,
@@ -345,7 +345,7 @@
  },
  "gizmodo.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "gevernova.com": {
   "ok": 1,
@@ -616,7 +616,7 @@
   "blocked": 0
  },
  "thefastmode.com": {
-  "ok": 3,
+  "ok": 4,
   "blocked": 0
  },
  "bostonglobe.com": {
@@ -800,7 +800,7 @@
   "blocked": 0
  },
  "federalreserve.gov": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "kanisrael.co.il": {
@@ -1284,6 +1284,22 @@
   "blocked": 0
  },
  "msspalert.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "latintimes.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "thekatynews.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "hlc.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "accountingtoday.com": {
   "ok": 0,
   "blocked": 1
  }
