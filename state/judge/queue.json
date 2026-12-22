@@ -1,5 +1,148 @@
 [
  {
+  "id": "171115f2b41d4ee2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PERMA FIX ENVIRONMENTAL SERVICES INC (0000891532) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/0001493152-26-057823-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001493152-26-057823 <b>Size:</b> 221 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-22T17:30:28.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "7524f932c7893168",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "Macquarie to transfer control of Hull fiber company KCOM to lenders - report",
+  "link": "https://www.datacenterdynamics.com/en/news/macquarie-to-transfer-control-of-hull-fiber-company-kcom-to-lenders-report/",
+  "summary": "<p data-block-key=\"n77ah\">Macquarie has seen its efforts to sell the company fall short</p>",
+  "date": "2026-12-22T17:29:17.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "e08bbe8368c2a0bf",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "SpaceX calls for cancellation of BEAD amid claims the program has favored its Starlink service",
+  "link": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+  "summary": "<p data-block-key=\"yitki\">The company has hit back at senator's claims that BEAD has favored SpaceX</p>",
+  "date": "2026-12-22T17:28:10.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "213eaba33932b4f1",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "ש\"ס תוקפת את נגיד בנק ישראל: \"גזירות אכזריות שירסקו את מעמד הביניים\" - וואלה",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDdnV2cXhBOEhrNlVJR2w3MGlOOXRFUWsyMGt5MnRWUmZNTHpESGV1czV3UnFZN2I1b0JjazlYblBDWkEyZmZDdlEycC1uQVd5a3RXMURVWVVkQ28?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDdnV2cXhBOEhrNlVJR2w3MGlOOXRFUWsyMGt5MnRWUmZNTHpESGV1czV3UnFZN2I1b0JjazlYblBDWkEyZmZDdlEycC1uQVd5a3RXMURVWVVkQ28?oc=5\" target=\"_blank\">ש\"ס תוקפת את נגיד בנק ישראל: \"גזירות אכזריות שירסקו את מעמד הביניים\"</a>&nbsp;&nbsp;",
+  "date": "2026-12-22T17:21:21.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "f153387dfb8ad9b9",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "פגישת איזנקוט-טראמפ: תקציב המדינה ייקבע ברובו במאר-א-לאגו - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MUTJRa3RWd3VEVlVjYThJUVMzbEdFa0pvSWZDdVJCWGxWX09wX09wekRidFVxUVdxNkVDbUtiVXA1dlBnVHV2aFlMclJTZmJ1R1hMZFAyRllvMFAwRUktdVQ1UFRucGR0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MUTJRa3RWd3VEVlVjYThJUVMzbEdFa0pvSWZDdVJCWGxWX09wX09wekRidFVxUVdxNkVDbUtiVXA1dlBnVHV2aFlMclJTZmJ1R1hMZFAyRllvMFAwRUktdVQ1UFRucGR0?oc=5\" target=\"_blank\">פגישת איזנקוט-טראמפ: תקציב המדינה ייקבע ברובו במאר-א-לאגו</a>&nbsp;",
+  "date": "2026-12-22T17:17:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "2ae9ef3ff64aa660",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "AMC's Leawood & Lionsgate Win Rights To Gerard Butler's 'Empire City' - Deadline",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNclNKNFhEbG51VTJDQUdoWjVITEU1Zy04S0xQU0dhS0dWRGlmZFdTTllZRm9aOVR6YklraWlmalFDUDRiZkJDdkNSOWxhUkNEbjdKNHdiSHlza05aOUxwVVBYR19GTzhINTB6dl9Zd2h2U0ZsZFZLSmNUN25kM3kxVWJyQlMzVXhGeHpPX3pqbmxjdDQ5eV9IZFBnRVpOeDByZ1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNclNKNFhEbG51VTJDQUdoWjVITEU1Zy04S0xQU0dhS0dWRGlmZFdTTllZRm9aOVR6YklraWlmalFDUDRiZkJDdkNSOWxhUkNEbjdKNHdiSHlza05aOUxwVVBYR19GTzhINTB6dl9Zd2h2U0ZsZFZLSmNUN25kM3kxVWJyQlMzVXhGeHpPX3pqbmxjdDQ5eV9IZFBnRVpOeDByZ1E?oc=5\" targ",
+  "date": "2026-12-22T17:15:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "057414ae1788bcf1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel - Commercial Observer",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczE3SVJLNXRnYnZEZzZUdHZ5MkI1bTJObEUyMHFNdjVuRXVXX1VmYTdWVWdnWjRMQ3hGWThOY01ocFU4YURsQUJwYnJtWWZtWGdIcUNHYU9tTVlRNHhPQVl2LWdxRHBtR2phZ2xVNlNmUGpKaFpvNlJvRjJlUWNjelVfbVhveTVXYlBDdi1DWTl1Z2dqNkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNczE3SVJLNXRnYnZEZzZUdHZ5MkI1bTJObEUyMHFNdjVuRXVXX1VmYTdWVWdnWjRMQ3hGWThOY01ocFU4YURsQUJwYnJtWWZtWGdIcUNHYU9tTVlRNHhPQVl2LWdxRHBtR2phZ2xVNlNmUGpKaFpvNlJvRjJlUWNjelVfbVhveTVXYlBDdi1DWTl1Z2dqNkE?oc=5\" target=\"_blank\">Genc",
+  "date": "2026-12-22T17:14:55.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "68f598fb1b969a2f",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "קרפור בדרך לשליטה חדשה: קבוצת ספיר נכנסת להשקעה ברשת",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568631#utm_source=RSS",
+  "summary": "האחים אורן ואבינועם ספיר ישקיעו בשלב הראשון כ־75 מיליון שקל תמורת 9% ממניות הרשת, ובהמשך צפויים להגדיל את החזקותיהם ולהפוך לבעלי השליטה &#8226; המהלך צפוי ליצור קבוצה עם כ־260 סניפים ומחזור שנתי של כ־7 מיליארד שקל",
+  "date": "2026-12-22T17:14:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "d2ce63f6adb4ab69",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+  "link": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+  "summary": "<p data-block-key=\"aahnz\">The power plant is expected to total 150MW at full capacity</p>",
+  "date": "2026-12-22T17:13:58.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "16e7717a6519f974",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+  "link": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+  "summary": "<p data-block-key=\"ug446\">Could be announced as early as Thursday</p>",
+  "date": "2026-12-22T17:10:32.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "9611fce880489e86",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "ב-75 מיליון שקל: האחים ספיר רוכשים 9% ממניות קרפור - קמעונות וצרכנות - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZG5uWWIzSGxpLVl0NlB3N2xmZFlNeTRLYWY5YVAxWVY0b1U4SkJXdmd5Q3c4UVc3SHVKMzhwTlpJWHFYSkdxZGFNcXM0eEF0bTBIRWxGM19GVUpNNmhQZ2l4eDRMd1pVbGRGWERDTlFOX1VkdlFWSHdwXzVGMURkR3FQNm9vNmtTT2ZqaTJOZUFFdlpWY1lxUHJmN3p4Zk9mR2c0TQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZG5uWWIzSGxpLVl0NlB3N2xmZFlNeTRLYWY5YVAxWVY0b1U4SkJXdmd5Q3c4UVc3SHVKMzhwTlpJWHFYSkdxZGFNcXM0eEF0bTBIRWxGM19GVUpNNmhQZ2l4eDRMd1pVbGRGWERDTlFOX1VkdlFWSHdwXzVGMURkR3FQNm9vNmtTT2ZqaTJOZUFFdlpWY1lxUHJmN3p4Zk9mR2c0TQ?oc=5\" t",
+  "date": "2026-12-22T17:08:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "a6239329097f8de3",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "נגיד בנק ישראל מזהיר: המע\"מ יכול להגיע ל-25% - לדעת",
+  "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9BM01pbHo4NUJBYWJCRTVnWTUweS0tYXdkblhwTW9MZ0xQbW1temNKMTZtamFKaFlVaUIzWVlaczQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE9BM01pbHo4NUJBYWJCRTVnWTUweS0tYXdkblhwTW9MZ0xQbW1temNKMTZtamFKaFlVaUIzWVlaczQ?oc=5\" target=\"_blank\">נגיד בנק ישראל מזהיר: המע\"מ יכול להגיע ל-25%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">לדעת</font>",
+  "date": "2026-12-22T17:03:49.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "f28ec6a7d0920083",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - BIP Ventures Evergreen BDC (0001950572) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1950572/000119312526506466/0001193125-26-506466-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-22 <b>AccNo:</b> 0001193125-26-506466 <b>Size:</b> 210 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-22T17:03:09.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
   "id": "939b7cbdd10c7e4c",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -20,6 +163,17 @@
   "date": "2026-12-22T17:00:00.000Z",
   "fetched": "2026-12-22T17:03:14.868Z",
   "fromCloud": "2026-12-22T1703.json"
+ },
+ {
+  "id": "e746b329a9d8aa08",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "גלובס כינס את אנשי משאבי האנוש של החברות הגדולות במשק",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568626#utm_source=RSS",
+  "summary": "כ־200 מנהלי ומנהלות HR השתתפו בכנס \"אנשי האנשים\", שעסק בתפקידם בעיצוב האסטרטגיה הארגונית &#8226; וגם: שנקר השיקה תואר ראשון במערכות בינה מלאכותית, בבית ליסין חולקו מלגות לעובדים ולשחקנים מצטיינים, ומי יעצב את מדי המשלחות הישראליות לאולימפיאדת 2028? &#8226; אירועים ומינויים",
+  "date": "2026-12-22T17:00:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  },
  {
   "id": "f64c405e7a899c6f",
@@ -253,6 +407,17 @@
   "fromCloud": "2026-12-22T1703.json"
  },
  {
+  "id": "6d0e1edb2721b03a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סוכן ה-AI של מטא צובר תאוצה, אבל המחיר עלול להיות גבוה מהצפוי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOU3IxMXpudnZXVTVkdWpRYnZveW1rQlJxeGhTNEgyRUZUaDNyZzBXcVhoVk94NHoxTDFZR243UmoxdUhfcHJjUjFNTnB0anlrRDV2d0tXWDdXcVd6Rkw3alF5NzhGam5zUTZkbmRIV0c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBOU3IxMXpudnZXVTVkdWpRYnZveW1rQlJxeGhTNEgyRUZUaDNyZzBXcVhoVk94NHoxTDFZR243UmoxdUhfcHJjUjFNTnB0anlrRDV2d0tXWDdXcVd6Rkw3alF5NzhGam5zUTZkbmRIV0c?oc=5\" target=\"_blank\">סוכן ה-AI של מטא צובר תאוצה, אבל המחיר עלול להיות גבוה מ",
+  "date": "2026-12-22T16:30:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
   "id": "b46a9c0ea907edd7",
   "source": "DCD – Data Center Dynamics",
   "group": "industry",
@@ -262,6 +427,17 @@
   "date": "2026-12-22T16:28:24.000Z",
   "fetched": "2026-12-22T16:33:17.729Z",
   "fromCloud": "2026-12-22T1633.json"
+ },
+ {
+  "id": "9d566842b7fe03ea",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "PSC CEO Jim Carroll on Federal Acquisition Trends to Watch in 2027 - GovCIO Media & Research",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkxNTk5CZU9FQllKaFlyaDh4YTk5ekZNSnIyNFRZTFRqbjlUcDhOSkR2LW9UU0tDSjh4Z25SS09SeDREYm5PWS0wTExyRHk2R1ZtY1R6UVpxeWhIaDZXRjJhM2k4ejZ2YW1sMmhXd2Vxa3dtZ1pLQTYxM3ZVQmRHZk5LRWx4MlI1TUZBTUdjUEZpcFlBVFE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkxNTk5CZU9FQllKaFlyaDh4YTk5ekZNSnIyNFRZTFRqbjlUcDhOSkR2LW9UU0tDSjh4Z25SS09SeDREYm5PWS0wTExyRHk2R1ZtY1R6UVpxeWhIaDZXRjJhM2k4ejZ2YW1sMmhXd2Vxa3dtZ1pLQTYxM3ZVQmRHZk5LRWx4MlI1TUZBTUdjUEZpcFlBVFE?oc=5\" target=\"_blank\">PSC ",
+  "date": "2026-12-22T16:26:35.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  },
  {
   "id": "46e8e33d63277d2c",
@@ -374,6 +550,17 @@
   "fromCloud": "2026-12-22T1633.json"
  },
  {
+  "id": "33b4a468baca8a4b",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+  "link": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+  "summary": "Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast",
+  "date": "2026-12-22T16:07:23.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
   "id": "32c915ded236c1e1",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -416,6 +603,17 @@
   "date": "2026-12-22T16:05:00.000Z",
   "fetched": "2026-12-22T16:33:17.729Z",
   "fromCloud": "2026-12-22T1633.json"
+ },
+ {
+  "id": "62c2ed5de5f96621",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Connecty Inc. – TSE:688A - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWZCRGt4cHRxd3d3dU5QVTJmempkZXp4dVprVzJXd19sNGo3YWRPYTU5RWg1cEhUTHk5ZW9rRGwzV2U3ZmptMUVrWkhUQk42LVhvSTVLYUw3QzlWOGI2WVdMUjMtSDVhZFdjNGk5dTRyT2M0TFlTeFpDRndUUVFoWGxma3dlRVBh?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWZCRGt4cHRxd3d3dU5QVTJmempkZXp4dVprVzJXd19sNGo3YWRPYTU5RWg1cEhUTHk5ZW9rRGwzV2U3ZmptMUVrWkhUQk42LVhvSTVLYUw3QzlWOGI2WVdMUjMtSDVhZFdjNGk5dTRyT2M0TFlTeFpDRndUUVFoWGxma3dlRVBh?oc=5\" target=\"_blank\">Free cash flow of Conne",
+  "date": "2026-12-22T16:02:15.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  },
  {
   "id": "6774eb6f931fa0d0",
@@ -559,6 +757,17 @@
   "date": "2026-12-22T15:38:45.000Z",
   "fetched": "2026-12-22T15:58:06.743Z",
   "fromCloud": "2026-12-22T1558.json"
+ },
+ {
+  "id": "ebaffc099374810d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Connecty Inc. – TSE:688A - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVlOdk9SbUZnejJVQ3RvczhDc0ZONVpURGZXcTFiWHd4ak1rNFgyZTBvVWVkYndWVlhmeFJocm9YUy1PUDdYU2NzdkxsNnljOTVPTWQyY243N193RFVTdkJ1UklUSEJmWkZqd055ZzctM2pRNUVXanlUaTJ1Wk5WTVdrTnlSNFV6S1NKalU2ZlNTMFpqeFFZblNXUzJWZENCbFZQc2R3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxONVlOdk9SbUZnejJVQ3RvczhDc0ZONVpURGZXcTFiWHd4ak1rNFgyZTBvVWVkYndWVlhmeFJocm9YUy1PUDdYU2NzdkxsNnljOTVPTWQyY243N193RFVTdkJ1UklUSEJmWkZqd055ZzctM2pRNUVXanlUaTJ1Wk5WTVdrTnlSNFV6S1NKalU2ZlNTMFpqeFFZblNXUzJWZENCbFZQc2R3?oc=5\"",
+  "date": "2026-12-22T15:36:30.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  },
  {
   "id": "bec32879b6f5c1ea",
@@ -1120,6 +1329,17 @@
   "fromCloud": "2026-12-22T1558.json"
  },
  {
+  "id": "d5aea2a5fc9d2242",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "משרד המשפטים מתריע מפני ניסיונות הונאה בעקבות שורת אירועי סייבר בחברות במשק - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWDBJZFJwNERwSVc2UXFUSGNfZmZXX1FhVDVLWHg3TDhuM19LVWNnWGwxZW1CUV8wNDFHMXVYc0pva01oUlZvZi1GSy1IWDBsY0huck1vMDhKWmJKOWNfQjJ2YUtSajdR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWDBJZFJwNERwSVc2UXFUSGNfZmZXX1FhVDVLWHg3TDhuM19LVWNnWGwxZW1CUV8wNDFHMXVYc0pva01oUlZvZi1GSy1IWDBsY0huck1vMDhKWmJKOWNfQjJ2YUtSajdR?oc=5\" target=\"_blank\">משרד המשפטים מתריע מפני ניסיונות הונאה בעקבות שורת אירועי סייבר בחב",
+  "date": "2026-12-22T12:00:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
   "id": "c4d40614950db2c5",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1140,6 +1360,28 @@
   "date": "2026-12-22T11:00:00.000Z",
   "fetched": "2026-12-22T15:33:15.494Z",
   "fromCloud": "2026-12-22T1533.json"
+ },
+ {
+  "id": "149025fbfca3fb23",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "6K Inc. agrees to go public through merger with D. Boral Acquisition I Corp. - VoxelMatters",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZEVkl1R0I4c0pZRVVrQUdRM2phU0FneFQyMlF0R05aUE5LeWhtd0xQcDZSTTVybDQ4QVh0UExMSTFHaFBDeUpLTTI1Uk9MRkNMdzZLRVQ3eGJjRlRKbUltY1JCSXdrVHE0NFJUazUxOG1GOEJRZndvU3h3dk14YnZkTWpKN04zT0QtckhsZzJlcUFfSlZWN1QwV3BfNEpTMVlld29R0gGrAUFVX3lxTE9pdXc0a2MxaFNuMnE4cm5DZ2JwWkM4M1k0S25meEt4Z2h0cElyVzNoSElaUjF4VEFqcnE4MXRxeDBDZTRGY1hXWnlrTXVRU3pBTXZ5Umswcy16djhUUVNjSHFMbXV0b1ktbnNTTlpHNFB4RDZrOGVBcFk1WTRObmlYUWFQMTVXOF9iYXdLa3lzTXF3enZmdnVPVFNSYmQyaVE1R2JuNWdUZkJqTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZEVkl1R0I4c0pZRVVrQUdRM2phU0FneFQyMlF0R05aUE5LeWhtd0xQcDZSTTVybDQ4QVh0UExMSTFHaFBDeUpLTTI1Uk9MRkNMdzZLRVQ3eGJjRlRKbUltY1JCSXdrVHE0NFJUazUxOG1GOEJRZndvU3h3dk14YnZkTWpKN04zT0QtckhsZzJlcUFfSlZWN1QwV3BfNEpTMVlld29R0gGrAU",
+  "date": "2026-12-22T10:54:57.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
+ },
+ {
+  "id": "79bf3c519889f3cf",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בונים על הרכבת הקלה - 48 דירות בלי חניה בפרויקט חדש ברמת גן - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVUlhNEFWNGJWOHdBSHpWOVhuWkc2cU9acVJRMHY1UG5xYXBCVWFGU1cxSTNEWVFYRHJYQ00wT1BicHEyeGpJeG9lWno2M2Q1Qm5RQzBjN1k0NlVoak55X1cyMHBNMlo2ZUVTSEhn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVUlhNEFWNGJWOHdBSHpWOVhuWkc2cU9acVJRMHY1UG5xYXBCVWFGU1cxSTNEWVFYRHJYQ00wT1BicHEyeGpJeG9lWno2M2Q1Qm5RQzBjN1k0NlVoak55X1cyMHBNMlo2ZUVTSEhn?oc=5\" target=\"_blank\">בונים על הרכבת הקלה - 48 דירות בלי חניה בפרויקט חדש ברמת גן",
+  "date": "2026-12-22T10:52:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  },
  {
   "id": "f350e8171ed5dac9",
@@ -1217,5 +1459,16 @@
   "date": "2026-12-22T06:11:39.000Z",
   "fetched": "2026-12-22T15:58:06.743Z",
   "fromCloud": "2026-12-22T1558.json"
+ },
+ {
+  "id": "bcad19782c3bc25e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פרטי הזמנות של לקוחות מלונות דן נחשפו בפריצה לספק חיצוני - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPa055Nm9HMzRuejN2bHFWN3B1V1ZGQzEtekJoQm8yU3FWMmNMSFZxSU9acHJyV0EtUkQ0SlVqUHhLdGdqa19tZ2NlRHBUaWxseFhVUmZPZVNITkJCVXdVeDBqVnNSY01OMmZ4QjF1cUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBPa055Nm9HMzRuejN2bHFWN3B1V1ZGQzEtekJoQm8yU3FWMmNMSFZxSU9acHJyV0EtUkQ0SlVqUHhLdGdqa19tZ2NlRHBUaWxseFhVUmZPZVNITkJCVXdVeDBqVnNSY01OMmZ4QjF1cUQ?oc=5\" target=\"_blank\">פרטי הזמנות של לקוחות מלונות דן נחשפו בפריצה לספק חיצוני",
+  "date": "2026-12-22T05:50:00.000Z",
+  "fetched": "2026-12-22T17:33:32.919Z",
+  "fromCloud": "2026-12-22T1733.json"
  }
 ]
