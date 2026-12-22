@@ -1,68 +1,5 @@
 [
  {
-  "key": "אוצר ורשות מסים / גזירות 30 מיליארד שקל / דצמבר 2026",
-  "level": "red",
-  "first": 1796733502321,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "QIZ Security / סבב A 19 מיליון דולר / הצפנה ארגונית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796733502321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סייבר M&A / 31 עסקאות נובמבר 2026 / CrowdStrike + Palo Alto + IBM / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796733502321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / פריצה למערכת תשלומים של משרד החוץ SHIFTS / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796733502321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חיל האוויר האמריקאי / תוכנה לתמיכת החלטות ניהול קרב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796733502321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "איראן / שבתון לאומי לחיסכון בדלק / משבר אנרגיה חמור / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796733502321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוצר / ועדת מיסוי הכנסות / המלצות ביטול פטורים ורפורמת מדרגות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796736990008,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "HashiCorp / מתקפת סייבר על חשבונות בוט / גניבת סודות ואישורי חתימה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796736990008,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סייבר ישראלי / 5.1 מיליארד דולר גיוס + 5 יוניקורנים + 29 אקזיטים / סיכום 2026 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796736990008,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול הטבות / דצמבר 2026",
   "level": "yellow",
   "first": 1796740604705,
@@ -3335,6 +3272,34 @@
   "key": "בנק ישראל / תוכנית כלכלית מקיפה / העלאת מסים 30 מיליארד שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1797939471517,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "גלובס / אירוע אבטחת מידע / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797946624856,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כלכליסט טק / 10 גיוסים גדולים ביותר ישראל 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797946624857,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / תוכנית מסים מקיפה / מע\"מ 25% ומסים נוספים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797946624857,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר האמריקאי / תחזית רכש 600 הזדמנויות FY2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797946624857,
   "sentLive": false,
   "candidate": true
  }

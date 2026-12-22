@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 633,
+  "ok": 634,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 265
+  "blocked": 266
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -65,14 +65,14 @@
  },
  "datacenterdynamics.com": {
   "ok": 59,
-  "blocked": 134
+  "blocked": 135
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 196,
+  "ok": 197,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 34,
+  "ok": 35,
   "blocked": 2
  },
  "visionmonday.com": {
@@ -612,7 +612,7 @@
   "blocked": 0
  },
  "orangeslices.ai": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "thefastmode.com": {
