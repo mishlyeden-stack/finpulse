@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 254
+  "blocked": 255
  },
  "news.google.com": {
   "ok": 0,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 315
+  "blocked": 318
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 135,
+  "ok": 136,
   "blocked": 1
  },
  "securityweek.com": {
