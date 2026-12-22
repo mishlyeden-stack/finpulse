@@ -1,19 +1,5 @@
 [
  {
-  "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול הטבות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796740604705,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "TSMC / מחסור שבבים / ASML + Applied Materials / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796740604705,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / שכר הייטק / מקום שלישי בעולם / דצמבר 2026",
   "level": "yellow",
   "first": 1796740779678,
@@ -3300,6 +3286,13 @@
   "key": "משרד האוצר האמריקאי / תחזית רכש 600 הזדמנויות FY2027 / דצמבר 2026",
   "level": "yellow",
   "first": 1797946624857,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר / רפורמת מיסוי שותפויות / 3 מיליארד שקל הכנסה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797950269589,
   "sentLive": false,
   "candidate": true
  }
