@@ -1,33 +1,5 @@
 [
  {
-  "key": "CFO Dive / בניית מחסנית פיננסית AI פנימית / דצמבר 2026",
-  "level": "learn",
-  "first": 1796724429316,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מזרחי טפחות / גיוס 3.3 מיליארד שקל / הנפקה מוסדית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796724429317,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / ראשי אבטחת AI / אזהרה על סיכונים מואצים ב-2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796724429317,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CMG / גיוס 10.3 מיליון דולר / מפעלי תחמושת מודולריים / חוסר ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796724429317,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלביט / חוזי תקשורת טקטית 150 מיליון דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796727232495,
@@ -3384,6 +3356,13 @@
   "key": "Valar Atomics / כור גרעיני מאושר לתפעול / מספק חשמל לאנבידיה AI / דצמבר 2026",
   "level": "yellow",
   "first": 1797932259517,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / תוכנית אסטרטגית לממשלה / העלאות מסים ורפורמות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797935808116,
   "sentLive": false,
   "candidate": true
  }
