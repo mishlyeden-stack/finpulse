@@ -9822,3 +9822,7 @@ time,type,round,items_in_call,input_chars,flagged,noise,event_key,level,score,im
 2026-12-22 08:34,event,1,,,,,ישראל / שוק ההון / אי-ודאות פוליטית ומנהלי השקעות / דצמבר 2026,yellow,6,5,1,article_blocked,0,מנהלי השקעות שוברים את הראש על שוק ההון בצל האי-ודאות הפוליטית
 2026-12-22 08:34,event,1,,,,,Capital One / רכישת Cars.com תמורת 993 מיליון דולר / דצמבר 2026,yellow,5,3,0,below_display_floor,0,Capital One רוכשת את Cars.com ב-993 מיליון דולר
 2026-12-22 08:34,event,1,,,,,Deutsche Bank / מינוי CFO חדש + העברת פחות מ-100 עובדים + Amundi מגדילה החזקה / דצמבר 2026,yellow,5,3,0,below_display_floor,0,Deutsche Bank ממנה CFO חדש ו-Amundi מגדילה החזקה ל-3.11%
+2026-12-22 09:04,judge,1,8,14170,3,5,,,,,,,,
+2026-12-22 09:04,event,1,,,,,בזק / אופציות הנהלה 9.3 מיליון שקל / אישור בעלי מניות / דצמבר 2026,yellow,5,3,0,below_display_floor,0,בעלי מניות בזק אישרו אופציות ב-9.3 מיליון שקל ליו״ר ולמנכ״ל
+2026-12-22 09:04,event,1,,,,,US Anesthesia Partners / FTC מחייבת ביטול רכישות טקסס / דצמבר 2026,learn,7,2,0,below_display_floor,0,FTC מחייבת חברת הרדמה אמריקאית לפרק רכישות - אנטי-טראסט עוצר אסטרטגיית צמיחה
+2026-12-22 09:04,event,1,,,,,SpaceX / הערכת שווי + השקעה כתשתית AI / דצמבר 2026,yellow,5,3,0,below_display_floor,0,אפסייד 43% לספייסX: המשקיעים מתמחרים אותה כתשתית AI  לא כחברת חלל
