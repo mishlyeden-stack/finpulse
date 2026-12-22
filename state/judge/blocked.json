@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 614,
+  "ok": 624,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 492
+  "blocked": 494
  },
  "en.globes.co.il": {
   "ok": 108,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 566,
-  "blocked": 248
+  "blocked": 252
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 612
+  "blocked": 613
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,15 +33,15 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 260
+  "blocked": 261
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 81,
-  "blocked": 94
+  "ok": 83,
+  "blocked": 95
  },
  "ft.com": {
   "ok": 0,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 14
+  "blocked": 15
  },
  "ice.co.il": {
   "ok": 33,
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 193,
+  "ok": 194,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -132,11 +132,11 @@
   "blocked": 0
  },
  "cfo.com": {
-  "ok": 11,
+  "ok": 12,
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 58,
+  "ok": 59,
   "blocked": 1
  },
  "businesswire.com": {
@@ -197,7 +197,7 @@
  },
  "cfobrew.com": {
   "ok": 5,
-  "blocked": 6
+  "blocked": 7
  },
  "federalnewsnetwork.com": {
   "ok": 0,
@@ -320,7 +320,7 @@
   "blocked": 3
  },
  "kan.org.il": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 1
  },
  "benzinga.com": {
@@ -924,7 +924,7 @@
   "blocked": 0
  },
  "ynetnews.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "hearingreview.com": {
@@ -1300,6 +1300,10 @@
   "blocked": 1
  },
  "accountingtoday.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "ritzherald.com": {
   "ok": 0,
   "blocked": 1
  }

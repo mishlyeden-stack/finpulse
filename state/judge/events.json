@@ -1,110 +1,5 @@
 [
  {
-  "key": "נסטלה / מתקפת כופר 80 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704684185,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / רכש גומלין ביטחוני / שיא 6.5 מיליארד דולר 2025 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704684186,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ממשלה איזנקוט / סגירת 7 משרדים / חיסכון IT וכוח אדם / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704684186,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שקל / ממשלה יציבה עלולה להחלישו / מנגנון פרדוקסלי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704684186,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תומר בר + פומפאו / קרן VC טכנולוגיה ביטחונית ישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704684186,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Solidigm / ביטול מפעל שבבי זיכרון 45 מיליארד דולר / מגבלות ייצוא לסין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / יתרות מטח / ירידה 3 מיליארד דולר / נובמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / חקירת FBI נגד אליס הואנג / ריגול לסין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Team8 / סגירת פעילות פינטק + מיקוד בתשתיות תוכנה ו-AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רמ'י / נשארת מחוץ לשליטת האוצר / ממשלה 38 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מומחה / אזהרה על פגיעה אנושה בכלכלה הישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796704894899,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הצפנה / הצהרת מומחה על שבירת ההצפנה / השלכות על ענן ואבטחה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796705057023,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "NSA / הגבלת מחקר הצפנה AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796705267174,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "צה״ל / אגף התקשוב / AI בתפעול + הגנה על קצוות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796705267174,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Method Security / סבב B 140 מיליון דולר / שווי 1.4 מיליארד / מיקוד פיננסי וביטחוני / דצמבר 2026",
-  "level": "learn",
-  "first": 1796705267174,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רפאל / אלביט / תעשייה האווירית / הכנסות 20 מיליארד דולר / צמרת עולמית / דצמבר 2026",
   "level": "yellow",
   "first": 1796708222590,
@@ -3272,6 +3167,118 @@
   "key": "שרת תחבורה / ביטול חוק החניונים + דחיית כחול-לבן / דצמבר 2026",
   "level": "yellow",
   "first": 1797913021931,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / דיוני תקציב 2027 / גירעון 3.4% מול לחצים קואליציוניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318593,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד הביטחון / חריגה של 20 מיליארד שקל בתקציב / תחקיר אוצר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / גיוסים 20 מיליארד דולר 2026 / ריכוז בסבבי ענק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מכרז חיפוש גז נכשל / ריכוזיות + יבוא LNG / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / טריליון שקל בת״א + פוטנציאל ירידה 11% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / מניה -24% ב-2026 למרות הכנסות שיא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sam Altman / ביקור ישראל ינואר 2027 / OpenAI לקוחות ארגוניים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sela Cloud / רכישה באירופה / הרחבה בינלאומית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914318594,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Trane Technologies CFO / AI להחזר השקעה אמיתי / דצמבר 2026",
+  "level": "learn",
+  "first": 1797914661002,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסת ת״א / הצטננות שוק ההנפקות / ברידג'ווייז ביטול / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914661002,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שרת האוצר / בור תקציבי גדול + אזהרת עשור אבוד / דצמבר 2026",
+  "level": "red",
+  "first": 1797914926676,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "OpenAI / מלווים דורשים קיצור החזר הלוואות מ-5 ל-3 שנים / דצמבר 2026",
+  "level": "learn",
+  "first": 1797914926676,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר / תחזית צמיחה 6.3% ב-2027 / תלות באנבידיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914926676,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CFOs / סיום 2026 עם פחות אופטימיות מתחילתו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914926676,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הוט / מנכ״לית גרנות מתכננת גיוס משקיעים לרכישה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914926676,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק דיגיטלי חדש ישראל / ניר צוק / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797914926676,
   "sentLive": false,
   "candidate": true
  }
