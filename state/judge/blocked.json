@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 652,
+  "ok": 653,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 296
+  "blocked": 298
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 642
+  "blocked": 643
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 126,
+  "ok": 127,
   "blocked": 2
  },
  "themarker.com": {
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 20
+  "blocked": 21
  },
  "ice.co.il": {
   "ok": 34,
