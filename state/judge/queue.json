@@ -1,5 +1,16 @@
 [
  {
+  "id": "a427274ce44edcc8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "ImagineAR Closes Non-Brokered Private Placement Financing Amended Acquisition of s3iai Inc. - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOXRoNHAtcFNIX1RqVVcwMlJWTzk4aXZpX2RwNjU0VXc4amR5VmhPeFlVSHR3VEdESlVVRkNRejZyQ1JtU0k2S1Y4VXV5cXpZX3RYeldmcGp5eEpkZHBTQlJSWTNnUTRaVHhpMVBGeUpEMmpJOU0yR1RaQ3FVc08zWDgweHR5Y1BZSk82bzM4b2g4MXlxeGRHbFd5SVJlTTktUVBhOGdraGR6S2dEME03R195WnROQ2E5VnVJN0ZvaWZpQng3NkN0UGN5WmtLM3RwTkhTeWNoNmNlakdtMXJmb2wxNXc0QTFv?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOXRoNHAtcFNIX1RqVVcwMlJWTzk4aXZpX2RwNjU0VXc4amR5VmhPeFlVSHR3VEdESlVVRkNRejZyQ1JtU0k2S1Y4VXV5cXpZX3RYeldmcGp5eEpkZHBTQlJSWTNnUTRaVHhpMVBGeUpEMmpJOU0yR1RaQ3FVc08zWDgweHR5Y1BZSk82bzM4b2g4MXlxeGRHbFd5SVJlTTktUVBhOGdraGR6S2",
+  "date": "2026-12-23T22:31:00.000Z",
+  "fetched": "2026-12-23T23:03:15.787Z",
+  "fromCloud": "2026-12-23T2303.json"
+ },
+ {
   "id": "59b4076d31d80bee",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -240,6 +251,17 @@
   "date": "2026-12-23T22:00:00.000Z",
   "fetched": "2026-12-23T22:33:15.923Z",
   "fromCloud": "2026-12-23T2233.json"
+ },
+ {
+  "id": "62307f75c7a39d83",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Town of Jay finalizes acquisition of former fire station - Sun Community News",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmUwQm9MS3RmZFJqT3RzZE1URVozekEzNGtVMTB6VHlhWVIxaXhZUEQ0SHgxay15V1BQaDEwWkktX2luZGNtcEVCNG5DaVJjM1p2MHlUd2tMSldibUdmSk5ScF85MUFUTkVpZlZqSF9YVFM1VHZoOHJmdXZPTXZDNzZ3UU9GMTBOUnUtYkVfd3E1SjcwRktsajhMWTAzcGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmUwQm9MS3RmZFJqT3RzZE1URVozekEzNGtVMTB6VHlhWVIxaXhZUEQ0SHgxay15V1BQaDEwWkktX2luZGNtcEVCNG5DaVJjM1p2MHlUd2tMSldibUdmSk5ScF85MUFUTkVpZlZqSF9YVFM1VHZoOHJmdXZPTXZDNzZ3UU9GMTBOUnUtYkVfd3E1SjcwRktsajhMWTAzcGc?oc=5\" target=\"",
+  "date": "2026-12-23T22:00:00.000Z",
+  "fetched": "2026-12-23T23:03:15.787Z",
+  "fromCloud": "2026-12-23T2303.json"
  },
  {
   "id": "5f33af1b6022995a",
@@ -638,6 +660,17 @@
   "fromCloud": "2026-12-23T2203.json"
  },
  {
+  "id": "edb081eebb627960",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בין גל פיטורים לניסיון השתלטות: אי-ביי מאבדת את אמון האנליסטים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYQ3VEN1JBbUxSNm1NRWNhT2FZWU5yWnREWVk2RXVZTF9sbE5jYW5Fak43RmlkbUlaTXlEbEx3a1hFS2dWZ0JoWXIwNFh6bzEzZFc4bjc3ZXBfZjEzd3RHMDU5RVBDcWNxZ1lxTkV2dms?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBYQ3VEN1JBbUxSNm1NRWNhT2FZWU5yWnREWVk2RXVZTF9sbE5jYW5Fak43RmlkbUlaTXlEbEx3a1hFS2dWZ0JoWXIwNFh6bzEzZFc4bjc3ZXBfZjEzd3RHMDU5RVBDcWNxZ1lxTkV2dms?oc=5\" target=\"_blank\">בין גל פיטורים לניסיון השתלטות: אי-ביי מאבדת את אמון האנ",
+  "date": "2026-12-23T20:44:00.000Z",
+  "fetched": "2026-12-23T23:03:15.787Z",
+  "fromCloud": "2026-12-23T2303.json"
+ },
+ {
   "id": "79164884251038ee",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1032,6 +1065,17 @@
   "date": "2026-12-23T19:26:54.000Z",
   "fetched": "2026-12-23T19:33:40.727Z",
   "fromCloud": "2026-12-23T1933.json"
+ },
+ {
+  "id": "c4e51df3c6974dec",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of PXP ENERGY CORPORATION – OTC:PXPEF - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXJnUUZJVUtpV2VWVFI0NVduVEpGSFdZcnFvYlBoWXZBaGpUSFlXd0RiRE1SU3pCR1RPWkJpU2p6VFFyQ3dTZDJ3T1R6VHVmWmdFTFRscVdYcTk1Yk92TF9nWXF2ZXJIZVZUZlFlVS11YVExd3RLM2FPQi1xQkhFenJVYm9MbUMydXJsSnI1Z3hzUkZ5S2FnOFlORWdLNmRfWEhFYU9KTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXJnUUZJVUtpV2VWVFI0NVduVEpGSFdZcnFvYlBoWXZBaGpUSFlXd0RiRE1SU3pCR1RPWkJpU2p6VFFyQ3dTZDJ3T1R6VHVmWmdFTFRscVdYcTk1Yk92TF9nWXF2ZXJIZVZUZlFlVS11YVExd3RLM2FPQi1xQkhFenJVYm9MbUMydXJsSnI1Z3hzUkZ5S2FnOFlORWdLNmRfWEhFYU9KTQ?oc=",
+  "date": "2026-12-23T19:19:07.000Z",
+  "fetched": "2026-12-23T23:03:15.787Z",
+  "fromCloud": "2026-12-23T2303.json"
  },
  {
   "id": "473d7e408bfea429",
@@ -3226,6 +3270,17 @@
   "date": "2026-12-23T13:51:51.000Z",
   "fetched": "2026-12-23T14:33:17.883Z",
   "fromCloud": "2026-12-23T1433.json"
+ },
+ {
+  "id": "b5f55b2ebf4245c2",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RÖDL advises Youyi Group on acquisition of monta’s business operations - RÖDL",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnNHWTZsUjQ4ODVRMkxyUlh0dElPajhReEtzUzdUa0FITGZlNFJSV2tURVUwRnZPVXF4YXZ2LUN2WDh4eVJNb0FYbEt5VGRFaE52eW5hazQwRDRLaEZ0VUI0V1lTMmNtNVkwNWJCUXBuMHZjNVM1b0x1TF8yUGdCQjROZmNEYWx0RHljRGJOOGRYeHdWRG1VNUN2STM4X2NNanEzU1FUQTA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnNHWTZsUjQ4ODVRMkxyUlh0dElPajhReEtzUzdUa0FITGZlNFJSV2tURVUwRnZPVXF4YXZ2LUN2WDh4eVJNb0FYbEt5VGRFaE52eW5hazQwRDRLaEZ0VUI0V1lTMmNtNVkwNWJCUXBuMHZjNVM1b0x1TF8yUGdCQjROZmNEYWx0RHljRGJOOGRYeHdWRG1VNUN2STM4X2NNanEzU1FUQTA?oc",
+  "date": "2026-12-23T13:51:21.000Z",
+  "fetched": "2026-12-23T23:03:15.787Z",
+  "fromCloud": "2026-12-23T2303.json"
  },
  {
   "id": "c8e0897b739bb65b",
