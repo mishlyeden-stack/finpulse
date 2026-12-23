@@ -1,26 +1,5 @@
 [
  {
-  "key": "Munich Re / מתקפת סייבר על כמה חברות בקבוצה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796814479162,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ג'י סיטי / משבר נזילות + אג'ח תשואת זבל + נורסטאר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796814479162,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה'ב / קונגרס / דחיית הרחבת שיתוף פעולה ביטחוני עם ישראל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796814479162,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Nscale / ביטול רכישת Anyscale 1.65 מיליארד דולר / תמיכת אשראי Nvidia נתקעת / דצמבר 2026",
   "level": "learn",
   "first": 1796818150886,
@@ -3398,6 +3377,41 @@
   "key": "ביטחון / חלון שלוש שנים לאקזיטים דיפנס-טק / עליית תקציבים / דצמבר 2026",
   "level": "yellow",
   "first": 1798020439530,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Varonis / אישור רכישה על ידי Proofpoint 6.3 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798024145399,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תעשיית הקוונטום / עסקת אינטל 2.3 מיליארד דולר + גיוס 153 מיליון / 2026",
+  "level": "yellow",
+  "first": 1798024145399,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מרצדס-בנץ / מינוי CFO חדש Olaf Schick + רכישה חוזרת של מניות / דצמבר 2026",
+  "level": "learn",
+  "first": 1798024145399,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "זים / קונים מאתגרים רגולטור ישראלי נגד עסקה 4.2 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798024145399,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איגוד לשכות המסחר / רפורמת רווחים כלואים פוגעת בנדל״ן מניב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798024145400,
   "sentLive": false,
   "candidate": true
  }
