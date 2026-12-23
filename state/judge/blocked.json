@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 646,
+  "ok": 649,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 510
+  "blocked": 511
  },
  "en.globes.co.il": {
   "ok": 109,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 294
+  "blocked": 295
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 637
+  "blocked": 639
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,12 +28,12 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 121,
+  "ok": 124,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 272
+  "blocked": 273
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -60,7 +60,7 @@
   "blocked": 20
  },
  "ice.co.il": {
-  "ok": 33,
+  "ok": 34,
   "blocked": 16
  },
  "datacenterdynamics.com": {
