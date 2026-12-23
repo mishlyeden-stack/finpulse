@@ -1,19 +1,5 @@
 [
  {
-  "key": "אוצר / חובות ביטחוניים מחוץ לגירעון / 20 מיליארד שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796807152271,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Netskope / אזהרה סיכון הצפנה מואץ AI / ללא קוונטום / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796807152271,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "תעשייה האווירית / יו״ר בועז לוי / הנפקה + כלי נשק אוטונומיים / דצמבר 2026",
   "level": "yellow",
   "first": 1796810803779,
@@ -3363,6 +3349,55 @@
   "key": "איגוד ההיי-טק / החלטות ממשלה יקבעו עתיד ישראל הטכנולוגי / דצמבר 2026",
   "level": "yellow",
   "first": 1798012775368,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מניות שבבים ישראליות / ירידה 50% מיוני / האם בום ה-AI מאבד תאוצה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798016914058,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / השקעת AI 778 מיליון דולר עם תשתית מחשוב מחו״ל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798016914059,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Israel Defense / תחזית סייבר 2027 / מתקפות במהירות מכונה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798016914059,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / 5 חוקי AI ממלכתיים לעקוב אחריהם ב-2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798017109235,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Conference Board / אמון צרכנים ארה\"ב / ירידה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798017109235,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "PSC CEO / מגמות רכש פדרלי 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798017109235,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "HP CFO Karen Parkhill / תהליך קבלת החלטות AI בפיננסים / דצמבר 2026",
+  "level": "learn",
+  "first": 1798017247818,
   "sentLive": false,
   "candidate": true
  }

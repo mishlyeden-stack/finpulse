@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 512
+  "blocked": 513
  },
  "en.globes.co.il": {
   "ok": 109,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 295
+  "blocked": 296
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 639
+  "blocked": 642
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 124,
+  "ok": 126,
   "blocked": 2
  },
  "themarker.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 199,
+  "ok": 200,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 62,
+  "ok": 64,
   "blocked": 1
  },
  "businesswire.com": {
@@ -184,7 +184,7 @@
   "blocked": 0
  },
  "fortune.com": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "mckinsey.com": {
@@ -437,7 +437,7 @@
  },
  "forbes.com": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "thedesk.net": {
   "ok": 0,
@@ -609,7 +609,7 @@
  },
  "sdxcentral.com": {
   "ok": 1,
-  "blocked": 1
+  "blocked": 2
  },
  "orangeslices.ai": {
   "ok": 3,
@@ -992,7 +992,7 @@
   "blocked": 0
  },
  "channeldive.com": {
-  "ok": 2,
+  "ok": 3,
   "blocked": 0
  },
  "ffnews.com": {
@@ -1088,7 +1088,7 @@
   "blocked": 0
  },
  "govciomedia.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "financierworldwide.com": {
