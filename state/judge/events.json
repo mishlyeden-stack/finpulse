@@ -3414,5 +3414,26 @@
   "first": 1798024145400,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / מרכז מחשוב קוונטי לאומי ירושלים / 260 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798027592688,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הפסקת סיוע ביטחוני אמריקאי / חוזים בשווי 6 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798027592689,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / NDAA תקוע בסנאט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798027592689,
+  "sentLive": false,
+  "candidate": true
  }
 ]
