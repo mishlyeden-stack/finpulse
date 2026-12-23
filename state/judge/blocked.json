@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 514
+  "blocked": 515
  },
  "en.globes.co.il": {
   "ok": 112,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 300
+  "blocked": 303
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 648
+  "blocked": 651
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,12 +52,12 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 140,
+  "ok": 141,
   "blocked": 1
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 22
+  "blocked": 23
  },
  "ice.co.il": {
   "ok": 34,
@@ -1125,7 +1125,7 @@
  },
  "zacks.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "br7news.co.il": {
   "ok": 0,
