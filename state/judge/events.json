@@ -1,47 +1,5 @@
 [
  {
-  "key": "פד / העלאת ריבית הערב + שווקים נחלשים / דצמבר 2026",
-  "level": "red",
-  "first": 1796792929523,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "אוצר / רפורמת מס / מע״מ על פירות וירקות + ביטול פטורים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796792929523,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CFO.com / מלכודת הקפיטליזציה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796792929523,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Uncle Nearest / מייסדים נעצרו + CFO לשעבר הודה באשמה / דצמבר 2026",
-  "level": "learn",
-  "first": 1796792929523,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "SAP / עדכוני אבטחה דצמבר 2026 / 58 פגיעויות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796792929523,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Transnet / מתקפת סייבר / נמלי דרום אפריקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796793050012,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רפאל / מיזם משותף עם Centum הודו / מערכות ביטחון / דצמבר 2026",
   "level": "yellow",
   "first": 1796801740564,
@@ -3335,6 +3293,34 @@
   "key": "ישראל / תחזית מחירי דירות 2027 / המשך לחץ לירידה / דצמבר 2026",
   "level": "yellow",
   "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / תוכנית מסים מקיפה / מע״מ 25% ומסים נוספים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798002515888,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / הרחבת מגבלות ייצוא שבבים לציוד אריזה מתקדם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798002515888,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "עסקאות M&A / מגמת עסקאות ערך גבוה צפויה להימשך שנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798002515889,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI agents / אחריות כספית כשסוכן AI חורג / CFO Dive / דצמבר 2026",
+  "level": "learn",
+  "first": 1798002712019,
   "sentLive": false,
   "candidate": true
  }
