@@ -1,6 +1,6 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "numbers": [
     {
       "key": "cpi",
@@ -16,12 +16,12 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "4,259",
-      "change": "+0.10%",
-      "note": "נעילת 18 דצמבר 2026",
-      "source": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-010-5095332",
-      "by": "Investing.com",
-      "asOf": "2026-12-18",
+      "value": "4,232",
+      "change": "-0.65%",
+      "note": "נעילת 22 דצמבר 2026",
+      "source": "https://finance.yahoo.com/quote/TA35.TA/",
+      "by": "Yahoo Finance",
+      "asOf": "2026-12-22",
       "maxAgeDays": 5
     },
     {
@@ -38,12 +38,12 @@
     {
       "key": "us10y",
       "label": "אג״ח 10ש׳ ארה״ב",
-      "value": "4.98%",
-      "change": "+0.10",
-      "note": "18 דצמבר 2026",
+      "value": "5.03%",
+      "change": "+0.05",
+      "note": "23 דצמבר 2026",
       "source": "https://tradingeconomics.com/united-states/government-bond-yield",
       "by": "Trading Economics",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-23",
       "maxAgeDays": 5
     },
     {
