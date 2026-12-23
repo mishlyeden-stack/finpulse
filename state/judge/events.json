@@ -1,12 +1,5 @@
 [
  {
-  "key": "רפאל / מיזם משותף עם Centum הודו / מערכות ביטחון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796801740564,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פד / טראמפ לוחץ להורדת ריבית / ערב ההחלטה / דצמבר 2026",
   "level": "yellow",
   "first": 1796805304948,
@@ -3363,6 +3356,27 @@
   "key": "שקל דולר / דולר מתחזק קלות / דצמבר 2026",
   "level": "yellow",
   "first": 1798009694133,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וויקס / תביעת רכישה עצמית 1.6 מיליארד דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1798012775368,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בוגרי 8200 / חשיפת נתונים אקטיב טרייל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798012775368,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איגוד ההיי-טק / החלטות ממשלה יקבעו עתיד ישראל הטכנולוגי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798012775368,
   "sentLive": false,
   "candidate": true
  }
