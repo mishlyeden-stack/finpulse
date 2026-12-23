@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 635,
+  "ok": 642,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 501
+  "blocked": 505
  },
  "en.globes.co.il": {
   "ok": 109,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 267
+  "blocked": 280
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 618
+  "blocked": 624
  },
  "13tv.co.il": {
   "ok": 0,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 319
+  "blocked": 321
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 137,
+  "ok": 138,
   "blocked": 1
  },
  "securityweek.com": {
@@ -120,7 +120,7 @@
   "blocked": 1
  },
  "maariv.co.il": {
-  "ok": 35,
+  "ok": 36,
   "blocked": 2
  },
  "visionmonday.com": {
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 59,
+  "ok": 61,
   "blocked": 1
  },
  "businesswire.com": {
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 40
+  "blocked": 41
  },
  "techtarget.com": {
   "ok": 1,
@@ -253,7 +253,7 @@
  },
  "mako.co.il": {
   "ok": 3,
-  "blocked": 0
+  "blocked": 1
  },
  "moomoo.com": {
   "ok": 0,
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 19
+  "blocked": 20
  },
  "newsquawk.com": {
   "ok": 1,
@@ -572,7 +572,7 @@
   "blocked": 0
  },
  "theglobeandmail.com": {
-  "ok": 5,
+  "ok": 6,
   "blocked": 0
  },
  "idnfinancials.com": {
@@ -609,7 +609,7 @@
  },
  "sdxcentral.com": {
   "ok": 1,
-  "blocked": 0
+  "blocked": 1
  },
  "orangeslices.ai": {
   "ok": 3,
@@ -992,7 +992,7 @@
   "blocked": 0
  },
  "channeldive.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "ffnews.com": {
@@ -1306,5 +1306,13 @@
  "ritzherald.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "army.mil": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "longisland.news12.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }

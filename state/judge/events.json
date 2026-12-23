@@ -1,75 +1,5 @@
 [
  {
-  "key": "ישראל / שכר הייטק / מקום שלישי בעולם / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796740779678,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוצר / רפורמת מס הכנסה + ביטול פטורים 30 מיליארד / השפעה לפי עשירונים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789311072,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות שוק ההון / חשבון השקעות מאוחד / עלייה 300 מיליון שקל דמי ניהול / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789311073,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "BlackRock CFO / אשראי פרטי חסין / אין גל כשלים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789311073,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "McDermott / רה-פיננסינג 1.05 מיליארד דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796789311073,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / 4 תובנות מהגשה ל-SEC / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789445222,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / חשמל / ביטול התייקרות ינואר / דיבידנד חברת חשמל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789445222,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Coinbase CFO / אבטחת סייבר כאתגר CFO / דצמבר 2026",
-  "level": "learn",
-  "first": 1796789699660,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Deloitte / סקר CFO אירופי סתיו 2026",
-  "level": "yellow",
-  "first": 1796789699660,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / רשות שוק ההון / הרחבת מטבעות קריפטו + סטייקינג / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796789699660,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Microsoft / אזהרת בטיחות AI + קריאה לחקיקה דחופה / דצמבר 2026",
   "level": "yellow",
   "first": 1796790040851,
@@ -3293,6 +3223,90 @@
   "key": "משרד האוצר / רפורמת מיסוי שותפויות / 3 מיליארד שקל הכנסה / דצמבר 2026",
   "level": "yellow",
   "first": 1797950269589,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שוק אג״ח עולמי / גיוסי חוב ענק של ענקיות טק ב-2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Targa Resources / הלוואת טרם 7 מיליארד דולר / רכישת Kinetik / דצמבר 2026",
+  "level": "learn",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רגולטורים פיננסיים ישראל / קרב סמכויות בנק ישראל רשות ני״ע רשות שוק ההון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייארה / שווי 20 מיליארד דולר / חברת סייבר פרטית גדולה בישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסת ת״א / סיכום 2026 / ביטוח ותשתיות שיא נדל״ן צלילה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ג'י סיטי / מנכ״לית כליפה / אג״ח זבל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999067289,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד האוצר / חוק הסדרים חדש / ביטול פטור מע״מ חבילות ומס קרנות השתלמות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999166315,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Yale New Haven Health / CFO מתפטר אחרי מעצר DUI / דצמבר 2026",
+  "level": "learn",
+  "first": 1797999166315,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "לידספייס / פירוק חברת טכנולוגיה ישראלית / דצמבר 2026",
+  "level": "learn",
+  "first": 1797999515311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Regis Supercuts / חיפוש CFO חדש בזמן סגירת סלונים / דצמבר 2026",
+  "level": "learn",
+  "first": 1797999515311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יוסי כהן / לוקס קפיטל / דיפנס-טק ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999515311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Arctic Wolf / רכישת Rad Security לממשל AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1797999515311,
   "sentLive": false,
   "candidate": true
  }
