@@ -1,89 +1,5 @@
 [
  {
-  "key": "Microsoft / אזהרת בטיחות AI + קריאה לחקיקה דחופה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796790040851,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טסלה / SpaceX / מיזוג נקפא / מחלוקת שווי / דצמבר 2026",
-  "level": "learn",
-  "first": 1796791185845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / לוקהיד / מסוקי בלאק הוק אוטונומיים / רכש ביטחוני / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791185845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקרוסופט / הצעת פרישה מרצון / 60,000 עובדים / פחות מ-5% צפויים לקחת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791185845,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תנובה / לאומי פרטנרס 10% / 1.2 מיליארד שקל / הכנה להנפקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791185846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פאלו אלטו / חיפוש 100,000 מ״ר משרדים בת״א / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791185846,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "LSEG / רכישת Octus / 3.5 מיליארד דולר / אשראי פרטי / דצמבר 2026",
-  "level": "learn",
-  "first": 1796791610254,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גבסו / הונאת BEC / בנק מזרחי ופועלים / 2.2 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791610255,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Allot / מעבר CFO / דצמבר 2026",
-  "level": "learn",
-  "first": 1796791610255,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / מלאנוקס / התחייבות סודית לסין / טכנולוגיה ישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791610255,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Kora Security / יציאה ממצב סטלת' / 20 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791610255,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "SpaceX Starlink / תקשורת אלחוטית / תחייה תעשיית מגדלים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796791610255,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פד / העלאת ריבית הערב + שווקים נחלשים / דצמבר 2026",
   "level": "red",
   "first": 1796792929523,
@@ -3307,6 +3223,118 @@
   "key": "Arctic Wolf / רכישת Rad Security לממשל AI / דצמבר 2026",
   "level": "yellow",
   "first": 1797999515311,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Applied Optoelectronics CFO / מכירת מניות לפני ירידה 10% בגלל מגבלות שבבי AI לסין / דצמבר 2026",
+  "level": "learn",
+  "first": 1798000773523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / גל סייבר 10 ימים / זינוק 24% במתקפות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000773523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חוב זבל עולמי / 2.1 טריליון דולר לפדיון עד 2030 / סחיטת מחזור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000773523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה ביטחונית ישראל / מענקים לבכירים תע״א רפאל תומר / 30 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000773523,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "UnitedHealth CFO / AI בליבת תהליכי בריאות / החלטת השקעה / דצמבר 2026",
+  "level": "learn",
+  "first": 1798000978560,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Macquarie / KCOM סיב אופטי / העברת שליטה לנושים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000978560,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "WPP / מינוי CFO חדש לשעבר דנטסו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000978560,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "האחים ספיר / רכישת 9% ממניות קרפור 75 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798000978560,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SAP / רכישת Pigment / חיבור FP&A ל-ERP / דצמבר 2026",
+  "level": "learn",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SAP / רכישת Pigment לתכנון פיננסי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פמילי אופיס Presight Capital / נחיתה בתל אביב אחרי השקעות אנתרופיק ו-OpenAI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נוקיה ומשמר הגבול הפיני / הסכם נגד רחפנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Target Global / מכירת 400-500 מיליון דולר ב-Rapyd / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ShinyHunters / ניסיון רצח חוקר גוגל / האקר שוכר קטלן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Fortra / רכישת Shinobi Security / הרחבת פורטפוליו סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תחזית מחירי דירות 2027 / המשך לחץ לירידה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798001313111,
   "sentLive": false,
   "candidate": true
  }

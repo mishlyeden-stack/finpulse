@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 642,
+  "ok": 646,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 505
+  "blocked": 509
  },
  "en.globes.co.il": {
   "ok": 109,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 280
+  "blocked": 288
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 624
+  "blocked": 629
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,26 +33,26 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 266
+  "blocked": 271
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 84,
+  "ok": 85,
   "blocked": 99
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 321
+  "blocked": 324
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 138,
+  "ok": 139,
   "blocked": 1
  },
  "securityweek.com": {
@@ -64,15 +64,15 @@
   "blocked": 16
  },
  "datacenterdynamics.com": {
-  "ok": 59,
-  "blocked": 135
+  "ok": 61,
+  "blocked": 138
  },
  "funder.co.il": {
   "ok": 0,
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 197,
+  "ok": 199,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -364,7 +364,7 @@
   "blocked": 0
  },
  "247wallst.com": {
-  "ok": 6,
+  "ok": 8,
   "blocked": 0
  },
  "remio.ai": {
@@ -513,7 +513,7 @@
  },
  "ladaat.co": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "businessmodelanalyst.com": {
   "ok": 1,
@@ -684,7 +684,7 @@
   "blocked": 2
  },
  "briefs.co": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "admiralmarkets.com": {
@@ -1312,6 +1312,18 @@
   "blocked": 1
  },
  "longisland.news12.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "mmm-online.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "erp.today": {
+  "ok": 2,
+  "blocked": 0
+ },
+ "fortra.com": {
   "ok": 1,
   "blocked": 0
  }
