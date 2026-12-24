@@ -1,33 +1,5 @@
 [
  {
-  "key": "אנבידיה / CFO קרס 20 מיליון דולר ל-11 ימים כ-CEO זמני + שכר הואנג דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796877580937,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "SEC / לקחים מתיק החשבונאות של ADM / דצמבר 2026",
-  "level": "learn",
-  "first": 1796877580937,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Meta / מנהל חשבונות ראשי / AI ייצור יותר משרות פיננסים ממה שיבטל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796877580937,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קונגרס ארה״ב / שינוי רכש טכנולוגיה ממשלתי עם התרחבות AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796877580937,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "מון אקטיב / פיטורי 200 עובדים למרות מיליארדי הכנסות / דצמבר 2026",
   "level": "learn",
   "first": 1796878087253,
@@ -3405,6 +3377,90 @@
   "key": "קרפור ישראל / מנכ״לית הרסון מתפטרת / שמות למחליף / דצמבר 2026",
   "level": "yellow",
   "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Hub Group / EY מתפטרת כמבקרת חשבונות אחרי חקירת טעויות חשבונאיות / דצמבר 2026",
+  "level": "learn",
+  "first": 1798086993757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / רכישת Terra Security ישראל 500 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798086993757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות החדשנות / מתקפת סייבר ודליפת מידע / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798086993757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קבלני מרכזי נתונים / מחסור בנראות ותכנון לא ברזיקים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798086993757,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / תוכנית אסטרטגית מלאה / AI שוק עבודה ותשתיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Humain / חתימת עסקאות תשתית חשמל למרכז AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI סוכן / קוד פרסם מפתח גישה / שאלות שמנהלים ייאלצו לענות אחרי דליפה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שרת האוצר / מס רכישה 8% + מיסוי שכירות ומס קרקעות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מכרז PJM / כישלון + מחסור 16.3 ג'יגה-וואט + הזדמנות לחברות ישראליות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מחסור חשמל + AI יעיל + תשתיות מחשוב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Vodafone / AI פיזי לאנטנות 4G ו-5G / אתונה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087215993,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנבידיה / הורדת דירוג אשראי / סיכוני מימון מרכזי נתונים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798087423528,
   "sentLive": false,
   "candidate": true
  }

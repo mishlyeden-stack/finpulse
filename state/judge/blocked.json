@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 660,
+  "ok": 662,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 520
+  "blocked": 521
  },
  "en.globes.co.il": {
-  "ok": 112,
+  "ok": 113,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 321
+  "blocked": 325
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 655
+  "blocked": 658
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 128,
+  "ok": 129,
   "blocked": 2
  },
  "themarker.com": {
@@ -40,12 +40,12 @@
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 86,
+  "ok": 90,
   "blocked": 101
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 329
+  "blocked": 330
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -64,8 +64,8 @@
   "blocked": 16
  },
  "datacenterdynamics.com": {
-  "ok": 61,
-  "blocked": 140
+  "ok": 64,
+  "blocked": 141
  },
  "funder.co.il": {
   "ok": 0,
@@ -136,7 +136,7 @@
   "blocked": 0
  },
  "cfodive.com": {
-  "ok": 67,
+  "ok": 68,
   "blocked": 1
  },
  "businesswire.com": {
