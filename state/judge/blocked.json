@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 665,
+  "ok": 666,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 330
+  "blocked": 331
  },
  "news.google.com": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 130,
+  "ok": 132,
   "blocked": 2
  },
  "themarker.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 207,
+  "ok": 208,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -1224,7 +1224,7 @@
   "blocked": 1
  },
  "news-israel.net": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "20il.co.il": {
@@ -1332,6 +1332,10 @@
   "blocked": 0
  },
  "defensedaily.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "paulweiss.com": {
   "ok": 1,
   "blocked": 0
  }

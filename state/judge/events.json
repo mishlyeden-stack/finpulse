@@ -1,19 +1,5 @@
 [
  {
-  "key": "Amdocs / מודל עבודה AI ל-10,000 עובדים / ארגון מחדש כוח אדם / דצמבר 2026",
-  "level": "learn",
-  "first": 1796897317796,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Covenant / גיוס 500 מיליון דולר / טילי שיוט Anthem / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796897317796,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Salesforce / רכישת Noma Security ישראלית / 1.7 מיליארד דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1796900907021,
@@ -3391,6 +3377,41 @@
   "key": "Tower Semiconductor / בום AI ואתגר תחרות / דצמבר 2026",
   "level": "yellow",
   "first": 1798106668470,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Irish Continental Group / מימון מחדש 858 מיליון אירו / דצמבר 2026",
+  "level": "learn",
+  "first": 1798108558899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / אורה / אסטרטגיית רכישות ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798108558900,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דלויט ישראל / פזית קלימן מרשות המסים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798108558900,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Third Eye Systems / חברת בת גרמניה / C-UAS רכבים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798108558900,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אשות אשקלון / הזמנת רכיבי טונגסטן מסוקים 34 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798108558900,
   "sentLive": false,
   "candidate": true
  }
