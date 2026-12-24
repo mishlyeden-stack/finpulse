@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 666,
+  "ok": 667,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 524
+  "blocked": 526
  },
  "en.globes.co.il": {
   "ok": 113,
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 331
+  "blocked": 333
  },
  "news.google.com": {
   "ok": 0,
@@ -65,7 +65,7 @@
  },
  "datacenterdynamics.com": {
   "ok": 64,
-  "blocked": 141
+  "blocked": 142
  },
  "funder.co.il": {
   "ok": 0,
