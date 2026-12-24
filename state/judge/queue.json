@@ -1,5 +1,38 @@
 [
  {
+  "id": "e5395af65b326ded",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump set to impose export controls on AI chips to China",
+  "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+  "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+  "date": "2026-12-24T22:09:34.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
+  "id": "30931332dc3891f8",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "קרפור: האם עוד אפשר להציל את המותג הבינלאומי בישראל",
+  "link": "https://www.ynet.co.il/economy/article/yokra15000925",
+  "summary": "חמישה חודשים בלבד אחרי שנכנסה לתפקיד, מנכ\"לית קרפור ישראל ענבל הרסון עוזבת, ומצטרפת לשורה של מנהלים שלא הצליחו להוביל את הרשת קדימה • ההבטחות לחולל מהפכה ביוקר המחיה ולהוביל את קרפור להנפקה — לא התממשו • רגע לפני העברת השליטה לאחים ספיר עולה השאלה: האם עוד אפשר להציל את המותג הבי",
+  "date": "2026-12-24T22:00:00.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
+  "id": "a4e7e9421d41083b",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "שוות עד המשכורת: למה נשים עדיין מרוויחות הרבה פחות מגברים?",
+  "link": "https://www.ynet.co.il/economy/article/yokra14998646",
+  "summary": "רגע לפני 2027 נשים מרוויחות כ-30% פחות מגברים, מתקדמות לאט יותר בקריירה, מתמודדות עם סטריאוטיפים ואפליה ושיעורן במוקדי הכוח בענף ההייטק ובשוק ההון עדיין נמוך. 82% מהאימהות מודות שאלמלא היו אימהות היו כנראה בוחרות במקצוע אחר. איך ייתכן שעדיין משתלם יותר להיות גבר בשוק התעסוקה בישר",
+  "date": "2026-12-24T22:00:00.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
   "id": "37856260e2e89150",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -31,6 +64,28 @@
   "date": "2026-12-24T20:55:00.000Z",
   "fetched": "2026-12-24T21:03:15.047Z",
   "fromCloud": "2026-12-24T2103.json"
+ },
+ {
+  "id": "6efa07e511cc9ef3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Willow Lane Acquisition Corp. II Market Cap – BOATS:WLII - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44dEdwVG0wWUFFX2lDWGxDWlZieGNwMjN2bG11MnhtcWtabklsV3FxRXhvQnpUWHJQaC12UGdPWEM0MEtoS0VCOFF6dzFPZXlSRDdPc2hvaWNTWDNxbnFmeDZablQyTnB5MDVpU2ZBUU9INnZqRjU3OQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE44dEdwVG0wWUFFX2lDWGxDWlZieGNwMjN2bG11MnhtcWtabklsV3FxRXhvQnpUWHJQaC12UGdPWEM0MEtoS0VCOFF6dzFPZXlSRDdPc2hvaWNTWDNxbnFmeDZablQyTnB5MDVpU2ZBUU9INnZqRjU3OQ?oc=5\" target=\"_blank\">Willow Lane Acquisition Corp. II Market Cap –",
+  "date": "2026-12-24T20:52:42.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
+  "id": "c4150f0b1c0aec26",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GP-Act III Acquisition Corp. Market Cap – NASDAQ:GPAT - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42QW1iWE5CejNJSG12VkFlSGdXRFhDS1JEdWgyNnhrNFV5cUpkQXI1OHZSdzN6MzNmNlQ4SHdYUDE1NmxvQ0FELXBJRjlhQjIwQWFGU0l6STNaUm5LcWsyS0pvemZGb0s1NXE1bGM1YVlKczdjREJJVXV3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE42QW1iWE5CejNJSG12VkFlSGdXRFhDS1JEdWgyNnhrNFV5cUpkQXI1OHZSdzN6MzNmNlQ4SHdYUDE1NmxvQ0FELXBJRjlhQjIwQWFGU0l6STNaUm5LcWsyS0pvemZGb0s1NXE1bGM1YVlKczdjREJJVXV3?oc=5\" target=\"_blank\">GP-Act III Acquisition Corp. Market Cap – N",
+  "date": "2026-12-24T20:38:11.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
  },
  {
   "id": "8682f7536960ba30",
@@ -99,6 +154,17 @@
   "fromCloud": "2026-12-24T2103.json"
  },
  {
+  "id": "d8fead05c07f9964",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "דירת 3 חדרים בשכונת בן גוריון בטבריה נמכרת במיליון שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBILU84UHN4aWh6TGF4cWJsWnh0NVd1YjFMUlY0bm5FeDRHRm1DMVFnam9GcUFodDE1UHJBQXVnN1hyTllSODdWbUN5ZjBtM3FBMDBHQ3Azb1N5aE5HcUhoeGNKOWY5cmdnajI0OVFn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBILU84UHN4aWh6TGF4cWJsWnh0NVd1YjFMUlY0bm5FeDRHRm1DMVFnam9GcUFodDE1UHJBQXVnN1hyTllSODdWbUN5ZjBtM3FBMDBHQ3Azb1N5aE5HcUhoeGNKOWY5cmdnajI0OVFn?oc=5\" target=\"_blank\">דירת 3 חדרים בשכונת בן גוריון בטבריה נמכרת במיליון שקל</a>&",
+  "date": "2026-12-24T20:07:00.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
   "id": "73acbbf1766f0b5b",
   "source": "ynet כלכלה",
   "group": "israel-press",
@@ -108,6 +174,17 @@
   "date": "2026-12-24T19:46:09.000Z",
   "fetched": "2026-12-24T20:03:34.559Z",
   "fromCloud": "2026-12-24T2003.json"
+ },
+ {
+  "id": "a2fac8f1fc00cf28",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Rubex International for Plastic and Acrylic Manufacturing Rights 2026 - 20.01.27 For - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUFsTVVfMGVMYkNKNHV2empqM0FmZlJiSG9JOEFYVURQRExCSVZvVnl6NXhfVHBkbVR6czh1U0JLbkwzWXZSUXFRWVBXcEVSMG5ZdVFORnVJel94NnkwYWJqN2JzX3NISUdndVlQelJwTEpHRjI0UGJPaUdMMDI3SEswbzl2Z3ZGZklYZXRiaVAtbk9zTG83UFFjVm9DM3VFQ1JyREkyRW8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUFsTVVfMGVMYkNKNHV2empqM0FmZlJiSG9JOEFYVURQRExCSVZvVnl6NXhfVHBkbVR6czh1U0JLbkwzWXZSUXFRWVBXcEVSMG5ZdVFORnVJel94NnkwYWJqN2JzX3NISUdndVlQelJwTEpHRjI0UGJPaUdMMDI3SEswbzl2Z3ZGZklYZXRiaVAtbk9zTG83UFFjVm9DM3VFQ1JyREkyRW8?oc",
+  "date": "2026-12-24T19:41:01.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
  },
  {
   "id": "4e9cab7c68d0c897",
@@ -363,6 +440,17 @@
   "fromCloud": "2026-12-24T1903.json"
  },
  {
+  "id": "01a330be3a76349e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "פלנטיר זינקה בכ-24% מתחילת דצמבר ומתקרבת לשיא - מה צופים לה בוול סטריט ב-2027? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nNXYwaktDekQtbzBIaTM3angwM2x1NHV3ZktHNEFBVVYtTVFqSG9GWEFUMlZucnVnWjV2bk1EMy1pTVhELUZWa1p1Qk1TZm1oelJ1UFhQdnJ2UjNTU3VWUmRidmdvM3pjSGl3TThXdDg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1nNXYwaktDekQtbzBIaTM3angwM2x1NHV3ZktHNEFBVVYtTVFqSG9GWEFUMlZucnVnWjV2bk1EMy1pTVhELUZWa1p1Qk1TZm1oelJ1UFhQdnJ2UjNTU3VWUmRidmdvM3pjSGl3TThXdDg?oc=5\" target=\"_blank\">פלנטיר זינקה בכ-24% מתחילת דצמבר ומתקרבת לשיא - מה צופים",
+  "date": "2026-12-24T18:32:00.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
+ },
+ {
   "id": "25926823e31b26c5",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -372,6 +460,17 @@
   "date": "2026-12-24T18:30:00.000Z",
   "fetched": "2026-12-24T18:33:14.897Z",
   "fromCloud": "2026-12-24T1833.json"
+ },
+ {
+  "id": "9ca8eb88484baec9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נייקי מודיעה שלברון ג'יימס יישאר ספורטאי שלה לכל החיים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTFBBQ2w1SWFhOEJLbldVbS1IZTVhSGJ1dEtra2RRNDhVV3RLQVV5aFp5eUlQcUhwdWpQNWZrc3pLRktvTnRncEV1X2tVelFRWEQxMVgtb0dhLVJoSy12TTJOelgzQzUxNVZPSWZYT0M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTFBBQ2w1SWFhOEJLbldVbS1IZTVhSGJ1dEtra2RRNDhVV3RLQVV5aFp5eUlQcUhwdWpQNWZrc3pLRktvTnRncEV1X2tVelFRWEQxMVgtb0dhLVJoSy12TTJOelgzQzUxNVZPSWZYT0M?oc=5\" target=\"_blank\">נייקי מודיעה שלברון ג'יימס יישאר ספורטאי שלה לכל החיים</",
+  "date": "2026-12-24T18:30:00.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
  },
  {
   "id": "39f612177e92a62d",
@@ -881,6 +980,17 @@
   "date": "2026-12-24T16:38:00.000Z",
   "fetched": "2026-12-24T17:03:15.022Z",
   "fromCloud": "2026-12-24T1703.json"
+ },
+ {
+  "id": "416b548183cd1a74",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Continental Acquires Third Engine Service Business in a Month - AVweb",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZVDdPTXp4UlBxb1plMTB4ZUtJYmo2ZTExTFVpaXZna3luZWxnUDlYV1Q1M3BVQzc4RjVzTlp4NWhzTGFTSnB1YnVMOC1oU1FQcVFfOWNPd0pORFVaNndWY3VyVmlfbXJoZ2wxb1V3N3BNVEpZelo0SkswMlI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBZVDdPTXp4UlBxb1plMTB4ZUtJYmo2ZTExTFVpaXZna3luZWxnUDlYV1Q1M3BVQzc4RjVzTlp4NWhzTGFTSnB1YnVMOC1oU1FQcVFfOWNPd0pORFVaNndWY3VyVmlfbXJoZ2wxb1V3N3BNVEpZelo0SkswMlI?oc=5\" target=\"_blank\">Continental Acquires Third Engine Servic",
+  "date": "2026-12-24T16:37:43.000Z",
+  "fetched": "2026-12-24T22:33:16.408Z",
+  "fromCloud": "2026-12-24T2233.json"
  },
  {
   "id": "8b586cfbe78ca635",
