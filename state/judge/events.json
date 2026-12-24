@@ -1,54 +1,5 @@
 [
  {
-  "key": "ישראל / רפורמת מס הכנסה / רק 42% משלמים מס / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796875663120,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / שכר הואנג קוצץ לדולר + דוח רבעוני מוגש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796875663120,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "OpenAI CFO / סייבר עולה על קוד בשיחות ארגוניות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796875663120,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Abode Parent / גיוס 3.45 מיליארד דולר באג״ח לרכישת ADT / דצמבר 2026",
-  "level": "learn",
-  "first": 1796875663120,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AWS CFO / AI payback תוך 3 שנים + backlog 600 מיליארד / דצמבר 2026",
-  "level": "learn",
-  "first": 1796875852189,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / היעדר הגנה על חוות שרתים / מדיניות AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796875852190,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / הסתדרות ואוצר / 4 ימי חופש עובדי ציבור 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796875852190,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנבידיה / CFO קרס 20 מיליון דולר ל-11 ימים כ-CEO זמני + שכר הואנג דולר / דצמבר 2026",
   "level": "learn",
   "first": 1796877580937,
@@ -3349,6 +3300,111 @@
   "key": "קבוצת ד.מ / ראיון מנכ״ל דורון משה / 25 שנה וחזון עתידי / דצמבר 2026",
   "level": "yellow",
   "first": 1798034831711,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / שוק עבודה / 12 אלף פחות עובדים תוך שנתיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085251985,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "FTC ו-DOJ / חובת דיווח Reverse Acquihires / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085251985,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "א.ש. יגל / קשיי חוב 700 מיליון שקל / דיווח לבורסה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085251985,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רווחים כלואים / ביקורת יועצי מס + הצעה חלופית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085476409,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Red Cat / רכישת Steyr Motors יצרן מנועים קטנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085476409,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נדל״ן ישראל / ביטולי עסקאות דירות +40% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085476409,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / 10 רכישות ב-2026 + רכישה נוספת לאבטחת AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085693275,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תע״א מול ביקאר טורקיה / מכרז מל״טים בולגריה 100 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085693275,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ארה״ב / מדד PCE עלה לשיא 3 שנים / הסתברות להעלאת ריבית עולה / דצמבר 2026",
+  "level": "red",
+  "first": 1798085994730,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "פאלו אלטו / מיליארד דולר ב-5 עסקאות סייבר ישראליות בשבועיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / פריצת סייבר לרשות החדשנות / חשיפת נתונים רגישים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OneStream CEO / CFOs חייבים מעבר ליעילות AI / אסטרטגיית ערך 2027 / דצמבר 2026",
+  "level": "learn",
+  "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "EY / CFO כבעל ערך ואסטרטגיה 2027 / דצמבר 2026",
+  "level": "learn",
+  "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רפורמת רכבת ישראל / הפרטת קווים + פיטורים / חוק הסדרים 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085994730,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / מנכ״לית הרסון מתפטרת / שמות למחליף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798085994730,
   "sentLive": false,
   "candidate": true
  }
