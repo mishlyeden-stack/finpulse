@@ -1,40 +1,5 @@
 [
  {
-  "key": "Salesforce / רכישת Noma Security ישראלית / 1.7 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796900907021,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הסכם ימי חופש מגזר ציבורי / התפוצצות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796900907022,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ממשלה 38 / ביקורת כלכלנים על הסכמים קואליציוניים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796900907022,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "F5 / חולשות BIG-IP APM מנוצלות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796900907022,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פד / העלאת ריבית + תחזית שתי העלאות 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796901067269,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פורטינט / FortiManager חולשה מנוצלת / דצמבר 2026",
   "level": "yellow",
   "first": 1796904441874,
@@ -3419,6 +3384,20 @@
   "key": "ישראל / אסטרטגיית השקעה 2027 / סיום מחזור הורדות ריבית / דצמבר 2026",
   "level": "yellow",
   "first": 1798110366956,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / פיטורי שליש עובדים 141 אלף ל-100 אלף / AI ומרכזי נתונים / דצמבר 2026",
+  "level": "learn",
+  "first": 1798112158643,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צי ארה״ב / עיכוב 3 שנים בצוללות Virginia-Class / דוח GAO / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798112158644,
   "sentLive": false,
   "candidate": true
  }
