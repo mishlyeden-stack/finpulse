@@ -1,19 +1,5 @@
 [
  {
-  "key": "פורטינט / FortiManager חולשה מנוצלת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796904441874,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "OpenAI / צריכת חשמל ומים לשאילתת ChatGPT / נתונים רשמיים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796904441874,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "AI / מתקפות סייבר ממוחשבות / 17 מדינות ארה״ב / מערכות אבטלה / דצמבר 2026",
   "level": "yellow",
   "first": 1796908051133,
@@ -3398,6 +3384,20 @@
   "key": "צי ארה״ב / עיכוב 3 שנים בצוללות Virginia-Class / דוח GAO / דצמבר 2026",
   "level": "yellow",
   "first": 1798112158644,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "טאבולה / מתקפת סייבר ודליפת מידע / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798115920947,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רכבת ישראל / מינוי אורי יוגב יו״ר + רפורמת הפרטה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798115920947,
   "sentLive": false,
   "candidate": true
  }
