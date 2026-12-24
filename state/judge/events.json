@@ -1,26 +1,5 @@
 [
  {
-  "key": "L3Harris / חוזה נגד-רחפנים 500 מיליון דולר / צבא ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796911708266,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Arista Networks / CFO על שוק 220 מיליארד דולר + upside לא מתומחר / דצמבר 2026",
-  "level": "learn",
-  "first": 1796911708266,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נסטלה / אישור גישה לא מורשית לנתוני עובדים ולקוחות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796911708266,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוצר / אבישר בן חורין נכנסת לתפקיד + תקציב ביטחון 185 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1797134878125,
@@ -3405,6 +3384,27 @@
   "key": "SpaceX / כניסה לשוק שליטה נחילי רחפנים צבאי ארה״ב / דצמבר 2026",
   "level": "yellow",
   "first": 1798119420036,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / מס כפול על מכירה משנית 200 מיליון דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1798123019945,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Intuitive Machines / מינוי לשעבר CFO נורת׳רופ לדירקטוריון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798123019945,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שוק ההון 2026 / סיכום / מודרנה אנבידיה ספייס אקס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798123019946,
   "sentLive": false,
   "candidate": true
  }
