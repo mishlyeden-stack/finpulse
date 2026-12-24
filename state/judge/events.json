@@ -1,12 +1,5 @@
 [
  {
-  "key": "ממשלה 38 / אתגרי יציבות קואליציונית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796893570332,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Amdocs / מודל עבודה AI ל-10,000 עובדים / ארגון מחדש כוח אדם / דצמבר 2026",
   "level": "learn",
   "first": 1796897317796,
@@ -3384,6 +3377,13 @@
   "key": "אלביט / מכירת קינטיקס מערכות כלי רכב צבאיים / 300 מיליון דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1798098833734,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / מימון מרכזי נתונים / תלות ב-OpenAI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798104891424,
   "sentLive": false,
   "candidate": true
  }
