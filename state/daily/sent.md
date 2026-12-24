@@ -204,3 +204,4 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261221-04 | Moon Active \| פיטורי 200 עובדים — גל שלישי ב-2026, 365 עובדים סה"כ; שנת שיא בהכנסות ועדיין מפטרים \| 11.12.2026 | https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/ | Daily 21.12 (כדאי לחשוב) | — | 🎓 |
 | S-20261222-Rbb7a | מיקרוסופט / חולשה קריטית + גל עולמי של אירועי סייבר / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001568411#utm_source=RSS | Live RSS 2026-12-22 10:54 | — | 🔴 |
 | S-20261222-R3866 | שרת האוצר / בור תקציבי גדול + אזהרת עשור אבוד / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001568421#utm_source=RSS | Live RSS 2026-12-22 10:54 | — | 🔴 |
+| S-20261224-Rf2b5 | ארה״ב / מדד PCE עלה לשיא 3 שנים / הסתברות להעלאת ריבית עולה / דצמבר 2026 | https://www.cfodive.com/news/fed-inflation-gauge-rises-three-year-high-odds-rate-hike-grow-unemployment-Bostic/886751/ | Live RSS 2026-12-24 09:01 | — | 🔴 |
