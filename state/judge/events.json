@@ -1,19 +1,5 @@
 [
  {
-  "key": "בורסה ת״א + מדד CPI ארה״ב / בוקר מסחר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796886434635,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פאלו אלטו / רכישת Botanica ישראלית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1796886434635,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Cisco / חולשה קריטית Secure Email Gateway מנוצלת / דצמבר 2026",
   "level": "yellow",
   "first": 1796889972618,
@@ -3384,6 +3370,27 @@
   "key": "ארה״ב-סין / הארכת הפסקת אש במלחמת הסחר חצי שנה + דולר 3.29 / דצמבר 2026",
   "level": "yellow",
   "first": 1798095957984,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / פיטורי 41 אלף + חוב ענק + תלות ב-OpenAI / דצמבר 2026",
+  "level": "learn",
+  "first": 1798098833733,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / רכישת Terra Security ישראל 550 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798098833733,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלביט / מכירת קינטיקס מערכות כלי רכב צבאיים / 300 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798098833734,
   "sentLive": false,
   "candidate": true
  }
