@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 662,
+  "ok": 663,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 522
+  "blocked": 523
  },
  "en.globes.co.il": {
   "ok": 113,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 23
+  "blocked": 24
  },
  "ice.co.il": {
   "ok": 34,
