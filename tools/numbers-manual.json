@@ -1,6 +1,6 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "numbers": [
     {
       "key": "cpi",
@@ -16,23 +16,23 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "4,232",
-      "change": "-0.65%",
-      "note": "נעילת 22 דצמבר 2026",
-      "source": "https://finance.yahoo.com/quote/TA35.TA/",
-      "by": "Yahoo Finance",
-      "asOf": "2026-12-22",
+      "value": "4,235",
+      "change": "+0.07%",
+      "note": "נעילת 23 דצמבר 2026",
+      "source": "https://market.tase.co.il/en/market_data",
+      "by": "TASE",
+      "asOf": "2026-12-23",
       "maxAgeDays": 5
     },
     {
       "key": "il10y",
       "label": "אג״ח ממשלתי 10ש׳ ישראל",
-      "value": "4.05%",
-      "change": "+0.03",
-      "note": "20 דצמבר 2026",
+      "value": "4.09%",
+      "change": "+0.04",
+      "note": "23 דצמבר 2026",
       "source": "https://www.worldgovernmentbonds.com/country/israel/",
       "by": "World Government Bonds",
-      "asOf": "2026-12-20",
+      "asOf": "2026-12-23",
       "maxAgeDays": 5
     },
     {
@@ -73,6 +73,10 @@
     {
       "date": "04.01.2027",
       "what": "החלטת ריבית בנק ישראל"
+    },
+    {
+      "date": "27.01.2027",
+      "what": "החלטת ריבית הפד (FOMC)"
     },
     {
       "date": "13.01.2027",
