@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 669,
+  "ok": 670,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -8,16 +8,16 @@
   "blocked": 528
  },
  "en.globes.co.il": {
-  "ok": 113,
+  "ok": 114,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 335
+  "blocked": 336
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 658
+  "blocked": 659
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 133,
+  "ok": 135,
   "blocked": 2
  },
  "themarker.com": {
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 90,
-  "blocked": 102
+  "blocked": 103
  },
  "ft.com": {
   "ok": 0,
@@ -1338,5 +1338,9 @@
  "paulweiss.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "rpc.cfainstitute.org": {
+  "ok": 0,
+  "blocked": 1
  }
 }
