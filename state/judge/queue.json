@@ -1,5 +1,49 @@
 [
  {
+  "id": "14de451d60443b95",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הוועדה קיצצה 80 דירות מ\"מגדלי השישה\" של פרופדו בירושלים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTFBFSEdaTjFWbWZtclU2blRIa2d6djJKMlh1Mjc5dXRkRWxjNTR5SDVNN0FkQzFfWU5qd2x0NW1PMll0R1lLZFlqaUxGcE1CamgtWGFydXp5T0I1Q2tHWUxJT1NybFR6cm1HblBB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTFBFSEdaTjFWbWZtclU2blRIa2d6djJKMlh1Mjc5dXRkRWxjNTR5SDVNN0FkQzFfWU5qd2x0NW1PMll0R1lLZFlqaUxGcE1CamgtWGFydXp5T0I1Q2tHWUxJT1NybFR6cm1HblBB?oc=5\" target=\"_blank\">הוועדה קיצצה 80 דירות מ\"מגדלי השישה\" של פרופדו בירושלים</a>",
+  "date": "2026-12-25T18:55:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "e9be5c996e1bef41",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Finland says downed object was probably a Russian cruise missile",
+  "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+  "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+  "date": "2026-12-25T18:54:11.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "39286c4cbd7dbeb3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "הסוכנים של אנתרופיק מצאו שגיאות בספריות המתמטיקה של OpenAI וגוגל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SLUJCaTUteEthU3dGeXpyaHlVZUdtenJyZWVmdVczYTIwaEhibWtwVDczZ3FNZ0hkSXM4bEhVWUV6bTM3Y1kwd0FRQUhMTXBXMC1ZcVpYaFdIb2pyeEhwQUhB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SLUJCaTUteEthU3dGeXpyaHlVZUdtenJyZWVmdVczYTIwaEhibWtwVDczZ3FNZ0hkSXM4bEhVWUV6bTM3Y1kwd0FRQUhMTXBXMC1ZcVpYaFdIb2pyeEhwQUhB?oc=5\" target=\"_blank\">הסוכנים של אנתרופיק מצאו שגיאות בספריות המתמטיקה של OpenAI וגוגל</a>&nbsp;&",
+  "date": "2026-12-25T18:53:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "ee45f8f15c4c1c89",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אחים שהחליפו חצאי דירות בתל אביב ישלמו היטל השבחה של 130 אלף - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xRnlpNTNaSWR4LWg0dkRuWDFLYXFzeFNfZVhMODlJXzI5MU05NmlhakMyTUNHMUQ1RlpvcFZZOHRQd1daZlROYWxHbnRRZGw2anlmeTVIcG0wOUk4NlItYmdIR2pJOTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xRnlpNTNaSWR4LWg0dkRuWDFLYXFzeFNfZVhMODlJXzI5MU05NmlhakMyTUNHMUQ1RlpvcFZZOHRQd1daZlROYWxHbnRRZGw2anlmeTVIcG0wOUk4NlItYmdIR2pJOTQ?oc=5\" target=\"_blank\">אחים שהחליפו חצאי דירות בתל אביב ישלמו היטל השבחה של 130 אלף</a>&nbs",
+  "date": "2026-12-25T18:45:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "7ffe18880eac0b66",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -22,6 +66,17 @@
   "fromCloud": "2026-12-25T1833.json"
  },
  {
+  "id": "6a37182a6e22353a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מינון נמוך של תרופה נגד דיכאון הקל על תסמיני המעי הרגיז - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDNS0tUTZiYTR3YzBnMkkxTEVvdFNtQnE0OTJYOUJzSV9JejFoQm82UmJ5ZXZmbUJOOGNRRGpBWHR4eVU3SjlvdS16Tkc0ekRuSDJEbUdlWEtnTFhrZDAxRnJtckFPRkk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDNS0tUTZiYTR3YzBnMkkxTEVvdFNtQnE0OTJYOUJzSV9JejFoQm82UmJ5ZXZmbUJOOGNRRGpBWHR4eVU3SjlvdS16Tkc0ekRuSDJEbUdlWEtnTFhrZDAxRnJtckFPRkk?oc=5\" target=\"_blank\">מינון נמוך של תרופה נגד דיכאון הקל על תסמיני המעי הרגיז</a>&nbsp;&nb",
+  "date": "2026-12-25T18:02:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "562a5e81b1e884f1",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -33,6 +88,28 @@
   "fromCloud": "2026-12-25T1803.json"
  },
  {
+  "id": "de7330bad0918de9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שורט סקוויז ב-343 מיליון דולר מקפיץ את הביטקוין מעל 50 אלף דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6eENvU2tOQmdXVVE4a3FBeVh4NElUNjVPQk94cndIZ3pCWGJNLXpwSHJKNEFWX0VkV0NaTzVVYUdFVEFUcWlOdmNFeUcxbFNvLXFuTkpsVFVHcWt0VlRGTENzdTNVdi0ySlF6RExpajI2MjZo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFB6eENvU2tOQmdXVVE4a3FBeVh4NElUNjVPQk94cndIZ3pCWGJNLXpwSHJKNEFWX0VkV0NaTzVVYUdFVEFUcWlOdmNFeUcxbFNvLXFuTkpsVFVHcWt0VlRGTENzdTNVdi0ySlF6RExpajI2MjZo?oc=5\" target=\"_blank\">שורט סקוויז ב-343 מיליון דולר מקפיץ את הביטקוין מעל",
+  "date": "2026-12-25T17:58:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "420f674cfaa62486",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "יזמים אושרו לשקם 386 דירות שנפגעו מטילים בחמש ערים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12N1RmQ1ZyMDRnRjJvblFyVm5PSXFrZVJoWlVLNnNpYU9zU3dXZDRMLTdRRWJMaG4yMm5UTXh2eUZSU2hXTExwMm80cEp5LTB2ZzZ2S1hQcElUUUlQR2dlem1EcFNvQ3otUnZhY25R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE12N1RmQ1ZyMDRnRjJvblFyVm5PSXFrZVJoWlVLNnNpYU9zU3dXZDRMLTdRRWJMaG4yMm5UTXh2eUZSU2hXTExwMm80cEp5LTB2ZzZ2S1hQcElUUUlQR2dlem1EcFNvQ3otUnZhY25R?oc=5\" target=\"_blank\">יזמים אושרו לשקם 386 דירות שנפגעו מטילים בחמש ערים</a>&nbsp",
+  "date": "2026-12-25T17:52:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "048bbf0d8d1c2835",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -42,6 +119,39 @@
   "date": "2026-12-25T17:46:05.000Z",
   "fetched": "2026-12-25T19:03:15.156Z",
   "fromCloud": "2026-12-25T1903.json"
+ },
+ {
+  "id": "5d370de0f0d48cdd",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "רם מוגרבי ארדיטי צופה 249 מיליון שקל בבת ים - על מה זה נשען? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1NG5mVjBVWGZOaU1yVEFqUDBVT1hBcEVCTzlBZTk3d2MyVWVuaUJHZU1ET3BoM0p2eklMR3ZvSTJsblI3a3Q4NGlQcERwMXM0eUFWTXZuWEthNUNld094UXI2Um01RS01M1g4TzFR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFA1NG5mVjBVWGZOaU1yVEFqUDBVT1hBcEVCTzlBZTk3d2MyVWVuaUJHZU1ET3BoM0p2eklMR3ZvSTJsblI3a3Q4NGlQcERwMXM0eUFWTXZuWEthNUNld094UXI2Um01RS01M1g4TzFR?oc=5\" target=\"_blank\">רם מוגרבי ארדיטי צופה 249 מיליון שקל בבת ים - על מה זה נשען",
+  "date": "2026-12-25T17:46:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "a92c5111facc3b5f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FutureCorp Space Acquisition 1 Market Cap – BOATS:FTRA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkV0dXREhuVE1SRlo2dE14cUFfOGxOUjJLNExFVkNnYjJOS290VGFnWF9jZnBScG5KQnF4MzhzWTZMbFVIZjFjZlFVWWJQNDJ0TXRBeVJPbE9seHRlWUlyMmFQQW11N2lJMjRHakhmVFFuTWJtU3BYMg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBkV0dXREhuVE1SRlo2dE14cUFfOGxOUjJLNExFVkNnYjJOS290VGFnWF9jZnBScG5KQnF4MzhzWTZMbFVIZjFjZlFVWWJQNDJ0TXRBeVJPbE9seHRlWUlyMmFQQW11N2lJMjRHakhmVFFuTWJtU3BYMg?oc=5\" target=\"_blank\">FutureCorp Space Acquisition 1 Market Cap – B",
+  "date": "2026-12-25T17:37:19.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
+  "id": "46f1d06d447a6072",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שיקום יערות וביצות עשוי לקצר בחצי את השנים מעל 1.5 מעלות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wTG04dElDeXZfaWlTaWE1bEFDWFJYU0htSjFqQm53b0dLWVQxajU5VmZYalFWdWNreEhCR2RaLVBPYjc3M2FKUFVrZnJRTmxCRGhkZTIxeHhFV0Y4aXZrcFBaUWYyUHdl?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wTG04dElDeXZfaWlTaWE1bEFDWFJYU0htSjFqQm53b0dLWVQxajU5VmZYalFWdWNreEhCR2RaLVBPYjc3M2FKUFVrZnJRTmxCRGhkZTIxeHhFV0Y4aXZrcFBaUWYyUHdl?oc=5\" target=\"_blank\">שיקום יערות וביצות עשוי לקצר בחצי את השנים מעל 1.5 מעלות</a>&nbsp;&",
+  "date": "2026-12-25T17:37:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
  },
  {
   "id": "0447c35e447e1a9d",
@@ -143,6 +253,17 @@
   "fromCloud": "2026-12-25T1903.json"
  },
  {
+  "id": "3ca2e1e141b0f886",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "האזכורים של מענק חג בגלאסדור ירדו ב-43% מהשיא של 2021 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CMUhHVy1wYXFjclVsX2Q1cldZaUpNU0Q2TkFVcThFNnRyYjFBZW1POFRrRDlVcTZNNy1PSzZXc2xUOHR6aDJzTzFBd0xySmhCamVEaFdaeGlfUUdMMVZFU2lnZEN3UEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CMUhHVy1wYXFjclVsX2Q1cldZaUpNU0Q2TkFVcThFNnRyYjFBZW1POFRrRDlVcTZNNy1PSzZXc2xUOHR6aDJzTzFBd0xySmhCamVEaFdaeGlfUUdMMVZFU2lnZEN3UEE?oc=5\" target=\"_blank\">האזכורים של מענק חג בגלאסדור ירדו ב-43% מהשיא של 2021</a>&nbsp;&nbsp",
+  "date": "2026-12-25T16:20:00.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "274bb15498fde90a",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -163,6 +284,17 @@
   "date": "2026-12-25T16:14:11.000Z",
   "fetched": "2026-12-25T18:03:15.899Z",
   "fromCloud": "2026-12-25T1803.json"
+ },
+ {
+  "id": "e3e2c6022d8825c6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Kyobo 15 Special Purpose Acquisition Co (465320.KS) risk - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sanFrNlpIS3VpRlF5QUF0dHN4SFhVN3JfbjlHY0NtdWM4NG14dEhuNURRTFdKVHgzQ0V4NlJhQnRqUC0tTUZvN3ZlSE5JdTlVSXpycFdIUkcxTzRRMk9V?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sanFrNlpIS3VpRlF5QUF0dHN4SFhVN3JfbjlHY0NtdWM4NG14dEhuNURRTFdKVHgzQ0V4NlJhQnRqUC0tTUZvN3ZlSE5JdTlVSXpycFdIUkcxTzRRMk9V?oc=5\" target=\"_blank\">Kyobo 15 Special Purpose Acquisition Co (465320.KS) risk</a>&nbsp;&nbsp;<font c",
+  "date": "2026-12-25T16:09:07.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
  },
  {
   "id": "14c52210744a604b",
@@ -715,6 +847,17 @@
   "fromCloud": "2026-12-25T1503.json"
  },
  {
+  "id": "4a459b81e88320a6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Carlsberg India Limited – NSE:CARLINDIA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2VBZjc3TGNiRVBDdVNQZ3pHMy1LVFZSRm9RZFBnbWpzQ29SbGhFNjBiM2hOQ28xUjFSZW0waTBzNWM0WVdSNWt4VERoVUxUVXNYVG9hZkU3d21sU3JOaVJoX2c4eHJ4OWJVQWFrOWxzV180bVNNS0ZzMjN4bFBOS1E1TnpnWnJHY2pDU0diTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2VBZjc3TGNiRVBDdVNQZ3pHMy1LVFZSRm9RZFBnbWpzQ29SbGhFNjBiM2hOQ28xUjFSZW0waTBzNWM0WVdSNWt4VERoVUxUVXNYVG9hZkU3d21sU3JOaVJoX2c4eHJ4OWJVQWFrOWxzV180bVNNS0ZzMjN4bFBOS1E1TnpnWnJHY2pDU0diTQ?oc=5\" target=\"_blank\">Free cash flo",
+  "date": "2026-12-25T13:04:15.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "de2580b901a67e7e",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1010,6 +1153,17 @@
   "date": "2026-12-25T11:58:00.000Z",
   "fetched": "2026-12-25T12:03:15.219Z",
   "fromCloud": "2026-12-25T1203.json"
+ },
+ {
+  "id": "44b627fe962aa1e1",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Government Approves Gas Distributor Acquisition Under Strict Competition Conditions - وكالة الانباء الاردنية",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWhEZDY2OTVXd3l4MWJIdGU0TzhMNG0xLWhaRjZSQjdPZjFiM0hjTkpyZjFzSVJlZ2FJQUhJWTBhZVN5SzhNbi0wdGswbWZVMXgyMWlQNkhmQnA0dVFVSm5MZXdzbnN4TkZyR2tDRmwxejFpSDhqdGh6Snllc09qdm10Y2pIcTdJT0t6bGFNZkVsQUxXbHhfVkZqMWJqQXBhbHRYVmlWSTVWaFpUMDk4dk5hVEk3QkVaeGJrZnA3NHlDSi1SWUFRTUJobWpOZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWhEZDY2OTVXd3l4MWJIdGU0TzhMNG0xLWhaRjZSQjdPZjFiM0hjTkpyZjFzSVJlZ2FJQUhJWTBhZVN5SzhNbi0wdGswbWZVMXgyMWlQNkhmQnA0dVFVSm5MZXdzbnN4TkZyR2tDRmwxejFpSDhqdGh6Snllc09qdm10Y2pIcTdJT0t6bGFNZkVsQUxXbHhfVkZqMWJqQXBhbHRYVmlWSTVWaF",
+  "date": "2026-12-25T11:55:39.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
  },
  {
   "id": "97f1a18bb3d5a28c",
@@ -1901,6 +2055,17 @@
   "date": "2026-12-25T07:13:00.000Z",
   "fetched": "2026-12-25T07:36:44.722Z",
   "fromCloud": "2026-12-25T0736.json"
+ },
+ {
+  "id": "9cc420c42dddc9b4",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "שלוש שאלות לא נוחות על מכירת דירות בשנת 2027 - מגדילים",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqakNiYUh6SXgzRnJkeTEzQ2x0dDdyTHZ4NG9zQy1hZkgzZ01ZWTZ6R2xYZkROZVNDM2Uxb0ZUeGM2OGJfaDJVakM5TVM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqakNiYUh6SXgzRnJkeTEzQ2x0dDdyTHZ4NG9zQy1hZkgzZ01ZWTZ6R2xYZkROZVNDM2Uxb0ZUeGM2OGJfaDJVakM5TVM?oc=5\" target=\"_blank\">שלוש שאלות לא נוחות על מכירת דירות בשנת 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">מגדילים</font>",
+  "date": "2026-12-25T07:06:25.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
  },
  {
   "id": "a3f61d2309317b1d",
@@ -3740,6 +3905,17 @@
   "fromCloud": "2026-12-24T2233.json"
  },
  {
+  "id": "7ec3abc518b53ab7",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Kiwoom No.11 Special Purpose Acquisition Company Market Cap – KRX:489480 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFUE9Qb0RkSURiZmJxdU8tYUE5WFNTUURjX0VnVHRVV2JXR29Nc2t4OFE4bzhYYl9aS2p3SXJCNVlBRzBtRml6bFlRUG1mRmNtYUxrRF92ZXZDZ3duMVFMcFVSM2hXaHVVUnRFZUsyc0J5UDY2dU5vdA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBFUE9Qb0RkSURiZmJxdU8tYUE5WFNTUURjX0VnVHRVV2JXR29Nc2t4OFE4bzhYYl9aS2p3SXJCNVlBRzBtRml6bFlRUG1mRmNtYUxrRF92ZXZDZ3duMVFMcFVSM2hXaHVVUnRFZUsyc0J5UDY2dU5vdA?oc=5\" target=\"_blank\">Kiwoom No.11 Special Purpose Acquisition Comp",
+  "date": "2026-12-24T22:03:31.000Z",
+  "fetched": "2026-12-25T19:33:15.035Z",
+  "fromCloud": "2026-12-25T1933.json"
+ },
+ {
   "id": "30931332dc3891f8",
   "source": "ynet כלכלה",
   "group": "israel-press",
@@ -4123,181 +4299,5 @@
   "date": "2026-12-24T19:35:46.000Z",
   "fetched": "2026-12-24T20:03:34.559Z",
   "fromCloud": "2026-12-24T2003.json"
- },
- {
-  "id": "af70e5e0d322b6c5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "תקלה בלאומי טרייד: לקוחות ראו יתרה של אפס בחשבון ההשקעות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjdElacTFjVUl0S1NDaWcyQUlVMWpNZDNabDFtTkFvNkQ4bGF3emFRYm45RFp4YlJMUzNqX1lqNjZzb3g1V2MyS0J1NV9oS0RJNDJnZHRRMlNfZzBhNExZLTdZLTF1WUxwSjJrVGVmdFU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBjdElacTFjVUl0S1NDaWcyQUlVMWpNZDNabDFtTkFvNkQ4bGF3emFRYm45RFp4YlJMUzNqX1lqNjZzb3g1V2MyS0J1NV9oS0RJNDJnZHRRMlNfZzBhNExZLTdZLTF1WUxwSjJrVGVmdFU?oc=5\" target=\"_blank\">תקלה בלאומי טרייד: לקוחות ראו יתרה של אפס בחשבון ההשקעות",
-  "date": "2026-12-24T19:29:00.000Z",
-  "fetched": "2026-12-24T20:33:14.547Z",
-  "fromCloud": "2026-12-24T2033.json"
- },
- {
-  "id": "31bc2cdbed3e8f5b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Shinhan 14th Special Purpose Acquisition Company (487360.KQ) latest stock news and headlines - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxQ1RKX1dpUVV4MHRvSk9yTmd2Y29Xa1l3QlFhb1R0ejhvZWNfekxlNEpfcFBpVEdUc3l3d0pCeGg1UG5lN2YtRlkzQThZRHJJUlJLaUlJNVpEaHYwZU4w?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxQ1RKX1dpUVV4MHRvSk9yTmd2Y29Xa1l3QlFhb1R0ejhvZWNfekxlNEpfcFBpVEdUc3l3d0pCeGg1UG5lN2YtRlkzQThZRHJJUlJLaUlJNVpEaHYwZU4w?oc=5\" target=\"_blank\">Shinhan 14th Special Purpose Acquisition Company (487360.KQ) latest stock news ",
-  "date": "2026-12-24T19:27:39.000Z",
-  "fetched": "2026-12-25T06:03:16.204Z",
-  "fromCloud": "2026-12-25T0603.json"
- },
- {
-  "id": "cff1646d466c0cc5",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "טאבולה מטפלת באירוע סייבר: עדיין לא ברור אם דלף מידע - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1UlI3SUU5OElQSDJ6d1MzaFFFXzlVdUE1Xy02RXRheGRQM1N5S2JSQURaM05nUGJZNXZJUU01ZVk1STNkX3djQndINFFPNGhndWcwNkx1V21JNm1oWWJ3NDZRZ0ZDMzE5?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1UlI3SUU5OElQSDJ6d1MzaFFFXzlVdUE1Xy02RXRheGRQM1N5S2JSQURaM05nUGJZNXZJUU01ZVk1STNkX3djQndINFFPNGhndWcwNkx1V21JNm1oWWJ3NDZRZ0ZDMzE5?oc=5\" target=\"_blank\">טאבולה מטפלת באירוע סייבר: עדיין לא ברור אם דלף מידע</a>&nbsp;&nbsp",
-  "date": "2026-12-24T19:27:00.000Z",
-  "fetched": "2026-12-24T20:43:46.483Z",
-  "fromCloud": "2026-12-24T2043.json"
- },
- {
-  "id": "82ca06d75065cac9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Rede D'Or Sao Luiz SA Registered Shs Cert Deposito Arg Repr 1 Shs – BCBA:RDORC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEgtbTM1a2RSdGV1dXRKQUc4NWdOb1NkcHN4VUIyNF9iSkdYNVpsY19lelpIVV9VejQ5cVktSVVxMlpUV3ZMM040QU1XeXRoVW1HeE5KRDRoT2VFT0pkRndwd0F4TXpzR2pNMGpyQW5GZFZhcW1ZY3VwZ3h2OUotT2NiUVFrSDJ3N3J1V0ZVQ1RyZHRBUUtKUjdRbGVHUTJlZWJXckRFVXU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEgtbTM1a2RSdGV1dXRKQUc4NWdOb1NkcHN4VUIyNF9iSkdYNVpsY19lelpIVV9VejQ5cVktSVVxMlpUV3ZMM040QU1XeXRoVW1HeE5KRDRoT2VFT0pkRndwd0F4TXpzR2pNMGpyQW5GZFZhcW1ZY3VwZ3h2OUotT2NiUVFrSDJ3N3J1V0ZVQ1RyZHRBUUtKUjdRbGVHUTJlZWJXckRFVXU?oc",
-  "date": "2026-12-24T19:24:28.000Z",
-  "fetched": "2026-12-24T22:03:15.190Z",
-  "fromCloud": "2026-12-24T2203.json"
- },
- {
-  "id": "baa334bdf0b0f420",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Plum Acquisition Corp. IV Market Cap – NASDAQ:PLMK - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TRU8tTE5ZdjR2dEVheXBxS3RsTERwSW9XVE00aTNGeWpra2JSVmJVTEw1bDljTVRMcnM4aFJXUXcwcWp1TzBHOE5oay1LaXk2T2hBdVgtNlVUajEydkRXcXdjNkpsWXI4YjBUZ0llaVM5dGlaLVg2NVh3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1TRU8tTE5ZdjR2dEVheXBxS3RsTERwSW9XVE00aTNGeWpra2JSVmJVTEw1bDljTVRMcnM4aFJXUXcwcWp1TzBHOE5oay1LaXk2T2hBdVgtNlVUajEydkRXcXdjNkpsWXI4YjBUZ0llaVM5dGlaLVg2NVh3?oc=5\" target=\"_blank\">Plum Acquisition Corp. IV Market Cap – NASD",
-  "date": "2026-12-24T19:23:48.000Z",
-  "fetched": "2026-12-24T20:03:34.559Z",
-  "fromCloud": "2026-12-24T2003.json"
- },
- {
-  "id": "6186c4240ee186e7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Silicon Valley Acquisition Corp. Market Cap – NASDAQ:SVAQ - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rUldKZmR3S0Q4SHZ6VkRHWVgyUkRRRnZxWEhGNkVNX0M2UlN4OUJvUGs4UThvVjNudkRSWDFOa3FMMFJiTVBmeUpSbUNRVDlCSk52UmJrc1lHdVdjM25nVUQwcU1JUzYzM1l1T3FiaDBCcUg5TGxMb0J3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1rUldKZmR3S0Q4SHZ6VkRHWVgyUkRRRnZxWEhGNkVNX0M2UlN4OUJvUGs4UThvVjNudkRSWDFOa3FMMFJiTVBmeUpSbUNRVDlCSk52UmJrc1lHdVdjM25nVUQwcU1JUzYzM1l1T3FiaDBCcUg5TGxMb0J3?oc=5\" target=\"_blank\">Silicon Valley Acquisition Corp. Market Cap",
-  "date": "2026-12-24T19:21:06.000Z",
-  "fetched": "2026-12-24T20:43:46.483Z",
-  "fromCloud": "2026-12-24T2043.json"
- },
- {
-  "id": "7af2be4d4db6137a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Launchpad Cadenza Acquisition Corp I Market Cap – NASDAQ:LPCV - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uT2RaMEFEU1dpbUNoR3FPRjJLbXV6eVhCaWFON2YwLXBveVFYUTg4Q1ZjUFdzTWlsdEpiSnQyblRXbUw2U2o5NU1zVDlCVzhMTElMR2RkdUV0dVliVkVaNEI3eldjQ0ZXcjJ6aG1ab1g2VmxFOGhicjRR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5uT2RaMEFEU1dpbUNoR3FPRjJLbXV6eVhCaWFON2YwLXBveVFYUTg4Q1ZjUFdzTWlsdEpiSnQyblRXbUw2U2o5NU1zVDlCVzhMTElMR2RkdUV0dVliVkVaNEI3eldjQ0ZXcjJ6aG1ab1g2VmxFOGhicjRR?oc=5\" target=\"_blank\">Launchpad Cadenza Acquisition Corp I Market",
-  "date": "2026-12-24T19:19:11.000Z",
-  "fetched": "2026-12-25T11:03:17.326Z",
-  "fromCloud": "2026-12-25T1103.json"
- },
- {
-  "id": "cc15b0bd8cef8303",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "דנה עזריאלי מסבירה למה חסמה את נאום נתניהו ממגדל עזריאלי - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkpkZm9PWDdLLURsYU8tb1pCX2RHWVZoLURpYWpoTndsNlRpSTBHQkhBT0lWd0dhcy1UbkZxOGdwN2lHbXZyVnI3aU1nV0h3Uk5LOE1TWkgtWENvYlNVZFRMSUxDME5DQk1oZFJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9pUkpkZm9PWDdLLURsYU8tb1pCX2RHWVZoLURpYWpoTndsNlRpSTBHQkhBT0lWd0dhcy1UbkZxOGdwN2lHbXZyVnI3aU1nV0h3Uk5LOE1TWkgtWENvYlNVZFRMSUxDME5DQk1oZFJ3?oc=5\" target=\"_blank\">דנה עזריאלי מסבירה למה חסמה את נאום נתניהו ממגדל עזריאלי</a",
-  "date": "2026-12-24T19:18:00.000Z",
-  "fetched": "2026-12-24T20:03:34.559Z",
-  "fromCloud": "2026-12-24T2003.json"
- },
- {
-  "id": "2de10c3b9d1f1f22",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Palo Alto Networks Terra Security acquisition explained - OrcaRouter",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjROdkVCWnBDV0ttSnlfb0FqOHlnMGd3b1I2XzdqR2FNa0dWS2F6R0xPMEx4ajlNRnF2OEVsNmJtMzJTZHhPdFMwR1JEeWZGNUxqQnpqM2xuZ2htNXF2b3lndVpMMGd3VGlkRXZEZm9sSGpDTy1VUXplaVUtUzJFd1NVbXIyeDJtb3J1Nzc3ZXVVcHg5ekNaS1RYLVRSZjlRVjJn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjROdkVCWnBDV0ttSnlfb0FqOHlnMGd3b1I2XzdqR2FNa0dWS2F6R0xPMEx4ajlNRnF2OEVsNmJtMzJTZHhPdFMwR1JEeWZGNUxqQnpqM2xuZ2htNXF2b3lndVpMMGd3VGlkRXZEZm9sSGpDTy1VUXplaVUtUzJFd1NVbXIyeDJtb3J1Nzc3ZXVVcHg5ekNaS1RYLVRSZjlRVjJn?oc=5\" tar",
-  "date": "2026-12-24T19:16:02.000Z",
-  "fetched": "2026-12-24T19:33:15.509Z",
-  "fromCloud": "2026-12-24T1933.json"
- },
- {
-  "id": "ec6b0a5c50f65487",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "בנק הפועלים יפטר 700 עובדים במסגרת תוכנית התייעלות - שוק ההון - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlc1VFpXVThTb2p1dE5pb2IwUUswdWdDdXhINDRXNXNQX0ttcnJwTUtWcFZ5SnFKazN2c0R5ekJMYUlOd0M4ajNOa3F3T1dPTUVDZkpxa2RDRGJfWloyYU1jc0FVSTR4aFB4TWNkSDc4cV9ZdXRjUVg5SEF0eDQ0UVhiMGdIZUpEaUx6ZE1qckpmN0M4VWg3UFVMOHlQdW5aQkRr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlc1VFpXVThTb2p1dE5pb2IwUUswdWdDdXhINDRXNXNQX0ttcnJwTUtWcFZ5SnFKazN2c0R5ekJMYUlOd0M4ajNOa3F3T1dPTUVDZkpxa2RDRGJfWloyYU1jc0FVSTR4aFB4TWNkSDc4cV9ZdXRjUVg5SEF0eDQ0UVhiMGdIZUpEaUx6ZE1qckpmN0M4VWg3UFVMOHlQdW5aQkRr?oc=5\" tar",
-  "date": "2026-12-24T19:14:00.000Z",
-  "fetched": "2026-12-24T19:33:15.509Z",
-  "fromCloud": "2026-12-24T1933.json"
- },
- {
-  "id": "2b5c211c7ecb4ab5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "What QXO (QXO)'s New Acquisition Fund Means For Shareholders - Simply Wall St",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1Njc3JfQ1QtVFNWdDA5U0tqUF92dUN0SDhkblV3ZDJLUlcwRUZqQVJMamE0bUkySDB4ZEUzaFA4STV6WVpzb1JCSHFwVXFJQ3lGUjNxdU5XUHV1OXM0ckJzOWZfcVB3cHh6cHFDS2pjNGJtQXNzdjM5eTlZSTdFWEhYNlNEbC00eTAxS0xWRUNKcVRQMldWSzBrM0tSUXUwMWNZeFJQaXNvRldfVlltQ1VIZU5PS0JHb21hRExB0gHDAUFVX3lxTE1tR2dpVEZJOXVCS2dDVVIyZlc1RjFEOG5HQ0pfZVFiUHdMX2FsdTk1SW5SQ2NsVnl1eU5iZkNOajVGN1FsTHU4YlJvVE41LXE4TVlRVjlQeTJRNTFHYjB6dnAzQUJhcWdXZk5ueTZZM3NYWWhGS2MzMDJmZW5pWl9YWG84YmlVOWhzY0FJb3RYWU03WGItUmVfdkpzMlRaMVUyMmMzdVE3WDBpcVJ6VUxkbTJrLTFtWkVBOTVxUXNVUGQ3SQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1Njc3JfQ1QtVFNWdDA5U0tqUF92dUN0SDhkblV3ZDJLUlcwRUZqQVJMamE0bUkySDB4ZEUzaFA4STV6WVpzb1JCSHFwVXFJQ3lGUjNxdU5XUHV1OXM0ckJzOWZfcVB3cHh6cHFDS2pjNGJtQXNzdjM5eTlZSTdFWEhYNlNEbC00eTAxS0xWRUNKcVRQMldWSzBrM0tSUXUwMWNZeFJQaXNvRl",
-  "date": "2026-12-24T19:12:37.000Z",
-  "fetched": "2026-12-24T19:33:15.509Z",
-  "fromCloud": "2026-12-24T1933.json"
- },
- {
-  "id": "54a3f4c47497e7a4",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "תקלה באתר לאומי: לקוחות שניסו להיכנס לחשבון ני\"ע נתקלו ביתרת אפס - חדשות - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkdTWUczblVkVG9scUJtNXRaOS1NSzVwUWJ2dWRzOHdQX2RnT1RfZU9STENuZG1qR0E0a0dGc29wWnNKSWQteUdLejdtQjVtMTdRSWE1RDVZNGlpanhkOW1jc2tyOFR1X0xmRE1LdnRFRHhzTTJ3d0hhQ0wwNWc5eFVtSmVQME5GQnhKNy1mQldvUkk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkdTWUczblVkVG9scUJtNXRaOS1NSzVwUWJ2dWRzOHdQX2RnT1RfZU9STENuZG1qR0E0a0dGc29wWnNKSWQteUdLejdtQjVtMTdRSWE1RDVZNGlpanhkOW1jc2tyOFR1X0xmRE1LdnRFRHhzTTJ3d0hhQ0wwNWc5eFVtSmVQME5GQnhKNy1mQldvUkk?oc=5\" target=\"_blank\">תקלה באת",
-  "date": "2026-12-24T19:12:00.000Z",
-  "fetched": "2026-12-24T19:33:15.509Z",
-  "fromCloud": "2026-12-24T1933.json"
- },
- {
-  "id": "6f810b05b4da404b",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Trailblazer Acquisition Corp. Market Cap – NASDAQ:BLZR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fNncza3VUT01FaVZ0NVdRMHVQZm1rZE4zMzkzWHBoVjgwWVNKelRfdWVsQjdET1ZzRFRiSmE3T2d2NlJ3aE9DQW9KcXliY3FDRkc4MV9OMVJfLUlOc2VwNVFkYUEzNkMxWmVDalNlR05pejlTZlZNbjhR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1fNncza3VUT01FaVZ0NVdRMHVQZm1rZE4zMzkzWHBoVjgwWVNKelRfdWVsQjdET1ZzRFRiSmE3T2d2NlJ3aE9DQW9KcXliY3FDRkc4MV9OMVJfLUlOc2VwNVFkYUEzNkMxWmVDalNlR05pejlTZlZNbjhR?oc=5\" target=\"_blank\">Trailblazer Acquisition Corp. Market Cap – ",
-  "date": "2026-12-24T19:10:07.000Z",
-  "fetched": "2026-12-24T21:33:24.272Z",
-  "fromCloud": "2026-12-24T2133.json"
- },
- {
-  "id": "80b548131672640d",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "חשבונות \"התאפסו\" בטעות. תקלת תצוגה בלאומי טרייד",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569030#utm_source=RSS",
-  "summary": "מנכ\"ל בנק לאומי אישר הערב את התקלה ואמר שלא מדובר במתקפת סייבר",
-  "date": "2026-12-24T19:10:00.000Z",
-  "fetched": "2026-12-24T19:33:15.509Z",
-  "fromCloud": "2026-12-24T1933.json"
- },
- {
-  "id": "f4df59377f454c00",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Plutonian Acquisition Corp II Market Cap – NYSE:PLUN - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YzBfald4aWtIMEc4OGhMVkJjaGlPSTRXOExsQXdDdEUzOHY3T0dSd2hkV2lNYVhlNkQ4c1F1b0ZtVGhfR19wWDdDdVgwLWIxcFdSakszMjZGSE1LSjRXUmlCLV9fUXZJVm1pb2dLN1lCVHloWEw0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YzBfald4aWtIMEc4OGhMVkJjaGlPSTRXOExsQXdDdEUzOHY3T0dSd2hkV2lNYVhlNkQ4c1F1b0ZtVGhfR19wWDdDdVgwLWIxcFdSakszMjZGSE1LSjRXUmlCLV9fUXZJVm1pb2dLN1lCVHloWEw0?oc=5\" target=\"_blank\">Plutonian Acquisition Corp II Market Cap – NYSE",
-  "date": "2026-12-24T19:05:40.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "b97e6ca266419eff",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Range Capital Acquisition Corp II Market Cap – NASDAQ:RNGT - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uRFMwS1NlRzdrdC1ZUVhHdnBXaTdDMll4c1p3VVl5bUVjc1g2X2lOWHJkYmloRXdxWXhLV0UzcGtBQ0QzQjFNM2VxVlo0WjRHSkVxUlJPTTNRS0xVSFpoMHprR2pmSUs0aG5mOFVib3Q0cTIxWVFkb2RB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5uRFMwS1NlRzdrdC1ZUVhHdnBXaTdDMll4c1p3VVl5bUVjc1g2X2lOWHJkYmloRXdxWXhLV0UzcGtBQ0QzQjFNM2VxVlo0WjRHSkVxUlJPTTNRS0xVSFpoMHprR2pmSUs0aG5mOFVib3Q0cTIxWVFkb2RB?oc=5\" target=\"_blank\">Range Capital Acquisition Corp II Market Ca",
-  "date": "2026-12-24T19:04:34.000Z",
-  "fetched": "2026-12-24T23:03:15.742Z",
-  "fromCloud": "2026-12-24T2303.json"
  }
 ]
