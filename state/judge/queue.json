@@ -1,5 +1,16 @@
 [
  {
+  "id": "4279d13b5aaed22c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סטיב ג'ובס מחק 70% מתוכנית המוצרים של אפל. 10 משפטים שלו ליזמים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZWpsWnlyM0V5NVBwN1I2ZlVNc0dxb005TUF0UHlzVjE1WUNNZHJmalZIYmRZQkkybFpuUG1CeUNETzA2b0dyRHpQd05BdXlMVVBaMXdYc25PTTQ2ZFdxQXlXblV1eXlQbGtFdFlXcklabUVz?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZWpsWnlyM0V5NVBwN1I2ZlVNc0dxb005TUF0UHlzVjE1WUNNZHJmalZIYmRZQkkybFpuUG1CeUNETzA2b0dyRHpQd05BdXlMVVBaMXdYc25PTTQ2ZFdxQXlXblV1eXlQbGtFdFlXcklabUVz?oc=5\" target=\"_blank\">סטיב ג'ובס מחק 70% מתוכנית המוצרים של אפל. 10 משפטי",
+  "date": "2026-12-25T22:59:00.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
   "id": "057905e1e3dfe05e",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -20,6 +31,17 @@
   "date": "2026-12-25T22:33:00.000Z",
   "fetched": "2026-12-25T23:03:15.825Z",
   "fromCloud": "2026-12-25T2303.json"
+ },
+ {
+  "id": "d58d476134189146",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "40 דולר לקופסת קורנפלקס: כך שרדה Airbnb את 2008 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JUVBEUTdnTEx6QlNycW5WUFlBZWNqbzFzSlpTa1FzRnd5a3RDU0swMmsyTVc2TEVld3FvaTE5YWFlcjVfdmpSclo3NEp1aEw1a0dzRm5xenRUVzljMnhWTk9TSlI4UGxRanR0b2ZSUHBOUTQ4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1JUVBEUTdnTEx6QlNycW5WUFlBZWNqbzFzSlpTa1FzRnd5a3RDU0swMmsyTVc2TEVld3FvaTE5YWFlcjVfdmpSclo3NEp1aEw1a0dzRm5xenRUVzljMnhWTk9TSlI4UGxRanR0b2ZSUHBOUTQ4?oc=5\" target=\"_blank\">40 דולר לקופסת קורנפלקס: כך שרדה Airbnb את 2008</a>",
+  "date": "2026-12-25T22:27:00.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
  },
  {
   "id": "c2f28df5ba7f5a4d",
@@ -55,6 +77,39 @@
   "fromCloud": "2026-12-25T2303.json"
  },
  {
+  "id": "081f6d7304bde390",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Inception Growth Acquisition Limited Market Cap – OTC:IGTA - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4TUhKbHJiWmJKX2ZNSWtObFNnMVd4MzVGcmZYSlVpSmRLTC1ia3BZcUdfVnRNdmdBWjNyNHhKbjJuendMR1M0N0poR01HMU9zNTFDMTNzR3h6MGhpRW8zNF9LTnNJMk54TDI5UUQ2b3FjRlZaS3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB4TUhKbHJiWmJKX2ZNSWtObFNnMVd4MzVGcmZYSlVpSmRLTC1ia3BZcUdfVnRNdmdBWjNyNHhKbjJuendMR1M0N0poR01HMU9zNTFDMTNzR3h6MGhpRW8zNF9LTnNJMk54TDI5UUQ2b3FjRlZaS3c?oc=5\" target=\"_blank\">Inception Growth Acquisition Limited Market Cap ",
+  "date": "2026-12-25T21:48:26.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
+  "id": "8d6e3f055f5ddd79",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "BHAV Acquisition Corp II Market Cap – NASDAQ:BHAI - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DVkpnRW5pWjNldTUzcWtoTW0yTHhEaWNVZ0hUblptVEw3R0FNLXRmNGNrV2w0OU1tLVZBa0daQ0pEOFowZkpVTkZVTnB0ZVgxT1BvOGlrQjBNcXZCTERtamVtWG5NVFFHcHpDMHd6N3M1V29pcTJUSnVn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5DVkpnRW5pWjNldTUzcWtoTW0yTHhEaWNVZ0hUblptVEw3R0FNLXRmNGNrV2w0OU1tLVZBa0daQ0pEOFowZkpVTkZVTnB0ZVgxT1BvOGlrQjBNcXZCTERtamVtWG5NVFFHcHpDMHd6N3M1V29pcTJUSnVn?oc=5\" target=\"_blank\">BHAV Acquisition Corp II Market Cap – NASDA",
+  "date": "2026-12-25T21:47:16.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
+  "id": "9eb2c9c363dbaf0f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Hollandia Group Ltd. – TASE:HLND - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2lObEdHU3hONm9hMGsxaUN6MXZ2Ry1ORVBGYXVKallOTm44UDlaMGlrcHlUcWgteEgwYmNQN1RURER1R2JVQXJYSm1HS1Z1NFdWZzg2TEpWazVhc3kyQm5pM05lWExzZGhiSDhXSGI2WWhuM0NCcnVmcmNKOVpRT21pTGphb3NXZXJvREppNmIzbmtpQVpPbGJKQnlpTHVEZnhvQUNadw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2lObEdHU3hONm9hMGsxaUN6MXZ2Ry1ORVBGYXVKallOTm44UDlaMGlrcHlUcWgteEgwYmNQN1RURER1R2JVQXJYSm1HS1Z1NFdWZzg2TEpWazVhc3kyQm5pM05lWExzZGhiSDhXSGI2WWhuM0NCcnVmcmNKOVpRT21pTGphb3NXZXJvREppNmIzbmtpQVpPbGJKQnlpTHVEZnhvQUNadw?oc=",
+  "date": "2026-12-25T21:46:34.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
   "id": "c1c420da6bcf67da",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -77,6 +132,17 @@
   "fromCloud": "2026-12-25T2303.json"
  },
  {
+  "id": "22cbcafa12678cbc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EUGENE SPECIAL PURPOSE ACQUISITION 11 COMPANY Market Cap – KRX:488060 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwV2ZybmJLTGEtSVVWSDdfWUFmeUlMdTVaVjJYVTg0Sm1QdjNmVFM1WXJoSTFHY29VLUl0VUt3ZUctTmkwVXBCSkRpa2V4aDdGQVVEYUk1bkVkekplXzN4Tno5SEFGbkFtWGhOX1RoVEpiS0NYLW9GWQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBwV2ZybmJLTGEtSVVWSDdfWUFmeUlMdTVaVjJYVTg0Sm1QdjNmVFM1WXJoSTFHY29VLUl0VUt3ZUctTmkwVXBCSkRpa2V4aDdGQVVEYUk1bkVkekplXzN4Tno5SEFGbkFtWGhOX1RoVEpiS0NYLW9GWQ?oc=5\" target=\"_blank\">EUGENE SPECIAL PURPOSE ACQUISITION 11 COMPANY",
+  "date": "2026-12-25T21:45:32.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
   "id": "6701ec3b19740392",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -86,6 +152,39 @@
   "date": "2026-12-25T21:45:00.000Z",
   "fetched": "2026-12-25T22:03:18.454Z",
   "fromCloud": "2026-12-25T2203.json"
+ },
+ {
+  "id": "3e72975b74c2b078",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שרה בלייקלי הפכה 5,000 דולר של חסכונות לחברה של 1.2 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBES3MxSVRwRjhFWDFid1pJR2UxaGJ2NjQwakhvSWRVVzBoVk1iTUk1dXlaT3BqNWVnU2l5RUxHOG9UcktMRnlxTC1QQWYxeUdwd1JrQ1RkVjI1S2c1RXgtRzhPUVFaWWJ0dHFlMFdXUjl4el9C?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBES3MxSVRwRjhFWDFid1pJR2UxaGJ2NjQwakhvSWRVVzBoVk1iTUk1dXlaT3BqNWVnU2l5RUxHOG9UcktMRnlxTC1QQWYxeUdwd1JrQ1RkVjI1S2c1RXgtRzhPUVFaWWJ0dHFlMFdXUjl4el9C?oc=5\" target=\"_blank\">שרה בלייקלי הפכה 5,000 דולר של חסכונות לחברה של 1.2",
+  "date": "2026-12-25T21:32:00.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
+  "id": "a9d8fdba5d825da9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "byNordic Acquisition Corporation Market Cap – OTC:BYNO - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zNFNBUTBGcFVNUXdUVER6czZnTkxqTHJsT29yZlhwNEdaQndDb2xRYWR1NlNFcU9WenVWQ08xbHpfWjBMandGeEFxVWN2aVJYdnB3b2FQQy02QU9ZWmJrS2xuZEVGZjV2MW1yVnl3SFh1NmNZTWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0zNFNBUTBGcFVNUXdUVER6czZnTkxqTHJsT29yZlhwNEdaQndDb2xRYWR1NlNFcU9WenVWQ08xbHpfWjBMandGeEFxVWN2aVJYdnB3b2FQQy02QU9ZWmJrS2xuZEVGZjV2MW1yVnl3SFh1NmNZTWc?oc=5\" target=\"_blank\">byNordic Acquisition Corporation Market Cap – OT",
+  "date": "2026-12-25T21:23:38.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
+ },
+ {
+  "id": "44d683fd2784b5e8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "PPG fills manufacturing leadership post and replaces Starbucks CFO on board - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFZsdW10akhSdVBsY2tKX0hBR0VsNEdTbDUxRFpsNUk4d3E3SlNNWGJ4WmhEYVRqT3o4a0h5MVhSNU5CRmJ3T2tvSE1mLTljcWZrSFRfb041Vk4xTnRuTW5oakxMVmhZRnFpcUJSMElQZllmU1RnRnVKMlF4bkc3WXBYNF9zcXNGbnJpWGN3bHh2WURQSDlQWA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFZsdW10akhSdVBsY2tKX0hBR0VsNEdTbDUxRFpsNUk4d3E3SlNNWGJ4WmhEYVRqT3o4a0h5MVhSNU5CRmJ3T2tvSE1mLTljcWZrSFRfb041Vk4xTnRuTW5oakxMVmhZRnFpcUJSMElQZllmU1RnRnVKMlF4bkc3WXBYNF9zcXNGbnJpWGN3bHh2WURQSDlQWA?oc=5\" target=\"_blank\">P",
+  "date": "2026-12-25T21:00:00.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
  },
  {
   "id": "1bdbedf8011c4006",
@@ -614,6 +713,17 @@
   "date": "2026-12-25T17:02:00.000Z",
   "fetched": "2026-12-25T22:33:14.700Z",
   "fromCloud": "2026-12-25T2233.json"
+ },
+ {
+  "id": "1b7f2c477bbaedc9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "היום שבגללו דיסני משלמת ל-NBA מיליארדים, בלי דני אבדיה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBndUZuZi1BcGJXbTZoY3pNZ0tVX0J6a2FUX0d6UlRLb1E0M0sweVdkWWRKSUFMc3J1cHM5NWZRRkpDeXp2N3czV3NjQ0Z0SFgxUjBPUlJ0OXJaT3ZhWlUtTl9YZWRUQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBndUZuZi1BcGJXbTZoY3pNZ0tVX0J6a2FUX0d6UlRLb1E0M0sweVdkWWRKSUFMc3J1cHM5NWZRRkpDeXp2N3czV3NjQ0Z0SFgxUjBPUlJ0OXJaT3ZhWlUtTl9YZWRUQQ?oc=5\" target=\"_blank\">היום שבגללו דיסני משלמת ל-NBA מיליארדים, בלי דני אבדיה</a>&nbsp;&nbsp",
+  "date": "2026-12-25T17:02:00.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
  },
  {
   "id": "0d2999cc3cf03a62",
@@ -1230,6 +1340,17 @@
   "date": "2026-12-25T13:53:37.000Z",
   "fetched": "2026-12-25T15:11:19.764Z",
   "fromCloud": "2026-12-25T1511.json"
+ },
+ {
+  "id": "546bad4c08160e75",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2FuenlwbGJUbGs1N2JzTkxuSWp2RzBhMTlvTl9QbWVYLVpjVF9YWWk0UjhrNVZXTnZjQXdic200OGw1alRNWEQzN0prRXp3RjNMczhrUkhEZ0xXVzMxRndWRW5BRWZjaldjeEZWeDVGRDg5cW51dHoweGJYcEFxV2xUUTd4aXRvd3BoVA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2FuenlwbGJUbGs1N2JzTkxuSWp2RzBhMTlvTl9QbWVYLVpjVF9YWWk0UjhrNVZXTnZjQXdic200OGw1alRNWEQzN0prRXp3RjNMczhrUkhEZ0xXVzMxRndWRW5BRWZjaldjeEZWeDVGRDg5cW51dHoweGJYcEFxV2xUUTd4aXRvd3BoVA?oc=5\" target=\"_blank\">Free cash flow of",
+  "date": "2026-12-25T13:51:35.000Z",
+  "fetched": "2026-12-25T23:33:26.044Z",
+  "fromCloud": "2026-12-25T2333.json"
  },
  {
   "id": "6c93814f4b5f3e14",
@@ -4453,60 +4574,5 @@
   "date": "2026-12-24T23:34:09.000Z",
   "fetched": "2026-12-25T00:54:34.200Z",
   "fromCloud": "2026-12-25T0054.json"
- },
- {
-  "id": "9dacf5f2790f7ddc",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Haymaker Acquisition Corp V Market Cap – BOATS:HYAC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xNzFYWkhXZUgxaXBqNW5yR3h0bUlPaGFldE1ZclQ5TWZ5d2FVenNRYlhTWHNKbVgxaVlpUmJsdklLMHVEN19yMGl2aDBjemF0U2xjYjJ1TWUwVWlKWk5mOU9BMjBBOHgxMEpOdmxScTFoMmtqdjFzXw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1xNzFYWkhXZUgxaXBqNW5yR3h0bUlPaGFldE1ZclQ5TWZ5d2FVenNRYlhTWHNKbVgxaVlpUmJsdklLMHVEN19yMGl2aDBjemF0U2xjYjJ1TWUwVWlKWk5mOU9BMjBBOHgxMEpOdmxScTFoMmtqdjFzXw?oc=5\" target=\"_blank\">Haymaker Acquisition Corp V Market Cap – BOAT",
-  "date": "2026-12-24T23:27:23.000Z",
-  "fetched": "2026-12-25T11:03:17.326Z",
-  "fromCloud": "2026-12-25T1103.json"
- },
- {
-  "id": "9c99ad3c21c8aa13",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "המודל הסיני שמריץ חלק מהשכבות שלו פעמיים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yVnl3dDQxN2hKbFkyZW5CdlFUWTEtUTVwVzhCR2F0cmh4RFY3RUh6UGV4R1lWaERGUFdFejFmV0J1LXhTMEdDQTBTTlEyWExWLWJaSzJMSFg3eEtqcjFIZ3dn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yVnl3dDQxN2hKbFkyZW5CdlFUWTEtUTVwVzhCR2F0cmh4RFY3RUh6UGV4R1lWaERGUFdFejFmV0J1LXhTMEdDQTBTTlEyWExWLWJaSzJMSFg3eEtqcjFIZ3dn?oc=5\" target=\"_blank\">המודל הסיני שמריץ חלק מהשכבות שלו פעמיים</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-  "date": "2026-12-24T23:25:00.000Z",
-  "fetched": "2026-12-25T04:03:15.013Z",
-  "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "22aa693ef6737b61",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "חוקרים בברצלונה הראו שאפשר לחזות שיאי חום בטרופים עד שנה מראש - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PN1RFMWs1dVNYbjg4R3paNVlQeXRSR2lqRXVLOVA5QUhqRExmLXFUUDhDMjdVUlVXTWszOUVDcFNyR193VV9Oa0lEOTFjY2JUbENUZWhEMXZWZTZLTnBBOU9SckZPaDI5?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PN1RFMWs1dVNYbjg4R3paNVlQeXRSR2lqRXVLOVA5QUhqRExmLXFUUDhDMjdVUlVXTWszOUVDcFNyR193VV9Oa0lEOTFjY2JUbENUZWhEMXZWZTZLTnBBOU9SckZPaDI5?oc=5\" target=\"_blank\">חוקרים בברצלונה הראו שאפשר לחזות שיאי חום בטרופים עד שנה מראש</a>&n",
-  "date": "2026-12-24T23:20:00.000Z",
-  "fetched": "2026-12-25T04:03:15.013Z",
-  "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "c507f5d25c2776e5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Forefront Tech Holdings Acquisition Corp Market Cap – NASDAQ:FTHA - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WYWRwT1lMTGEwZWtrcWtWQVpCeDR6RTBsOTFYUE9OaEpheDg2N3FNc3FERVhuRjVQd1lMeEtFM1F2MEU0N2prS290alNLNF9aVzl3cERiQ3lRdUNSaVhpSzdTM2N4QmExbkNTb3ZtZDhSN05TTDN6cThB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5WYWRwT1lMTGEwZWtrcWtWQVpCeDR6RTBsOTFYUE9OaEpheDg2N3FNc3FERVhuRjVQd1lMeEtFM1F2MEU0N2prS290alNLNF9aVzl3cERiQ3lRdUNSaVhpSzdTM2N4QmExbkNTb3ZtZDhSN05TTDN6cThB?oc=5\" target=\"_blank\">Forefront Tech Holdings Acquisition Corp Ma",
-  "date": "2026-12-24T23:16:26.000Z",
-  "fetched": "2026-12-25T10:03:14.543Z",
-  "fromCloud": "2026-12-25T1003.json"
- },
- {
-  "id": "2171433cc6952168",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "נציגות, מארגן ושני שלישים: איך בוחרים יזם | התחדשות עירונית - Biz - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NVU5QWGROX3RBV3l2OTF4emZReDVkYW94dXBsVUluNENHSGVETGItSkhhZ19FS1Vnam5NdF9uUFFpTlhIR2o5Z1FwUWVqRzJSSVRjWmN4UXhoRWJ3bkIxc0F2bVdxSWpEQTZYQ3FWVDhrZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5NVU5QWGROX3RBV3l2OTF4emZReDVkYW94dXBsVUluNENHSGVETGItSkhhZ19FS1Vnam5NdF9uUFFpTlhIR2o5Z1FwUWVqRzJSSVRjWmN4UXhoRWJ3bkIxc0F2bVdxSWpEQTZYQ3FWVDhrZw?oc=5\" target=\"_blank\">נציגות, מארגן ושני שלישים: איך בוחרים יזם | התחדשות ע",
-  "date": "2026-12-24T23:06:35.000Z",
-  "fetched": "2026-12-25T11:03:17.326Z",
-  "fromCloud": "2026-12-25T1103.json"
  }
 ]
