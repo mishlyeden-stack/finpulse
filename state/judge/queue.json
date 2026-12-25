@@ -1,5 +1,27 @@
 [
  {
+  "id": "0370c029d52ce60c",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "850 עובדים כבר עזבו, 600 נוספים בדרך: שינויי כוח אדם דרמטיים בבנק הפועלים",
+  "link": "https://www.ynet.co.il/economy/article/r1hu9iowml",
+  "summary": "הבנק השלים מוקדם מהמתוכנן את תוכנית ההתייעלות שעליה הכריז בסוף 2024: עד סוף השנה יפרשו מרצון 850 עובדים, מעל היעד המקורי. הדירקטוריון אישר תוכנית נוספת, שבמסגרתה יפרשו עד 600 עובדים נוספים",
+  "date": "2026-12-25T08:41:01.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
+ },
+ {
+  "id": "d230fea9ea4d2fb3",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "פשרה עם קרנות הגידור: בעלי תומר מזון יחזיר מניות בשווי כ-2.4 מיליון ש' - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWZUdlp3aDVYSkthQWNlaHZmUUZ6c0FqQ0tROGQyRTRHOGYwbG9Dc2JhOEdoZjVDNlZfZDlOWVJtc0V0QThwdkZiZ1J0dkVNU2ItbFBKVllZbEhUQkxXWXhJRUhmV0RBaHByUVhlMjRacUl0ZGd4MVF6UGxmUHVpWlZLNjhBV3ZsczZhRHptTkF2dDAxYmVTQ19XYVdBZy1qN3hQQw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxONWZUdlp3aDVYSkthQWNlaHZmUUZ6c0FqQ0tROGQyRTRHOGYwbG9Dc2JhOEdoZjVDNlZfZDlOWVJtc0V0QThwdkZiZ1J0dkVNU2ItbFBKVllZbEhUQkxXWXhJRUhmV0RBaHByUVhlMjRacUl0ZGd4MVF6UGxmUHVpWlZLNjhBV3ZsczZhRHptTkF2dDAxYmVTQ19XYVdBZy1qN3hQQw?oc=5\" t",
+  "date": "2026-12-25T08:36:00.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
+ },
+ {
   "id": "01539294ed8a0eff",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -121,6 +143,17 @@
   "fromCloud": "2026-12-25T0833.json"
  },
  {
+  "id": "b850fcac905e59c0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Key facts: Stellantis unveils FaSTLAne 2030; Filosa reaffirms 2027 positive free cash flow - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3A5UVJ6TnBOTnZXTWJFQW5MNHN5QU1uaHpfcmJ1eGdORVREbW5XY2RaMDIxWTZuSmhMd1U3MGRIRVVneVJ4dDhlY0ZmSFI5WUJJbzZtdVhIUGE5bnlkVGZKLTBEcEtVY1F2eXpUdTdKeUdjOE1qSVV3N015Q3lXVllGRXBlQTR5RUx5Qmo1ajhmMzR0Z3B3UmlNbU9XbnBYcy01WWVudjU3MEdxbVcwSEZhaGJkLVFtQU1CdWtVU3NZT1BjQU5aOG9YdndRUWMzSVAtSThDdFZVdi1majNYNjdXV2g?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3A5UVJ6TnBOTnZXTWJFQW5MNHN5QU1uaHpfcmJ1eGdORVREbW5XY2RaMDIxWTZuSmhMd1U3MGRIRVVneVJ4dDhlY0ZmSFI5WUJJbzZtdVhIUGE5bnlkVGZKLTBEcEtVY1F2eXpUdTdKeUdjOE1qSVV3N015Q3lXVllGRXBlQTR5RUx5Qmo1ajhmMzR0Z3B3UmlNbU9XbnBYcy01WWVudjU3ME",
+  "date": "2026-12-25T08:00:00.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
+ },
+ {
   "id": "ee83178424553501",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -130,6 +163,17 @@
   "date": "2026-12-25T07:59:00.000Z",
   "fetched": "2026-12-25T08:03:16.393Z",
   "fromCloud": "2026-12-25T0803.json"
+ },
+ {
+  "id": "65e716d7b5f88870",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "BB launches $120m refinancing fund for CMSME sector - The Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNG5Pb2V2N3c5U0Y5TnlHaDdIeWR5N2hpaFlVLTlteU9VMHd4a0x2ZjhEZjNYOXVVa01CaW1SQ0NKWDNYZl8zek1pZzVWS1BnZDdFcUVfQVdxMVVJallUN1gwQ01MTk5EcmJjZEhzMG9aQVNhTlFDZTVMSTdhclNDX1VmQ3gzMFU1X1JqZDhnY2xHbTd3bFlxSGJn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPNG5Pb2V2N3c5U0Y5TnlHaDdIeWR5N2hpaFlVLTlteU9VMHd4a0x2ZjhEZjNYOXVVa01CaW1SQ0NKWDNYZl8zek1pZzVWS1BnZDdFcUVfQVdxMVVJallUN1gwQ01MTk5EcmJjZEhzMG9aQVNhTlFDZTVMSTdhclNDX1VmQ3gzMFU1X1JqZDhnY2xHbTd3bFlxSGJn?oc=5\" target=\"_blank\"",
+  "date": "2026-12-25T07:52:46.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
  },
  {
   "id": "080382ca53a5b392",
@@ -603,6 +647,17 @@
   "date": "2026-12-25T04:42:00.000Z",
   "fetched": "2026-12-25T07:03:18.854Z",
   "fromCloud": "2026-12-25T0703.json"
+ },
+ {
+  "id": "a191c2c5a840c1b9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "גם השנה: מניות הביטוח בראש - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04X2xGYnZ0RmRQZms0NE5uZ0JKNDhnalNFenBfdk9pcDh4aWdZajJZc0hkbVloS0ViWDNSQk1ES2xOa1NpWnVuVUlUeU9lU2preDMxWFlreER3YVVhOTlhckxNeUFOZ3Z0Zzhj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE04X2xGYnZ0RmRQZms0NE5uZ0JKNDhnalNFenBfdk9pcDh4aWdZajJZc0hkbVloS0ViWDNSQk1ES2xOa1NpWnVuVUlUeU9lU2preDMxWFlreER3YVVhOTlhckxNeUFOZ3Z0Zzhj?oc=5\" target=\"_blank\">גם השנה: מניות הביטוח בראש</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+  "date": "2026-12-25T04:36:00.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
  },
  {
   "id": "8ee0110433f035c8",
@@ -1727,6 +1782,17 @@
   "fromCloud": "2026-12-24T2303.json"
  },
  {
+  "id": "ff2dcdb216776de4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "DoD seeks to overhaul contractor profit policy - Federal News Network",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmJOeGNiZUppZl94V0VqYnVHYnZ6Unk2MnFFTk5razN0cFJRdURaYlhwcmJnZWpGRWJEWDZxQlBhZEtKRkl4cFNSbVp3V3NvRDJ4bld3eDg0aG9TWWI3QkV5d2ZvUmktVjlHS191NmdSWlgxX3FsXzJqanNhbnNiVXN6SDJZWW1SYl9ROFFJVjFiUmlqM0Jmck43Yk91TG9GeURBeDczTDY?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmJOeGNiZUppZl94V0VqYnVHYnZ6Unk2MnFFTk5razN0cFJRdURaYlhwcmJnZWpGRWJEWDZxQlBhZEtKRkl4cFNSbVp3V3NvRDJ4bld3eDg0aG9TWWI3QkV5d2ZvUmktVjlHS191NmdSWlgxX3FsXzJqanNhbnNiVXN6SDJZWW1SYl9ROFFJVjFiUmlqM0Jmck43Yk91TG9GeURBeDczTDY?oc",
+  "date": "2026-12-24T21:07:05.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
+ },
+ {
   "id": "b44adb53c9961ae1",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2154,6 +2220,17 @@
   "date": "2026-12-24T18:54:18.000Z",
   "fetched": "2026-12-25T00:33:17.154Z",
   "fromCloud": "2026-12-25T0033.json"
+ },
+ {
+  "id": "cc7e087c8ed3989b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Aeon Acquisition I Corp. Market Cap – NASDAQ:AESP - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ob1FZSFJRMndoa2phZ2NnTnNkZmR6TWNXMVZPN0EyeHJHQkZEbnl1QzRjeTZodVJoMVhzTmpsRzdJa0s5NFU0dEF3a2JJQm12SVd2WlI2ZzVVbUllOThzQ2hnQ05semVTV2ZMR0VmZVVXZExwSElqdHN3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ob1FZSFJRMndoa2phZ2NnTnNkZmR6TWNXMVZPN0EyeHJHQkZEbnl1QzRjeTZodVJoMVhzTmpsRzdJa0s5NFU0dEF3a2JJQm12SVd2WlI2ZzVVbUllOThzQ2hnQ05semVTV2ZMR0VmZVVXZExwSElqdHN3?oc=5\" target=\"_blank\">Aeon Acquisition I Corp. Market Cap – NASDA",
+  "date": "2026-12-24T18:51:55.000Z",
+  "fetched": "2026-12-25T09:03:14.823Z",
+  "fromCloud": "2026-12-25T0903.json"
  },
  {
   "id": "f0c30b4c488b9886",
@@ -3961,16 +4038,5 @@
   "date": "2026-12-24T09:31:00.000Z",
   "fetched": "2026-12-24T16:03:15.895Z",
   "fromCloud": "2026-12-24T1603.json"
- },
- {
-  "id": "af9aab55f49b9ce0",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "לא רק המיקום קובע: מחקר חושף מדוע מלונות היוקרה פגיעים יותר ממלונות זולים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPTW4yWGZvazZIellaRVdfRlZjZ3VNQkxZRmlLd1BTeTRfNE5pajdzajhYZVVuTTV3SFJHdHg2OGdFWl8zZ3hvVlM3UGd0ZmVRVkZTc3VHb2xiS0ZLRTRSYWdJamlxTGk0MkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBPTW4yWGZvazZIellaRVdfRlZjZ3VNQkxZRmlLd1BTeTRfNE5pajdzajhYZVVuTTV3SFJHdHg2OGdFWl8zZ3hvVlM3UGd0ZmVRVkZTc3VHb2xiS0ZLRTRSYWdJamlxTGk0MkE?oc=5\" target=\"_blank\">לא רק המיקום קובע: מחקר חושף מדוע מלונות היוקרה פגיעים יותר ממלו",
-  "date": "2026-12-24T09:00:00.000Z",
-  "fetched": "2026-12-24T19:03:16.130Z",
-  "fromCloud": "2026-12-24T1903.json"
  }
 ]
