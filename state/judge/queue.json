@@ -1,5 +1,49 @@
 [
  {
+  "id": "0b28f6f76ef13e4a",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "מצלמות מהירות ממוצעת בתחילת 2027? לא כל כך מהר - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UenFyU2c2SFZxTVBWTUtobTNhSmZHeGJkWHhoRTNjdGJEaHFGUXJJZ0NseU9iNjVvemx1S281NVhyeENKYTFFa2NiZmJvYXpXeGp3cmxQUjNVRHdpNGdPVkJLanpuUzRUOVBKakNR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9UenFyU2c2SFZxTVBWTUtobTNhSmZHeGJkWHhoRTNjdGJEaHFGUXJJZ0NseU9iNjVvemx1S281NVhyeENKYTFFa2NiZmJvYXpXeGp3cmxQUjNVRHdpNGdPVkJLanpuUzRUOVBKakNR?oc=5\" target=\"_blank\">מצלמות מהירות ממוצעת בתחילת 2027? לא כל כך מהר</a>&nbsp;&nb",
+  "date": "2026-12-25T12:49:00.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
+  "id": "d40cf565d7540c9e",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared f",
+  "date": "2026-12-25T12:33:46.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
+  "id": "9a1ec150cdc18a29",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חשמלאי שנפגע מכבל של 240 קילו באתר בנייה יקבל 545 אלף שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pd0JCdllDT0hPeE5IeGMyTVVRNGJnMlUxakItaHptNE5yRzhPX1FKanlkMjVnSjM3YTBUanZETDZpcjFyXzQ0Z3hETFVLb2hpNzNsb180NnY3QzVENVB1M0lUMnBOVUU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pd0JCdllDT0hPeE5IeGMyTVVRNGJnMlUxakItaHptNE5yRzhPX1FKanlkMjVnSjM3YTBUanZETDZpcjFyXzQ0Z3hETFVLb2hpNzNsb180NnY3QzVENVB1M0lUMnBOVUU?oc=5\" target=\"_blank\">חשמלאי שנפגע מכבל של 240 קילו באתר בנייה יקבל 545 אלף שקל</a>&nbsp;&",
+  "date": "2026-12-25T12:30:00.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
+  "id": "afab3c511f0fb08e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "החברה בת ה-103 שמצליחה כל פעם להמציא את עצמה מחדש - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QbTF6eXZ0RGUySVp2R0lCQ1Z1a1VhSzBpdmI4UTN3NzFjQjYzNWZqTWJObXZ2Skl1SUtQQzJRLW14dTRHSjYydlZSczQyMFlMbndva3pZU3dKOWJjbFpOdVdvNF94MlNGc2Iza2VvR3I?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1QbTF6eXZ0RGUySVp2R0lCQ1Z1a1VhSzBpdmI4UTN3NzFjQjYzNWZqTWJObXZ2Skl1SUtQQzJRLW14dTRHSjYydlZSczQyMFlMbndva3pZU3dKOWJjbFpOdVdvNF94MlNGc2Iza2VvR3I?oc=5\" target=\"_blank\">החברה בת ה-103 שמצליחה כל פעם להמציא את עצמה מחדש</a>&nb",
+  "date": "2026-12-25T12:18:00.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
   "id": "b36266e868bf33bf",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -55,6 +99,17 @@
   "fromCloud": "2026-12-25T1203.json"
  },
  {
+  "id": "dd5ed69359444631",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מה הזניק את מיטרוניקס ב-59% ביומיים? טריוויה שבועית של ביזפורטל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUG5wUi1JeXRkS3lkWG9JWTBtTHc2bmNnYnFkaGNyYVBzMC1LOGc2QjgxZVhaR3lEU25NdG1YYWE1UnlJQzd5RUw1OEkzSU5BZHlTNjYtT3VKODZ3LUFYLTRCWnUzUUtKcDB0YUw0dV8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUG5wUi1JeXRkS3lkWG9JWTBtTHc2bmNnYnFkaGNyYVBzMC1LOGc2QjgxZVhaR3lEU25NdG1YYWE1UnlJQzd5RUw1OEkzSU5BZHlTNjYtT3VKODZ3LUFYLTRCWnUzUUtKcDB0YUw0dV8?oc=5\" target=\"_blank\">מה הזניק את מיטרוניקס ב-59% ביומיים? טריוויה שבועית של ב",
+  "date": "2026-12-25T11:44:00.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
   "id": "2780f3053a7c9801",
   "source": "Calcalist Tech (Google News)",
   "group": "israel-press",
@@ -86,6 +141,17 @@
   "date": "2026-12-25T11:18:07.000Z",
   "fetched": "2026-12-25T11:33:14.976Z",
   "fromCloud": "2026-12-25T1133.json"
+ },
+ {
+  "id": "d49eeff2d7b3350e",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "מניות השבבים - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkpBLXp1NHlhcE5mMm56cW03Nm44U1J6THA3WmszdmlZRWIyWlF3T3JoVFJrakJsS2lsU3dWWmo1Mi0xY1NBM05iQmxBbzIxUzNnTmRETDV5dE0wMGo3RjctTmloQTZNOXNISjZBcjA3cnpyTm80YWpfODJ0VGpSMVdZMEhOUnRZRXBqeTVYNHdzRjdGUVZKTWVHYjl2emY5OEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkpBLXp1NHlhcE5mMm56cW03Nm44U1J6THA3WmszdmlZRWIyWlF3T3JoVFJrakJsS2lsU3dWWmo1Mi0xY1NBM05iQmxBbzIxUzNnTmRETDV5dE0wMGo3RjctTmloQTZNOXNISjZBcjA3cnpyTm80YWpfODJ0VGpSMVdZMEhOUnRZRXBqeTVYNHdzRjdGUVZKTWVHYjl2emY5OEE?oc=5\" targ",
+  "date": "2026-12-25T11:09:56.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
  },
  {
   "id": "7f226866dff7b10b",
@@ -174,6 +240,17 @@
   "date": "2026-12-25T10:36:00.000Z",
   "fetched": "2026-12-25T11:03:17.326Z",
   "fromCloud": "2026-12-25T1103.json"
+ },
+ {
+  "id": "b998efae2b28dacd",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EI Power Berhad Completes RM17.2 Million Property Acquisition - The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVVJqb3hJeTVoY0pCU3ZOaDFSUmZpY21DWHc1TE5acVJhS05WZFQ2ektyQzlXUGRiREk3aVlZREx3NUZ1cW1sbERHdkd4aTVPaVRiMWI5b3JrZ1ZUSzNfR0F6VzluUWE4dWI5ZUZ4R2pLNVdZaG1yWjNhR3l5d1dkMjdOQTNRR0NLLVR2YXNpWmxudUh6cjFjdl9FUUpRYnJTOG9hSlFYS0tlQlF6Z0tEWEoxU201UjNEUTNEeDhBdU1xZWpnQkEta2RES2dYRHUyaXpVTWtkSmU0UQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVVJqb3hJeTVoY0pCU3ZOaDFSUmZpY21DWHc1TE5acVJhS05WZFQ2ektyQzlXUGRiREk3aVlZREx3NUZ1cW1sbERHdkd4aTVPaVRiMWI5b3JrZ1ZUSzNfR0F6VzluUWE4dWI5ZUZ4R2pLNVdZaG1yWjNhR3l5d1dkMjdOQTNRR0NLLVR2YXNpWmxudUh6cjFjdl9FUUpRYnJTOG9hSlFYS0tlQl",
+  "date": "2026-12-25T10:32:29.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
  },
  {
   "id": "3984edf0e36d2c3c",
@@ -746,6 +823,17 @@
   "date": "2026-12-25T06:04:00.000Z",
   "fetched": "2026-12-25T06:33:14.703Z",
   "fromCloud": "2026-12-25T0633.json"
+ },
+ {
+  "id": "706409dc2cd42ba8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Yuanta 17 Special Purpose Acquisition Company Market Cap – KRX:493790 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tdTY2S1JfOG85MWwwR0JTeWZrV1dWbEZCZS1JT2tIaUcxeW94ZEh1YlZaN1dXUVFaYWxjMDhHMjZ6TUtBREN4ZGdOT1NHTS1NTV9RM0twZ05XQm1OZjlJM2wyaWJ4Rzl1cmcyOUlteWhybmJibVdwRg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1tdTY2S1JfOG85MWwwR0JTeWZrV1dWbEZCZS1JT2tIaUcxeW94ZEh1YlZaN1dXUVFaYWxjMDhHMjZ6TUtBREN4ZGdOT1NHTS1NTV9RM0twZ05XQm1OZjlJM2wyaWJ4Rzl1cmcyOUlteWhybmJibVdwRg?oc=5\" target=\"_blank\">Yuanta 17 Special Purpose Acquisition Company",
+  "date": "2026-12-25T06:03:19.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
  },
  {
   "id": "8478da58b132c871",
@@ -3485,6 +3573,17 @@
   "id": "54da5458ed9b9811"
  },
  {
+  "id": "34a6be45c6fac43b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "DB Finance No.12 Special Purpose Acquisition Co., Ltd. Market Cap – KRX:477760 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeHJPWDBCRFBxUV9namdvd3IwWXZJOWdrNW1qSGtZWUFiM2tMZjdTUGNoX29MOFZmT0RLLXJZTHRCbW5kUzA3RXM2bGp5MTdkWmY1c3o1ME13YUU1VGFuZGVYeEs2Ul9RZ1FtTDRXZEticHdxTXlZWA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeHJPWDBCRFBxUV9namdvd3IwWXZJOWdrNW1qSGtZWUFiM2tMZjdTUGNoX29MOFZmT0RLLXJZTHRCbW5kUzA3RXM2bGp5MTdkWmY1c3o1ME13YUU1VGFuZGVYeEs2Ul9RZ1FtTDRXZEticHdxTXlZWA?oc=5\" target=\"_blank\">DB Finance No.12 Special Purpose Acquisition ",
+  "date": "2026-12-24T16:55:31.000Z",
+  "fetched": "2026-12-25T13:03:15.987Z",
+  "fromCloud": "2026-12-25T1303.json"
+ },
+ {
   "id": "f5d6b3641ac45a5d",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -4533,49 +4632,5 @@
   "date": "2026-12-24T13:06:02.000Z",
   "fetched": "2026-12-24T17:33:15.951Z",
   "fromCloud": "2026-12-24T1733.json"
- },
- {
-  "id": "6402becb7c5ef735",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "יונה יהב צורף לפורום ראשי הערים של ה-OECD לצד טוקיו, סיאול וליסבון - HKN חיפה והקריות",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NU3JreWc2UzBXSUxLOWppU3FxZ01GR3BMV1NhNTdYSG5xLXI2X1U1eWtpMDBvWWdSTkQ0NWxkUnJpdjZUOF9RVw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NU3JreWc2UzBXSUxLOWppU3FxZ01GR3BMV1NhNTdYSG5xLXI2X1U1eWtpMDBvWWdSTkQ0NWxkUnJpdjZUOF9RVw?oc=5\" target=\"_blank\">יונה יהב צורף לפורום ראשי הערים של ה-OECD לצד טוקיו, סיאול וליסבון</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HKN ח",
-  "date": "2026-12-24T12:55:49.000Z",
-  "fetched": "2026-12-25T11:33:14.976Z",
-  "fromCloud": "2026-12-25T1133.json"
- },
- {
-  "id": "f3cbdc2f9b29ac67",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "סרטי הקולנוע של 2026 - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3NhMGl0Qmt4elBiOTgyWXBiX0xyWlZGXzdWT244eEJRU09oZXF5ZkVGdTdjbHBTclZhbXIza2ttcnZBU19tbVZfNEs0NGVtd1lXX2s4R24yWEFobUl5Sm1pRXhRV2lWWmdXSkRfYUhRQ3NZdzRMNnlVMElFWExWTUlQQXZtaDdhQ01qSl9GUDhYajdNMGM0ck5hczgzTmhXWDRndW5LNlpmQnZmeWlJYlBEcWJHSlpFUWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3NhMGl0Qmt4elBiOTgyWXBiX0xyWlZGXzdWT244eEJRU09oZXF5ZkVGdTdjbHBTclZhbXIza2ttcnZBU19tbVZfNEs0NGVtd1lXX2s4R24yWEFobUl5Sm1pRXhRV2lWWmdXSkRfYUhRQ3NZdzRMNnlVMElFWExWTUlQQXZtaDdhQ01qSl9GUDhYajdNMGM0ck5hczgzTmhXWDRndW5LNlpmQn",
-  "date": "2026-12-24T12:41:22.000Z",
-  "fetched": "2026-12-24T15:03:36.642Z",
-  "fromCloud": "2026-12-24T1503.json"
- },
- {
-  "id": "573bc77db10ee480",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "\"לראות את הכל\" - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlQzdmpFc3pGZzZ1cUJwMHhnRlhrLWJwWjkyS2JCeDdSTVgxYXdKZFFOZG9oLWpkRUlBQkdyTWJEaEtJaC1wNklOWjZSUmlOVjI5NnlfQ3RBa0cybnRUVXdqeDl6em1GYWVDenlOZmVSSEVuclhGYW90WTRDLUdWeU9lZTRUZ1RPNkw5WTZheWRzaGVYdks0eXJKeFN1WEN1dTdr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlQzdmpFc3pGZzZ1cUJwMHhnRlhrLWJwWjkyS2JCeDdSTVgxYXdKZFFOZG9oLWpkRUlBQkdyTWJEaEtJaC1wNklOWjZSUmlOVjI5NnlfQ3RBa0cybnRUVXdqeDl6em1GYWVDenlOZmVSSEVuclhGYW90WTRDLUdWeU9lZTRUZ1RPNkw5WTZheWRzaGVYdks0eXJKeFN1WEN1dTdr?oc=5\" tar",
-  "date": "2026-12-24T12:41:21.000Z",
-  "fetched": "2026-12-24T15:03:36.642Z",
-  "fromCloud": "2026-12-24T1503.json"
- },
- {
-  "id": "8c3a491cf2dd75b3",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "RF Acquisition Corp II Market Cap – NASDAQ:RFAI - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByaHNJMjl3Y25mOFB2S3lYNWtzMzR1cWpuRE9vY1dneTJyek1ESmZJWVdjTGJsTVBXQ0k3NjdyeFpFZ2hXbzhmaG15cnVNcHVVZW9CWEhBT1hPSnAxVlpOQnp2Wm01VkVFUWc3UHZVZDllMFdoakFHZFZB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFByaHNJMjl3Y25mOFB2S3lYNWtzMzR1cWpuRE9vY1dneTJyek1ESmZJWVdjTGJsTVBXQ0k3NjdyeFpFZ2hXbzhmaG15cnVNcHVVZW9CWEhBT1hPSnAxVlpOQnp2Wm01VkVFUWc3UHZVZDllMFdoakFHZFZB?oc=5\" target=\"_blank\">RF Acquisition Corp II Market Cap – NASDAQ:",
-  "date": "2026-12-24T12:37:48.000Z",
-  "fetched": "2026-12-24T15:03:36.642Z",
-  "fromCloud": "2026-12-24T1503.json"
  }
 ]
