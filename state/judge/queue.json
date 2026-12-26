@@ -1,5 +1,38 @@
 [
  {
+  "id": "0d311474178008bb",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "\"ישב לידי מנכ\"ל שלא הכרתי וידעתי מה לשאול\": ה–AI שינתה את חיי המנהלים - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHQzeXFySEtSVEY2Q09nbzR3aWxfSmNJeWZzSjFMMjRwclRuVnpDR1A0UWVkRmR2WTc0Q0QtQ2pDakRFU1VGZF9udEZiUXExV2lIaFBLMjdiWUIzUXp6TDEyMC1TeWhfblFHd2RPRW1CS3lLd0hqWDBUUVZnblN0b1lTb2JVa1ZqclRXY2FMOEhmSHF1aWt1a2JTZUhNdEEtRkNCY3Vnaw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHQzeXFySEtSVEY2Q09nbzR3aWxfSmNJeWZzSjFMMjRwclRuVnpDR1A0UWVkRmR2WTc0Q0QtQ2pDakRFU1VGZF9udEZiUXExV2lIaFBLMjdiWUIzUXp6TDEyMC1TeWhfblFHd2RPRW1CS3lLd0hqWDBUUVZnblN0b1lTb2JVa1ZqclRXY2FMOEhmSHF1aWt1a2JTZUhNdEEtRkNCY3Vnaw?oc=",
+  "date": "2026-12-26T14:10:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
+  "id": "44cda916c5e853c5",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Global real house prices suffer longest losing streak since 2008",
+  "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+  "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+  "date": "2026-12-26T14:00:09.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
+  "id": "1f6422a059962aed",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "המניות שרשמו תיקון חד ואלו שאיבדו 20% - ועוד 4 כתבות על המצב בשווקים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001568855#utm_source=RSS",
+  "summary": "ביצועי המדדים הענפיים השונים בתל אביב הציגו פערים גדולים השנה - איפה המומחים מציעים לשים את הכסף? &#8226; הבורסה המפתיעה שהובילה את התשואות בעולם ב-2026 &#8226; בנקי ההשקעות הגדולים בוול סטריט מאמינים שמניות האנרגיה הסולארית בדרך לעשות קאמבק &#8226; וגם: יועץ ההשקעות שמסמן סקטורי",
+  "date": "2026-12-26T14:00:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
   "id": "73152aa6584d9d99",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -20,6 +53,17 @@
   "date": "2026-12-26T13:51:00.000Z",
   "fetched": "2026-12-26T14:03:15.081Z",
   "fromCloud": "2026-12-26T1403.json"
+ },
+ {
+  "id": "3f6657f28d24e1a8",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מייקל דל שאל למה מחשב עולה כל כך הרבה בחנות. התשובה הגיעה מחדר במעונות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54eGtSellueHBkN1hPUnp6TVllMl9mcmNBU2NUZ2lGYVRpdmZJQldIZVQ5QjVnNUI5Y3ltM0NFeFowc084TjRMcFVxVHEwd2RvMEg3YzlYLXBnSTJOTmM1bU5wNWUtWGNoRTE0SlFIYlB5MU9T?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE54eGtSellueHBkN1hPUnp6TVllMl9mcmNBU2NUZ2lGYVRpdmZJQldIZVQ5QjVnNUI5Y3ltM0NFeFowc084TjRMcFVxVHEwd2RvMEg3YzlYLXBnSTJOTmM1bU5wNWUtWGNoRTE0SlFIYlB5MU9T?oc=5\" target=\"_blank\">מייקל דל שאל למה מחשב עולה כל כך הרבה בחנות. התשובה",
+  "date": "2026-12-26T13:45:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
  },
  {
   "id": "2b70283bd6af925c",
@@ -53,6 +97,17 @@
   "date": "2026-12-26T12:58:21.000Z",
   "fetched": "2026-12-26T13:49:25.686Z",
   "fromCloud": "2026-12-26T1349.json"
+ },
+ {
+  "id": "d902d3ca6f16f8c4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Atlantic Coastal Acquisition Corp. Class A Market Cap – LS:A2QPL4 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ad2wtUlNEZERPUWNQeGRLTnhkNmYzMVJEMl9fNHZ1Z3MyMVFvTENxWkZieTlKVERnekVBRm0wN1paVVFNenFnMXU1SFRUZF9vaU9ZaXZpOFJ1Z3BYdzVuOF9Lc0E4Z0FkTEJ6dFh4OUJDUFlmd180?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9ad2wtUlNEZERPUWNQeGRLTnhkNmYzMVJEMl9fNHZ1Z3MyMVFvTENxWkZieTlKVERnekVBRm0wN1paVVFNenFnMXU1SFRUZF9vaU9ZaXZpOFJ1Z3BYdzVuOF9Lc0E4Z0FkTEJ6dFh4OUJDUFlmd180?oc=5\" target=\"_blank\">Atlantic Coastal Acquisition Corp. Class A Mark",
+  "date": "2026-12-26T12:51:30.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
  },
  {
   "id": "dc285ad19cb8de8c",
@@ -108,6 +163,17 @@
   "date": "2026-12-26T12:01:36.000Z",
   "fetched": "2026-12-26T14:03:15.081Z",
   "fromCloud": "2026-12-26T1403.json"
+ },
+ {
+  "id": "9963009764994dc4",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Careplus Group Bhd. Rights 2025 -11.01.2027 For shares – MYX:CAREPLS-R1 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXZRTHR5NHNDMTBlckRUajlZWGhwcFNZN3ZqOXFpRFlkM2IzT3ZQSVpZOUljUGxreU9sNFBWMnBGcVpFZFNNRWsxZ184UFRGM0J1YkNfY3J6M1YtUEljOHlJVFItdlJ2XzhrMmVpNk15UmZWdXFKRW5zUnppVi1PNU9aZGladkZqS3hBZmcwMHI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXZRTHR5NHNDMTBlckRUajlZWGhwcFNZN3ZqOXFpRFlkM2IzT3ZQSVpZOUljUGxreU9sNFBWMnBGcVpFZFNNRWsxZ184UFRGM0J1YkNfY3J6M1YtUEljOHlJVFItdlJ2XzhrMmVpNk15UmZWdXFKRW5zUnppVi1PNU9aZGladkZqS3hBZmcwMHI?oc=5\" target=\"_blank\">Free cash fl",
+  "date": "2026-12-26T12:01:23.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
  },
  {
   "id": "97fe522219aacad2",
@@ -473,6 +539,17 @@
   "fromCloud": "2026-12-26T0903.json"
  },
  {
+  "id": "0b5563ae147cccfa",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חשבונית מעל 5,000 שקל צריכה מספר הקצאה גם בתחילת 2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YaFhvbkxqaVZXekdLNFJEMGlud1VKdzBWdDlsRHJFY1dNRUlrbWxQOHhac1llU3lrYWY5V1U1Q2NsQWdEOUkzTWJvZHkyVmVlMFlwSlNhVDA1c01lTG5TeV8wT3VodzQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YaFhvbkxqaVZXekdLNFJEMGlud1VKdzBWdDlsRHJFY1dNRUlrbWxQOHhac1llU3lrYWY5V1U1Q2NsQWdEOUkzTWJvZHkyVmVlMFlwSlNhVDA1c01lTG5TeV8wT3VodzQ?oc=5\" target=\"_blank\">חשבונית מעל 5,000 שקל צריכה מספר הקצאה גם בתחילת 2027</a>&nbsp;&nbsp",
+  "date": "2026-12-26T08:54:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
   "id": "9b9dd67ba78c224d",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -528,6 +605,28 @@
   "fromCloud": "2026-12-26T0833.json"
  },
  {
+  "id": "44fc0eaff9fe6e08",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כמה פסיכומטרי צריך לטכניון? 734 למדעי המחשב עם ממוצע בגרות של 110 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fU2hKR1hNYldkSl9MOGpQZkJZdHhzVHFlSzRfRnlRQ2phcWVkQ1F1d3Nfb2s2bVoySXFKTldKMG1vMEtQMDk2SDZ6OUlCdHZpZURrcF9qRlB6VGtXZm9rLUltVEJWZG8?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fU2hKR1hNYldkSl9MOGpQZkJZdHhzVHFlSzRfRnlRQ2phcWVkQ1F1d3Nfb2s2bVoySXFKTldKMG1vMEtQMDk2SDZ6OUlCdHZpZURrcF9qRlB6VGtXZm9rLUltVEJWZG8?oc=5\" target=\"_blank\">כמה פסיכומטרי צריך לטכניון? 734 למדעי המחשב עם ממוצע בגרות של 110</a",
+  "date": "2026-12-26T08:30:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
+  "id": "32a385e94b26861e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ממוצע בגרות של 87.8 שווה 106 בטכניון ו-109 בבן גוריון: המחשבון - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42WDNJU0ZuRnVWOVV0ZFFKTmVGdHg1OHoxV3VOSVJWc3NyYWtDRWFrWWdnQVlUYmV0NmtOMmtfd3Q0U1dBR3BjbEdsdWdvSERPakZvUVYwX1VPd3Y4bnM4M3prTW9tekk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42WDNJU0ZuRnVWOVV0ZFFKTmVGdHg1OHoxV3VOSVJWc3NyYWtDRWFrWWdnQVlUYmV0NmtOMmtfd3Q0U1dBR3BjbEdsdWdvSERPakZvUVYwX1VPd3Y4bnM4M3prTW9tekk?oc=5\" target=\"_blank\">ממוצע בגרות של 87.8 שווה 106 בטכניון ו-109 בבן גוריון: המחשבון</a>&n",
+  "date": "2026-12-26T08:30:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
   "id": "2d050ad68cae63bf",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -550,6 +649,28 @@
   "fromCloud": "2026-12-26T1303.json"
  },
  {
+  "id": "0d96f9b1ad0e0002",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "שכיר ב-15,000 שקל שעובר לפרילנס צריך לגבות כ-155 שקל לשעה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSU1ZUOS05RlN1cmx2YkRST2dZY09QeFJtOWNWM1FGYmtqRjRRN0NRMmhxWnpiMkk5TUlvZ1J5MmNPak9TTFNQaUhXZ0ZvdHpoMVJEWk5oa0ZQSGotYWVnS3VyQlhJa1U?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSU1ZUOS05RlN1cmx2YkRST2dZY09QeFJtOWNWM1FGYmtqRjRRN0NRMmhxWnpiMkk5TUlvZ1J5MmNPak9TTFNQaUhXZ0ZvdHpoMVJEWk5oa0ZQSGotYWVnS3VyQlhJa1U?oc=5\" target=\"_blank\">שכיר ב-15,000 שקל שעובר לפרילנס צריך לגבות כ-155 שקל לשעה</a>&nbsp;&",
+  "date": "2026-12-26T08:29:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
+  "id": "abaeb4fc8e8000fe",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "גשרים וחגים ב-2027: 11 ימי חופשה נותנים 32 ימי חופש, מפסח ועד סוכות - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zTWc2WWtBeC0ybUxyRWlVWmtCVUJxbDZJLVZQVy1oZ3hVWVgweUxQZlY5RTdnQmE4STJTMHFLUzFtTFJWNGxDeWNMZV9JTjNSVF90QnVHU1NURXVlSkJyMm1rYk1VY1E?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zTWc2WWtBeC0ybUxyRWlVWmtCVUJxbDZJLVZQVy1oZ3hVWVgweUxQZlY5RTdnQmE4STJTMHFLUzFtTFJWNGxDeWNMZV9JTjNSVF90QnVHU1NURXVlSkJyMm1rYk1VY1E?oc=5\" target=\"_blank\">גשרים וחגים ב-2027: 11 ימי חופשה נותנים 32 ימי חופש, מפסח ועד סוכות<",
+  "date": "2026-12-26T08:29:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
+ },
+ {
   "id": "b07061cb84666169",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -570,6 +691,17 @@
   "date": "2026-12-26T08:15:00.000Z",
   "fetched": "2026-12-26T08:33:16.367Z",
   "fromCloud": "2026-12-26T0833.json"
+ },
+ {
+  "id": "6a383040414da232",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איך קונים החוצה שותף? המחיר הוא החלק הקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CclR0TmFUa3pHbXZXdC0yMU40YnJXNGlCa280NjhOelBFQlo2MXRSNlBfdTBvamtlYzhVdXhJa3ppWG5DUzRXTWwyRHh3ZGRRMG1vbERGUnVabWRZSGZPQXN5aEEzOW1kTmZFUW5zMW1OdFRK?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1CclR0TmFUa3pHbXZXdC0yMU40YnJXNGlCa280NjhOelBFQlo2MXRSNlBfdTBvamtlYzhVdXhJa3ppWG5DUzRXTWwyRHh3ZGRRMG1vbERGUnVabWRZSGZPQXN5aEEzOW1kTmZFUW5zMW1OdFRK?oc=5\" target=\"_blank\">איך קונים החוצה שותף? המחיר הוא החלק הקל</a>&nbsp;&",
+  "date": "2026-12-26T08:15:00.000Z",
+  "fetched": "2026-12-26T14:33:16.887Z",
+  "fromCloud": "2026-12-26T1433.json"
  },
  {
   "id": "f15aeee1837ce28a",
@@ -3793,104 +3925,5 @@
   "date": "2026-12-25T14:40:48.000Z",
   "fetched": "2026-12-25T20:03:15.769Z",
   "fromCloud": "2026-12-25T2003.json"
- },
- {
-  "id": "51006abfff32a493",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "3.11 מיליון שקל לדירת 4 חדרים בגבעת שאול בירושלים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40Y18yZVBqVHFXZmF1NGQyRWxkQUNlaGMwcVZnOXRTdlhkbFFYTl9hazNvOW5udy1aU2R0M0w5N3RWQ3dCcFluSjhPR1dBdUk2ekZYU2E4N0hWWE9QWlBjNGNLaFluN1l2WEFJaGdB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE40Y18yZVBqVHFXZmF1NGQyRWxkQUNlaGMwcVZnOXRTdlhkbFFYTl9hazNvOW5udy1aU2R0M0w5N3RWQ3dCcFluSjhPR1dBdUk2ekZYU2E4N0hWWE9QWlBjNGNLaFluN1l2WEFJaGdB?oc=5\" target=\"_blank\">3.11 מיליון שקל לדירת 4 חדרים בגבעת שאול בירושלים</a>&nbsp;",
-  "date": "2026-12-25T14:33:00.000Z",
-  "fetched": "2026-12-25T20:41:12.144Z",
-  "fromCloud": "2026-12-25T2041.json"
- },
- {
-  "id": "5ecc0016cdd321d5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Anupam Kumar Resigns As Devyani International CFO After 8 Months - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUwxTm9zc2ozakh6SW9YNGN4ZFpyRTVYc1NjWk1kck1wYXZvNEdQNXNqeWVWMmdKS25kMk1vVHZDNEFmcE9GXy03OWZrbXJPMWRKWnJ0RFBDVGduQWRodjN5eHlHNHUwRW95UG9jZndVOXotenNMZnh2VXptaExtS0JzSmVjdkRsZXU2UXBVRlBYTm0yRUJtc20zUGkzcFgxSDhrQmc5OTdnUm45cGVYQzY1OGtOMjdrTmpnc3pn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUwxTm9zc2ozakh6SW9YNGN4ZFpyRTVYc1NjWk1kck1wYXZvNEdQNXNqeWVWMmdKS25kMk1vVHZDNEFmcE9GXy03OWZrbXJPMWRKWnJ0RFBDVGduQWRodjN5eHlHNHUwRW95UG9jZndVOXotenNMZnh2VXptaExtS0JzSmVjdkRsZXU2UXBVRlBYTm0yRUJtc20zUGkzcFgxSDhrQmc5OTdnUm",
-  "date": "2026-12-25T14:31:11.000Z",
-  "fetched": "2026-12-25T15:03:16.655Z",
-  "fromCloud": "2026-12-25T1503.json"
- },
- {
-  "id": "13726e347bf2ba6f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Nbfc+lending+in+chemicals | Tag | cfo - cfo.economictimes.indiatimes.com",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00cnNsQnYwVnBpVWxBR1FRRXFCSHE0WUFyUTRkTEk1d09meU12eXFoODFHMEl2MW9leDZVRS1tbGFpWTBBRW45RDRpems1RUhjREpaZ0xVSWJZRkFWbTM3dHNvb0ZNbFZVaUdTelJKYUxuaDlMR3p2LTRn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE00cnNsQnYwVnBpVWxBR1FRRXFCSHE0WUFyUTRkTEk1d09meU12eXFoODFHMEl2MW9leDZVRS1tbGFpWTBBRW45RDRpems1RUhjREpaZ0xVSWJZRkFWbTM3dHNvb0ZNbFZVaUdTelJKYUxuaDlMR3p2LTRn?oc=5\" target=\"_blank\">Nbfc+lending+in+chemicals | Tag | cfo</a>&n",
-  "date": "2026-12-25T14:21:12.000Z",
-  "fetched": "2026-12-25T17:33:15.971Z",
-  "fromCloud": "2026-12-25T1733.json"
- },
- {
-  "id": "7906aa0b76c58210",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "כדור ברזל אחת ליומיים נספג טוב יותר מכדור כל יום - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tR19aSkVQUEJxY3VWYlRUd1p0TDQ2S25ydF9raTJqV0F3Tl9jVGRPbDUzVDg3VUNGd2YzNkxzYkJla2t1bW9Ka0sxU254ZHJETHVRN3ctaTBtYVo2SmpuQm9hSlE4cm8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tR19aSkVQUEJxY3VWYlRUd1p0TDQ2S25ydF9raTJqV0F3Tl9jVGRPbDUzVDg3VUNGd2YzNkxzYkJla2t1bW9Ka0sxU254ZHJETHVRN3ctaTBtYVo2SmpuQm9hSlE4cm8?oc=5\" target=\"_blank\">כדור ברזל אחת ליומיים נספג טוב יותר מכדור כל יום</a>&nbsp;&nbsp;<fon",
-  "date": "2026-12-25T14:21:00.000Z",
-  "fetched": "2026-12-25T15:03:16.655Z",
-  "fromCloud": "2026-12-25T1503.json"
- },
- {
-  "id": "71d75a0c5c8a4d05",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "M3-Brigade Acquisition VI Corp. Class A Market Cap – FWB:6I3 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96dGxESjA0Qnc3SjZaX0gxUjFfc0pGOGhTSXZSMHg1UXkyeUNpQ0VhZUxjbll0Y20tVkJLbGp3bTJOTUkzZWREUThQU0owQVYxeDJiWG9iNE9DSE1nQ25wOURkVDJLdnFsZXZ5VzdhMDZhTi1u?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE96dGxESjA0Qnc3SjZaX0gxUjFfc0pGOGhTSXZSMHg1UXkyeUNpQ0VhZUxjbll0Y20tVkJLbGp3bTJOTUkzZWREUThQU0owQVYxeDJiWG9iNE9DSE1nQ25wOURkVDJLdnFsZXZ5VzdhMDZhTi1u?oc=5\" target=\"_blank\">M3-Brigade Acquisition VI Corp. Class A Market Cap ",
-  "date": "2026-12-25T14:20:18.000Z",
-  "fetched": "2026-12-25T16:03:15.973Z",
-  "fromCloud": "2026-12-25T1603.json"
- },
- {
-  "id": "426d1c70ca932d37",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מחקר על 352 אלף איש ב-58 מדינות מצא שמי שגר לבד לא בהכרח בודד - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdlloQ1ZuaUJpWTZiUF96OUFYRFNPMUdkb0toY0E3Q2RZWi0tZm1vZHFPSkZjTExiajA3cFFYRWYtVEVael9waUUyMUZvSUJyVHBCelcza0JQSFZEYllzbkNrdzB0NlE2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdlloQ1ZuaUJpWTZiUF96OUFYRFNPMUdkb0toY0E3Q2RZWi0tZm1vZHFPSkZjTExiajA3cFFYRWYtVEVael9waUUyMUZvSUJyVHBCelcza0JQSFZEYllzbkNrdzB0NlE2?oc=5\" target=\"_blank\">מחקר על 352 אלף איש ב-58 מדינות מצא שמי שגר לבד לא בהכרח בודד</a>&n",
-  "date": "2026-12-25T14:20:00.000Z",
-  "fetched": "2026-12-25T14:33:16.616Z",
-  "fromCloud": "2026-12-25T1433.json"
- },
- {
-  "id": "701789cb9dc711f6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "General Purpose Acquisition Corp. Market Cap – NASDAQ:GPAC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Vb2xIRXd6aXNMTGNvendmbXJRUkNmSXJxUEVseVN2SmtzcnIzZmh4ZlNGNEVNT0hTaWlORzBaWjFpUm1fbTJsbzFNeUxnYmhiVlI2QldJTEdxNXI0N1ZaY1VKaTVOS2dMV2ZBYW5tdXVXNWxGQTcwYml3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1Vb2xIRXd6aXNMTGNvendmbXJRUkNmSXJxUEVseVN2SmtzcnIzZmh4ZlNGNEVNT0hTaWlORzBaWjFpUm1fbTJsbzFNeUxnYmhiVlI2QldJTEdxNXI0N1ZaY1VKaTVOS2dMV2ZBYW5tdXVXNWxGQTcwYml3?oc=5\" target=\"_blank\">General Purpose Acquisition Corp. Market Ca",
-  "date": "2026-12-25T14:18:30.000Z",
-  "fetched": "2026-12-25T15:33:16.900Z",
-  "fromCloud": "2026-12-25T1533.json"
- },
- {
-  "id": "5df66b9563d43de5",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Cactus Acquisition Corp. 1 Limited Market Cap – OTC:CCTSF - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZX3ozZTEyWnZ6cTViZGdWeTg2VXE0STF4NE9nZXR0anItQ2JvdTJsQklERGpQMjBaYldsYllXM2xkbEJoUEhZcGdNdkp4bGJsTmd0RWg0ZzhVVkNOT1ppcmxuc1RwcU5YNVR6WVJjTjgwYzRRNHNN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZX3ozZTEyWnZ6cTViZGdWeTg2VXE0STF4NE9nZXR0anItQ2JvdTJsQklERGpQMjBaYldsYllXM2xkbEJoUEhZcGdNdkp4bGJsTmd0RWg0ZzhVVkNOT1ppcmxuc1RwcU5YNVR6WVJjTjgwYzRRNHNN?oc=5\" target=\"_blank\">Cactus Acquisition Corp. 1 Limited Market Cap –",
-  "date": "2026-12-25T14:11:18.000Z",
-  "fetched": "2026-12-25T16:33:16.540Z",
-  "fromCloud": "2026-12-25T1633.json"
- },
- {
-  "id": "0d170dc22fcb6ddf",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Four Leaf Acquisition Corporation Market Cap – OTC:FORL - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tal9XUUVJR2NvUzVuX0FVeVMxOUhQbTZaQ2hUS0xSdXdMT3ZVNmUzczNvdHY3UnVwMGNuZVpRNmFSckFyYm1WRld1ZXFrbjhNTG1nb3Q0ZFJjeVJncjdaa3lybnNKZ19Ja3NESXk0dkVVX09VeWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tal9XUUVJR2NvUzVuX0FVeVMxOUhQbTZaQ2hUS0xSdXdMT3ZVNmUzczNvdHY3UnVwMGNuZVpRNmFSckFyYm1WRld1ZXFrbjhNTG1nb3Q0ZFJjeVJncjdaa3lybnNKZ19Ja3NESXk0dkVVX09VeWc?oc=5\" target=\"_blank\">Four Leaf Acquisition Corporation Market Cap – O",
-  "date": "2026-12-25T14:06:54.000Z",
-  "fetched": "2026-12-25T15:11:19.764Z",
-  "fromCloud": "2026-12-25T1511.json"
  }
 ]
