@@ -1,5 +1,16 @@
 [
  {
+  "id": "3df213b55e96d8ea",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+  "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+  "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+  "date": "2026-12-26T09:33:47.000Z",
+  "fetched": "2026-12-26T10:03:34.108Z",
+  "fromCloud": "2026-12-26T1003.json"
+ },
+ {
   "id": "0c5da26eae2673a5",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -4112,82 +4123,5 @@
   "date": "2026-12-25T10:06:39.000Z",
   "fetched": "2026-12-25T22:33:14.700Z",
   "fromCloud": "2026-12-25T2233.json"
- },
- {
-  "id": "c7ffe94759859460",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הממשלה מקימה ועדת שרים ליוקר המחיה בראשות שר הכלכלה שאול מרידור",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569039#utm_source=RSS",
-  "summary": "הוועדה תהיה אמונה על גיבוש מדיניות הממשלה בתחום יוקר המחייה, קביעת סדרי עדיפויות, קידום רפורמות ומהלכי חקיקה ומעקב אחר יישומם &#8226; בין היתר, היא תהיה רשאית לדרוש ממשרדי הממשלה נתונים ומידע ולדון בתוכניות שיגבשו המשרדים השונים",
-  "date": "2026-12-25T10:02:00.000Z",
-  "fetched": "2026-12-25T10:33:13.821Z",
-  "fromCloud": "2026-12-25T1033.json"
- },
- {
-  "id": "98ddf0fe8267cb21",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Healthcare AI Acquisition Corp. Market Cap – OTC:HAIAF - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iTlhlVS1pZmF1WkVsMUhISExXU2hWYlAwWEZLd0UwcTJHbHhxZHV2VE9EUnh2c0JYTVdYRERTWmhJNmFCLVFobXFBM0ZZU0FGMEpaRjd3eEx2dTVvZDlpZXRpbHk4Z0hjaFltVF9lUUNkbGwwaDA4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9iTlhlVS1pZmF1WkVsMUhISExXU2hWYlAwWEZLd0UwcTJHbHhxZHV2VE9EUnh2c0JYTVdYRERTWmhJNmFCLVFobXFBM0ZZU0FGMEpaRjd3eEx2dTVvZDlpZXRpbHk4Z0hjaFltVF9lUUNkbGwwaDA4?oc=5\" target=\"_blank\">Healthcare AI Acquisition Corp. Market Cap – OT",
-  "date": "2026-12-25T09:54:26.000Z",
-  "fetched": "2026-12-25T14:03:19.367Z",
-  "fromCloud": "2026-12-25T1403.json"
- },
- {
-  "id": "d3aac4425ed9f2ac",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Atanu+chakraborty+resignation+controversy | Tag | cfo - cfo.economictimes.indiatimes.com",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekdsYnB4c1Q1czN6UjVQcFhsdVZDREpCY0tiUlNyTDNjTWc1THBYNklSUndxb3V0RGJmdmt2VmZBMzRHcmtoT2M2N2l4RDJ0V2VJVmhtLXNPWmMzRkRwejB0QzZMQU9Hd1RvUnZkTEh0aXdmZExKUlNBM3NXb0JWTkpVNl9RQ3lvWHpHVWRPcw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPekdsYnB4c1Q1czN6UjVQcFhsdVZDREpCY0tiUlNyTDNjTWc1THBYNklSUndxb3V0RGJmdmt2VmZBMzRHcmtoT2M2N2l4RDJ0V2VJVmhtLXNPWmMzRkRwejB0QzZMQU9Hd1RvUnZkTEh0aXdmZExKUlNBM3NXb0JWTkpVNl9RQ3lvWHpHVWRPcw?oc=5\" target=\"_blank\">Atanu+chakrab",
-  "date": "2026-12-25T09:52:05.000Z",
-  "fetched": "2026-12-25T12:03:15.219Z",
-  "fromCloud": "2026-12-25T1203.json"
- },
- {
-  "id": "eedbd13102adc890",
-  "source": "Calcalist Tech (Google News)",
-  "group": "israel-press",
-  "title": "qFund - calcalistech.com",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yM0wxc1RaOUk4dEFYTG1kOVRGclIyNXBwYm4taXMwVkdXV2dta0FfS2xhOGhvRERzUVBsMXRtSDFFaW9LSlpqd1lLeDZob0Ny?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yM0wxc1RaOUk4dEFYTG1kOVRGclIyNXBwYm4taXMwVkdXV2dta0FfS2xhOGhvRERzUVBsMXRtSDFFaW9LSlpqd1lLeDZob0Ny?oc=5\" target=\"_blank\">qFund</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">calcalistech.com</font>",
-  "date": "2026-12-25T09:50:19.000Z",
-  "fetched": "2026-12-25T11:03:17.326Z",
-  "fromCloud": "2026-12-25T1103.json"
- },
- {
-  "id": "77dbffcf1e0d08c9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "David Janashvili Appointed CFO of General Fusion - https://hrtoday.in/",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMUh6Y1dDYXpjYnduRkplSGdsZUQtSUZsWmlYUW5LaEc2X195cEtFbHNlSmlmTEtfUWR1T1lsZHFrTjJmNGZqM0NkYmctZUZTNG41YW5NdERvTC1Yd2NkUVI1aEg1VWl6V29jVHNjeTFfci1DUTFN?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMUh6Y1dDYXpjYnduRkplSGdsZUQtSUZsWmlYUW5LaEc2X195cEtFbHNlSmlmTEtfUWR1T1lsZHFrTjJmNGZqM0NkYmctZUZTNG41YW5NdERvTC1Yd2NkUVI1aEg1VWl6V29jVHNjeTFfci1DUTFN?oc=5\" target=\"_blank\">David Janashvili Appointed CFO of General Fusio",
-  "date": "2026-12-25T09:48:52.000Z",
-  "fetched": "2026-12-25T17:33:15.971Z",
-  "fromCloud": "2026-12-25T1733.json"
- },
- {
-  "id": "d5500ce97aece9aa",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "גבר כבן 30 נפצע קשה בתאונה בשדרות ההסתדרות בחיפה - HKN חיפה והקריות",
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtVDdUYXJaOXZIT1hFMmJreTItWUE3NzJkbXU1NWlVLVBwVThRNmNpS2NMYlczYWQ4blRuOHRPX3RzMDlKSjU0WA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtVDdUYXJaOXZIT1hFMmJreTItWUE3NzJkbXU1NWlVLVBwVThRNmNpS2NMYlczYWQ4blRuOHRPX3RzMDlKSjU0WA?oc=5\" target=\"_blank\">גבר כבן 30 נפצע קשה בתאונה בשדרות ההסתדרות בחיפה</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HKN חיפה והקריות</font>",
-  "date": "2026-12-25T09:43:00.000Z",
-  "fetched": "2026-12-25T13:33:18.399Z",
-  "fromCloud": "2026-12-25T1333.json"
- },
- {
-  "id": "b8d3fc35c89aae2d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Ujin Pharma Limited – NSE:UJINPHARMA - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDluMWpONjI2aWpFYkNtSWYzWTJCNzlVOUljaktiUVYzdVdnaW01RUVNM3dqX2M5NWJISHB3WjBiVmZ4NUpiSVZwS1A0QTZjWDFLLWVsd1RuTzYyNzRXTE9uajNUcGVEaGxhTFo0eVpTdm9QUWJybDB4QVB3T0M4YzNuNngtbnozN1FhMk9KRUh0c0wwaUs2WmxqX2JUTERmZ1ZLV3gzcW82NEFfSUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDluMWpONjI2aWpFYkNtSWYzWTJCNzlVOUljaktiUVYzdVdnaW01RUVNM3dqX2M5NWJISHB3WjBiVmZ4NUpiSVZwS1A0QTZjWDFLLWVsd1RuTzYyNzRXTE9uajNUcGVEaGxhTFo0eVpTdm9QUWJybDB4QVB3T0M4YzNuNngtbnozN1FhMk9KRUh0c0wwaUs2WmxqX2JUTERmZ1ZLV3gzcW82NE",
-  "date": "2026-12-25T09:42:19.000Z",
-  "fetched": "2026-12-25T16:03:15.973Z",
-  "fromCloud": "2026-12-25T1603.json"
  }
 ]
