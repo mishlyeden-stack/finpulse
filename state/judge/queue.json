@@ -44,6 +44,28 @@
   "fromCloud": "2026-12-26T2222.json"
  },
  {
+  "id": "707a1b9eb70b6576",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "ביטוח נסיעות לספרד, מחירים, גניבות ותלונה במשטרה - Supermarker",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFFob29LSi0tYjl4QkFmNXp2ZV82OXlCZ1A4U0JuZ0NTWG1tVzJzZTBlVjFMbWVmRWNDXzNOcXhfOC1mNEVxR19ub1ZEMjVjR0tzWE83WUtlWV9kbEhmdkc1N3M5UlN5VjRKaVIzRncwUG9RREdDeU8tMjJHZlZtaGdJSlBnLVRibUlKLTFR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFFob29LSi0tYjl4QkFmNXp2ZV82OXlCZ1A4U0JuZ0NTWG1tVzJzZTBlVjFMbWVmRWNDXzNOcXhfOC1mNEVxR19ub1ZEMjVjR0tzWE83WUtlWV9kbEhmdkc1N3M5UlN5VjRKaVIzRncwUG9RREdDeU8tMjJHZlZtaGdJSlBnLVRibUlKLTFR?oc=5\" target=\"_blank\">ביטוח נסיעות לס",
+  "date": "2026-12-26T21:51:23.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
+ },
+ {
+  "id": "e7fd4036688f773f",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "ביטוח נסיעות לאוקראינה - Supermarker",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUVibXBvQ1hGNEcyTTVGcENVX19sZlEwQ19qNGptVzRiTndRSmlLTnJMZFJTWXNyREdFN3ctOV9aYWF1Vl8yRVl4WGRIelh2Z3YyM050aDVybFNUQm5FUzVmck0zd2RoNzhIU05pUW9kdXJtd09fOG8xSzZmTGtNQ1AyNUtudXUtb01IUzFMQUo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUVibXBvQ1hGNEcyTTVGcENVX19sZlEwQ19qNGptVzRiTndRSmlLTnJMZFJTWXNyREdFN3ctOV9aYWF1Vl8yRVl4WGRIelh2Z3YyM050aDVybFNUQm5FUzVmck0zd2RoNzhIU05pUW9kdXJtd09fOG8xSzZmTGtNQ1AyNUtudXUtb01IUzFMQUo?oc=5\" target=\"_blank\">ביטוח נסיעות",
+  "date": "2026-12-26T21:48:23.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
+ },
+ {
   "id": "a1489a8fe38c3147",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -64,6 +86,17 @@
   "date": "2026-12-26T21:41:00.000Z",
   "fetched": "2026-12-26T22:03:13.878Z",
   "fromCloud": "2026-12-26T2203.json"
+ },
+ {
+  "id": "a2d09d040fa68dfa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TCGX Acquisition Corp. Market Cap – NASDAQ:TCGX - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzUXpjZGVKeThHcUt3YmZPX0Z5TGtKRW01d0ZIbmxMd3dLZHhSUlg1WTN0U1pBQkd5REZ6Rko4dFNOSGxQYXZmV0FCUGwtam42M3ZQbTJsclFvSnNYcUJEMUpia3hIUTU2NklaSHo4eWd0a1B3TlhUWXl3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBzUXpjZGVKeThHcUt3YmZPX0Z5TGtKRW01d0ZIbmxMd3dLZHhSUlg1WTN0U1pBQkd5REZ6Rko4dFNOSGxQYXZmV0FCUGwtam42M3ZQbTJsclFvSnNYcUJEMUpia3hIUTU2NklaSHo4eWd0a1B3TlhUWXl3?oc=5\" target=\"_blank\">TCGX Acquisition Corp. Market Cap – NASDAQ:",
+  "date": "2026-12-26T21:28:26.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
  },
  {
   "id": "8dfec8cd55c1de85",
@@ -88,6 +121,17 @@
   "fromCloud": "2026-12-26T2222.json"
  },
  {
+  "id": "ed04f4d1ee18ac5f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Total operating expenses of Pinnacle Acquisition Corporation – NYSE:PNAQ/R - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjNVNGE1aXV6SEUyZHlBdTZoTERpekZuVDN5X3hpSjY4X3NaNmJlRHY4ckNtSkg3OGJhWlNYYXFDU0FBU0N6NnpNR2VUelVWS0FvaXBUb2F2aFJJdGx3d2RLcFBKLTQ5MENhZV8zSXZOdFFFbjRnRjExdnFINW5PMFA2cnJ5a2w0MC13S0UwdE1XR3NoV2VkVGdDWQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjNVNGE1aXV6SEUyZHlBdTZoTERpekZuVDN5X3hpSjY4X3NaNmJlRHY4ckNtSkg3OGJhWlNYYXFDU0FBU0N6NnpNR2VUelVWS0FvaXBUb2F2aFJJdGx3d2RLcFBKLTQ5MENhZV8zSXZOdFFFbjRnRjExdnFINW5PMFA2cnJ5a2w0MC13S0UwdE1XR3NoV2VkVGdDWQ?oc=5\" target=\"_blan",
+  "date": "2026-12-26T21:09:29.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
+ },
+ {
   "id": "efc2da87767aa6a3",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -97,6 +141,17 @@
   "date": "2026-12-26T21:06:07.000Z",
   "fetched": "2026-12-26T22:33:15.848Z",
   "fromCloud": "2026-12-26T2233.json"
+ },
+ {
+  "id": "e466a5145a9dfa21",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Apogee Acquisition Corp Market Cap – NASDAQ:AACP - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSEhmQUxLdU5PZFExeDhqY0NVVWY0RkhKZ1AyM1ExN3FsUTJWNkFLdWV1eFdOREg1M1A0d3lUQ1g0RmNRSDlnVmU0VmM3WmRrYVNoVFBXZ01ONUxONjg5emZZOHV1TDREeUVxalFxcEppUVgyWm5jVHln?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSEhmQUxLdU5PZFExeDhqY0NVVWY0RkhKZ1AyM1ExN3FsUTJWNkFLdWV1eFdOREg1M1A0d3lUQ1g0RmNRSDlnVmU0VmM3WmRrYVNoVFBXZ01ONUxONjg5emZZOHV1TDREeUVxalFxcEppUVgyWm5jVHln?oc=5\" target=\"_blank\">Apogee Acquisition Corp Market Cap – NASDAQ",
+  "date": "2026-12-26T21:03:23.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
  },
  {
   "id": "be79f4f7763533a6",
@@ -339,6 +394,17 @@
   "date": "2026-12-26T18:48:00.000Z",
   "fetched": "2026-12-26T19:33:16.150Z",
   "fromCloud": "2026-12-26T1933.json"
+ },
+ {
+  "id": "cfdd75ab662f0765",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "5,079 מוצרים במאגר TrustMRR, וחצי מכניסים פחות מ-169 דולר בחודש - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwM3ZnQ19XbUJ4MVVZQ0RsOTdvZ0FYUEIxMlBfWFZ3OVRNMG9aRDQxYVhxOVJOQ2xqNGhWQVVKNGZ1N3pXdXRqbzFRWTlrMkIxdGEyLUp5aWlIYTZoTU5DaTFYU0NsUng5ZzlUUm92UTYxWk93?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFAwM3ZnQ19XbUJ4MVVZQ0RsOTdvZ0FYUEIxMlBfWFZ3OVRNMG9aRDQxYVhxOVJOQ2xqNGhWQVVKNGZ1N3pXdXRqbzFRWTlrMkIxdGEyLUp5aWlIYTZoTU5DaTFYU0NsUng5ZzlUUm92UTYxWk93?oc=5\" target=\"_blank\">5,079 מוצרים במאגר TrustMRR, וחצי מכניסים פחות מ-16",
+  "date": "2026-12-26T18:43:00.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
  },
  {
   "id": "e0e0c0f06d6f879a",
@@ -1670,6 +1736,17 @@
   "date": "2026-12-26T10:26:52.000Z",
   "fetched": "2026-12-26T11:33:14.759Z",
   "fromCloud": "2026-12-26T1133.json"
+ },
+ {
+  "id": "06a9104462e5e9cb",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "לסגור עסק ולהמשיך לשלם: ההודעות והמועדים שאסור לפספס - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFRko1S0FhUXVEWVQ2WnVralVMcE9xLUp4Q214emtIVWNQajhoMnRsbkNZejZsdzhtdGRDT3hfQkpreHhZb0hOS3p1WmR4WDJiVlJjU3FwLWNqQVprTW5KZDF1Y0FhRVBnQ3RWWWZWWDNpS3hC?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBFRko1S0FhUXVEWVQ2WnVralVMcE9xLUp4Q214emtIVWNQajhoMnRsbkNZejZsdzhtdGRDT3hfQkpreHhZb0hOS3p1WmR4WDJiVlJjU3FwLWNqQVprTW5KZDF1Y0FhRVBnQ3RWWWZWWDNpS3hC?oc=5\" target=\"_blank\">לסגור עסק ולהמשיך לשלם: ההודעות והמועדים שאסור לפספ",
+  "date": "2026-12-26T10:18:00.000Z",
+  "fetched": "2026-12-26T23:03:15.633Z",
+  "fromCloud": "2026-12-26T2303.json"
  },
  {
   "id": "23d84f711a82a1d6",
@@ -3903,60 +3980,5 @@
   "date": "2026-12-25T23:08:32.000Z",
   "fetched": "2026-12-26T01:03:14.276Z",
   "fromCloud": "2026-12-26T0103.json"
- },
- {
-  "id": "4279d13b5aaed22c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "סטיב ג'ובס מחק 70% מתוכנית המוצרים של אפל. 10 משפטים שלו ליזמים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZWpsWnlyM0V5NVBwN1I2ZlVNc0dxb005TUF0UHlzVjE1WUNNZHJmalZIYmRZQkkybFpuUG1CeUNETzA2b0dyRHpQd05BdXlMVVBaMXdYc25PTTQ2ZFdxQXlXblV1eXlQbGtFdFlXcklabUVz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZWpsWnlyM0V5NVBwN1I2ZlVNc0dxb005TUF0UHlzVjE1WUNNZHJmalZIYmRZQkkybFpuUG1CeUNETzA2b0dyRHpQd05BdXlMVVBaMXdYc25PTTQ2ZFdxQXlXblV1eXlQbGtFdFlXcklabUVz?oc=5\" target=\"_blank\">סטיב ג'ובס מחק 70% מתוכנית המוצרים של אפל. 10 משפטי",
-  "date": "2026-12-25T22:59:00.000Z",
-  "fetched": "2026-12-25T23:33:26.044Z",
-  "fromCloud": "2026-12-25T2333.json"
- },
- {
-  "id": "ba3b5a517d93f969",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Apolo IV Acquisition Corp. Market Cap – TSXV:AIV.P - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SVXJZMXpaRkpQSno2WWFOR0FzREtzWWQ5S2pVWXlXb2J6UldNREJuRVdONHh2ZW43SUFRU2F4eEJHQTEzcTdQZHRZX0tOOW95NDNpck5hTHFWbDc2T181QjNIdU93ZllaVHRMS2VidkdfMUlIc3hQTg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9SVXJZMXpaRkpQSno2WWFOR0FzREtzWWQ5S2pVWXlXb2J6UldNREJuRVdONHh2ZW43SUFRU2F4eEJHQTEzcTdQZHRZX0tOOW95NDNpck5hTHFWbDc2T181QjNIdU93ZllaVHRMS2VidkdfMUlIc3hQTg?oc=5\" target=\"_blank\">Apolo IV Acquisition Corp. Market Cap – TSXV:",
-  "date": "2026-12-25T22:49:03.000Z",
-  "fetched": "2026-12-26T00:40:49.804Z",
-  "fromCloud": "2026-12-26T0040.json"
- },
- {
-  "id": "057905e1e3dfe05e",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "ריבית בנק ישראל, פריים ומדד: כל המספרים מ-1994 בדף אחד - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jdHVUbk5uV3hyNUQ3UE14OTdmd3F2S0lQY2lFZ2lVVUdQRnN1THVZTWI2V25hREgzWjFyVllCU1BORHNONjNEVFF6TUE1UDhwMDY4a2NPVE1TYlpOSkJjUjZKRFQ2Q3lTNUJISE52dHhGdGlDVDJPblNn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1jdHVUbk5uV3hyNUQ3UE14OTdmd3F2S0lQY2lFZ2lVVUdQRnN1THVZTWI2V25hREgzWjFyVllCU1BORHNONjNEVFF6TUE1UDhwMDY4a2NPVE1TYlpOSkJjUjZKRFQ2Q3lTNUJISE52dHhGdGlDVDJPblNn?oc=5\" target=\"_blank\">ריבית בנק ישראל, פריים ומדד: כל המספרים מ-1",
-  "date": "2026-12-25T22:42:00.000Z",
-  "fetched": "2026-12-25T23:03:15.825Z",
-  "fromCloud": "2026-12-25T2303.json"
- },
- {
-  "id": "75e9a93e21f97ce8",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Gencom Secures $275 Million Refinancing From Banco Inbursa For Thompson Central Park New York - Pulse 2.0",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXc2eWhaMmEtUkVUMmlMR05QSzRkRkJfVURWNEhHTkR3Y2dIb1FuSU1pRm54RU1OOWVHZ1BJdnVnenN1UXlSVXNZd3JrMjhBT1EwT2dLaEl0aXNxUmtCazRUTURVenZyUk1yOFNpZGh5WDliWnA2SEVQR3ZlMnlGWjEzdGk4OTFlSEtnUDNqaHJ0MV9uUEdvX250TnBET2U1U2VWclR3N2I3UGw2VG5yUTR3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXc2eWhaMmEtUkVUMmlMR05QSzRkRkJfVURWNEhHTkR3Y2dIb1FuSU1pRm54RU1OOWVHZ1BJdnVnenN1UXlSVXNZd3JrMjhBT1EwT2dLaEl0aXNxUmtCazRUTURVenZyUk1yOFNpZGh5WDliWnA2SEVQR3ZlMnlGWjEzdGk4OTFlSEtnUDNqaHJ0MV9uUEdvX250TnBET2U1U2VWclR3N2I3UG",
-  "date": "2026-12-25T22:41:12.000Z",
-  "fetched": "2026-12-26T03:33:16.619Z",
-  "fromCloud": "2026-12-26T0333.json"
- },
- {
-  "id": "13b7f9602418c043",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "כמה כסף צריך לפתוח עסק? ארבע קופות, לא רק שכירות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRMUZFajhOcXI2NE1SRzVNUTNwalljdmowdDdZY0tKV3JKeEo1cURaT0dPY1AwYy1fRl84Y1BrSUxKU3FVNWZ2OElqV1dUaENPZWRmOEM1UEVLdWstd0NFTEdJM2Q4NmkxMU5oZDY2RjNkdWVr?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBRMUZFajhOcXI2NE1SRzVNUTNwalljdmowdDdZY0tKV3JKeEo1cURaT0dPY1AwYy1fRl84Y1BrSUxKU3FVNWZ2OElqV1dUaENPZWRmOEM1UEVLdWstd0NFTEdJM2Q4NmkxMU5oZDY2RjNkdWVr?oc=5\" target=\"_blank\">כמה כסף צריך לפתוח עסק? ארבע קופות, לא רק שכירות</a",
-  "date": "2026-12-25T22:35:00.000Z",
-  "fetched": "2026-12-26T05:03:16.773Z",
-  "fromCloud": "2026-12-26T0503.json"
  }
 ]
