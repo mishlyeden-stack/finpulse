@@ -33,6 +33,17 @@
   "fromCloud": "2026-12-26T0233.json"
  },
  {
+  "id": "6399b91935f74079",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of Shenzhen CVA Innovation Co., Ltd. Class H – HKEX:6155 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVh4SGdmVTlzUmJNbUtiNWxQVlUyLWVMSFFhejlYYWx3WUhtYUE1a3RNTk56alNmMXhPaGp2Qk5BR2ZqUGdYQ0FBQ2JHblZJZWw5c2lZcExnd3B4OGdRMzNWOEN3NTVOelNJSG5GaER2bl8wNTdvRFNlSEl0V19sZVdqZ011b1Y5TXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVh4SGdmVTlzUmJNbUtiNWxQVlUyLWVMSFFhejlYYWx3WUhtYUE1a3RNTk56alNmMXhPaGp2Qk5BR2ZqUGdYQ0FBQ2JHblZJZWw5c2lZcExnd3B4OGdRMzNWOEN3NTVOelNJSG5GaER2bl8wNTdvRFNlSEl0V19sZVdqZ011b1Y5TXc?oc=5\" target=\"_blank\">Free cash flow of Sh",
+  "date": "2026-12-26T01:40:00.000Z",
+  "fetched": "2026-12-26T03:03:37.205Z",
+  "fromCloud": "2026-12-26T0303.json"
+ },
+ {
   "id": "7727dac24ff7b66e",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -605,6 +616,17 @@
   "fromCloud": "2026-12-26T0003.json"
  },
  {
+  "id": "160f35190dd0ca4b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מוצר ראשון בלי מתכנת מתחיל ב-25 דולר בחודש, אבל לא נגמר שם - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTG05RGFWT18wNUt2RWVQUUZmX0ZWclVOejRIRTdyNFZTa3JqdWg2Z3FmSVBZOU4zbnRFTXpqa1E3T20xR3NJY1VaQUZ5UWY3UkRPX2JNSl9ReTREZGUyM21QQXVnRWJodXdyQnRRSTZ6MzZm?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTG05RGFWT18wNUt2RWVQUUZmX0ZWclVOejRIRTdyNFZTa3JqdWg2Z3FmSVBZOU4zbnRFTXpqa1E3T20xR3NJY1VaQUZ5UWY3UkRPX2JNSl9ReTREZGUyM21QQXVnRWJodXdyQnRRSTZ6MzZm?oc=5\" target=\"_blank\">מוצר ראשון בלי מתכנת מתחיל ב-25 דולר בחודש, אבל לא ",
+  "date": "2026-12-25T20:54:00.000Z",
+  "fetched": "2026-12-26T03:03:37.205Z",
+  "fromCloud": "2026-12-26T0303.json"
+ },
+ {
   "id": "1bdbedf8011c4006",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -669,6 +691,17 @@
   "date": "2026-12-25T20:34:00.000Z",
   "fetched": "2026-12-26T02:33:15.990Z",
   "fromCloud": "2026-12-26T0233.json"
+ },
+ {
+  "id": "63f968b9b5ae3366",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איך בנתה מלאני פרקינס את קנבה אחרי יותר מ-100 דחיות של משקיעים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IUzJ1SU1ER0lLNWMxZVVPdHJyYW95US1fcnJyTk5iX3lZd05xcVItT3BYTXhFN3ItOENxblBOOXRZQXFLc3d2YmMwdm9Sb0NuSTdIYXJtTlNNZWkxelR5cElmRDdwcEpXUklYODUwbXgtbGc2?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9IUzJ1SU1ER0lLNWMxZVVPdHJyYW95US1fcnJyTk5iX3lZd05xcVItT3BYTXhFN3ItOENxblBOOXRZQXFLc3d2YmMwdm9Sb0NuSTdIYXJtTlNNZWkxelR5cElmRDdwcEpXUklYODUwbXgtbGc2?oc=5\" target=\"_blank\">איך בנתה מלאני פרקינס את קנבה אחרי יותר מ-100 דחיות",
+  "date": "2026-12-25T20:34:00.000Z",
+  "fetched": "2026-12-26T03:03:37.205Z",
+  "fromCloud": "2026-12-26T0303.json"
  },
  {
   "id": "03a6c324d329e983",
@@ -4794,27 +4827,5 @@
   "date": "2026-12-25T03:16:03.000Z",
   "fetched": "2026-12-25T03:33:15.649Z",
   "fromCloud": "2026-12-25T0333.json"
- },
- {
-  "id": "c9100c1f3079951b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "וויז אייר תשלם 2,415 שקל על מועדון הנחות שלא היה בו שימוש - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ibmhXX3VxSFFmRW5pNHY5b0ZaYm0xLU1DNU5zZ0tKazlYb1NVSmR4RFFKd25udDdHd2xkaXhjcHY4Uk5EU1Y0VzBlU1o5VlFISXE1ZUtXZGNwSU5CU1lvMUhXOXZJQ3c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ibmhXX3VxSFFmRW5pNHY5b0ZaYm0xLU1DNU5zZ0tKazlYb1NVSmR4RFFKd25udDdHd2xkaXhjcHY4Uk5EU1Y0VzBlU1o5VlFISXE1ZUtXZGNwSU5CU1lvMUhXOXZJQ3c?oc=5\" target=\"_blank\">וויז אייר תשלם 2,415 שקל על מועדון הנחות שלא היה בו שימוש</a>&nbsp;&",
-  "date": "2026-12-25T03:03:00.000Z",
-  "fetched": "2026-12-25T04:03:15.013Z",
-  "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "8e4f9e87da4288f9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Disciplined Growth Acquisition Corporation Market Cap – NYSE:DGAC - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FaElWNFQyUlRnX1JRQ2JfVDE4TjBuTGxGMWRjLVBBcFVpU3JlWU9BZUFvS2tzZ09ueUU2Zkd0bkh6YjlVVHJVZFg5RHJid1U4OEg5a2oxRmZBa2VRUFFiVm9aLVlkZlJWdVZITldPcUx1WU5PX3Zz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1FaElWNFQyUlRnX1JRQ2JfVDE4TjBuTGxGMWRjLVBBcFVpU3JlWU9BZUFvS2tzZ09ueUU2Zkd0bkh6YjlVVHJVZFg5RHJid1U4OEg5a2oxRmZBa2VRUFFiVm9aLVlkZlJWdVZITldPcUx1WU5PX3Zz?oc=5\" target=\"_blank\">Disciplined Growth Acquisition Corporation Mark",
-  "date": "2026-12-25T02:52:39.000Z",
-  "fetched": "2026-12-25T11:03:17.326Z",
-  "fromCloud": "2026-12-25T1103.json"
  }
 ]
