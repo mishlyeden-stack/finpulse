@@ -1,5 +1,38 @@
 [
  {
+  "id": "4304d9e5c34bb012",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "טובי לוטקה רצה למכור סנובורדים. חודשיים של תכנות שינו את התוכנית - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MkstZHhJcThrUmlVV0prSXh1cnBKd2pJY2pCSmNFeDJpMjU1RklXNlBxR2o3bUlja1JCVGFEYzBreUZmSmRZWmFxaTBtT2pVeFRQU1pwSEJKTGNBUXBwRTNrbThDaVJOSVhKQktiQkJkRDE1?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MkstZHhJcThrUmlVV0prSXh1cnBKd2pJY2pCSmNFeDJpMjU1RklXNlBxR2o3bUlja1JCVGFEYzBreUZmSmRZWmFxaTBtT2pVeFRQU1pwSEJKTGNBUXBwRTNrbThDaVJOSVhKQktiQkJkRDE1?oc=5\" target=\"_blank\">טובי לוטקה רצה למכור סנובורדים. חודשיים של תכנות שי",
+  "date": "2026-12-26T00:07:00.000Z",
+  "fetched": "2026-12-26T00:33:14.307Z",
+  "fromCloud": "2026-12-26T0033.json"
+ },
+ {
+  "id": "370fec6429596a63",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "לעזוב משרה בשביל עסק: מתי הסיכון מתחיל להיות הגיוני - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44M3FVSmtpVFV1UDZYWUFEd3hXNE8xdFI0LU92S0c2WXNiaEZxWlVTUERzc3VFcF9wdnhpdkc3MEl2SjVyYV9ycFd4V3lzamYwVHFOUG94ZmRaejdyNm1GTnIwbEwxWkpRRjUwV0lGRjd2akh2?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE44M3FVSmtpVFV1UDZYWUFEd3hXNE8xdFI0LU92S0c2WXNiaEZxWlVTUERzc3VFcF9wdnhpdkc3MEl2SjVyYV9ycFd4V3lzamYwVHFOUG94ZmRaejdyNm1GTnIwbEwxWkpRRjUwV0lGRjd2akh2?oc=5\" target=\"_blank\">לעזוב משרה בשביל עסק: מתי הסיכון מתחיל להיות הגיוני",
+  "date": "2026-12-26T00:07:00.000Z",
+  "fetched": "2026-12-26T00:33:14.307Z",
+  "fromCloud": "2026-12-26T0033.json"
+ },
+ {
+  "id": "4848466cc8ad02a0",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ביל גייטס התקשר מהמעונות והציע למכירה תוכנה שעוד לא נכתבה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYmRuR29Fbl9aaS05TVNfS25ENzZDU0FuQk1sNGd0N19vMkhoaG9FXzdDUlhRTXRuZGJzV3ZJTnVIS3h3aWZmV2tlelZWcHFYa0NJdTItQWswbktPdXg5c2MxMy1RbHFFamxwTVBnVlhqQ3Fp?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9kYmRuR29Fbl9aaS05TVNfS25ENzZDU0FuQk1sNGd0N19vMkhoaG9FXzdDUlhRTXRuZGJzV3ZJTnVIS3h3aWZmV2tlelZWcHFYa0NJdTItQWswbktPdXg5c2MxMy1RbHFFamxwTVBnVlhqQ3Fp?oc=5\" target=\"_blank\">ביל גייטס התקשר מהמעונות והציע למכירה תוכנה שעוד לא",
+  "date": "2026-12-25T23:57:00.000Z",
+  "fetched": "2026-12-26T00:33:14.307Z",
+  "fromCloud": "2026-12-26T0033.json"
+ },
+ {
   "id": "e73f1dc19677ea28",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -9,6 +42,17 @@
   "date": "2026-12-25T23:35:17.000Z",
   "fetched": "2026-12-26T00:03:16.979Z",
   "fromCloud": "2026-12-26T0003.json"
+ },
+ {
+  "id": "699d78875a062f8d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SK Securities No.13 Special Purpose Acquisition Company Market Cap – KRX:473950 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96cDNwdHJjWjJfWmFhanpjdnpKamJHSy1GRWJZaVRjY0hoclZEOFVTTWNWSE9iX0pjRXFvdXF0VVZhbUYwOGpvVm1UUmVYQ21ySWNkN0kyX2dUUW8wQ2FPTmRIVEY2SXJ5Zk9QbnYwNHRUMzNWci1Nbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE96cDNwdHJjWjJfWmFhanpjdnpKamJHSy1GRWJZaVRjY0hoclZEOFVTTWNWSE9iX0pjRXFvdXF0VVZhbUYwOGpvVm1UUmVYQ21ySWNkN0kyX2dUUW8wQ2FPTmRIVEY2SXJ5Zk9QbnYwNHRUMzNWci1Nbw?oc=5\" target=\"_blank\">SK Securities No.13 Special Purpose Acquisiti",
+  "date": "2026-12-25T23:18:56.000Z",
+  "fetched": "2026-12-26T00:33:14.307Z",
+  "fromCloud": "2026-12-26T0033.json"
  },
  {
   "id": "4279d13b5aaed22c",
@@ -1406,6 +1450,17 @@
   "date": "2026-12-25T13:53:37.000Z",
   "fetched": "2026-12-25T15:11:19.764Z",
   "fromCloud": "2026-12-25T1511.json"
+ },
+ {
+  "id": "a4c03136a662d5b8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "4DMedical Ltd Contextflow Acquisition Webinar Transcript - GuruFocus",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zN1doSnpnLTJ4QWlpbnFsdFFfV3RZQXlIbTZZYTRUR3A5T0JwanRvTk90SHY1ZjJZeHZRSUEyTEhUNGYyUEhTNlhkcjU4RzFKNHh1ZUFLbFdYbXJFZS1UUmY5dFdwMW1yUFBn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1zN1doSnpnLTJ4QWlpbnFsdFFfV3RZQXlIbTZZYTRUR3A5T0JwanRvTk90SHY1ZjJZeHZRSUEyTEhUNGYyUEhTNlhkcjU4RzFKNHh1ZUFLbFdYbXJFZS1UUmY5dFdwMW1yUFBn?oc=5\" target=\"_blank\">4DMedical Ltd Contextflow Acquisition Webinar Transcript</a>&nb",
+  "date": "2026-12-25T13:51:42.000Z",
+  "fetched": "2026-12-26T00:33:14.307Z",
+  "fromCloud": "2026-12-26T0033.json"
  },
  {
   "id": "546bad4c08160e75",
@@ -4420,71 +4475,5 @@
   "date": "2026-12-25T00:34:00.000Z",
   "fetched": "2026-12-25T00:54:34.200Z",
   "fromCloud": "2026-12-25T0054.json"
- },
- {
-  "id": "d4351a3d0695030f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Abony Acquisition Corp. I Market Cap – NASDAQ:AACO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBleXh5ODJLNGN1V2FJZHRiallzOGd2UGRVX2Izd0psemo4aXZJVVUtY0hwaGZzSE9zbXljTE9ublhCSTRuRGdlWGNEYV9kejNieDBDRmh1U1ZneVpORE53dGJ0Y184M0drb2tFcjdXcUFBQnYyV3N6NFVB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBleXh5ODJLNGN1V2FJZHRiallzOGd2UGRVX2Izd0psemo4aXZJVVUtY0hwaGZzSE9zbXljTE9ublhCSTRuRGdlWGNEYV9kejNieDBDRmh1U1ZneVpORE53dGJ0Y184M0drb2tFcjdXcUFBQnYyV3N6NFVB?oc=5\" target=\"_blank\">Abony Acquisition Corp. I Market Cap – NASD",
-  "date": "2026-12-25T00:32:58.000Z",
-  "fetched": "2026-12-25T03:03:30.888Z",
-  "fromCloud": "2026-12-25T0303.json"
- },
- {
-  "id": "6c6e7de51f63827f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "המבואה הצפונית, בת ים - מתחם התחדשות עירונית | התחדשות עירונית - Biz - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRXJDWWtSSWNYQ3dVb05qSlZ0WUd4N0RUTE1sbmg0eFN6dm0xVXY0eEdVdDI5azh2NjFjcXpNZ2JDYWpOVHltTkhmZGhPU0ZUZERlMHpPa0dVVExJQ0hxbGlIaWctYkZO?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRXJDWWtSSWNYQ3dVb05qSlZ0WUd4N0RUTE1sbmg0eFN6dm0xVXY0eEdVdDI5azh2NjFjcXpNZ2JDYWpOVHltTkhmZGhPU0ZUZERlMHpPa0dVVExJQ0hxbGlIaWctYkZO?oc=5\" target=\"_blank\">המבואה הצפונית, בת ים - מתחם התחדשות עירונית | התחדשות עירונית - Bi",
-  "date": "2026-12-25T00:32:11.000Z",
-  "fetched": "2026-12-25T23:03:15.825Z",
-  "fromCloud": "2026-12-25T2303.json"
- },
- {
-  "id": "c0d537f2ac6458d7",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "בדיקת השתן שמגלה פגיעה בכליות שנים לפני בדיקת הדם - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lU2pkUjdEa09fZ0pIak16WDRERHhoWEFDWTVtS0sxSUstZldLYXo5Y1Y3R0I5eUVvRU1aNU9HRGVxR01YbjY4RUFxS1A1N3hnbG9Bd3dNNFhuYldxVFdqbW5ZdmJOWGs?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lU2pkUjdEa09fZ0pIak16WDRERHhoWEFDWTVtS0sxSUstZldLYXo5Y1Y3R0I5eUVvRU1aNU9HRGVxR01YbjY4RUFxS1A1N3hnbG9Bd3dNNFhuYldxVFdqbW5ZdmJOWGs?oc=5\" target=\"_blank\">בדיקת השתן שמגלה פגיעה בכליות שנים לפני בדיקת הדם</a>&nbsp;&nbsp;<fo",
-  "date": "2026-12-25T00:28:00.000Z",
-  "fetched": "2026-12-25T06:33:14.703Z",
-  "fromCloud": "2026-12-25T0633.json"
- },
- {
-  "id": "edea239658f630d1",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שטראוס משלימה שליטה בפריטו ליי - רווח חשבונאי צפוי של עד 650 מיליון שקל - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XeGFyWlRmUEJwTGRoMF92RE9USUxPbjI5RE5iUkpla3V0V1QxQW5rc1hPY0Fyc2U5eWRWVGFsdzFoYTFzQ0RESnZ4QWxOU3ZTUENBZDFGcjJqSEdVSDR2b2RZZGtKS2FubjA2akJ0Zkw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1XeGFyWlRmUEJwTGRoMF92RE9USUxPbjI5RE5iUkpla3V0V1QxQW5rc1hPY0Fyc2U5eWRWVGFsdzFoYTFzQ0RESnZ4QWxOU3ZTUENBZDFGcjJqSEdVSDR2b2RZZGtKS2FubjA2akJ0Zkw?oc=5\" target=\"_blank\">שטראוס משלימה שליטה בפריטו ליי - רווח חשבונאי צפוי של עד",
-  "date": "2026-12-25T00:26:00.000Z",
-  "fetched": "2026-12-25T04:03:15.013Z",
-  "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "4bc1a0c6ffb9879b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "העסקה של בוליגו במספרים - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2WG9IMFowRzlDWWRyNWhWcS1kdzZZYW9wbE9PYjZsZ0tvWWR2ZGJsdXQwODZpaEpCTUVnRjFvaXkyUzhOb2FLS1VOSFpQYkY3NTB5dVJVVlpTZ3YxYWZBekQ4MF9uNzY5R1BlVjhtQVdFOFZoVUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA2WG9IMFowRzlDWWRyNWhWcS1kdzZZYW9wbE9PYjZsZ0tvWWR2ZGJsdXQwODZpaEpCTUVnRjFvaXkyUzhOb2FLS1VOSFpQYkY3NTB5dVJVVlpTZ3YxYWZBekQ4MF9uNzY5R1BlVjhtQVdFOFZoVUE?oc=5\" target=\"_blank\">העסקה של בוליגו במספרים</a>&nbsp;&nbsp;<font col",
-  "date": "2026-12-25T00:10:01.000Z",
-  "fetched": "2026-12-25T10:03:14.543Z",
-  "fromCloud": "2026-12-25T1003.json"
- },
- {
-  "id": "77aa51a2616ba33e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Megaport (ASX:MP1) Shares Could Be 44% Undervalued Following Aryaka Acquisition - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTlXcTR2UVlMRXVvSWg3dHpVMWNMYzZzRXFhd0Y3RmtGM3FYYW1GMHBPNy1oOFdBQWRsS1NRN3hIbGNiZjBkWnV6N1R6WDk2N2R2UkxyZmRJS3poMmh5Q3B5cUJoUE51SjU1djlWcVhkaXZTaFZyV3NqWTEzNDBGbGg3OXhUZHFTTnlCTlNteHBtS19CaXRCXzJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTlXcTR2UVlMRXVvSWg3dHpVMWNMYzZzRXFhd0Y3RmtGM3FYYW1GMHBPNy1oOFdBQWRsS1NRN3hIbGNiZjBkWnV6N1R6WDk2N2R2UkxyZmRJS3poMmh5Q3B5cUJoUE51SjU1djlWcVhkaXZTaFZyV3NqWTEzNDBGbGg3OXhUZHFTTnlCTlNteHBtS19CaXRCXzJ3?oc=5\" target=\"_blank\"",
-  "date": "2026-12-25T00:10:00.000Z",
-  "fetched": "2026-12-25T01:33:16.523Z",
-  "fromCloud": "2026-12-25T0133.json"
  }
 ]
