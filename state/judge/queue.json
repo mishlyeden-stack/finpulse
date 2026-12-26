@@ -11,6 +11,39 @@
   "fromCloud": "2026-12-26T0333.json"
  },
  {
+  "id": "3a368d9fa57f428b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "\"איפה שאין לקוחות, אין גם מתחרים\": 10 משפטים של ג'נסן הואנג - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VMkkxNzRqZkNPZGRlM1ZDTmo0NTNGa1B4Z3gwV3RmSXlyN0IxWHc2R25kY0NDaWdNWG9oc0JrcFNGQl9XRzZpcDd6RDlDRHlGa24wQTBqWlVPV0Z1WC1jSWpwa2xsZndBQlJXS2M5anpNaFNo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9VMkkxNzRqZkNPZGRlM1ZDTmo0NTNGa1B4Z3gwV3RmSXlyN0IxWHc2R25kY0NDaWdNWG9oc0JrcFNGQl9XRzZpcDd6RDlDRHlGa24wQTBqWlVPV0Z1WC1jSWpwa2xsZndBQlJXS2M5anpNaFNo?oc=5\" target=\"_blank\">\"איפה שאין לקוחות, אין גם מתחרים\": 10 משפטים של ג'נ",
+  "date": "2026-12-26T02:55:00.000Z",
+  "fetched": "2026-12-26T04:33:17.490Z",
+  "fromCloud": "2026-12-26T0433.json"
+ },
+ {
+  "id": "b1b9bbd9e3d79136",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Mirae Asset Vision Special Purpose Acquisition 4 Company Market Cap – KRX:477380 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FVnJzT0syN2NNX0U5d3BYSkpXcTNZbVdGbFdzbnpXcmpUQ0VoNGZyaGpQU0pVTDJ0ak50cjU4QXZkY0h0d2VZUkJtendmZVN2LS0tSW5mRHhBeHJHQU5SSmtuNFpqVm9Pb2FndldId0Z5cC1CUW9zXw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1FVnJzT0syN2NNX0U5d3BYSkpXcTNZbVdGbFdzbnpXcmpUQ0VoNGZyaGpQU0pVTDJ0ak50cjU4QXZkY0h0d2VZUkJtendmZVN2LS0tSW5mRHhBeHJHQU5SSmtuNFpqVm9Pb2FndldId0Z5cC1CUW9zXw?oc=5\" target=\"_blank\">Mirae Asset Vision Special Purpose Acquisitio",
+  "date": "2026-12-26T02:36:27.000Z",
+  "fetched": "2026-12-26T04:33:17.490Z",
+  "fromCloud": "2026-12-26T0433.json"
+ },
+ {
+  "id": "b02b5bae1f98d9c7",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כמה חודשי מחיה צריך לפני שעוזבים משכורת ויוצאים לעסק - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TcGVHYlpUTVNTRUJPSl9ld0R1OU5qSDFSUlJudlc4U0ZtY3Z3Z1BkNkxkRXNSMlhTZS1lMkFFdDdOdlIyYTJCVnEtano4Z1NydlRlM1NqRXMtZTlmNWJYLWluNjViLWlZcmpSTGQ3bUtoQjVV?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1TcGVHYlpUTVNTRUJPSl9ld0R1OU5qSDFSUlJudlc4U0ZtY3Z3Z1BkNkxkRXNSMlhTZS1lMkFFdDdOdlIyYTJCVnEtano4Z1NydlRlM1NqRXMtZTlmNWJYLWluNjViLWlZcmpSTGQ3bUtoQjVV?oc=5\" target=\"_blank\">כמה חודשי מחיה צריך לפני שעוזבים משכורת ויוצאים לעס",
+  "date": "2026-12-26T02:36:00.000Z",
+  "fetched": "2026-12-26T04:33:17.490Z",
+  "fromCloud": "2026-12-26T0433.json"
+ },
+ {
   "id": "b272db4ef0d9019e",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -856,6 +889,17 @@
   "date": "2026-12-25T20:10:33.000Z",
   "fetched": "2026-12-25T22:03:18.454Z",
   "fromCloud": "2026-12-25T2203.json"
+ },
+ {
+  "id": "57d1f8ec35d8aec8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Hana 33 Special Purpose Acquisition Co (475250.KS) performance history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPdDJhNTduMWxkMUdiQnFKV1paZ1BuZTVUV0lhZGFLckFsVzEtZG5lTXBrZU5Ub0tteTZmclhYSEhVNU1SSE1YRmY1ZC1MLUM1UmZOWVY3NEwzeHJWMlhiYkc1VnA2ZFlQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPdDJhNTduMWxkMUdiQnFKV1paZ1BuZTVUV0lhZGFLckFsVzEtZG5lTXBrZU5Ub0tteTZmclhYSEhVNU1SSE1YRmY1ZC1MLUM1UmZOWVY3NEwzeHJWMlhiYkc1VnA2ZFlQ?oc=5\" target=\"_blank\">Hana 33 Special Purpose Acquisition Co (475250.KS) performance hist",
+  "date": "2026-12-25T20:07:09.000Z",
+  "fetched": "2026-12-26T04:33:17.490Z",
+  "fromCloud": "2026-12-26T0433.json"
  },
  {
   "id": "1bc984953e595b9e",
@@ -4244,291 +4288,5 @@
   "date": "2026-12-25T04:35:00.000Z",
   "fetched": "2026-12-25T05:03:16.094Z",
   "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "9b9cbc0bdaa791bc",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "בוננזה כלכלית או שיגעון של עשירים? מה מחפש עידן עופר בעולם הספורט - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1pvRTZRaDAwM2hQcEpnUEIzM2pSb1MxZ0Z1cUM1NzUyUzRjMC12Zy1CM0hidG54ZUdwdjhKU20zSm9VX0V6YW5wTzRjdkJ1SHRIVDdPV0NTWENZbDFNa1hLVGZxa2c4R21jbTNPQkVaLVhJakg0c1BfcHBody1Xazh5azhOeEJDMWNPRE5zY3RyajVCREwxRDd5OUQxLVhjeVZyYlYzRkxidllOVk1yLQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1pvRTZRaDAwM2hQcEpnUEIzM2pSb1MxZ0Z1cUM1NzUyUzRjMC12Zy1CM0hidG54ZUdwdjhKU20zSm9VX0V6YW5wTzRjdkJ1SHRIVDdPV0NTWENZbDFNa1hLVGZxa2c4R21jbTNPQkVaLVhJakg0c1BfcHBody1Xazh5azhOeEJDMWNPRE5zY3RyajVCREwxRDd5OUQxLVhjeVZyYlYzRkxidl",
-  "date": "2026-12-25T04:34:00.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "532cf52aea712ec6",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "לא דיור ולא ארמני: הבושם הנמכר ביותר בעולם לגברים מגיע מברזיל - בעולם - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTdmSnRta2RiWDk5REwyaE1OVGpyZ09NZzE1TjByTUM4VExfM0pYOFdKaFFfZFJuQkp5OThfNHNaZi0xelJZZzBzMElVODlGVkdvZEp0YTVnWFFXS3RES1Z3Uml2VEF3VG9DQWN4RVg4dFFiMUMycXVFZldLdjVGQkpkei1DUUpHVUppaWFjVGVCb0hUbzZyYzFNNUtmdjR5UW5Xc1ZJZ1NTaGtJZmZHY2dzSQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTdmSnRta2RiWDk5REwyaE1OVGpyZ09NZzE1TjByTUM4VExfM0pYOFdKaFFfZFJuQkp5OThfNHNaZi0xelJZZzBzMElVODlGVkdvZEp0YTVnWFFXS3RES1Z3Uml2VEF3VG9DQWN4RVg4dFFiMUMycXVFZldLdjVGQkpkei1DUUpHVUppaWFjVGVCb0hUbzZyYzFNNUtmdjR5UW5Xc1ZJZ1NTaG",
-  "date": "2026-12-25T04:34:00.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "be6b1e91e967a827",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "הוא לא עבד: לאנתרופיק נמאס שאתם מקללים את הצ'אט, וטוב שכך - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYW9EdHIyZ1pNbHFDQjFzOFpIMGszelZiSkQyM28tNTJ1cm9qV2ZUb1pyMmdhdEZNc0RaXzhfTjg2VmxQQ0NYRWN5azYxalkwMEM3dUVhaXhSWS1jdzJTb1FITXJLNXVVMWFuZlFQamdVdzVvR29QVEpRY2EydHE0UTVTTHNKRWY2eUdYbTNwbk5RdzRFTTQ4MjJQS1VLVVhPZjh6ZmN5N0VSWlJSdlpUeFJ3RQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOYW9EdHIyZ1pNbHFDQjFzOFpIMGszelZiSkQyM28tNTJ1cm9qV2ZUb1pyMmdhdEZNc0RaXzhfTjg2VmxQQ0NYRWN5azYxalkwMEM3dUVhaXhSWS1jdzJTb1FITXJLNXVVMWFuZlFQamdVdzVvR29QVEpRY2EydHE0UTVTTHNKRWY2eUdYbTNwbk5RdzRFTTQ4MjJQS1VLVVhPZjh6ZmN5N0VSWl",
-  "date": "2026-12-25T04:33:00.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "96e473c30a37d693",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "המיליארדר שמאבד את השלט והבורסה שהפתיעה את העולם: הסיפורים של השבוע - שוק ההון - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDlIUlRkTFcwLTBJc2g3ZTJ5TmhvaXdYUnZCZlI1U3NibnhSMXNUV2YzaHpnQjNiLXNXYUNTbWctNEk4MTJkbHNZdlowSVM4LUR0djFoeG5vQ1Ixclc1YXJ2UXFoMnhUX2hZaGJHRjhhd2NTUTBoYTVKMHFxRUE4X0NLenc2U2NlRUxtOGxoYlY1RF9GS0ZF?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDlIUlRkTFcwLTBJc2g3ZTJ5TmhvaXdYUnZCZlI1U3NibnhSMXNUV2YzaHpnQjNiLXNXYUNTbWctNEk4MTJkbHNZdlowSVM4LUR0djFoeG5vQ1Ixclc1YXJ2UXFoMnhUX2hZaGJHRjhhd2NTUTBoYTVKMHFxRUE4X0NLenc2U2NlRUxtOGxoYlY1RF9GS0ZF?oc=5\" target=\"_blank\">המי",
-  "date": "2026-12-25T04:32:00.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "08c2f714ac2c0cd2",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "גל התייקרויות צפוי ב-2027: המזון, הטיסות ושכר הדירה - ice (אייס)",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZYXRfWk9YVTlsMW9lTnB4Z292ZzNERjF3OURXNkNIUTE4aFdzOFR0bXhXSXZDdm9vb2pCSTMtX3lYcnVNdWdiTUd4RzRKUGd5dFZ6UmhrS2gxVE1GZU80?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZYXRfWk9YVTlsMW9lTnB4Z292ZzNERjF3OURXNkNIUTE4aFdzOFR0bXhXSXZDdm9vb2pCSTMtX3lYcnVNdWdiTUd4RzRKUGd5dFZ6UmhrS2gxVE1GZU80?oc=5\" target=\"_blank\">גל התייקרויות צפוי ב-2027: המזון, הטיסות ושכר הדירה</a>&nbsp;&nbsp;<font color=",
-  "date": "2026-12-25T04:32:00.000Z",
-  "fetched": "2026-12-25T15:03:16.655Z",
-  "fromCloud": "2026-12-25T1503.json"
- },
- {
-  "id": "009b9f943fe44fc0",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "\"המקום נהפך למבוקש, נעים וירוק, יש פה הכל מהכל — וגם הנחות במסים\" - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2xyQmVBRmlSVjg3elpxYXBRV0FLNnBrS1hZeFkyOTViUUI0WHZNeGhDanlSWGwtT3FnQ1NNdlozVV9UOHBMdHgzelpweXlpTU9LSHNIUF9OSURvOW55ejBUTnpXb3pqRzczOU1SY0ZKQjJ0bjdUMHNuWWtwdTBEdzdrNEpvTVNXTjVGOGhwY0JkdGJXaFY3NU0xLVlkWldEcjh0TWt1R1EwdnJqS1ZncEMzRXZINnlLWE90MWJ1VVg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2xyQmVBRmlSVjg3elpxYXBRV0FLNnBrS1hZeFkyOTViUUI0WHZNeGhDanlSWGwtT3FnQ1NNdlozVV9UOHBMdHgzelpweXlpTU9LSHNIUF9OSURvOW55ejBUTnpXb3pqRzczOU1SY0ZKQjJ0bjdUMHNuWWtwdTBEdzdrNEpvTVNXTjVGOGhwY0JkdGJXaFY3NU0xLVlkWldEcjh0TWt1R1Ewdn",
-  "date": "2026-12-25T04:31:00.000Z",
-  "fetched": "2026-12-25T05:03:16.094Z",
-  "fromCloud": "2026-12-25T0503.json"
- },
- {
-  "id": "68604cd4a83e775e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Meshflow Acquisition Corp. Market Cap – NASDAQ:MESH - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HLW45Y19ldXM5UDNDTFBLVWFGUElVcF96eElIOExJS1E5VHdJN3hFd2VLbHJobVpjLVh4bVhMN3lidnNqaTdVWW9ncDdoNlFOZlZwVWdTVmt2cms4N3RJdEZRYTNuWnpiRi0wMmU1cC1NY3BwR1BzOHB3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9HLW45Y19ldXM5UDNDTFBLVWFGUElVcF96eElIOExJS1E5VHdJN3hFd2VLbHJobVpjLVh4bVhMN3lidnNqaTdVWW9ncDdoNlFOZlZwVWdTVmt2cms4N3RJdEZRYTNuWnpiRi0wMmU1cC1NY3BwR1BzOHB3?oc=5\" target=\"_blank\">Meshflow Acquisition Corp. Market Cap – NAS",
-  "date": "2026-12-25T04:29:15.000Z",
-  "fetched": "2026-12-25T05:33:17.315Z",
-  "fromCloud": "2026-12-25T0533.json"
- },
- {
-  "id": "51277e4db74eb064",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "דווקא יש אחדות, ובמקום הכי מפתיע - סופשבוע - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTd2cjNZa0hkeGQ0amlvVVZjTmY2Wk9EQnJGNmwweDZyQWxadnhwaVV5U0hOVV9BYV9KdXVfeGM5dVRrclhJYnQ2akU4MlBNNEQ0Mjk4Z18taDRPZ1lqZXRxOUZkcUVWdGJocVlyYjE0SThmWksydDJSUTh4MVVMR2hPcVUtUy1TMnhqOUZHa2NkZU5lMHJXMFBHR1R5bWp1SkVYU0xVZ2NNMDJCUno4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTd2cjNZa0hkeGQ0amlvVVZjTmY2Wk9EQnJGNmwweDZyQWxadnhwaVV5U0hOVV9BYV9KdXVfeGM5dVRrclhJYnQ2akU4MlBNNEQ0Mjk4Z18taDRPZ1lqZXRxOUZkcUVWdGJocVlyYjE0SThmWksydDJSUTh4MVVMR2hPcVUtUy1TMnhqOUZHa2NkZU5lMHJXMFBHR1R5bWp1SkVYU0xVZ2NNMD",
-  "date": "2026-12-25T04:23:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "1822075ecd1612d8",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מזועזעים מאלימות ברחובות? אחרי 7 שנים רעות במערכת החינוך — זה לא מפתיע - סופשבוע - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVFXRDZSTzVWQ2dKX2I5MmVyT0dkelJhcEZCQzJTQUdkRFczVjNCTTQxZEg0QUdUdVAybGpmekhhZHBzREU0WDNnV3pnNlgwcjIzcEZuSl9KWEo0S2ZQVmVPcnFUVlFZZW5DemswNU1JRGhTNUZSYlBPVWdFUHdHOTNTdXRxUGFrZ2ZLTExJTzU2Zl9mU0habkdGWXhWbDZJNTk0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVFXRDZSTzVWQ2dKX2I5MmVyT0dkelJhcEZCQzJTQUdkRFczVjNCTTQxZEg0QUdUdVAybGpmekhhZHBzREU0WDNnV3pnNlgwcjIzcEZuSl9KWEo0S2ZQVmVPcnFUVlFZZW5DemswNU1JRGhTNUZSYlBPVWdFUHdHOTNTdXRxUGFrZ2ZLTExJTzU2Zl9mU0habkdGWXhWbDZJNTk0?oc=5\" tar",
-  "date": "2026-12-25T04:22:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "969e64cc5922cf96",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "דבר אליי במספרים: החברות שמנסות להזיז את השוק עם שיטות מדידה חדשות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568934#utm_source=RSS",
-  "summary": "הדאטה הפכה ל\"בוקר טוב\" של כל מנהל שיווק, אבל עדיין יש לא מעט תחומים שבהם קשה למדוד ביצועים ולהסביר תוצאות להנהלה &#8226; שוחחנו עם ארבע חברות בתחומי האודיו, טלוויזיה, גיימינג ומחקר נתונים, שמנסות לאתגר את האקסיומות בשווקים שלהן - ובאמצעות הטכנולוגיה, להצעיד אותם קדימה ב-2027",
-  "date": "2026-12-25T04:19:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "d32efbe6aec76802",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "מכרו קרקע ב־25 שקל למ\"ר, וישלמו מס על שתי עסקאות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001567563#utm_source=RSS",
-  "summary": "האחים ביקשו לבטל את העסקה בעקבות חובות מס, אולם ועדת הערר קבעה שמדובר במכר חוזר",
-  "date": "2026-12-25T04:18:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "cac3d7b0c1191b5e",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מי ייקח אחריות על הפנסיה האבודה של בת שבע? - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmVOQ2RBS3pPMGRiMzRGWDlXSWxmbmI3S045bklyV0hVVUh1djlsNVB5V2JPTUM4WnRabTVIUDUyUS1ERDBMbzBnLUU3MEFOQ2I1cWE1SWFzV09EeFpjY2FPZUU5aVMzNW5meThYdGIya1RCUmxDRXFKSXFqV1dMUW9YclRXTlY2WTI3aVpVOFRDLU94T3pWS3h1R3RlRE9IcndCSVBoUGZYbHU3QzhOWHJ3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmVOQ2RBS3pPMGRiMzRGWDlXSWxmbmI3S045bklyV0hVVUh1djlsNVB5V2JPTUM4WnRabTVIUDUyUS1ERDBMbzBnLUU3MEFOQ2I1cWE1SWFzV09EeFpjY2FPZUU5aVMzNW5meThYdGIya1RCUmxDRXFKSXFqV1dMUW9YclRXTlY2WTI3aVpVOFRDLU94T3pWS3h1R3RlRE9IcndCSVBoUGZYbH",
-  "date": "2026-12-25T04:17:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "cdeb7e5a0488121f",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "\"אנחנו מוכרים דירות במחירי רצפה, כל ההנחות כבר מגולמות\" - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3EwS3Rta2M0bDd5YkpJdW0xNlpORVZ2amZLaE9SVk44bmdHVkhRaVFFcFQ5NklJLXlZTklJeGRsQnBpdkJqSVpYaUUwb3p5ZDMxa3QzeUU5OXdnbXluZGlOYlB4ZGNJOTRhUjdmamFIMGJPaEd4cC1UcjJnbUtLbkQ4TVoyaEo1X1N4WmszNlU4T1B5bFA0bXI4amZoY2xJYVJZZ2RhM1FqVUltSWpSMVRB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3EwS3Rta2M0bDd5YkpJdW0xNlpORVZ2amZLaE9SVk44bmdHVkhRaVFFcFQ5NklJLXlZTklJeGRsQnBpdkJqSVpYaUUwb3p5ZDMxa3QzeUU5OXdnbXluZGlOYlB4ZGNJOTRhUjdmamFIMGJPaEd4cC1UcjJnbUtLbkQ4TVoyaEo1X1N4WmszNlU4T1B5bFA0bXI4amZoY2xJYVJZZ2RhM1FqVU",
-  "date": "2026-12-25T04:16:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "9dcbfe68ae331f55",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "האוצר יציג בקרוב את המתווה החדש של מס הנסועה. מה הוא כולל?",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568924#utm_source=RSS",
-  "summary": "המתווה המעודכן של מס הנסועה, שצפוי להיכלל בחוק ההסדרים, יכלול מדרגות מיסוי חדשות להקטנת ההטבה לרכב החשמלי עד 2029 &#8226; בנוסף תהיה הפרדה בין חשמלי לפלאג-אין &#8226; וגם: רמי לוי רוצה לייבא רכב, והדגמים החדשים שבדרך לישראל &#8226; השבוע בענף הרכב",
-  "date": "2026-12-25T04:15:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "bd28e3d2e641805b",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "במאי הוא היה מנהל נערץ. מאז כולם בעיקר מזועזעים ממנו - בעולם - TheMarker - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUtSb0tKbUxwQW1qaEhnUzZnZzFKajdsU2VYNU1qOUNIdHBwOXFTY3ZYczBwSl9GUG8zSkp3UXRzZTZfR1QyakRnTmZ3Um1tYVZPYl9KMl9UeURmXzVxMHJfUWJOMkxuTVhWUHRjcFVabGNzZ3dNUGdqZW83OHUxZ21PLUlIdVlCRnRLVkU1UkU4LUp5czM3LVQ4SGw1VHRPdkl1T1dsNA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUtSb0tKbUxwQW1qaEhnUzZnZzFKajdsU2VYNU1qOUNIdHBwOXFTY3ZYczBwSl9GUG8zSkp3UXRzZTZfR1QyakRnTmZ3Um1tYVZPYl9KMl9UeURmXzVxMHJfUWJOMkxuTVhWUHRjcFVabGNzZ3dNUGdqZW83OHUxZ21PLUlIdVlCRnRLVkU1UkU4LUp5czM3LVQ4SGw1VHRPdkl1T1dsNA?oc=",
-  "date": "2026-12-25T04:15:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "d2aa0912c51721b7",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "עם תא נוסעים ענק זו מכונית שתשמור על ערכה טוב מאחרות",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568928#utm_source=RSS",
-  "summary": "עם עיצוב זקוף, תא נוסעים ענק וטווח חשמלי של עד 530 ק\"מ, קיה EV5 יוצאת לבלום את הגל הסיני - בשוק שאיבד את ההתלהבות מחשמליות",
-  "date": "2026-12-25T04:14:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "6ef6ba40c680c760",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "ידיעות השבוע בנדל\"ן: הקרוב על מס הרכישה - וההפתעה במשכנתאות - ice (אייס)",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWWJqMUlFUHd5ZnJPOTZmcUk2R0NYaG93N1FGZkhzbjlHVkI4WXZRVS1aZWx4c1B6REJBcWRmSXFPeURmNjZzck9QR1JFam5jdExHUGhRd05sNm9wcWFVQjljQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWWJqMUlFUHd5ZnJPOTZmcUk2R0NYaG93N1FGZkhzbjlHVkI4WXZRVS1aZWx4c1B6REJBcWRmSXFPeURmNjZzck9QR1JFam5jdExHUGhRd05sNm9wcWFVQjljQQ?oc=5\" target=\"_blank\">ידיעות השבוע בנדל\"ן: הקרוב על מס הרכישה - וההפתעה במשכנתאות</a>&nbsp;&nbs",
-  "date": "2026-12-25T04:14:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "7d46eaafc422e116",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "הקמעונאית שהזניקה את המחירים - וזו שהוזילה",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569005#utm_source=RSS",
-  "summary": "בדיקת גלובס, על בסיס נתוני פרייסז, כללה 166 מוצרים ב־27 רשתות ופורמטים קמעונאיים &#8226; הרשת בה הסל התייקר הכי הרבה הייתה חצי חינם, ואילו בסאלח דבאח נרשמה ההוזלה הכי גדולה &#8226; ומי הייתה הרשת הכי זולה? &#8226; מסכמים את 2026",
-  "date": "2026-12-25T04:13:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "36df450364fb5f65",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "\"הקמתי עסק בהשקעות עתק. מי ידע שזה יהפוך לסמל של הפגנות? אני מדמם פה\" - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnl1ZkF2R24wcl9EcGRBN29sRGNpRjNpaUVwSHNpRFhkTXJhcm80Ny1DYWt1U2JXMmZIeExnQWRHUjA3U25HcXFVZmdEa09hVVd5bnc1RXVfV2dNNW82d3J2S2l2VHV0bEJNbHgyVTFhMnQ1UlJTTkE2N3BVdVF1c2Zlc0E0SlpfV1Vrd0FGNk5IWXl3b1QzVVpFNWx2Y0VDa1NZbXBsUFVMWDVYTEpV?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnl1ZkF2R24wcl9EcGRBN29sRGNpRjNpaUVwSHNpRFhkTXJhcm80Ny1DYWt1U2JXMmZIeExnQWRHUjA3U25HcXFVZmdEa09hVVd5bnc1RXVfV2dNNW82d3J2S2l2VHV0bEJNbHgyVTFhMnQ1UlJTTkE2N3BVdVF1c2Zlc0E0SlpfV1Vrd0FGNk5IWXl3b1QzVVpFNWx2Y0VDa1NZbXBsUFVMWD",
-  "date": "2026-12-25T04:13:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "713636d3dd713639",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "\"ידעתי שאני מצית אש\": ארז נחום מתחיל מחדש אחרי שכבר הגיע לפסגה",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001568622#utm_source=RSS",
-  "summary": "בתוך שמונה חודשים מפיטוריו כשותף באייפקס ישראל, ובעיצומו של מאבק עם המנכ\"לית זהבית כהן, הקים ארז נחום את קרן ליאוקס וביצע עסקה ראשונה לפי שווי של 240 מיליון שקל &#8226; בראיון ראשון הוא מספר על המסלול רצוף המכשולים מעורך דין צעיר לבנקאי בוול סטריט, החברות שהפכה ליריבות והדרך העצמ",
-  "date": "2026-12-25T04:09:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "acd1867228dc35f9",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "יותר מפחיד ממטורלל: כך מנהל המיליארדר שמפחד מסוף העולם את האימפריה שלו - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV09lNnIyQ1RxWWRZdDBrZDBYVjJ0OC1OWjdNNF9sakFuVzdYWl9CS0Z1V1oyRmdveGlkMjdES1pHci1Qc2lyOHVoTnhhazBLLTJpWS1UdDh2NE1TalBneGNiWXdFeGs2U3Zod0psbGhrM1dvRzZmYVR4TEFSM05wV0hzbUNjaU1ubTdUOUx0Zi1GLUVqUHZQNmlRdUxwSDBFRjZybUp4eUhKbHBWUjZabno2Yw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQV09lNnIyQ1RxWWRZdDBrZDBYVjJ0OC1OWjdNNF9sakFuVzdYWl9CS0Z1V1oyRmdveGlkMjdES1pHci1Qc2lyOHVoTnhhazBLLTJpWS1UdDh2NE1TalBneGNiWXdFeGs2U3Zod0psbGhrM1dvRzZmYVR4TEFSM05wV0hzbUNjaU1ubTdUOUx0Zi1GLUVqUHZQNmlRdUxwSDBFRjZybUp4eUhKbH",
-  "date": "2026-12-25T04:09:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "448decf0c4bd42af",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "מחיר הרילוקיישן: הם משלמים 50 אלף דולר בשנה רק כדי להישאר ישראלים - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGtZUzg1YUhsRVVHOEZOMnl2V0RVck5xeUwzYURNc0x5SVhnT2Q2ME5ReHk2OTRrdGZIeFB6cV9NZXBITFpqemxrN0gyR3FIeTlzT09uYnZFOXRmRkZ4bzExZGVmUFc1RVpXNkwyTklMUUJfUGNMUjRLLUJ5ZTRoelFlUFVmQzBZSlIzVEt1ajBnTDVUUk41UnJGbXliUG5tVUI3WHBqNjItcjVjdy1OXzdn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGtZUzg1YUhsRVVHOEZOMnl2V0RVck5xeUwzYURNc0x5SVhnT2Q2ME5ReHk2OTRrdGZIeFB6cV9NZXBITFpqemxrN0gyR3FIeTlzT09uYnZFOXRmRkZ4bzExZGVmUFc1RVpXNkwyTklMUUJfUGNMUjRLLUJ5ZTRoelFlUFVmQzBZSlIzVEt1ajBnTDVUUk41UnJGbXliUG5tVUI3WHBqNjItcj",
-  "date": "2026-12-25T04:08:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "28a6062178cb9894",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "בנק ישראל רוצה עוד 875 שקל בחודש מכל משפחה ישראלית - mako",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3VQM0g3LTI4U2lUMzJ3eTNmcDZ5Q1JXSFVwcWtGQXJsOVdnQWxrNUk1NTZ6SHNZUFdVZ3hzOXl4WjRXalMwMWpMcHRFOUoyTUxJWU41dTNpS3dmd0tnMjRqc3Q2MndkYlZFXzlzNVFvRlB1SWQ1bVZGdUNBVXllRGtfalNkRm5DTHc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3VQM0g3LTI4U2lUMzJ3eTNmcDZ5Q1JXSFVwcWtGQXJsOVdnQWxrNUk1NTZ6SHNZUFdVZ3hzOXl4WjRXalMwMWpMcHRFOUoyTUxJWU41dTNpS3dmd0tnMjRqc3Q2MndkYlZFXzlzNVFvRlB1SWQ1bVZGdUNBVXllRGtfalNkRm5DTHc?oc=5\" target=\"_blank\">בנק ישראל רוצה עוד 8",
-  "date": "2026-12-25T04:06:54.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "723d1ea067a17123",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "בגיל 28, הישראלי שהפך למנהל בכיר באחת מחברות ההייטק המדוברות בעולם - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV25BLW51dzVGbXBkTFNHbmNNcndlbWZkbVVDQUJwalNHeng5VGRoOU96NEg5X0lVN016S1hwUXcwMTUyRDVQNGlQVkRmdUNtT2hWM20tVDRraFFfUG1MNnRuV1hZaEw3ZlV1RFJsSGJlT0dhVmk1WGtvZHNWX0w3OWVDMzRqS2JDckdXaVVPSkxod1NHUzF4QWxHSGl0N2IyN3ZVdkcyMzNjSURjODV6bV9R?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQV25BLW51dzVGbXBkTFNHbmNNcndlbWZkbVVDQUJwalNHeng5VGRoOU96NEg5X0lVN016S1hwUXcwMTUyRDVQNGlQVkRmdUNtT2hWM20tVDRraFFfUG1MNnRuV1hZaEw3ZlV1RFJsSGJlT0dhVmk1WGtvZHNWX0w3OWVDMzRqS2JDckdXaVVPSkxod1NHUzF4QWxHSGl0N2IyN3ZVdkcyMzNjSU",
-  "date": "2026-12-25T04:06:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "dece78475eca5dc3",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "טראמפ לאיראנים: \"אם הם לא יתנהגו יפה, הם לא יישארו בסביבה עוד הרבה זמן\"",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569034#utm_source=RSS",
-  "summary": "טראמפ: \"לאיראן לא יכול להיות נשק גרעיני. האנשים שאומרים שהמתקפה על איראן הייתה טעות - טיפשים\" &#8226; 13 מפגינים נעצרו בירושלים, בין היתר בעקבות תקיפת שוטרים &#8226; מפגינים בירושלים הקיפו את הרכב של כאן חדשות וניסו לפגוע בו, עד שהמשטרה חילצה את הצוות &#8226; השב\"כ בודק חשד למעור",
-  "date": "2026-12-25T04:04:00.000Z",
-  "fetched": "2026-12-25T04:33:16.344Z",
-  "fromCloud": "2026-12-25T0433.json"
- },
- {
-  "id": "534768f410e7aa61",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אחרי ירידה של כחמישית מהשיא, סיטי צופה לנחושת 13 אלף דולר ב-2027 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Nb2doYWtjQU4tcTdMeTd2UklrVTJzcGRsR0ROVnpZMF96MEtEcTJnMWlNVFdSUzZNTXlSWW84cnk0SmlpaklJM0Z4Z2VodVNfNl94ZW5lb1hDc0xfM2o1MWs4R0xURmk0TjAxZDdIRzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9Nb2doYWtjQU4tcTdMeTd2UklrVTJzcGRsR0ROVnpZMF96MEtEcTJnMWlNVFdSUzZNTXlSWW84cnk0SmlpaklJM0Z4Z2VodVNfNl94ZW5lb1hDc0xfM2o1MWs4R0xURmk0TjAxZDdIRzA?oc=5\" target=\"_blank\">אחרי ירידה של כחמישית מהשיא, סיטי צופה לנחושת 13 אלף דול",
-  "date": "2026-12-25T04:04:00.000Z",
-  "fetched": "2026-12-25T07:03:18.854Z",
-  "fromCloud": "2026-12-25T0703.json"
  }
 ]
