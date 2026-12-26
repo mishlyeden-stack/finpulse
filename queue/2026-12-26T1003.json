@@ -1,0 +1,16 @@
+{
+ "batch": "2026-12-26T1003",
+ "created": "2026-12-26T10:03:34.108Z",
+ "items": [
+  {
+   "id": "3df213b55e96d8ea",
+   "source": "Financial Times",
+   "group": "global-press",
+   "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+   "date": "2026-12-26T09:33:47.000Z",
+   "fetched": "2026-12-26T10:03:34.108Z"
+  }
+ ]
+}
