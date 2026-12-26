@@ -44,6 +44,17 @@
   "fromCloud": "2026-12-26T0003.json"
  },
  {
+  "id": "640b494d942819fa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EVEREST CONSOLIDATOR ACQUISITION CO Market Cap – OTC:EVCO - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zWEFNOGgyTnpUTnVhWTdaQWFscWZOUjN3TEtWZGZCcFV3cG1iZnJvRFFmWUtybUdMZHFadmRianBFV3hsVFhvLTV4NjhobGkzYUUzcmlOVkhLYnlQMnp0UjVuam1qdTk0NjNXLUs5MjFRVFdKYWc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE8zWEFNOGgyTnpUTnVhWTdaQWFscWZOUjN3TEtWZGZCcFV3cG1iZnJvRFFmWUtybUdMZHFadmRianBFV3hsVFhvLTV4NjhobGkzYUUzcmlOVkhLYnlQMnp0UjVuam1qdTk0NjNXLUs5MjFRVFdKYWc?oc=5\" target=\"_blank\">EVEREST CONSOLIDATOR ACQUISITION CO Market Cap –",
+  "date": "2026-12-25T23:29:59.000Z",
+  "fetched": "2026-12-26T00:40:49.804Z",
+  "fromCloud": "2026-12-26T0040.json"
+ },
+ {
   "id": "699d78875a062f8d",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -64,6 +75,17 @@
   "date": "2026-12-25T22:59:00.000Z",
   "fetched": "2026-12-25T23:33:26.044Z",
   "fromCloud": "2026-12-25T2333.json"
+ },
+ {
+  "id": "ba3b5a517d93f969",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Apolo IV Acquisition Corp. Market Cap – TSXV:AIV.P - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SVXJZMXpaRkpQSno2WWFOR0FzREtzWWQ5S2pVWXlXb2J6UldNREJuRVdONHh2ZW43SUFRU2F4eEJHQTEzcTdQZHRZX0tOOW95NDNpck5hTHFWbDc2T181QjNIdU93ZllaVHRMS2VidkdfMUlIc3hQTg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9SVXJZMXpaRkpQSno2WWFOR0FzREtzWWQ5S2pVWXlXb2J6UldNREJuRVdONHh2ZW43SUFRU2F4eEJHQTEzcTdQZHRZX0tOOW95NDNpck5hTHFWbDc2T181QjNIdU93ZllaVHRMS2VidkdfMUlIc3hQTg?oc=5\" target=\"_blank\">Apolo IV Acquisition Corp. Market Cap – TSXV:",
+  "date": "2026-12-25T22:49:03.000Z",
+  "fetched": "2026-12-26T00:40:49.804Z",
+  "fromCloud": "2026-12-26T0040.json"
  },
  {
   "id": "057905e1e3dfe05e",
@@ -647,6 +669,17 @@
   "date": "2026-12-25T18:00:00.000Z",
   "fetched": "2026-12-25T18:03:15.899Z",
   "fromCloud": "2026-12-25T1803.json"
+ },
+ {
+  "id": "2849dcd62d3f709d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Intel Qualcomm Tenstorrent acquisition - Startup Fortune",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hVGtuaEFwcnlyLXhxbTl6RG8tM0RLOTNTZVExV3l1ZElOemFoRVgyQlphMVZ6TFZEYk9RYXgxZzY4MS1rTlNJd015aUVJcHUzcS1tN1dOZjE2c3BiU09ILU8wa2FzaFFKTXlzdjBqUmpLWjZOZTBmdEF3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9hVGtuaEFwcnlyLXhxbTl6RG8tM0RLOTNTZVExV3l1ZElOemFoRVgyQlphMVZ6TFZEYk9RYXgxZzY4MS1rTlNJd015aUVJcHUzcS1tN1dOZjE2c3BiU09ILU8wa2FzaFFKTXlzdjBqUmpLWjZOZTBmdEF3?oc=5\" target=\"_blank\">Intel Qualcomm Tenstorrent acquisition</a>&",
+  "date": "2026-12-25T17:58:25.000Z",
+  "fetched": "2026-12-26T00:40:49.804Z",
+  "fromCloud": "2026-12-26T0040.json"
  },
  {
   "id": "de7330bad0918de9",
@@ -4453,27 +4486,5 @@
   "date": "2026-12-25T00:52:00.000Z",
   "fetched": "2026-12-25T04:03:15.013Z",
   "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "481276cc39607aea",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מר חתמה על פרויקט מודיעין וסייבר במערב אפריקה ב-7.2 מיליון אירו - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ReGdMZ1ppZVV5T2pDNVJOcG1TaHp3cnNIQk81d1cxSGdadUxWSFI2anFHbDJyZjB3T1dHVWFqTW9QN2U5cVRZNVZJTHRPNkpLUFBPcGJnX2RwWHlpRS15VUY2dGRfRVJ2QXhHWV90VFg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9ReGdMZ1ppZVV5T2pDNVJOcG1TaHp3cnNIQk81d1cxSGdadUxWSFI2anFHbDJyZjB3T1dHVWFqTW9QN2U5cVRZNVZJTHRPNkpLUFBPcGJnX2RwWHlpRS15VUY2dGRfRVJ2QXhHWV90VFg?oc=5\" target=\"_blank\">מר חתמה על פרויקט מודיעין וסייבר במערב אפריקה ב-7.2 מילי",
-  "date": "2026-12-25T00:39:00.000Z",
-  "fetched": "2026-12-25T04:03:15.013Z",
-  "fromCloud": "2026-12-25T0403.json"
- },
- {
-  "id": "289eec43ae4e081b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "עיריית ירושלים לא תקבל בחזרה 2.5 מיליון שקל ששילמה על בית ספר - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2NG83VXkwRVJaQTNVZFFfaHREXzF1R1M0RDI4TjQxeF9TaWtxaHo3WUJCaWZjTDd3d1lib0c1dmJsdjVta2lhNDhHSnMtb0JhRlk4NlhveVFWSGR0b3AxNVNDMGVRRnc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2NG83VXkwRVJaQTNVZFFfaHREXzF1R1M0RDI4TjQxeF9TaWtxaHo3WUJCaWZjTDd3d1lib0c1dmJsdjVta2lhNDhHSnMtb0JhRlk4NlhveVFWSGR0b3AxNVNDMGVRRnc?oc=5\" target=\"_blank\">עיריית ירושלים לא תקבל בחזרה 2.5 מיליון שקל ששילמה על בית ספר</a>&nb",
-  "date": "2026-12-25T00:34:00.000Z",
-  "fetched": "2026-12-25T00:54:34.200Z",
-  "fromCloud": "2026-12-25T0054.json"
  }
 ]
