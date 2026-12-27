@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 684,
+  "ok": 685,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 538
+  "blocked": 539
  },
  "en.globes.co.il": {
   "ok": 115,
@@ -17,7 +17,7 @@
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 669
+  "blocked": 670
  },
  "13tv.co.il": {
   "ok": 0,
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 215,
+  "ok": 216,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -96,7 +96,7 @@
   "blocked": 2
  },
  "stocktwits.com": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "defensehere.com": {
