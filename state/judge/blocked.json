@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 351
+  "blocked": 352
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 666
+  "blocked": 669
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 135,
+  "ok": 138,
   "blocked": 2
  },
  "themarker.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 214,
+  "ok": 215,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -1368,6 +1368,14 @@
   "blocked": 1
  },
  "spa.gov.sa": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "weex.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "peradaban.id": {
   "ok": 0,
   "blocked": 1
  }

@@ -1,19 +1,5 @@
 [
  {
-  "key": "פאלו אלטו / 300 מגיבי אירועים עובדים 80 שעות / ביקוש עולה על היצע / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797150947758,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AstraZeneca / עסקת ביוטק 10 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797150947759,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אוצר ישראל / הלם מהסכם ביטחוני קואליציוני / תקציב ביטחון 185 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1797154622231,
@@ -3454,6 +3440,41 @@
   "key": "בנק הפועלים / קיצוץ 600 משרות נוספות + הבהרת פרישה מרצון / דצמבר 2026",
   "level": "yellow",
   "first": 1798358705064,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "JPMorgan / חור תזרימי 930 מיליארד דולר בענקיות AI / SpaceX מימון / דצמבר 2026",
+  "level": "learn",
+  "first": 1798360630998,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / יזמי ביטחון לשעבר / כניסה לתעשיית הביטחון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798360630998,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פנטגון / אסטרטגיית סייבר 2026 / AI בחזית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798360630998,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אירופה / ביטול פרויקט מטוס FCAS / סכסוך תעשייתי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798360630998,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Mer Industries / עסקה 7.2 מיליון אירו מערב אפריקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798360630998,
   "sentLive": false,
   "candidate": true
  }
