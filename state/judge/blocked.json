@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 354
+  "blocked": 355
  },
  "news.google.com": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 139,
+  "ok": 140,
   "blocked": 2
  },
  "themarker.com": {
@@ -549,7 +549,7 @@
  },
  "zman.co.il": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "tokenpost.com": {
   "ok": 4,
