@@ -5,10 +5,10 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 540
+  "blocked": 541
  },
  "en.globes.co.il": {
-  "ok": 115,
+  "ok": 116,
   "blocked": 0
  },
  "bizportal.co.il": {
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 140,
+  "ok": 141,
   "blocked": 2
  },
  "themarker.com": {
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 151,
+  "ok": 152,
   "blocked": 1
  },
  "securityweek.com": {
@@ -572,7 +572,7 @@
   "blocked": 0
  },
  "theglobeandmail.com": {
-  "ok": 7,
+  "ok": 8,
   "blocked": 0
  },
  "idnfinancials.com": {
@@ -1001,7 +1001,7 @@
  },
  "passportnews.co.il": {
   "ok": 0,
-  "blocked": 2
+  "blocked": 3
  },
  "poenta.co.il": {
   "ok": 2,
