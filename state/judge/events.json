@@ -1,26 +1,5 @@
 [
  {
-  "key": "Celestica / פקטורינג חייבים / תזרים חיובי / דצמבר 2026",
-  "level": "learn",
-  "first": 1797172586460,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / ליברמן / הנחיות למטכ״ל / AI קוונטום וזרוע טילים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797172586460,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוצר ישראל / מנכ״ל משרד האוצר / ניסן דחה מינוי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797172586460,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / מס רווחי הון / פטור על רווחי שע״ח / סוף 2026",
   "level": "yellow",
   "first": 1797221230321,
@@ -3441,7 +3420,7 @@
   "level": "red",
   "first": 1798376685043,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "מס רכישה 8% / גולדקנופף קורא לא להפחית / דצמבר 2026",
@@ -3461,6 +3440,34 @@
   "key": "Nvidia / אסטרטגיית תשתיות ישראל / דצמבר 2026",
   "level": "yellow",
   "first": 1798378625113,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר עולמי / תקיפת תשתיות AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798382236143,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenWeb / Liquidity גובה 20 מיליון דולר חוב מלא / דצמבר 2026",
+  "level": "learn",
+  "first": 1798382236143,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / חוק חסימת תביעות ייצוגיות נגד עסקים קטנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798382236143,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעופה עולמי / מתקפות סייבר על חברות תעופה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798382236143,
   "sentLive": false,
   "candidate": true
  }
