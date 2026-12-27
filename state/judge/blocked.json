@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 676,
+  "ok": 679,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 533
+  "blocked": 536
  },
  "en.globes.co.il": {
   "ok": 114,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 348
+  "blocked": 351
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 663
+  "blocked": 666
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 280
+  "blocked": 281
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 147,
+  "ok": 148,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 211,
+  "ok": 214,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -828,7 +828,7 @@
   "blocked": 0
  },
  "shattered.io": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "nonwovens-industry.com": {
@@ -1358,5 +1358,9 @@
  "luxurytribune.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "ndtvprofit.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }

@@ -1,33 +1,5 @@
 [
  {
-  "key": "Apple CFO / לחץ מרווח ממחירי זיכרון / עלייה 350% / דצמבר 2026",
-  "level": "learn",
-  "first": 1797135568497,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ריינאייר / ויז אייר / ג'ט2 / פריצת ספק תשלומים / 500K נוסעים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797135568497,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / מפעלי AI בישראל / מה ישראל מוכרת להם / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797135568497,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Oura / רכישת Counsel Health 625 מיליון דולר / AI בריאות ראשונית / דצמבר 2026",
-  "level": "learn",
-  "first": 1797135568498,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "וול סטריט / פתיחת דצמבר גרועה + תחזית לסוף חודש / דצמבר 2026",
   "level": "yellow",
   "first": 1797138492115,
@@ -3433,6 +3405,55 @@
   "key": "AI תמחור / zero as a price / Calcalist Tech / דצמבר 2026",
   "level": "yellow",
   "first": 1798345072119,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "S&P 500 / רווחים קפצו 30.2% / תזרים Big Tech ירד / 2026",
+  "level": "learn",
+  "first": 1798346276126,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הפניקס / רכישת פמילי אופיס רני עטר / עד 400 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798346276126,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשיות ביטחון ישראל / גיוס עובדים בקצב שיא / תחרות על כוח אדם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798346276126,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יפן / תקציב ביטחון 550 מיליארד דולר 5 שנים / מתיחות סין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798346276126,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "השקעות טק / הערכות שווי לא יחזיקו / תשתיות ישרדו / דצמבר 2026",
+  "level": "learn",
+  "first": 1798346434839,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI בחיתום / שינוי מודל הקצאת הון בהשקעות / דצמבר 2026",
+  "level": "learn",
+  "first": 1798346434839,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תוכניות דיור 25 אלף יחידות בצפון ודרום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798346434839,
   "sentLive": false,
   "candidate": true
  }
