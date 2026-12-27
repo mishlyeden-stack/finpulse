@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 671,
+  "ok": 676,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 528
+  "blocked": 533
  },
  "en.globes.co.il": {
   "ok": 114,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 336
+  "blocked": 348
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 659
+  "blocked": 663
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 277
+  "blocked": 280
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 332
+  "blocked": 333
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 145,
+  "ok": 147,
   "blocked": 1
  },
  "securityweek.com": {
@@ -60,7 +60,7 @@
   "blocked": 25
  },
  "ice.co.il": {
-  "ok": 34,
+  "ok": 35,
   "blocked": 16
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 35
  },
  "calcalistech.com": {
-  "ok": 209,
+  "ok": 211,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -364,7 +364,7 @@
   "blocked": 0
  },
  "247wallst.com": {
-  "ok": 8,
+  "ok": 9,
   "blocked": 0
  },
  "remio.ai": {
@@ -404,7 +404,7 @@
   "blocked": 0
  },
  "pulse2.com": {
-  "ok": 4,
+  "ok": 6,
   "blocked": 0
  },
  "cbc.ca": {
@@ -1342,5 +1342,21 @@
  "rpc.cfainstitute.org": {
   "ok": 0,
   "blocked": 1
+ },
+ "en.bloomingbit.io": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "appdevelopermagazine.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "antigua.news": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "luxurytribune.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }

@@ -1,82 +1,5 @@
 [
  {
-  "key": "אוצר / אבישר בן חורין נכנסת לתפקיד + תקציב ביטחון 185 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797134878125,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלביט / תפקיד של מיליארדי אירו / בנייה צבאית גרמנית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797134878126,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חברת קוונטום ישראלית / זינוק 140% בנאסד״ק / משבר הצפנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797134878126,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חברות ישראליות / חזרה לתערוכות ביטחוניות דרום אמריקה + השקעות טק ביטחוני 49 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797134878126,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Revlon / רה-פיננסינג 1.52 מיליארד דולר בריבית גבוהה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797134878126,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שאול מרידור / משרד הכלכלה + מחירי מזון + מכסי טראמפ / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797134878126,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נדל״ן ארה״ב / משבר מיחזור חובות / השפעה על ישראלים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797135061033,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / שבוע עמוס / אורקל מיקרון ריביות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797135061033,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Meta / זינוק 10% + תזרים חופשי שלילי / חגיגה עם עננים / דצמבר 2026",
-  "level": "learn",
-  "first": 1797135312703,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / פערי אבטחה נסתרים / משימות הצלחה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797135312704,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Industry City Brooklyn / רה-פיננסינג 690 מיליון / Apollo BlackRock / דצמבר 2026",
-  "level": "learn",
-  "first": 1797135312704,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Apple CFO / לחץ מרווח ממחירי זיכרון / עלייה 350% / דצמבר 2026",
   "level": "learn",
   "first": 1797135568497,
@@ -3405,6 +3328,111 @@
   "key": "שוק ההון 2026 / סיכום / מודרנה אנבידיה ספייס אקס / דצמבר 2026",
   "level": "yellow",
   "first": 1798123019946,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המסים / AI לבדיקת 100% דוחות / זיהוי העלמות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344383766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Mastercard / רכישת BVNK 1.8 מיליארד דולר / קריפטו / דצמבר 2026",
+  "level": "learn",
+  "first": 1798344383766,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / קיזוז הפסדי בורסה מול מס שבח / סוף שנת מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344383767,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק הפועלים / קיצוץ עובדים AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344621656,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנתרופיק / AI משכפל הון טכנולוגי / השלכות על שוויי חברות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344621656,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסת ת״א / ראלי דצמבר 2026 / ביטחון ואנרגיה מובילים",
+  "level": "yellow",
+  "first": 1798344621656,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ARM / חבילת שכר CEO רנה האס 273 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344621656,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רכישת סייבר התקפי Agentic / חברה לא ידועה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344621656,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אפל / תזרים חופשי 136 מיליארד דולר / עולה על ארבע ענקיות טק / דצמבר 2026",
+  "level": "learn",
+  "first": 1798344924952,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Paychex / דיבידנד עולה על תזרים חופשי / דצמבר 2026",
+  "level": "learn",
+  "first": 1798344924953,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "BP / סגירת תביעות אסון נפט מקסיקו / שנת שיא בנפט / דצמבר 2026",
+  "level": "learn",
+  "first": 1798344924953,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט ות״א / סיכום שווקים סוף 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344924953,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "TransDigm / Extant Aerospace / רכישת קווי מוצר מ-Woodward 240 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344924953,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Sixth Street / רכישת רוב המניות ב-Monument Re / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798344924953,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI תמחור / zero as a price / Calcalist Tech / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798345072119,
   "sentLive": false,
   "candidate": true
  }
