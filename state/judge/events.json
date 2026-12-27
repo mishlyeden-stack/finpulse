@@ -1,33 +1,5 @@
 [
  {
-  "key": "וול סטריט / פתיחת דצמבר גרועה + תחזית לסוף חודש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797138492115,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אבישר בן חורין / ביקורת ציפיות / שרת אוצר חדשה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797138492115,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Sandisk CFO / מחירי NAND ורצפת מחיר 80% גולמי / דצמבר 2026",
-  "level": "learn",
-  "first": 1797138560703,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גולדמן זאקס / קיצוץ 10% בנקאים זוטרים בגלל AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797138560703,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלביט / רכש רקטות אקסטרא-S / גרמניה / דצמבר 2026",
   "level": "yellow",
   "first": 1797141897465,
@@ -3454,6 +3426,13 @@
   "key": "ישראל / תוכניות דיור 25 אלף יחידות בצפון ודרום / דצמבר 2026",
   "level": "yellow",
   "first": 1798346434839,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ממשלה ישראל / רשות החברות הממשלתיות למשרד הכלכלה + ועדת יוקר מחיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798349685407,
   "sentLive": false,
   "candidate": true
  }

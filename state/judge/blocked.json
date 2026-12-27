@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 679,
+  "ok": 680,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 281
+  "blocked": 282
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 333
+  "blocked": 335
  },
  "ecb.europa.eu": {
   "ok": 9,
