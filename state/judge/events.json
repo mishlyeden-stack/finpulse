@@ -1,26 +1,5 @@
 [
  {
-  "key": "צהל / רכש מיליון רחפני תקיפה / שלוש שנים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797145523872,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CVS Group / רה-פיננסינג 350 מיליון פאונד + אסטרטגיית צמיחה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797145523872,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "DoorDash / רכישת Instacart 17 מיליארד דולר / מו״מ מתקדם / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797145523872,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "פאלו אלטו / 300 מגיבי אירועים עובדים 80 שעות / ביקוש עולה על היצע / דצמבר 2026",
   "level": "yellow",
   "first": 1797150947758,
@@ -3440,6 +3419,27 @@
   "key": "זירוקס וקודאק / עלייה חדה בגלל חשש מסייבר ומיקרופילם / דצמבר 2026",
   "level": "yellow",
   "first": 1798355069417,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אנתרופיק / הנפקת ענק נאסד״ק / 2 טריליון דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1798356924271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק הפועלים / הרחבת תוכנית פרישה 1,450 עובדים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798356924272,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דיסקונט / הנפקת כאל / 4 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798356924272,
   "sentLive": false,
   "candidate": true
  }
