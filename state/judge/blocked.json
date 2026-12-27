@@ -1,6 +1,6 @@
 {
  "globes.co.il": {
-  "ok": 687,
+  "ok": 688,
   "blocked": 8
  },
  "calcalist.co.il": {
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 357
+  "blocked": 358
  },
  "news.google.com": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 150,
+  "ok": 151,
   "blocked": 1
  },
  "securityweek.com": {

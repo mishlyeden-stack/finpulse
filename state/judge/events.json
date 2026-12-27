@@ -1,19 +1,5 @@
 [
  {
-  "key": "SailPoint / רכישת Akeyless ישראלית / 400 מיליון דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797165377525,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / החכרת מעבדי AI לספקיות ענן אזוריות / עקיפת חרם סין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797165377525,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Celestica / פקטורינג חייבים / תזרים חיובי / דצמבר 2026",
   "level": "learn",
   "first": 1797172586460,
@@ -3447,6 +3433,20 @@
   "key": "ישראל / הוצאות ביטחון / השוואה היסטורית אחרי מלחמת יום כיפור / דצמבר 2026",
   "level": "yellow",
   "first": 1798374897112,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / נגיד ירון מתפטר שנתיים לפני הזמן / דצמבר 2026",
+  "level": "red",
+  "first": 1798376685043,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "מס רכישה 8% / גולדקנופף קורא לא להפחית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798376685043,
   "sentLive": false,
   "candidate": true
  }
