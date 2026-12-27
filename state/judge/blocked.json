@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 352
+  "blocked": 353
  },
  "news.google.com": {
   "ok": 0,
@@ -96,7 +96,7 @@
   "blocked": 2
  },
  "stocktwits.com": {
-  "ok": 9,
+  "ok": 10,
   "blocked": 0
  },
  "defensehere.com": {
@@ -1378,5 +1378,9 @@
  "peradaban.id": {
   "ok": 0,
   "blocked": 1
+ },
+ "english.aawsat.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }

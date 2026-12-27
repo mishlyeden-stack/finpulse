@@ -1,33 +1,5 @@
 [
  {
-  "key": "אוצר ישראל / הלם מהסכם ביטחוני קואליציוני / תקציב ביטחון 185 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797154622231,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות המים / העלאת תעריף מים 5.8% / ינואר 2027",
-  "level": "yellow",
-  "first": 1797154622232,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "משכנתאות ישראל / זינוק 14% / שיא כל הזמנים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797154622232,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קבלנים ישראל / 0% הון עצמי / עקיפת מגבלות בנק ישראל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797154622232,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "נאט״ו / ראש סייבר קורא לממשלות ולאזרחים ללכת אופליין / דצמבר 2026",
   "level": "learn",
   "first": 1797158238226,
@@ -3489,6 +3461,20 @@
   "key": "Rocket Lab / CFO מגלה מתנת מניות 2.5 מיליון דולר + ARK קונה / דצמבר 2026",
   "level": "yellow",
   "first": 1798364122072,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CrowdStrike / רכישת Zscaler אפשרית / ניתוח JPMorgan / דצמבר 2026",
+  "level": "learn",
+  "first": 1798365887811,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "stc / רכישת אומניה ירדן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798365887812,
   "sentLive": false,
   "candidate": true
  }
