@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 700,
+  "ok": 703,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 557
+  "blocked": 559
  },
  "en.globes.co.il": {
-  "ok": 120,
+  "ok": 121,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 386
+  "blocked": 388
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 691
+  "blocked": 696
  },
  "13tv.co.il": {
   "ok": 0,
@@ -52,12 +52,12 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 159,
+  "ok": 160,
   "blocked": 1
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 28
+  "blocked": 29
  },
  "ice.co.il": {
   "ok": 36,
@@ -1001,7 +1001,7 @@
  },
  "passportnews.co.il": {
   "ok": 0,
-  "blocked": 3
+  "blocked": 4
  },
  "poenta.co.il": {
   "ok": 2,
