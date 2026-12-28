@@ -1,47 +1,5 @@
 [
  {
-  "key": "דבלין / 50% חשמל למרכזי נתונים / מחאת תושבים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797237430210,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Brighthouse Financial / CFO עוזב + חידוש תהליך מכירה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797237430210,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גרמניה / אישור הזמנת 400 טילי פטריוט / 2.4 מיליארד אירו / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797237430210,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CMA UK / חסימת רכישת Substantial על ידי Nexfibre / 2 מיליארד פאונד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797237430210,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "BAE Systems / חוזה 3.85 מיליארד פאונד / תחזוקת טייפון UK / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797237430210,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סרביה / פיצוצים במפעל הגנה / הרוגים ומאות פצועים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797237430211,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "טראמפ / צו ביקורת סייבר פדרלי + AI / דצמבר 2026",
   "level": "yellow",
   "first": 1797241096298,
@@ -3412,6 +3370,34 @@
   "key": "תורפז / רכישת צמחי מרפא / 65 מיליון שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1798445214829,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אמפרסט / הנפקה 250 מיליון דולר / תוכנה כיפת ברזל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798448829514,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / סגירת עסקים 62 אלף / דוח CofaceBDi / 2026",
+  "level": "yellow",
+  "first": 1798448829514,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אלקטרה / אגירת אנרגיה OPC / 1.2 מיליארד שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798448829514,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Prysmian / רכישה בתחום כבלים / ביקוש גלובלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798448829514,
   "sentLive": false,
   "candidate": true
  }
