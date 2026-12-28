@@ -1,5 +1,214 @@
 [
  {
+  "id": "4d740ea879db02ec",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/0001227654-26-000110-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001227654-26-000110 <b>Size:</b> 3 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
+  "date": "2026-12-28T21:30:35.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "f5cdf27c8b47472e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Piermont Valley Acquisition Corp (0001865248) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001477932-26-007769 <b>Size:</b> 237 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T21:30:33.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "7530a2ec9e780308",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PANTAGES CAPITAL ACQUISITION Corp (0002030829) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026133123/0001213900-26-133123-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001213900-26-133123 <b>Size:</b> 257 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-28T21:30:31.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "d68b07a7988ea068",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Soluna Holdings, Inc (0000064463) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/64463/000149315226058446/0001493152-26-058446-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001493152-26-058446 <b>Size:</b> 945 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 3.02",
+  "date": "2026-12-28T21:30:31.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "698e77d397d0570e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Daedalus Special Acquisition Corp. (0002082149) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2082149/000121390026133121/0001213900-26-133121-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001213900-26-133121 <b>Size:</b> 259 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T21:30:22.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "90b3e96db8f50f85",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Hyperscale Data, Inc. (0000896493) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015841/0001214659-26-015841-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001214659-26-015841 <b>Size:</b> 252 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T21:30:22.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "f10ed3035db08300",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blue Owl Technology Finance Corp. (0001747777) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526510789/0001193125-26-510789-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001193125-26-510789 <b>Size:</b> 244 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01",
+  "date": "2026-12-28T21:30:14.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "d76d36ae377c5d3c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Proofpoint Completes $6.3 Billion Acquisition of Varonis, Creating One of the World’s Largest Cybersecurity Companies - LinkedIn",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi1YVG0yQUFIaEhtWlhKcjVtN2k0YkVHRFJNbmNXMVB6RG9KVVdLV2YxanJWOGFpMldDVTZIYldpRlQ0RkJWV1FHRThhNFN6TkRjOW9jTkVuZXpURDZyWEkyNjJQWGZUdUhtMmhoek1hbGZZYVdNUWhjd2dEWGxDTHA4TEpNTmt6N2FPOGltOF9kdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi1YVG0yQUFIaEhtWlhKcjVtN2k0YkVHRFJNbmNXMVB6RG9KVVdLV2YxanJWOGFpMldDVTZIYldpRlQ0RkJWV1FHRThhNFN6TkRjOW9jTkVuZXpURDZyWEkyNjJQWGZUdUhtMmhoek1hbGZZYVdNUWhjd2dEWGxDTHA4TEpNTmt6N2FPOGltOF9kdw?oc=5\" target=\"_blank\">Proofpoin",
+  "date": "2026-12-28T21:30:03.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "7b3f0e960a46d383",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "MPT Completes $866 Million Bank Credit Facility Refinancing - Business Wire",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdm82OGZiZmIwZno2QWF2cUF4QzVWMlVqSFd2eU5IVHRxY0JGeTExNFVFNDZsemYzWEhMQmFmSHJNVE1mQnhTYVlqa3p1a09PWGE0OHp0cElJNG5ORzdRYkU2TURnZzJLcDk4UXFVWWRsbGNDVWw3QUc0WlAtYUZjM3pkNlFrOFhncEdZdV9nSmpQSkdVSEVBci04MlJEOE45elJMOWF2ejBkSV9QVTNMUmp3MC1TcW1pOGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdm82OGZiZmIwZno2QWF2cUF4QzVWMlVqSFd2eU5IVHRxY0JGeTExNFVFNDZsemYzWEhMQmFmSHJNVE1mQnhTYVlqa3p1a09PWGE0OHp0cElJNG5ORzdRYkU2TURnZzJLcDk4UXFVWWRsbGNDVWw3QUc0WlAtYUZjM3pkNlFrOFhncEdZdV9nSmpQSkdVSEVBci04MlJEOE45elJMOWF2ejBkSV",
+  "date": "2026-12-28T21:30:00.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "71b1cf771ac0a2f9",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GROOVE BOTANICALS INC. (0000918573) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/918573/000147793226007768/0001477932-26-007768-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001477932-26-007768 <b>Size:</b> 241 KB <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T21:29:31.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "6493c44aab778cc1",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Antares Strategic Credit Fund II LLC (0002065397) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2065397/000119312526510781/0001193125-26-510781-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001193125-26-510781 <b>Size:</b> 214 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-12-28T21:26:11.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "256421422b56c5e6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Antares Strategic Credit Fund (0001993402) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1993402/000119312526510778/0001193125-26-510778-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001193125-26-510778 <b>Size:</b> 200 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-12-28T21:23:34.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "526f4a1050cd5a92",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - StubHub Holdings, Inc. (0001337634) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026081290/0001628280-26-081290-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001628280-26-081290 <b>Size:</b> 136 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-28T21:22:26.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "48bac038347f83d7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - CASS INFORMATION SYSTEMS INC (0000708781) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/0000708781-26-000040-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0000708781-26-000040 <b>Size:</b> 149 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T21:21:04.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "48dacf06eb29dc0c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "כשליש מהמתגייסים בישראל סובלים מקוצר ראייה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hQjdNRmlEOE5Ga0JFbWVMSnREQncyLTNZdHNoY0sxWXZMbFBLYjVfTWwxWHJ6YlBJRndXbTVfaXR3ME13MG9FbUtzcWhfbmowMnBtN1hjTlkteXRMUkhUYU4xZGJTQzQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hQjdNRmlEOE5Ga0JFbWVMSnREQncyLTNZdHNoY0sxWXZMbFBLYjVfTWwxWHJ6YlBJRndXbTVfaXR3ME13MG9FbUtzcWhfbmowMnBtN1hjTlkteXRMUkhUYU4xZGJTQzQ?oc=5\" target=\"_blank\">כשליש מהמתגייסים בישראל סובלים מקוצר ראייה</a>&nbsp;&nbsp;<font colo",
+  "date": "2026-12-28T21:20:00.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "f5a5ed37f3ce5a99",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Newbury Street II Acquisition Received Notice of Noncompliance - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmd1RHRYMjRCbGFZUzQwaFc1ZDhkRTIxX0xSNDFScUxtYU1pdTlqbkYxMHpoNEVKa3hGNVNKUm1YcWc2ZjJDQVROc3hQVmt5TklvT2QxZUJlb2QzWWdsWjFBT20yVzQ3VUIyNXJSOXBrejc1LXRoM0JuQU1TV2h2dkdxRnJoTVpKZmIzMXhGazAtNTJyUzhkYUt4ZVVXTWNoaVVaRWdra0FocnJTYWlRdEVLT3hCb285dmhrUm5Xck9rQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmd1RHRYMjRCbGFZUzQwaFc1ZDhkRTIxX0xSNDFScUxtYU1pdTlqbkYxMHpoNEVKa3hGNVNKUm1YcWc2ZjJDQVROc3hQVmt5TklvT2QxZUJlb2QzWWdsWjFBT20yVzQ3VUIyNXJSOXBrejc1LXRoM0JuQU1TV2h2dkdxRnJoTVpKZmIzMXhGazAtNTJyUzhkYUt4ZVVXTWNoaVVaRWdra0Focn",
+  "date": "2026-12-28T21:16:35.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "54aeebd6ea66c831",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Eureka Acquisition FY 2026: Net loss ($34.16K) — 10-K Summary - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHVZOTcwLTR5RDFtZ2ZodDFvZXpaM3NLX1VUZElrQjVsSnVrX0kzRVRqUkVIS2QxTi1wVVd2czJaYmdyYW94SzU5RjNYOVUtQ21QQVk0RklqdHM2emtwQ3dfSmVNdm53dTlLN2daT0pINHZralBrcjFMaTZ1cEdadUtqRVNaS01xLWItblpocDNEREN3X0hLUnpLalJFbDl2cl9WOWNwRmZIdDFzVDBxdkF6YTE0WVpj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHVZOTcwLTR5RDFtZ2ZodDFvZXpaM3NLX1VUZElrQjVsSnVrX0kzRVRqUkVIS2QxTi1wVVd2czJaYmdyYW94SzU5RjNYOVUtQ21QQVk0RklqdHM2emtwQ3dfSmVNdm53dTlLN2daT0pINHZralBrcjFMaTZ1cEdadUtqRVNaS01xLWItblpocDNEREN3X0hLUnpLalJFbDl2cl9WOWNwRmZIdD",
+  "date": "2026-12-28T21:16:17.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "7e82b1319c658798",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Laris Growth Acquisition Raises $150 Million in IPO; $151.5 Million Placed in Trust - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQU9La2FJazB3cDZLcDZDdzJsbnNMM3I2bm1ITi1WR3FNdWNRU1dyaXl0SENhRk9uenRwZDdNMk1xZEZRQ1IyOTcwR2kyTWd3U1QzUzJKV3JOdVFnamo1SmhjZTh2TXhxQTVzNVRZUklBQ256ZWQ0eXpYa2ZsV1RacmNqWmQwRjhjUlNnM2ZQUXNCQXhENWVHalZGTHJ3ekJDTE1tNDg0UEJxQi1va3RoNmlOQ2VncWM5N082RGZUb0I3ZXBla0ZheFRmLWlzUTdTMXR6aGxJZ21ldw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQU9La2FJazB3cDZLcDZDdzJsbnNMM3I2bm1ITi1WR3FNdWNRU1dyaXl0SENhRk9uenRwZDdNMk1xZEZRQ1IyOTcwR2kyTWd3U1QzUzJKV3JOdVFnamo1SmhjZTh2TXhxQTVzNVRZUklBQ256ZWQ0eXpYa2ZsV1RacmNqWmQwRjhjUlNnM2ZQUXNCQXhENWVHalZGTHJ3ekJDTE1tNDg0UEJxQi",
+  "date": "2026-12-28T21:15:59.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
+  "id": "142f24a18e963696",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement - PR Newswire",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUZxd2o1eE1OWjNNYUU5U0hRN3l6bDU1R19iQkdRaXJienlyNXpIWEtUQ0VOcDg5VUdJbXRnMGM0LXRMT1lTSVQ0RkY2QkloSkVEOU43ekw5ZDVrYmdlMmIxWDViWUdLc1A4S0tQdVVNNm9uUGpyWWllTkxjNmMwTkFWY1ZkVlF6THc3bFdXVzVDdFg1T1dfek05NFlsV3ZJOV9RZExGa2tSMER2Z2ktUmx0V2dPREtrQUZWSFJubDJFb2FsQ0IzWkdQT2Z4TFJ1ZHFRS3M2dWk2TkNtb1NJemZGS29nS0FicHh4RzN0ZDZoUGJGNFRrWlhHWUY?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUZxd2o1eE1OWjNNYUU5U0hRN3l6bDU1R19iQkdRaXJienlyNXpIWEtUQ0VOcDg5VUdJbXRnMGM0LXRMT1lTSVQ0RkY2QkloSkVEOU43ekw5ZDVrYmdlMmIxWDViWUdLc1A4S0tQdVVNNm9uUGpyWWllTkxjNmMwTkFWY1ZkVlF6THc3bFdXVzVDdFg1T1dfek05NFlsV3ZJOV9RZExGa2tSME",
+  "date": "2026-12-28T21:05:00.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
+ },
+ {
   "id": "03f6c0e75b4df848",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -955,6 +1164,17 @@
   "date": "2026-12-28T17:41:00.000Z",
   "fetched": "2026-12-28T18:03:14.969Z",
   "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "89d63a5186f048cc",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "סכנה מוחשית למשק | כלכלן בכיר מזהיר: \"דרישות מערכת הביטחון הזויות\" - C14",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54VC1OSk03NGxCSlFIMHM4UTRjTGx5cWE3dkhVT1ZlSVVDR1V0Ym9pYVhGU0tJZHMtLTFEQ293SWNDcEoyS1M4RG9CeV9BUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE54VC1OSk03NGxCSlFIMHM4UTRjTGx5cWE3dkhVT1ZlSVVDR1V0Ym9pYVhGU0tJZHMtLTFEQ293SWNDcEoyS1M4RG9CeV9BUQ?oc=5\" target=\"_blank\">סכנה מוחשית למשק | כלכלן בכיר מזהיר: \"דרישות מערכת הביטחון הזויות\"</a>&nbsp;&nbsp;<font color=\"#6f6f6",
+  "date": "2026-12-28T17:39:49.000Z",
+  "fetched": "2026-12-28T21:33:37.950Z",
+  "fromCloud": "2026-12-28T2133.json"
  },
  {
   "id": "e62f44fb55eaa741",
