@@ -1,5 +1,16 @@
 [
  {
+  "id": "334f4a4e540aa476",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Apollo Infrastructure Co LLC (0001971381) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1971381/000119312526510632/0001193125-26-510632-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001193125-26-510632 <b>Size:</b> 306 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T20:28:23.000Z",
+  "fetched": "2026-12-28T20:33:23.409Z",
+  "fromCloud": "2026-12-28T2033.json"
+ },
+ {
   "id": "b78edd47a483b411",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
