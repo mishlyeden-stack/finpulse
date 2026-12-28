@@ -3421,5 +3421,12 @@
   "first": 1798431385331,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "בנק ישראל / התחזקות דולר 1.5% לרמה 3.32 + מועמד לנגיד / דצמבר 2026",
+  "level": "red",
+  "first": 1798437992342,
+  "sentLive": true,
+  "candidate": false
  }
 ]
