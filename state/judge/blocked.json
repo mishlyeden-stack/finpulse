@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 689,
+  "ok": 693,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 541
+  "blocked": 547
  },
  "en.globes.co.il": {
   "ok": 117,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 359
+  "blocked": 371
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 673
+  "blocked": 680
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 282
+  "blocked": 284
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -45,14 +45,14 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 335
+  "blocked": 338
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 153,
+  "ok": 156,
   "blocked": 1
  },
  "securityweek.com": {
@@ -528,7 +528,7 @@
   "blocked": 1
  },
  "digitimes.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "biometricupdate.com": {
@@ -556,7 +556,7 @@
   "blocked": 0
  },
  "tikr.com": {
-  "ok": 12,
+  "ok": 13,
   "blocked": 0
  },
  "simplywall.st": {
@@ -1382,5 +1382,13 @@
  "english.aawsat.com": {
   "ok": 1,
   "blocked": 0
+ },
+ "rocketlabcorp.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "timesofindia.indiatimes.com": {
+  "ok": 0,
+  "blocked": 1
  }
 }

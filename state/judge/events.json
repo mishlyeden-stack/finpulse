@@ -1,61 +1,5 @@
 [
  {
-  "key": "ישראל / מס רווחי הון / פטור על רווחי שע״ח / סוף 2026",
-  "level": "yellow",
-  "first": 1797221230321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Sun Pharma / רכישת Organon 11.75 מיליארד דולר / שלב אינטגרציה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797221230321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / רפורמות שרי אוצר וכלכלה / ענקיות מזון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797221230321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / פאנלים סולאריים / 10% בקשות אושרו / 2026",
-  "level": "yellow",
-  "first": 1797221230321,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קרל אייקן / חוב גדול לפירעון + מחזיקי אג״ח מתארגנים / דצמבר 2026",
-  "level": "learn",
-  "first": 1797221521993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בזק / המלצה לביטול הפרדה מבנית / 1.2 מיליארד שקל / החלטת שרה חדשה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797221521993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קרפור ישראל / עצירת הנפקה + מכירת סניפים + ספיר מתמודדת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797221521993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות המים / העלאת תעריף מים 6% / ינואר 2027 / כפול מהתכנון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797221521993,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "שווקים / S&P 500 סף תיקון + נפט נמוך + ריביות + ענקיות AI / דצמבר 2026",
   "level": "yellow",
   "first": 1797221804081,
@@ -3468,6 +3412,41 @@
   "key": "תעופה עולמי / מתקפות סייבר על חברות תעופה / דצמבר 2026",
   "level": "yellow",
   "first": 1798382236143,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / העלאת מע״מ ל-19% / דצמבר 2026",
+  "level": "red",
+  "first": 1798430934743,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "ישראל / תחזיות גז וחשמל מתעדכנות / חוות שרתים ויצוא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798430934743,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אמזון AWS / צמיחה 39% / תזרים חופשי יורד / 2026",
+  "level": "learn",
+  "first": 1798431385331,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שילד AI / כניסה לשוק הביטחוני ישראל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798431385331,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רפאל / אנדוריל / עסקת לויאל ווינגמן חיל האוויר האמריקאי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798431385331,
   "sentLive": false,
   "candidate": true
  }
