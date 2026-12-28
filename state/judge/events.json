@@ -1,40 +1,5 @@
 [
  {
-  "key": "NemesIIS / מתקפת AI על שרתי ממשל ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797248291976,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / הגירה שלילית / 21 אלף ב-2025 / 57% אקדמאים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797248291977,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Carnegie Robotics / חוזה 606 מיליון דולר / רכבים לוגיסטיים אוטונומיים / צבא ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797248291977,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נגה / ביטול מינוי מנכ״ל / פרקש-הכהן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797248291977,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Pro AV / רכישה ומינויים / Crestron Sony EAW / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797249941940,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Costco / תנועה ממקורות AI גדלה בספרות שלוש ספרות / דצמבר 2026",
   "level": "learn",
   "first": 1797250160016,
@@ -3433,6 +3398,20 @@
   "key": "Huskeys / CAPTCHA לעידן סוכני AI / סטארטאפ ישראלי / דצמבר 2026",
   "level": "yellow",
   "first": 1798456083567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס חברות מינימלי 15% / אישור תקנות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798459633777,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / קבלנים דורשים הורדת ריבית אחרי התפטרות ירון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798459633777,
   "sentLive": false,
   "candidate": true
  }
