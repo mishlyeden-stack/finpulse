@@ -1,47 +1,5 @@
 [
  {
-  "key": "טראמפ / צו ביקורת סייבר פדרלי + AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096298,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הראל / רכישת 3.2% אל על / 400 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096299,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וונדרפול / 125 מיליון דולר ARR / 15 חודשים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096299,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ServiceNow / עסקי אבטחה הוכפלו לפני רכישת Armis / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096299,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "חמש חברות תעופה אירופיות / פרצת נתוני לקוחות / APEXX Global / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096299,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בריטניה / תוכנית 2 מיליארד פאונד לייצור תחמושת מקומי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797241096299,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "דולר שקל / המשך היחלשות / תחזית 3.40 / דצמבר 2026",
   "level": "yellow",
   "first": 1797244645604,
@@ -3398,6 +3356,69 @@
   "key": "Prysmian / רכישה בתחום כבלים / ביקוש גלובלי / דצמבר 2026",
   "level": "yellow",
   "first": 1798448829514,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רוסיה / פריצה ל-GPS 2000 טיסות בריטיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798450891902,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פולין / חוזה RADMOR לרדיו טקטי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798450891902,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נבידיה / ג'נסן הואנג / Nvidia לחברת AI frontier model / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798450891902,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / אוצר דורש פתיחת יבוא פירות וירקות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798450891902,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אבן קיסר / צ׳פטר 11 ואישור ישראלי / הקפאת הליכים / דצמבר 2026",
+  "level": "learn",
+  "first": 1798451167760,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "SCD / תשתית פוטוניקה לאומית / רפאל ואלביט / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798451167760,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אורקל / Safe Superintelligence ו-AI labs / ענן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798451167761,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חיל הים האמריקאי / SPY-6 Radar / משחתת / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798451167761,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנגלדש / רכישת מטוסי קרב J-10CE מסין / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798451167761,
   "sentLive": false,
   "candidate": true
  }
