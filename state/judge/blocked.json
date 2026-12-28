@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 547
+  "blocked": 549
  },
  "en.globes.co.il": {
   "ok": 118,
@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 372
+  "blocked": 373
  },
  "news.google.com": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 341
+  "blocked": 342
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -1390,5 +1390,17 @@
  "timesofindia.indiatimes.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "legaldesire.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "medicalbuyer.co.in": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "livemint.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }
