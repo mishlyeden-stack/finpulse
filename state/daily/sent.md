@@ -217,3 +217,7 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261227-04 | Apple FCF \| $136.1B — פי 2.2 מ-MSFT+META+GOOGL+AMZN יחד; Amazon FCF -$46.9B; CapEx Big Tech $615B vs Apple $9B \| 26.12.2026 | https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/ | Daily 27.12 (כדאי להבין) | — | 🧠 |
 | S-20261227-05 | שטראוס / Frito-Lay ישראל \| רכישת 0.1% ב-$396K → 50.1% שליטה; רווח חשבונאי 630-650M ILS בלי מזומן; שווי $400M \| 24.12.2026 | https://en.globes.co.il/en/article-1001568876 | Daily 27.12 (כדאי לחשוב) | — | 🎓 |
 | S-20261227-R9547 | בנק ישראל / נגיד ירון מתפטר שנתיים לפני הזמן / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569087#utm_source=RSS | Live RSS 2026-12-27 15:08 | — | 🔴 |
+| S-20261228-Rb223 | בנק ישראל / ירון מתפטר / תגובת שוק חדה / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569123#utm_source=RSS | Live RSS 2026-12-28 11:04 | התפתחות | 🔴 |
+| S-20261228-Rb223 | בנק ישראל / ירון מתפטר / תגובת שוק חדה / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569123#utm_source=RSS | Live RSS 2026-12-28 11:08 | התפתחות | 🔴 |
+| S-20261228-Rb274 | אוצר ישראל / העלאת מע״מ ל-19% / דצמבר 2026 | https://www.ynet.co.il/economy/article/yokra15003174 | Live RSS 2026-12-28 11:29 | — | 🔴 |
+| S-20261228-Re3c6 | בנק ישראל / התחזקות דולר 1.5% לרמה 3.32 + מועמד לנגיד / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569057#utm_source=RSS | Live RSS 2026-12-28 11:29 | התפתחות | 🔴 |
