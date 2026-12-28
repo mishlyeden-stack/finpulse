@@ -1,19 +1,5 @@
 [
  {
-  "key": "אלביט / חוזה 500 מיליון דולר משרד הביטחון ישראלי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797233764022,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / פתיחת שבוע + ת״א + פגישת טראמפ-שי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797233764022,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "דבלין / 50% חשמל למרכזי נתונים / מחאת תושבים / דצמבר 2026",
   "level": "yellow",
   "first": 1797237430210,
@@ -3399,7 +3385,7 @@
   "level": "red",
   "first": 1798437992342,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "Safran / רכישת Triumph Geared Solutions / חיזוק שרשרת אספקה אווירונאוטיקה / דצמבר 2026",
@@ -3412,6 +3398,20 @@
   "key": "SMBC יפן / הגדלת החזקה ב-Yes Bank הודו מעל 51% / דצמבר 2026",
   "level": "yellow",
   "first": 1798441561022,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / תחזיות 2027 / משקיעים זרים + VC / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798445214829,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תורפז / רכישת צמחי מרפא / 65 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798445214829,
   "sentLive": false,
   "candidate": true
  }
