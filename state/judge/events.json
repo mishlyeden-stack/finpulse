@@ -1,26 +1,5 @@
 [
  {
-  "key": "דולר שקל / המשך היחלשות / תחזית 3.40 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797244645604,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "F5 / רכישת Zenity / בקרת AI agents / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797244645605,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ביט / עמלה 1.1% / עדיין הפסדית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797244645605,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "NemesIIS / מתקפת AI על שרתי ממשל ארה״ב / דצמבר 2026",
   "level": "yellow",
   "first": 1797248291976,
@@ -3426,6 +3405,34 @@
   "key": "שאול אלוביץ' / זיכוי בפרשת בזק-yes / דצמבר 2026",
   "level": "yellow",
   "first": 1798452416975,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תקציב דו-שנתי 2027-2028 / הכרזת שרת האוצר / דצמבר 2026",
+  "level": "red",
+  "first": 1798456083567,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "ישראל / 15 אלף משרות בנקים וביטוח בסכנת קיצוץ AI / תחזית אתוסיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798456083567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פלאפון / קריאה לתמיכת מדינה בתשתיות סלולר / ישראל במקום 65 בעולם / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798456083567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Huskeys / CAPTCHA לעידן סוכני AI / סטארטאפ ישראלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798456083567,
   "sentLive": false,
   "candidate": true
  }
