@@ -221,3 +221,4 @@ Signal חוזר נשלח רק בהתפתחות מהותית שמשנה את הה
 | S-20261228-Rb223 | בנק ישראל / ירון מתפטר / תגובת שוק חדה / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569123#utm_source=RSS | Live RSS 2026-12-28 11:08 | התפתחות | 🔴 |
 | S-20261228-Rb274 | אוצר ישראל / העלאת מע״מ ל-19% / דצמבר 2026 | https://www.ynet.co.il/economy/article/yokra15003174 | Live RSS 2026-12-28 11:29 | — | 🔴 |
 | S-20261228-Re3c6 | בנק ישראל / התחזקות דולר 1.5% לרמה 3.32 + מועמד לנגיד / דצמבר 2026 | https://www.globes.co.il/news/article.aspx?did=1001569057#utm_source=RSS | Live RSS 2026-12-28 11:29 | התפתחות | 🔴 |
+| S-20261228-Rc0fc | ישראל / תקציב דו-שנתי 2027-2028 / הכרזת שרת האוצר / דצמבר 2026 | https://www.ynet.co.il/economy/article/rkkgt2kmmg | Live RSS 2026-12-28 13:44 | — | 🔴 |
