@@ -1,5 +1,181 @@
 [
  {
+  "id": "a0d7a455f0e25c8d",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Federal Home Loan Bank of Des Moines (0001325814) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000203/0001325814-26-000203-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-28 <b>AccNo:</b> 0001325814-26-000203 <b>Size:</b> 190 KB <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-28T18:01:14.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "42f9a7838820086f",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מגדלים של עד 27 קומות ומנחת מסוקים: התוכנית להרחבת בית החולים רמב\"ם - נדל\"ן - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHl5Tjdqa2FVbjBMeHprNGY1MUhZMk9pLXRoc1NjU3RMTEswNVNyWmJ0LXU0akY0aUdjTlN2SzNIYlFOT3BjWWJ0UkxPaUdkNG5vU1JwZGdLVU1LcDh3UWRjQmZETUFodXpKWkJZaXg3TlhaUkg1TUFyQ2JzcjFQQWFBaFdwUEVDSnRmUUpCZ1c1ZUMxak5pdDJFc3prU3ZjUnJFZFhTQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHl5Tjdqa2FVbjBMeHprNGY1MUhZMk9pLXRoc1NjU3RMTEswNVNyWmJ0LXU0akY0aUdjTlN2SzNIYlFOT3BjWWJ0UkxPaUdkNG5vU1JwZGdLVU1LcDh3UWRjQmZETUFodXpKWkJZaXg3TlhaUkg1TUFyQ2JzcjFQQWFBaFdwUEVDSnRmUUpCZ1c1ZUMxak5pdDJFc3prU3ZjUnJFZFhTQQ?oc=",
+  "date": "2026-12-28T17:58:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "0688efaca359589e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Ted Turner's 330,000-acre ranch could pass into public ownership in New Mexico - AgroLatam",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT29lTEl0SExlRWcySzRJRnRfTl9HbDRjSWhJZFlMSWRGTjJHUEUzaWMyay12c0lJRWJWbWdWb0trYXlmVkM4NGFyUVJkV2Ywa0ZGRjlnWHNRNnRWNndSU25iakM2Mkd4WjFhZHRCR0xwYmhLZWRaM3A2M0JtbUNwM3R3TVhMMzBzdDVkNF9nbjlRekFOV3Y2VGZTWlBsaUlaS0lOLUNDWTdOS0Z4cmFJNDJtT083cXVGX3c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQT29lTEl0SExlRWcySzRJRnRfTl9HbDRjSWhJZFlMSWRGTjJHUEUzaWMyay12c0lJRWJWbWdWb0trYXlmVkM4NGFyUVJkV2Ywa0ZGRjlnWHNRNnRWNndSU25iakM2Mkd4WjFhZHRCR0xwYmhLZWRaM3A2M0JtbUNwM3R3TVhMMzBzdDVkNF9nbjlRekFOV3Y2VGZTWlBsaUlaS0lOLUNDWTdOS0",
+  "date": "2026-12-28T17:50:02.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "e6b92449ec1557ef",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
+  "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+  "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
+  "date": "2026-12-28T17:49:54.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "68b3ae341c98b808",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FangDD Announces US$96 Million Acquisition Agreement to Deepen... - Quantisnow",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHRUalVtbU5aTS1PR1VmTmJRSVRoaEVQUEJtYnRHYlBQdnk0ckhoSnBxX3BXSTdJdE1NeF8tbldCLXR4QTFLaXFYanFpeERqemxYSFZSNVV5ZUxKMTdqN0ZZNXIzWWNSbG42VjdTOGVNTldraWlIX0VBU0dKamVvZzVfdWEyQ1pXS0JhTkNVQUJtMFFuMXAyZ0I0RUlUT3dSNTFmVENQcU9sUUF1bF9wMElCak84Tzhpd3pwWERNTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHRUalVtbU5aTS1PR1VmTmJRSVRoaEVQUEJtYnRHYlBQdnk0ckhoSnBxX3BXSTdJdE1NeF8tbldCLXR4QTFLaXFYanFpeERqemxYSFZSNVV5ZUxKMTdqN0ZZNXIzWWNSbG42VjdTOGVNTldraWlIX0VBU0dKamVvZzVfdWEyQ1pXS0JhTkNVQUJtMFFuMXAyZ0I0RUlUT3dSNTFmVENQcU9sUU",
+  "date": "2026-12-28T17:46:32.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "f15cfba52c7635fe",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Tencent Music Entertainment Group (TME) CFO Hu sold 100,331 American Depositary Shares for $1.05M at $10.45 - Quantisnow",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0YwaF9FaXNGQ0hyd05sQTFseGxMTFJpNjFSVm9PYlBqejBwUFNfZU40SEYxb25KekNWR3BPMk8yRm5MSXBrR1NwVDFjYVZENFZoaHlOR0M4N2xvYzU5VzVlMnpsNWdOQkNJNVZXVE5RR3U5T1hhQzFsQTJnbktmdjhjVEZzODB6c3JtdnZYOEVCOWZzNVFvb1BxRUtzb3dicWVsOTVOUGJETzNf?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0YwaF9FaXNGQ0hyd05sQTFseGxMTFJpNjFSVm9PYlBqejBwUFNfZU40SEYxb25KekNWR3BPMk8yRm5MSXBrR1NwVDFjYVZENFZoaHlOR0M4N2xvYzU5VzVlMnpsNWdOQkNJNVZXVE5RR3U5T1hhQzFsQTJnbktmdjhjVEZzODB6c3JtdnZYOEVCOWZzNVFvb1BxRUtzb3dicWVsOTVOUGJETz",
+  "date": "2026-12-28T17:46:31.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "718286d6889d7daf",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Primech Holdings (PMEC) CFO Lee received 300,000 shares - Quantisnow",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0dFdGtXRy1MTzQwS193Y3hNN0tiaDdTVGVleEhucGJvcUVTRTZTNUQzSjNEUExzR3lGd210M1p4amdiTWpZYmNSYlppNzJPRENVWEY2emw5U1pjcnB2QmdDRjREdXZ0X3FHVkllelBsbzZUZ2M5cFBLYng0Ylc5NkxDdDZEUk1KLWN2T1lnbTlwYWhMSDJhRy1KZDR0Q1k4QmM1VA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0dFdGtXRy1MTzQwS193Y3hNN0tiaDdTVGVleEhucGJvcUVTRTZTNUQzSjNEUExzR3lGd210M1p4amdiTWpZYmNSYlppNzJPRENVWEY2emw5U1pjcnB2QmdDRjREdXZ0X3FHVkllelBsbzZUZ2M5cFBLYng0Ylc5NkxDdDZEUk1KLWN2T1lnbTlwYWhMSDJhRy1KZDR0Q1k4QmM1VA?oc=5\" t",
+  "date": "2026-12-28T17:46:26.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "75550a396964bb48",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Artesian Resources CFO Spacht to Retire in March; Finch Named Successor - marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVIyOUJMYVg5bDFPSmxvTTNSSzhZQUk3Y1ZOM291c04tR0ZEWlBYWlFVZ210eHllOXBNUGlUX0N0QzB0bEJmMXN6SGotN1hYMTdiR3AxT2Z0VlZFbjNvNjNqTWYzVHdQN1JnRFp6V1RhRU8tQmFReEZ2MzVCV2J6bXY0ei1LOHBSWFBYQlJuNV92R1hPN1EyXzIwMk8wMVlkS1JKYXZPeU1Wb0RONU5uN1l3NjctX1VHdDAxRlhpems?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVIyOUJMYVg5bDFPSmxvTTNSSzhZQUk3Y1ZOM291c04tR0ZEWlBYWlFVZ210eHllOXBNUGlUX0N0QzB0bEJmMXN6SGotN1hYMTdiR3AxT2Z0VlZFbjNvNjNqTWYzVHdQN1JnRFp6V1RhRU8tQmFReEZ2MzVCV2J6bXY0ei1LOHBSWFBYQlJuNV92R1hPN1EyXzIwMk8wMVlkS1JKYXZPeU1Wb0",
+  "date": "2026-12-28T17:45:29.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "5ea8c1e76d5e7e87",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "אחרי קובה, האם גרינלנד הבאה בתור? טראמפ שוב הכריז \"יש לנו שליטה על האי\" - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aeXp4OGIyblNtVTFYLVdxdnpSRW1XQm1kdmNDWlBQeWVoTGZnVGVMS3Y3elNNbDhyMU92ZF9mb2Q3YzZqQXpxZU5wZjdhLTI1RGNMT0ROTHlxMlQycTk2TmVlUTJ5N0NwRlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9aeXp4OGIyblNtVTFYLVdxdnpSRW1XQm1kdmNDWlBQeWVoTGZnVGVMS3Y3elNNbDhyMU92ZF9mb2Q3YzZqQXpxZU5wZjdhLTI1RGNMT0ROTHlxMlQycTk2TmVlUTJ5N0NwRlE?oc=5\" target=\"_blank\">אחרי קובה, האם גרינלנד הבאה בתור? טראמפ שוב הכריז \"יש לנו שליטה ",
+  "date": "2026-12-28T17:42:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "dd7e7ecaafb101b2",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "פחות מחצי שנה אחרי שהוחלף: מיכאל לובושיץ חוזר לנהל את קרפור ישראל",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569343#utm_source=RSS",
+  "summary": "לובושיץ חוזר לתפקיד לאחר פרישתה של ענבל הרסון, שהחליפה אותו באוגוסט האחרון &#8226; החזרה מתרחשת על רקע כניסתה של קבוצת ספיר להשקעה ברשת, בדרך להפיכתה לבעלת השליטה בה",
+  "date": "2026-12-28T17:41:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "394d72a4cced3623",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "אלפא תאו קיבלה אישור שיווק בישראל לטיפול בסרטן לבלב מתקדם; המניה זינקה ב-12% - שוק ההון - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjRDYkFCLXc4OXl4VGZxSUJ6Sks3c0VWZUlVRW14aXZDclJGa0pWeWtJemtiSmVIUGZEUVNYWENnUy1qVU5pWTltWEdtTHkya3lXd04tU05adndobzZ0VmF4VlFXSXpVa0RjVGlyUnFPQ0N4WUh0SWxJcGNySVJvWWpYOWY5UTVSbW9ON0Fwa1VidVlsa3laUk45alEtZWZ1TnZJ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjRDYkFCLXc4OXl4VGZxSUJ6Sks3c0VWZUlVRW14aXZDclJGa0pWeWtJemtiSmVIUGZEUVNYWENnUy1qVU5pWTltWEdtTHkya3lXd04tU05adndobzZ0VmF4VlFXSXpVa0RjVGlyUnFPQ0N4WUh0SWxJcGNySVJvWWpYOWY5UTVSbW9ON0Fwa1VidVlsa3laUk45alEtZWZ1TnZJ?oc=5\" tar",
+  "date": "2026-12-28T17:37:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "d57163e664cc84b3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אחרי שמונה שבועות של קניות, סטרטג׳י עצרה את רכישות הביטקוין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QcktDTllkdzh2SXVRMmUybWpXM0V1TmhmRFJvQXA2QkRuM2k3Um1RY19Ea292SkZiUklzYWVVQnRRblRRVGM5WVZTQVVaMERnX2p4RXhySDFWNVFDaEhLbUVkVGNsNU5pSzBKbkdhWFg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1QcktDTllkdzh2SXVRMmUybWpXM0V1TmhmRFJvQXA2QkRuM2k3Um1RY19Ea292SkZiUklzYWVVQnRRblRRVGM5WVZTQVVaMERnX2p4RXhySDFWNVFDaEhLbUVkVGNsNU5pSzBKbkdhWFg?oc=5\" target=\"_blank\">אחרי שמונה שבועות של קניות, סטרטג׳י עצרה את רכישות הביטק",
+  "date": "2026-12-28T17:35:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "45d2dfdd843f4b82",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "אחרי חמישה חודשים, מיכאל לובושיץ חוזר לתפקיד מנכ\"ל קרפור - קמעונות וצרכנות - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWFjbldIams2XzVpRFhJSVJCNnBUXzJTOVJvVmowbWJVSnYzMnJ1VGdKclZtbTdVUHhzdGE1eDlpb1VrdVQzSjJ2MlktdW9kMEU4cU9PQ3VVNWxjOFBINzRoM0I1ekhudlctSFJlbFo5ZmxPenBMNUgxVjZGZTl6VTJ6MmJiVE1iMFdJOGxuQ2w4Mk1INjJFQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWFjbldIams2XzVpRFhJSVJCNnBUXzJTOVJvVmowbWJVSnYzMnJ1VGdKclZtbTdVUHhzdGE1eDlpb1VrdVQzSjJ2MlktdW9kMEU4cU9PQ3VVNWxjOFBINzRoM0I1ekhudlctSFJlbFo5ZmxPenBMNUgxVjZGZTl6VTJ6MmJiVE1iMFdJOGxuQ2w4Mk1INjJFQQ?oc=5\" target=\"_blank\">א",
+  "date": "2026-12-28T17:32:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "50502a305d40febc",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Artesian Resources announces CFO retirement and appointment of successor - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkVQeGVTRzJCNGtudnpCQjBWRzBOSTBfVGp0U1k0QlE3WEUwM3NZQjg1Q0xvZlFkaDRJSms3Zlg0SVk3UnR4QVNhSzVrNWlvVzJOWHVRWTZJd0ZRclRQNHZQTF9mUHJJdWdHcjRzMFp5cnEzY1BwVjNxcmpEZEV6RUlscVNnT01wTkVDcWxMeHZTM3BPbHNWc1lPSkcwUWE3bmZXQUxpVVdFXzJIV1BSeW5KNmVIdlpEenNWMXlaLWFHY2ZheEFN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkVQeGVTRzJCNGtudnpCQjBWRzBOSTBfVGp0U1k0QlE3WEUwM3NZQjg1Q0xvZlFkaDRJSms3Zlg0SVk3UnR4QVNhSzVrNWlvVzJOWHVRWTZJd0ZRclRQNHZQTF9mUHJJdWdHcjRzMFp5cnEzY1BwVjNxcmpEZEV6RUlscVNnT01wTkVDcWxMeHZTM3BPbHNWc1lPSkcwUWE3bmZXQUxpVVdFXz",
+  "date": "2026-12-28T17:31:40.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "4daf0c8ea70d6450",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+  "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+  "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+  "date": "2026-12-28T17:30:29.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "54f8810f259122f5",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "חוזר בפעם השלישית: מיכאל לובושיץ מונה למנכ\"ל קרפור - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ib3pReEc3NWxNTFU4OU9naDhXZ0lUX3dhUm9jQ0cxX0dCYmFSZFQwSGk1R3VXbnp3bVp0S2NLWjc0TnM1ZDlRVWJubGhIWFVlVG13d21YVUNnUzVrWUNXTGRWVWJNdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ib3pReEc3NWxNTFU4OU9naDhXZ0lUX3dhUm9jQ0cxX0dCYmFSZFQwSGk1R3VXbnp3bVp0S2NLWjc0TnM1ZDlRVWJubGhIWFVlVG13d21YVUNnUzVrWUNXTGRWVWJNdw?oc=5\" target=\"_blank\">חוזר בפעם השלישית: מיכאל לובושיץ מונה למנכ\"ל קרפור</a>&nbsp;&nbsp;<fo",
+  "date": "2026-12-28T17:30:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
   "id": "cbddaf9c49378e73",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -242,6 +418,17 @@
   "fromCloud": "2026-12-28T1703.json"
  },
  {
+  "id": "b8f13cc6cafab51e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חיים פרובר מבני ברק חשוד שהשתמש בחוזים פיקטיביים כדי לשלם פחות מס רכישה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GQ21LVkJYeXg3blFJUDN4ZTk5MmVKRm9BekVzS2dSajJqMWRyS3VWc1pRR0ZETkhnNWZIRUs5T3dleXJwSlU3bzJsU2l1RV9KdVFFSk42dEl2SmtaTVl2V1BvbThibTBsMko5MFNR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5GQ21LVkJYeXg3blFJUDN4ZTk5MmVKRm9BekVzS2dSajJqMWRyS3VWc1pRR0ZETkhnNWZIRUs5T3dleXJwSlU3bzJsU2l1RV9KdVFFSk42dEl2SmtaTVl2V1BvbThibTBsMko5MFNR?oc=5\" target=\"_blank\">חיים פרובר מבני ברק חשוד שהשתמש בחוזים פיקטיביים כדי לשלם פ",
+  "date": "2026-12-28T16:43:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
   "id": "d5d2eb49f426f5a5",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -308,6 +495,17 @@
   "fromCloud": "2026-12-28T1633.json"
  },
  {
+  "id": "b6636d1f39a29907",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "לא רק מיליון רחפנים: צה\"ל רוצה 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים בתוך שנה - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdFc3SHJoWFFlbHZUTnpadVpCOXUwcE9tVUFMalhwN3NGZ28xUFlxMld1THN3QkRWaHJiNEp4a1VJazJGOE5BNlRLcTRvQ0hDQVJzd2l4bWc2NFBEQmw3ODd3RkJBaTM5?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdFc3SHJoWFFlbHZUTnpadVpCOXUwcE9tVUFMalhwN3NGZ28xUFlxMld1THN3QkRWaHJiNEp4a1VJazJGOE5BNlRLcTRvQ0hDQVJzd2l4bWc2NFBEQmw3ODd3RkJBaTM5?oc=5\" target=\"_blank\">לא רק מיליון רחפנים: צה\"ל רוצה 10,000 רובוטים ו-1,000 כלי שיט אוטונ",
+  "date": "2026-12-28T16:30:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
   "id": "58e868551b8d98e3",
   "source": "אנשים ומחשבים",
   "group": "industry",
@@ -339,6 +537,28 @@
   "date": "2026-12-28T16:20:00.000Z",
   "fetched": "2026-12-28T16:28:54.294Z",
   "fromCloud": "2026-12-28T1628.json"
+ },
+ {
+  "id": "6f659d0e5d7eb51b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Clifford Chance advises consortium on acquisition of Bunge's Wormerveer site - Clifford Chance",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0tQdkk4SlR2T25pSXVEbUJCNllkVVZFbzZlc2xtdDVDUFZsZGluZ0Rwa3p4cmszbU9yUTBRSVJCSTJhMmUzNzRzYkMzY1o2WTIzNFZnajAzSnoxYW9xV0RlR2JPQ2NfandoY1BvNUM3dFFlTDJKazUwaFUtWGFyNkxWSVBNSkxvbkhtdWNVVnNWUFdwaFJ1dUMzZmc3YVBuV0tkbXNrVG1DRjEtVWMtRVJPbjNGbUtRVVp1ZC1faExoWmt5bVR1Zg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0tQdkk4SlR2T25pSXVEbUJCNllkVVZFbzZlc2xtdDVDUFZsZGluZ0Rwa3p4cmszbU9yUTBRSVJCSTJhMmUzNzRzYkMzY1o2WTIzNFZnajAzSnoxYW9xV0RlR2JPQ2NfandoY1BvNUM3dFFlTDJKazUwaFUtWGFyNkxWSVBNSkxvbkhtdWNVVnNWUFdwaFJ1dUMzZmc3YVBuV0tkbXNrVG1DRj",
+  "date": "2026-12-28T16:18:50.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "f7f2b73ea63c484a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Clifford Chance has advised ABSG on the acquisition of a majority stake in River Academy - Clifford Chance",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95UnpmR0xwbUt1alB2bmFtOUVnSk1jOVV3X1VmYjB2djB4Mml0VWZHU3pLTzFGSTEwVFYzd3JERVJCM1RIZEZQeHR1aVZVN01ETnppRlUzbjdobXhHN3lQMndpY2ExaXRsUlVVRl9LNWotanE5NDF0UHU5WG14Skl1LUZaSE93MkdwbjAzdVAyckx0ODFSQnF3MV9obDduZzJTV24xOFplcVkyZ2duU2FPTmlaLTRnaHFYN3VkUGNRR1J6WVNmR2N0U01ubUJoWGRad2hOOHp3dw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95UnpmR0xwbUt1alB2bmFtOUVnSk1jOVV3X1VmYjB2djB4Mml0VWZHU3pLTzFGSTEwVFYzd3JERVJCM1RIZEZQeHR1aVZVN01ETnppRlUzbjdobXhHN3lQMndpY2ExaXRsUlVVRl9LNWotanE5NDF0UHU5WG14Skl1LUZaSE93MkdwbjAzdVAyckx0ODFSQnF3MV9obDduZzJTV24xOFplcV",
+  "date": "2026-12-28T16:18:50.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
  },
  {
   "id": "94b4b94b61bdf808",
@@ -1364,6 +1584,17 @@
   "fromCloud": "2026-12-28T1433.json"
  },
  {
+  "id": "b6a8cb72ad18be43",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מה באמת מונע דלקת חוזרת בדרכי השתן, לפי הניסויים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43RzZkdEoxRFp2cTg4d0xaU3lFOVktdWNWNlNyWDBrSlJ3V01jbHlGT3R2S2puZWs3dVpJQXVfcW1XNU4yS2JHc0ZHWFpjcmg0UnFXQmFOTk1hVW5faEdCanhORHIzYUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43RzZkdEoxRFp2cTg4d0xaU3lFOVktdWNWNlNyWDBrSlJ3V01jbHlGT3R2S2puZWs3dVpJQXVfcW1XNU4yS2JHc0ZHWFpjcmg0UnFXQmFOTk1hVW5faEdCanhORHIzYUE?oc=5\" target=\"_blank\">מה באמת מונע דלקת חוזרת בדרכי השתן, לפי הניסויים</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-28T12:19:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
   "id": "0f17a0e34726e9a4",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1373,6 +1604,17 @@
   "date": "2026-12-28T12:17:09.000Z",
   "fetched": "2026-12-28T16:33:31.082Z",
   "fromCloud": "2026-12-28T1633.json"
+ },
+ {
+  "id": "2cc131cf85e46a32",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "קרן Vintage - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zaUtlTm1MZTJBNEowV21zVGF0RW5mNlIwWHBiNno4U21lTXhvTkE3akZmRXBWRVB6d0Y1SFNManJFMGxBT3IzZW9OR0thUTUxYkRxMENCMXppUzZZYXUwYkdYWDY5ZmNtakRn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9zaUtlTm1MZTJBNEowV21zVGF0RW5mNlIwWHBiNno4U21lTXhvTkE3akZmRXBWRVB6d0Y1SFNManJFMGxBT3IzZW9OR0thUTUxYkRxMENCMXppUzZZYXUwYkdYWDY5ZmNtakRn?oc=5\" target=\"_blank\">קרן Vintage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">כלכליסט</font>",
+  "date": "2026-12-28T11:28:32.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
  },
  {
   "id": "6d7d2196b446c6d4",
@@ -1505,6 +1747,39 @@
   "date": "2026-12-28T11:00:00.000Z",
   "fetched": "2026-12-28T16:33:31.082Z",
   "fromCloud": "2026-12-28T1633.json"
+ },
+ {
+  "id": "8b07f75cfd9e850d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Weekly Recap: SCAT names Yujia Wang CFO and Yanbing Xiao reports 25.53% stake - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZDdZQ3QwSjIyNlJuRGpNUUZhWVdPZGFoQXFscW1Sbmw0VGQ0UF8tdEVxZzlMS1NIN2V5QnNkV2o1VkhFLVJrZWdlNGVRYVFIYlRIZE9NdnlzVTd2aDgwaUJUdzV6SGVSX0x2alMyOGVuRkRUQ0RLTzhudFIzLU9NWGptdF93djNtWGRndDczd3JHWmQ4NmRvdG1VOXdfcDlBZWsyUTR1SllncjZmaFlCLWxqenR6YjdCNG9vZWVfckpIc1VkcUhzVUUyWUJiSXUwTTgw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZDdZQ3QwSjIyNlJuRGpNUUZhWVdPZGFoQXFscW1Sbmw0VGQ0UF8tdEVxZzlMS1NIN2V5QnNkV2o1VkhFLVJrZWdlNGVRYVFIYlRIZE9NdnlzVTd2aDgwaUJUdzV6SGVSX0x2alMyOGVuRkRUQ0RLTzhudFIzLU9NWGptdF93djNtWGRndDczd3JHWmQ4NmRvdG1VOXdfcDlBZWsyUTR1Sllncj",
+  "date": "2026-12-28T11:00:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "05cee1c30b5f483c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Weekly Recap: Allarity gets Nasdaq bid notice and CEO, CFO featured in BioTuesdays Q&A - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2U2RzRqRG1XcWhfckV0NHY4SEtKbmJISzd4aUZ2QzJrN2RtdFBqMmZweTVXQ002RlQ2UDZKRURJZmxDS0JySWVHajNfTXl5MnlXOVJDUlFrRVpSc25vQUpvTENJSXNvTHBUMFRxYkxOQnY4R2Y2dzZmUjk0bGRoTHJRVmJCVzBCV0dhX1VOeFVBVDIxTkh1UWZDSlVfTlFYNFdZS3VqN0xrTS1jYmlCNW5FNE10ZFZBMkQ3bGdlRERXVTBnUDI1WTF1b3NYdjhyX1lDYU1rb1laQktkS3lB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2U2RzRqRG1XcWhfckV0NHY4SEtKbmJISzd4aUZ2QzJrN2RtdFBqMmZweTVXQ002RlQ2UDZKRURJZmxDS0JySWVHajNfTXl5MnlXOVJDUlFrRVpSc25vQUpvTENJSXNvTHBUMFRxYkxOQnY4R2Y2dzZmUjk0bGRoTHJRVmJCVzBCV0dhX1VOeFVBVDIxTkh1UWZDSlVfTlFYNFdZS3VqN0xrTS",
+  "date": "2026-12-28T11:00:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
+ },
+ {
+  "id": "96594ff946f96178",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Weekly Recap: Salesforce's Q4 guidance draws negative reaction and its Rune acquisition closes - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjByaGFqaW5RMGpuUnlRX3RLeHIyZmZpc1Ridk02cm1LekpkamdIbkRUU3VwNWFINU1TN1hGTE5XaDFvVVVNTDQzY1c4WFRVRzdXN3NFTUg0RG9FNDBSV0s2QVBuTUxveXpjZHJiSUhOeUZiM1J4TTFkWEhoNmJMYUVnWlkzNElXMzRfQXh5VE9tYk1qWUNVRGNMSVVBRmFHWWxOOVg5aV81MmNpbkJaMm8wX2pQNlN3c0ZaanpPSXI4YTVHWV9QRmFRczNCaGpGNXFWXy1SV0JYU0wyRWEzODJRTU1uLUNEbnRj?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjByaGFqaW5RMGpuUnlRX3RLeHIyZmZpc1Ridk02cm1LekpkamdIbkRUU3VwNWFINU1TN1hGTE5XaDFvVVVNTDQzY1c4WFRVRzdXN3NFTUg0RG9FNDBSV0s2QVBuTUxveXpjZHJiSUhOeUZiM1J4TTFkWEhoNmJMYUVnWlkzNElXMzRfQXh5VE9tYk1qWUNVRGNMSVVBRmFHWWxOOVg5aV81Mm",
+  "date": "2026-12-28T11:00:00.000Z",
+  "fetched": "2026-12-28T18:03:14.969Z",
+  "fromCloud": "2026-12-28T1803.json"
  },
  {
   "id": "8f84f6af6b764632",
