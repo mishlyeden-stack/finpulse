@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 708,
+  "ok": 711,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 563
+  "blocked": 564
  },
  "en.globes.co.il": {
   "ok": 124,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 392
+  "blocked": 396
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 697
+  "blocked": 700
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 288
+  "blocked": 289
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -72,7 +72,7 @@
   "blocked": 36
  },
  "calcalistech.com": {
-  "ok": 221,
+  "ok": 222,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -277,7 +277,7 @@
  },
  "sec.gov": {
   "ok": 0,
-  "blocked": 20
+  "blocked": 21
  },
  "newsquawk.com": {
   "ok": 1,
@@ -1188,7 +1188,7 @@
   "blocked": 1
  },
  "inn.co.il": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "invidis.com": {
@@ -1404,6 +1404,10 @@
   "blocked": 0
  },
  "en.ilsole24ore.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "channelinsider.com": {
   "ok": 1,
   "blocked": 0
  }

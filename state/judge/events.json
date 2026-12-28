@@ -1,19 +1,5 @@
 [
  {
-  "key": "קרפור ישראל / גירעון מיליארד שקל הון חוזר + לחץ מכירת שליטה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797257250311,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Vite / חולשת RCE קריטית נוצלה לפני פרסום CVE / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797257250311,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Social Security Administration / ניתוק חיבורים ממדינות / מתקפות סייבר / דצמבר 2026",
   "level": "yellow",
   "first": 1797257541102,
@@ -3384,6 +3370,48 @@
   "key": "יפן / קריפטוגרפיה פוסט-קוונטית למערכות מדינה / דצמבר 2026",
   "level": "yellow",
   "first": 1798463264051,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר עולמי / גל מתקפות ספרד בלגיה אוסטרליה אסיה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884589,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הצעה להקמת מועצה פיסקלית עצמאית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884590,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סמוטריץ׳ / אזהרה כלכלת ישראל סחרור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884590,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / רכישת Terra Security / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884590,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מעבדת AI בנגב מערבי 12 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884590,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קיסטון / רכישת חלק תחנת כוח IPM באר טוביה / 290 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798466884590,
   "sentLive": false,
   "candidate": true
  }
