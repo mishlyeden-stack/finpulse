@@ -143,6 +143,17 @@
   "fromCloud": "2026-12-27T2333.json"
  },
  {
+  "id": "15326cb1775138d8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "EVA Air approves purchase of 16 additional Boeing 787-9 Dreamliners - Aviation24.be",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGY3eWV1bXE4OXFLbmVwLTdZOVR4WTVGU3hkRklfOWdqZjQ0T0tCbUF3cTl3ZEJMcV9WV0h0QlpNYnprM19oalpqUzZkSTVPWnl2S01uZUwwX3M5ek9ZQkxpNU1nMDdKOFFUcnR6UW4tdHRPSGF2U2tQMFJSdDItNFI3eWRGYmF3YXpEUHZiNmFnd2x5NWFCSFJUbGJiZGZkaGZERE1NQW9sbnpTWkpwTg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGY3eWV1bXE4OXFLbmVwLTdZOVR4WTVGU3hkRklfOWdqZjQ0T0tCbUF3cTl3ZEJMcV9WV0h0QlpNYnprM19oalpqUzZkSTVPWnl2S01uZUwwX3M5ek9ZQkxpNU1nMDdKOFFUcnR6UW4tdHRPSGF2U2tQMFJSdDItNFI3eWRGYmF3YXpEUHZiNmFnd2x5NWFCSFJUbGJiZGZkaGZERE1NQW9sbn",
+  "date": "2026-12-27T21:40:29.000Z",
+  "fetched": "2026-12-28T00:02:59.465Z",
+  "fromCloud": "2026-12-28T0002.json"
+ },
+ {
   "id": "de3ae8b4e7b9a190",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -2220,16 +2231,5 @@
   "date": "2026-12-27T00:05:49.000Z",
   "fetched": "2026-12-27T16:03:14.651Z",
   "fromCloud": "2026-12-27T1603.json"
- },
- {
-  "id": "a7a0542fc7714b02",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "International Petroleum: Free Cash Flow Is Likely Over Budget (OTCMKTS:IPCFF) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRE9ZWFVRUXNDaDVTczZ4VGdDMGxxcmNVNnZhX2M5dncyeGd2U2dndVZnS1pQYnpBcFg5bkpRTk12Zng3d191NG1fZ3IyRUR5b2VsR3QyRmZXZ29nTEt1Vzc4TzN1QXEySzcxUnBlVW1yVkVNSmhZcjZESXcwZG5lb2pMbm9MNzN3TzI5emlsdlk1UmhVdGdiS0NULUotWXZkNHRGRURBbUg4R1RYbGVvVXo4Z1AydmtqZzlMZGY3TW9kUzBUQXV3eDViMHFaZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQRE9ZWFVRUXNDaDVTczZ4VGdDMGxxcmNVNnZhX2M5dncyeGd2U2dndVZnS1pQYnpBcFg5bkpRTk12Zng3d191NG1fZ3IyRUR5b2VsR3QyRmZXZ29nTEt1Vzc4TzN1QXEySzcxUnBlVW1yVkVNSmhZcjZESXcwZG5lb2pMbm9MNzN3TzI5emlsdlk1UmhVdGdiS0NULUotWXZkNHRGRURBbUg4R1",
-  "date": "2026-12-26T23:37:33.000Z",
-  "fetched": "2026-12-27T18:03:17.065Z",
-  "fromCloud": "2026-12-27T1803.json"
  }
 ]
