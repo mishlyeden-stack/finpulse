@@ -1,61 +1,5 @@
 [
  {
-  "key": "Costco / תנועה ממקורות AI גדלה בספרות שלוש ספרות / דצמבר 2026",
-  "level": "learn",
-  "first": 1797250160016,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "פאלו אלטו CEO / תעשיית סייבר על סף פאניקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797250160017,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Samsung / רכישת Modexus Solutions 14.5 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797250490562,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Assemblin Caverion / רכישת GK נורבגיה שוודיה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797250490562,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מדד CPI ישראל / פרסום מחר / נובמבר 2026 / אינפלציה עולה",
-  "level": "yellow",
-  "first": 1797250670997,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דלויט / פרצת נתוני שכר עובדים / ספטמבר 2026",
-  "level": "yellow",
-  "first": 1797251859479,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ת״א / עליות חדות / אלביט +7% נקסט ויז׳ן +6% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797251859480,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דלויט / סקר CFO אירופאי / סתיו 2026",
-  "level": "learn",
-  "first": 1797252154203,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "קרפור ישראל / גירעון מיליארד שקל הון חוזר + לחץ מכירת שליטה / דצמבר 2026",
   "level": "learn",
   "first": 1797257250311,
@@ -3412,6 +3356,34 @@
   "key": "ישראל / קבלנים דורשים הורדת ריבית אחרי התפטרות ירון / דצמבר 2026",
   "level": "yellow",
   "first": 1798459633777,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / מייסדי קוי עוזבים 8 חודשים אחרי / ויתור על שימור / דצמבר 2026",
+  "level": "learn",
+  "first": 1798463264050,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הראל / פרישה ממרוץ רכישת כאל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798463264050,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רכישת נשק גרמני מיליארד אירו / חזרה לעשירייה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798463264050,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יפן / קריפטוגרפיה פוסט-קוונטית למערכות מדינה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798463264051,
   "sentLive": false,
   "candidate": true
  }
