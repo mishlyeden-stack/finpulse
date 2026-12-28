@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 371
+  "blocked": 372
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 680
+  "blocked": 681
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 284
+  "blocked": 286
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -473,7 +473,7 @@
  },
  "boi.org.il": {
   "ok": 0,
-  "blocked": 4
+  "blocked": 5
  },
  "gurufocus.com": {
   "ok": 0,
