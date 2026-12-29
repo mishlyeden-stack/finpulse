@@ -1,5 +1,27 @@
 [
  {
+  "id": "a6c5c613fa6500a4",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+  "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+  "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+  "date": "2026-12-29T01:00:01.000Z",
+  "fetched": "2026-12-29T01:33:16.977Z",
+  "fromCloud": "2026-12-29T0133.json"
+ },
+ {
+  "id": "84aaa98b012b159f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Nu Skin Enterprises, Inc. Discloses Proposed Acquisition by Sandlot Partners NS Parent LLC Anticipated to Close in the first half of 2027 - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObG1SdWY4d1Brb3VEVUk5WWVUSUNuSXM3SFJtcEhEYkMybmVtYXVqSHdXdUM3cFJsVWJsVUlxUHVLZlNGWmhmODFhLTN5QzlhUFJsdVF5QU02WEdXZk5sSjhZTTl1aDdBemUyX1NQNW1uSkd4VDg4eHRadzFxLXFqV1d1eVVxS2hPemNzNmwzODROR0k2MWZfenJGSWNjZ09KQ1I4YU56a0NmeDhwQ1FkUnpPZThaS1p4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObG1SdWY4d1Brb3VEVUk5WWVUSUNuSXM3SFJtcEhEYkMybmVtYXVqSHdXdUM3cFJsVWJsVUlxUHVLZlNGWmhmODFhLTN5QzlhUFJsdVF5QU02WEdXZk5sSjhZTTl1aDdBemUyX1NQNW1uSkd4VDg4eHRadzFxLXFqV1d1eVVxS2hPemNzNmwzODROR0k2MWZfenJGSWNjZ09KQ1I4YU56a0NmeD",
+  "date": "2026-12-29T00:58:00.000Z",
+  "fetched": "2026-12-29T01:33:16.977Z",
+  "fromCloud": "2026-12-29T0133.json"
+ },
+ {
   "id": "5217cc9c3cd563dc",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -174,6 +196,17 @@
   "date": "2026-12-28T22:44:09.000Z",
   "fetched": "2026-12-28T23:03:16.255Z",
   "fromCloud": "2026-12-28T2303.json"
+ },
+ {
+  "id": "909ae5243c75d5b9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אמזון מריצה את הסוכנים של OpenAI בענן שלה, בלי מפתח של OpenAI - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3Y0Zzb3cxd3dVRmJDUW9WeTA5aTBjWGZqVk0wRkJUUzNXNGF0bnBmOW1lOWRCSUJJczFVbVotd2tiUWx1dE1Ray16dnk4OENzNEgtdzFWX3R0NkNKaUJWbkNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3Y0Zzb3cxd3dVRmJDUW9WeTA5aTBjWGZqVk0wRkJUUzNXNGF0bnBmOW1lOWRCSUJJczFVbVotd2tiUWx1dE1Ray16dnk4OENzNEgtdzFWX3R0NkNKaUJWbkNn?oc=5\" target=\"_blank\">אמזון מריצה את הסוכנים של OpenAI בענן שלה, בלי מפתח של OpenAI</a>&nbsp;&nbs",
+  "date": "2026-12-28T22:35:00.000Z",
+  "fetched": "2026-12-29T01:33:16.977Z",
+  "fromCloud": "2026-12-29T0133.json"
  },
  {
   "id": "6004f4d678511211",
