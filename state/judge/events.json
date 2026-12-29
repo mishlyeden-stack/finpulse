@@ -3351,5 +3351,26 @@
   "first": 1798540614665,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "שטראוס / רווח 650 מיליון שקל מהשקעה של מיליון שקל / עסקה עם פפסיקו / דצמבר 2026",
+  "level": "learn",
+  "first": 1798544203192,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "איראן / הגדלת תקציב ביטחון וייצור טילים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798544203193,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / מפקח הבנקים לא פורש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798544203193,
+  "sentLive": false,
+  "candidate": true
  }
 ]

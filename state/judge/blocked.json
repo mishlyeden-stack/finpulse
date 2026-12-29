@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 722,
+  "ok": 724,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 585
+  "blocked": 586
  },
  "en.globes.co.il": {
   "ok": 127,
@@ -28,12 +28,12 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 152,
+  "ok": 153,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 296
+  "blocked": 297
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,11 +41,11 @@
  },
  "pc.co.il": {
   "ok": 97,
-  "blocked": 112
+  "blocked": 113
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 344
+  "blocked": 345
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -57,7 +57,7 @@
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 33
+  "blocked": 34
  },
  "ice.co.il": {
   "ok": 37,
