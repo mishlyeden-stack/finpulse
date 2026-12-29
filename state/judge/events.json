@@ -1,40 +1,5 @@
 [
  {
-  "key": "Pfizer / תחזית 2027 רכה / פקיעת פטנטים 5 מיליארד / דצמבר 2026",
-  "level": "learn",
-  "first": 1797338241746,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תל אביב / ארנונה / העלאה עד 117% / חמישה מתחמים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797338241746,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AVIXA / QSC / עתיד תעשיית AV / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797338241746,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סעודיה / הוזלת נפט / תחרות עם ארה״ב / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797338241746,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Meeza קטאר / חכירת 3.6MW / hyperscaler גלובלי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797338241746,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Diversified / מינוי CFO חדש / דצמבר 2026",
   "level": "yellow",
   "first": 1797341944434,
@@ -3405,6 +3370,34 @@
   "key": "ישראל / דחיית עלייה במחיר תחבורה ציבורית ל-9 שקלים / ינואר 2027",
   "level": "yellow",
   "first": 1798547792272,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כאל / מרוץ רכישה / אייל לפידות מגבש קבוצת משקיעים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798551486104,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "HARMAN Professional / אינטגרציית AV לקהילה / wellness ובידור / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798551486104,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה אווירית וטכניון / מרכז AI לאמינות אלגוריתמים קרביים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798551486104,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צה״ל / קיצוץ מענקי לוחמים / סוף מצב מלחמה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798551486104,
   "sentLive": false,
   "candidate": true
  }
