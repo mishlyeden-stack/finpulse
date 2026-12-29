@@ -1,68 +1,5 @@
 [
  {
-  "key": "Social Security Administration / ניתוק חיבורים ממדינות / מתקפות סייבר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797257541102,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מיקי פדרמן / calcalistech / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797307621351,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "KPMG / מכסי טראמפ כאן להישאר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797307757346,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנקים ישראל / העלאת ריבית פיקדונות + 6% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797307941677,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גוש דן / מכרזי קרקע ללא מציעים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797307941677,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סעודיה / רכישת 48 מטוסי F-35 / עסקה 24.3 מיליארד דולר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797308192296,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אנבידיה / מרד רפובליקני על עסקת ג׳נסן הואנג / חשש לדליפת שבבים לסין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797308192296,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ויקימדיה / הכפלת עלויות חומרה מאז דצמבר 2025 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797308192296,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI / מחסור בזיכרון / בעיית ארכיטקטורה / עלות לטרה-בייט / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797308192296,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ServiceNow / עסקי CRM הוכפלו / אזהרה לסיילספורס / דצמבר 2026",
   "level": "learn",
   "first": 1797309529199,
@@ -3412,6 +3349,76 @@
   "key": "קיסטון / רכישת חלק תחנת כוח IPM באר טוביה / 290 מיליון שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1798466884590,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס על שכר דירה 10% מהשקל הראשון + חובת דיווח / חוק הסדרים 2027",
+  "level": "yellow",
+  "first": 1798517257031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק אש / הצעת ריבית 2.1% על עו\"ש + אפס עמלות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517257031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / יזמי נדל\"ן מחייבים ספקים לרכוש דירות / האטה במכירות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517257031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / היסטוריית שינויי מע\"מ מאז 2002 / רקע להעלאה ל-19% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517257031,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Proofpoint / רכישת Varonis 6.3 מיליארד דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1798517416028,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בורסת ת״א / סיכום שנת 2026 / מניות אנרגיה מובילות ונדל״ן צונח",
+  "level": "yellow",
+  "first": 1798517416028,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מייסדי Koi / עוזבים פאלו אלטו / מתכננים סטארטאפ חדש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517576558,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Nike / דיבידנד עולה על רווח / מינוף תזרים / דצמבר 2026",
+  "level": "learn",
+  "first": 1798517873567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תכנון מס יסף לפני סוף שנת מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517873567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / לובושיץ חוזר מנכ״ל / ספיר כבעלת שליטה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798517873567,
   "sentLive": false,
   "candidate": true
  }
