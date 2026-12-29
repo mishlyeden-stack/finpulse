@@ -1,19 +1,5 @@
 [
  {
-  "key": "בנק ישראל / עימות על תקציב ביטחון 185 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797320157013,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / וול סטריט תיקון + בנקים רצף שלילי שיא + פגישת טראמפ-שי / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797320157013,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק ישראל / נגיד / תקציב ביטחון 185 מיליארד / מע״מ 25% / דצמבר 2026",
   "level": "red",
   "first": 1797323888853,
@@ -3377,6 +3363,27 @@
   "key": "ישראל / תקציב דו-שנתי 2027-2028 / ניתוח כלכלי / דצמבר 2026",
   "level": "yellow",
   "first": 1798522578989,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CoreWeave / מניה ירדה 20% בשנת 2026 / אחרי הנפקה / דצמבר 2026",
+  "level": "learn",
+  "first": 1798529831016,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Nvidia / רכישת Hugging Face 12.93 מיליארד דולר / דצמבר 2026",
+  "level": "learn",
+  "first": 1798529831016,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "יפן / תקציב ביטחון שיא 82.8 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798529831017,
   "sentLive": false,
   "candidate": true
  }

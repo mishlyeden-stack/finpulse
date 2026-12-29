@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 569
+  "blocked": 570
  },
  "en.globes.co.il": {
   "ok": 126,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 417
+  "blocked": 419
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 716
+  "blocked": 717
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,12 +28,12 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 147,
+  "ok": 148,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 294
+  "blocked": 295
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -828,7 +828,7 @@
   "blocked": 0
  },
  "shattered.io": {
-  "ok": 2,
+  "ok": 4,
   "blocked": 0
  },
  "nonwovens-industry.com": {
