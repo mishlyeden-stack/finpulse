@@ -3372,5 +3372,40 @@
   "first": 1798544203193,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "אלביט / מנכ״ל מכליס מוכר מניות 320 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798547792271,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / היערכות לאיום פוסט-קוונטי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798547792272,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרפור ישראל / מכירת 8 סניפים ליוחננוף 80 מיליון שקל / דצמבר 2026",
+  "level": "learn",
+  "first": 1798547792272,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סין / מינימקס מייצרת שבב AI ממפרט כתוב / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798547792272,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / דחיית עלייה במחיר תחבורה ציבורית ל-9 שקלים / ינואר 2027",
+  "level": "yellow",
+  "first": 1798547792272,
+  "sentLive": false,
+  "candidate": true
  }
 ]
