@@ -1,47 +1,5 @@
 [
  {
-  "key": "Diversified / מינוי CFO חדש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מתקפת שרשרת אספקה על יצרן מנועים / מאות ארגונים נפגעו / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הייטק ישראלי / חרמות / שינוי דרך עסקים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Tecsys / רכישה במזומן 897 מיליון קנדי / פרמיה 56% / דצמבר 2026",
-  "level": "learn",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "וולווורת׳ס אוסטרליה / מתקפת סייבר / מדפים ריקים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קואליציה ואוצר / אזהרות בכירי אוצר / שר בכיר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797341944434,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק ישראל / אזהרה על חוב לתוצר 93% + תקציב ביטחון 185 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1797345615164,
@@ -3398,6 +3356,20 @@
   "key": "צה״ל / קיצוץ מענקי לוחמים / סוף מצב מלחמה / דצמבר 2026",
   "level": "yellow",
   "first": 1798551486104,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פרגונקס / חברה ישראלית מתאגדת בחו״ל / שליטה וניהול בישראל / פסיקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798554965995,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Israel Defense / סקירת טכנולוגיות שדה הקרב 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798554965996,
   "sentLive": false,
   "candidate": true
  }
