@@ -1,33 +1,5 @@
 [
  {
-  "key": "ServiceNow CFO / מודלי AI זולים מספיקים לרוב המשימות / דצמבר 2026",
-  "level": "learn",
-  "first": 1797310188756,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ZIM / הצעת רכישה משופרת של Hapag-Lloyd ו-FIMI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797310188756,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בריטניה / רוסיה / מתקפת סייבר על מגזר האנרגיה / יוני 2026",
-  "level": "yellow",
-  "first": 1797310188756,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר שקל / מעל 3.34 + בורסת סיאול צונחת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797312948873,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "בנק ישראל / עימות על תקציב ביטחון 185 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1797320157013,
@@ -3398,6 +3370,13 @@
   "key": "הייטק ביטחוני ישראלי / הון סיכון אמריקאי / שוק ביטחוני אמריקאי / דצמבר 2026",
   "level": "yellow",
   "first": 1798519389313,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / תקציב דו-שנתי 2027-2028 / ניתוח כלכלי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798522578989,
   "sentLive": false,
   "candidate": true
  }
