@@ -1,5 +1,170 @@
 [
  {
+  "id": "34258d8082b8120e",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - LanzaTech Global, Inc. (0001843724) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026081419/0001628280-26-081419-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001628280-26-081419 <b>Size:</b> 230 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 3.02",
+  "date": "2026-12-29T21:30:57.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "37a85b0b9cce8b82",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blackstone Infrastructure Strategies (TE) L.P. (0002050229) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2050229/000203077226000046/0002030772-26-000046-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0002030772-26-000046 <b>Size:</b> 313 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-29T21:30:41.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "a38299ecdc8e0168",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blackstone Infrastructure Strategies L.P. (0002030772) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2030772/000203077226000046/0002030772-26-000046-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0002030772-26-000046 <b>Size:</b> 313 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-29T21:30:41.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "4e83194f2f0bd6d4",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Chenghe Acquisition III Co. (0002047177) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2047177/000121390026133594/0001213900-26-133594-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001213900-26-133594 <b>Size:</b> 256 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "date": "2026-12-29T21:30:17.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "c67f2638499b1817",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - DUOS TECHNOLOGIES GROUP, INC. (0001396536) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001664/0001079973-26-001664-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001079973-26-001664 <b>Size:</b> 236 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-29T21:30:15.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "063b60dc1bbd4985",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blackstone Private Equity Strategies Fund (TE) L.P. (0001953940) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1953940/000193005426000047/0001930054-26-000047-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001930054-26-000047 <b>Size:</b> 275 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-29T21:25:31.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "0b5234551b3401ec",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Blackstone Private Equity Strategies Fund L.P. (0001930054) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1930054/000193005426000047/0001930054-26-000047-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001930054-26-000047 <b>Size:</b> 275 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-29T21:25:31.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "29e817bd1fcbf9fb",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Canary Staked SUI ETF (0002060703) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2060703/000199937126028758/0001999371-26-028758-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001999371-26-028758 <b>Size:</b> 187 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-29T21:24:38.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "1482a8f68043fc98",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Werewolf Therapeutics, Inc. (0001785530) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001193125-26-513492 <b>Size:</b> 6 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 2.02: Results of Operations and Financial Condition <br>Item 3.02: Un",
+  "date": "2026-12-29T21:23:53.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "4ce1ecc727f0c26b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - 21Shares Dogecoin ETF (0002064314) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/0001213900-26-133586-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001213900-26-133586 <b>Size:</b> 220 KB <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 2.02: Results of Operations and Financial Condition <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing ",
+  "date": "2026-12-29T21:20:58.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "4b7b4ecb51bcef0c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NIQ Global Intelligence plc (0002054696) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2054696/000205469626000036/0002054696-26-000036-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0002054696-26-000036 <b>Size:</b> 154 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-29T21:20:53.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "84c4a3044933e0ed",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Canary Staked TRX ETF (0002064768) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2064768/000199937126028754/0001999371-26-028754-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001999371-26-028754 <b>Size:</b> 187 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-29T21:20:14.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "a8a0189ce807ae76",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Apimeds Pharmaceuticals US, Inc. (0001894525) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026133585/0001213900-26-133585-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-29 <b>AccNo:</b> 0001213900-26-133585 <b>Size:</b> 203 KB <br>Item 5.07: Submission of Matters to a Vote of Security Holders <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-29T21:20:14.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "7cdc9a1f7a15f53d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "GPAT: GP-Act III Acquisition Corp. filed SEC Form 8-K: Leadership Update, Financial Statements and Exhibits - Quantisnow",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjUyOFdhaU02Tlo0X0xPcjZWUm1fbnNjaW92MVB5OUgyTlEzbXRmdmVlQVdvX0x1NEJJOWpUNmYxMmZlbzhhSlNlTGJGcHdnYU1JZXpxMkhWajhJdnBMOHVhTnlLVjcycm12ZFVOQWg0SFJvVS1LYW1rQ2h3R3JOemRVWnZQeGRuWHpXcDlUUEFURzZjaTlXTGhGaHlScFhmM2pmeU5n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjUyOFdhaU02Tlo0X0xPcjZWUm1fbnNjaW92MVB5OUgyTlEzbXRmdmVlQVdvX0x1NEJJOWpUNmYxMmZlbzhhSlNlTGJGcHdnYU1JZXpxMkhWajhJdnBMOHVhTnlLVjcycm12ZFVOQWg0SFJvVS1LYW1rQ2h3R3JOemRVWnZQeGRuWHpXcDlUUEFURzZjaTlXTGhGaHlScFhmM2pmeU5n?oc=5\"",
+  "date": "2026-12-29T21:15:28.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
+  "id": "3d8e662bf5376d02",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RCI Hospitality interim CFO buys $8,600 in company stock - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkV1UkFTQjl0ZWxJRVVDdmNXLUNYTENuTTZqX3NLamVVZUtsWjY3eG5kaDNURmwwZS1qU256ZTlrbHhGcDdKYlpzSFlkeEZNdm1TQmFNWXM5Nmt3T2V3bFFZVmpPS25xRjBZMFd5dkNseE9CaGlxb01oTjVlOGdVd0s1VWs5U2NXWExLd3NVbHdfNEV2cTBkMFNyY0RmN2FwZ09tekx2cmdsYl96MVJfaFprc0NEOGN5aUtF?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkV1UkFTQjl0ZWxJRVVDdmNXLUNYTENuTTZqX3NLamVVZUtsWjY3eG5kaDNURmwwZS1qU256ZTlrbHhGcDdKYlpzSFlkeEZNdm1TQmFNWXM5Nmt3T2V3bFFZVmpPS25xRjBZMFd5dkNseE9CaGlxb01oTjVlOGdVd0s1VWs5U2NXWExLd3NVbHdfNEV2cTBkMFNyY0RmN2FwZ09tekx2cmdsYl",
+  "date": "2026-12-29T21:13:16.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
+ },
+ {
   "id": "4fb21cab119fe6de",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -372,6 +537,17 @@
   "date": "2026-12-29T19:28:17.000Z",
   "fetched": "2026-12-29T20:03:30.644Z",
   "fromCloud": "2026-12-29T2003.json"
+ },
+ {
+  "id": "20ae0c67dd7d3cd0",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אלטמן, אמודיי, מאסק, צוקרברג ופיצ׳אי יעידו לראשונה יחד בקונגרס על הפיקוח על AI - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbDJ2TXFNVnNQTV9MUS04Q3NVV0ozZDJFWnBDcGZPbWdjVFBDb1NCS0FIOEtRN1U1N3NKaWI5bDBwc1hmRUFkZjN6NHo1NlYyWGhibXNlLTRGaWhXbUJpZlBEZUFIam1fOHdkN21WYk4?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbDJ2TXFNVnNQTV9MUS04Q3NVV0ozZDJFWnBDcGZPbWdjVFBDb1NCS0FIOEtRN1U1N3NKaWI5bDBwc1hmRUFkZjN6NHo1NlYyWGhibXNlLTRGaWhXbUJpZlBEZUFIam1fOHdkN21WYk4?oc=5\" target=\"_blank\">אלטמן, אמודיי, מאסק, צוקרברג ופיצ׳אי יעידו לראשונה יחד ב",
+  "date": "2026-12-29T19:26:00.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
  },
  {
   "id": "a75ba68806b039a5",
@@ -2238,6 +2414,17 @@
   "date": "2026-12-29T14:00:02.000Z",
   "fetched": "2026-12-29T17:33:17.010Z",
   "fromCloud": "2026-12-29T1733.json"
+ },
+ {
+  "id": "5ea6320474482b48",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "למדוד, ללמוד, לאפטם: איך מביאים נרשמים שהופכים ללקוחות משלמים? - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tSlpwWUF6dUhpOGdUWXNaOWpESlk0MHk3R1hZTmsyMTFIckREZkFCUzhjMnlLZDhXX0xtdGFLTUJ6WU9nNmJKckNlM2JRR3Z4d2hlNFpkWk5pQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tSlpwWUF6dUhpOGdUWXNaOWpESlk0MHk3R1hZTmsyMTFIckREZkFCUzhjMnlLZDhXX0xtdGFLTUJ6WU9nNmJKckNlM2JRR3Z4d2hlNFpkWk5pQQ?oc=5\" target=\"_blank\">למדוד, ללמוד, לאפטם: איך מביאים נרשמים שהופכים ללקוחות משלמים?</a>&nbsp;&nbsp;<font c",
+  "date": "2026-12-29T13:58:00.000Z",
+  "fetched": "2026-12-29T21:33:16.178Z",
+  "fromCloud": "2026-12-29T2133.json"
  },
  {
   "id": "798c6704d93b3a6a",
