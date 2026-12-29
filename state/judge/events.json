@@ -1,54 +1,5 @@
 [
  {
-  "key": "בנק ישראל / נגיד / תקציב ביטחון 185 מיליארד / מע״מ 25% / דצמבר 2026",
-  "level": "red",
-  "first": 1797323888853,
-  "sentLive": true,
-  "candidate": true
- },
- {
-  "key": "מדד CPI ישראל / נובמבר 2026 / תחזית שלילי אבל אינפלציה שנתית עולה",
-  "level": "yellow",
-  "first": 1797323888853,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ועדת כספים / פינדרוס / יו״ר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797323888853,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "שווקים / שבוע עמוס / 16 החלטות ריבית / פד יפן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797323888853,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק ישראל / הארכת מגבלות מימון קבלנים 0% הון עצמי עד 2027",
-  "level": "yellow",
-  "first": 1797323888853,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "עומר אדם + חג׳ג׳ / חוות שרתים ברומניה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797323888853,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / פרויקט נקסוס / 12 חברות מאושרות למכרז פלטפורמת קוונטום / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797324050522,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אורקל / תוצאות Q2 2027 / ענן AI / חששות השקעה / דצמבר 2026",
   "level": "yellow",
   "first": 1797327428705,
@@ -3398,6 +3349,13 @@
   "key": "ישראכרט / רכישת בנק וואן זירו / 750 מיליון שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1798533208283,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סין / רגולציית AI / בנקים ואיומי סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798535128166,
   "sentLive": false,
   "candidate": true
  }
