@@ -1,61 +1,5 @@
 [
  {
-  "key": "ServiceNow / עסקי CRM הוכפלו / אזהרה לסיילספורס / דצמבר 2026",
-  "level": "learn",
-  "first": 1797309529199,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הייטק ישראלי / אקזיטים שיא + האטה בגיוסים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309529199,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אלביט / מניה +50% + עסקאות ענק + שווי 127 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309529200,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / מס רכישה למשקיעים / החלטת שרת אוצר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309529200,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נמל חיפה / חברות קרוז אמריקאיות / חזרה לישראל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309529200,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "קרן אלומה / גיוס 116 מיליון שקל / רכישת OPC אנרגיה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309529200,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "JPMorgan / תקרת השקעות AI / 2027 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309927562,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / תיקון 15 לחוק הגנת הפרטיות / סטנדרט GDPR / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797309927563,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ServiceNow CFO / מודלי AI זולים מספיקים לרוב המשימות / דצמבר 2026",
   "level": "learn",
   "first": 1797310188756,
@@ -3419,6 +3363,41 @@
   "key": "קרפור ישראל / לובושיץ חוזר מנכ״ל / ספיר כבעלת שליטה / דצמבר 2026",
   "level": "yellow",
   "first": 1798517873567,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צה״ל / תוכנית פריסת 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798519126712,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OpenAI / סם אלטמן ביקור ישראל + שותפויות עסקיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798519126712,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "זים / עסקת Hapag-Lloyd-FIMI / גנרל גיורא אילנד בעד / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798519126712,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "משרד הביטחון / תקציב המשכי ינואר-אפריל / דחיית תשלומים לספקים / דצמבר 2026",
+  "level": "red",
+  "first": 1798519389313,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "הייטק ביטחוני ישראלי / הון סיכון אמריקאי / שוק ביטחוני אמריקאי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798519389313,
   "sentLive": false,
   "candidate": true
  }
