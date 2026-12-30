@@ -1,19 +1,19 @@
 {
  "globes.co.il": {
-  "ok": 740,
+  "ok": 742,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 604
+  "blocked": 607
  },
  "en.globes.co.il": {
-  "ok": 127,
+  "ok": 128,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 438
+  "blocked": 443
  },
  "news.google.com": {
   "ok": 0,
@@ -28,12 +28,12 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 155,
+  "ok": 156,
   "blocked": 2
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 306
+  "blocked": 308
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,26 +41,26 @@
  },
  "pc.co.il": {
   "ok": 100,
-  "blocked": 117
+  "blocked": 119
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 350
+  "blocked": 351
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 172,
+  "ok": 174,
   "blocked": 1
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 38
+  "blocked": 39
  },
  "ice.co.il": {
-  "ok": 38,
+  "ok": 39,
   "blocked": 16
  },
  "datacenterdynamics.com": {
@@ -72,7 +72,7 @@
   "blocked": 36
  },
  "calcalistech.com": {
-  "ok": 230,
+  "ok": 231,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -148,7 +148,7 @@
   "blocked": 2
  },
  "tradingview.com": {
-  "ok": 30,
+  "ok": 31,
   "blocked": 31
  },
  "govconwire.com": {
@@ -460,7 +460,7 @@
   "blocked": 1
  },
  "emess.co.il": {
-  "ok": 11,
+  "ok": 12,
   "blocked": 0
  },
  "thedailyupside.com": {
@@ -749,7 +749,7 @@
  },
  "businessinsurance.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "gfmag.com": {
   "ok": 1,
@@ -1426,5 +1426,9 @@
  "iteuropa.com": {
   "ok": 0,
   "blocked": 1
+ },
+ "storagenewsletter.com": {
+  "ok": 1,
+  "blocked": 0
  }
 }

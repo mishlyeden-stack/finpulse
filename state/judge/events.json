@@ -1,19 +1,5 @@
 [
  {
-  "key": "ת״א / ירידות + מדד בנקים -3% / אזהרות נגיד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797415012542,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "BT TalkTalk / אישור ממשלת בריטניה / שירותים חיוניים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797415012542,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ישראל / שערוריית חוב הביטחון / עומק המשבר / דצמבר 2026",
   "level": "yellow",
   "first": 1797417410789,
@@ -3384,6 +3370,48 @@
   "key": "ישראל / חובות משקי בית 956 מיליארד שקל / גידול 66 מיליארד / 2026",
   "level": "yellow",
   "first": 1798621551582,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק אש / העלאת ריבית עו״ש ל-2.7% / שבוע אחרי השקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798625013694,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "OECD / ישראל מובילה שימוש AI בעבודה / סקר 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798625013694,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Fortinet / 2027 נקודת מפנה לרגולציית סייבר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798625223258,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Alphabet / תזרים חופשי מול השקעות CAPEX ב-AI / דצמבר 2026",
+  "level": "learn",
+  "first": 1798625409694,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראכרט רכישת וואן זירו / אמנון שעשוע מפסיד 15 מיליון בלבד / דצמבר 2026",
+  "level": "learn",
+  "first": 1798625593164,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Blackstone Digital Infrastructure / רכישת תיק מרכזי נתונים 5 מיליארד דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798625593164,
   "sentLive": false,
   "candidate": true
  }
