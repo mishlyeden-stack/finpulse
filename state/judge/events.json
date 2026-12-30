@@ -1,12 +1,5 @@
 [
  {
-  "key": "דולר שקל / מעל 3.4 שקלים / שיא 15 חודשים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797410101172,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "יוטפו / פרצת נתונים מגיעה לישראל / סופר-פארם מזהירה לקוחות / דצמבר 2026",
   "level": "yellow",
   "first": 1797412009342,
@@ -3384,6 +3377,13 @@
   "key": "ישראל / קצב יישום הצפנה פוסט-קוונטית / Israel Defense / דצמבר 2026",
   "level": "yellow",
   "first": 1798617900643,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שקל / היחלשות מול דולר ואירו סוף 2026 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798619764825,
   "sentLive": false,
   "candidate": true
  }

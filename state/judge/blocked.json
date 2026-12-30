@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 600
+  "blocked": 602
  },
  "en.globes.co.il": {
   "ok": 127,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 435
+  "blocked": 436
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 734
+  "blocked": 735
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 305
+  "blocked": 306
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -57,10 +57,10 @@
  },
  "securityweek.com": {
   "ok": 148,
-  "blocked": 35
+  "blocked": 36
  },
  "ice.co.il": {
-  "ok": 37,
+  "ok": 38,
   "blocked": 16
  },
  "datacenterdynamics.com": {
