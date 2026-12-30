@@ -5,7 +5,7 @@
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 599
+  "blocked": 600
  },
  "en.globes.co.il": {
   "ok": 127,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 434
+  "blocked": 435
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 733
+  "blocked": 734
  },
  "13tv.co.il": {
   "ok": 0,
@@ -28,7 +28,7 @@
   "blocked": 0
  },
  "israeldefense.co.il": {
-  "ok": 154,
+  "ok": 155,
   "blocked": 2
  },
  "themarker.com": {
