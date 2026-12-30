@@ -1,89 +1,5 @@
 [
  {
-  "key": "Jupiter Systems / סגירה + תוכניות מיגרציה Userful Activu / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394749937,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אבן קיסר / חדלות פירעון ציפטר 11 / תביעות סיליקה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394749937,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "דולר שקל / מעל 3.38 + אזהרת נגיד מע\"מ 25% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מידרוג / תחזית 2027 / נדל\"ן בנקים ביטחוניות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "משכנתאות ישראל / זינוק מסלול פריים פי 3 / הנחה מצטמצמת / דצמבר 2026",
-  "level": "learn",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Doppel / 150 מיליון דולר Series D / שווי 1.25 מיליארד / הגנה על זהות AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "הייטק ישראלי / מייסדים עוזבים לחו\"ל / יותר מ-1 מתוך 4 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בורסת ת\"א / רכישת שליטה במס\"ב / 146 מיליון שקל / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בליאק / ועדה לרפורמות פיננסיות / כנסת / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טראמפ G20 / תקיפת הפד + ירידות בוול סטריט / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797395939993,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "KT קוריאה / המרת 3500 מרכזות טלפון לאתרי Edge AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797396203491,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Oracle / תמחור usage-based + השקעות capex גדלות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797396203491,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "צ'יין ריאקשן / הקפאת הליכים אחרי גיוס 120 מיליון דולר / דצמבר 2026",
   "level": "learn",
   "first": 1797396393557,
@@ -3440,6 +3356,62 @@
   "key": "זהב / התנהגות כמניה לא כנכס מקלט / סיכום 2026",
   "level": "yellow",
   "first": 1798604274004,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סיכום 2026 בינה מלאכותית / סוכנים ותודעה / אנשים ומחשבים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605462178,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "IAI תעשייה אווירית / יו״ר בועז לוי / הנפקה וכלי נשק אוטונומיים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605462178,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פנטגון / הסרת CXMT מהרשימה השחורה / זיכרונות DRAM / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605462178,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / שרת האוצר מכחישה העלאת מע״מ / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605635204,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המסים / מערכות דיווח קורסות לצד AI / סוף שנת מס / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605635204,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Entrust / רכישת PlainID ישראלית 250 מיליון דולר / סייבר זהויות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605635204,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שבבי אחסון / ירידת מחירים עד 8% ברבעון 1 2027 / TrendForce / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605635204,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / משכנתאות 2026 / ממוצע 1.1 מיליון שקל / חזרה לפריים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798605635205,
   "sentLive": false,
   "candidate": true
  }

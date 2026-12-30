@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 737,
+  "ok": 740,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 596
+  "blocked": 599
  },
  "en.globes.co.il": {
   "ok": 127,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 427
+  "blocked": 428
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 730
+  "blocked": 732
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,15 +33,15 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 299
+  "blocked": 303
  },
  "silicon.co.uk": {
   "ok": 1,
   "blocked": 0
  },
  "pc.co.il": {
-  "ok": 98,
-  "blocked": 115
+  "ok": 100,
+  "blocked": 117
  },
  "ft.com": {
   "ok": 0,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 169,
+  "ok": 171,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 36
  },
  "calcalistech.com": {
-  "ok": 229,
+  "ok": 230,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -849,7 +849,7 @@
  },
  "abfjournal.com": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "trend.az": {
   "ok": 0,
