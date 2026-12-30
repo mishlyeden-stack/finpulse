@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 436
+  "blocked": 437
  },
  "news.google.com": {
   "ok": 0,
@@ -45,7 +45,7 @@
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 349
+  "blocked": 350
  },
  "ecb.europa.eu": {
   "ok": 9,
@@ -121,7 +121,7 @@
  },
  "maariv.co.il": {
   "ok": 36,
-  "blocked": 2
+  "blocked": 3
  },
  "visionmonday.com": {
   "ok": 1,
@@ -1268,7 +1268,7 @@
   "blocked": 1
  },
  "israelnews.co.il": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "ieu-monitoring.com": {
