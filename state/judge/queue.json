@@ -1,5 +1,126 @@
 [
  {
+  "id": "dc88c1c71b5a82a7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Energy Recovery, Inc. (0001421517) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1421517/000142151726000096/0001421517-26-000096-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001421517-26-000096 <b>Size:</b> 3 MB <br>Item 1.01: Entry into a Material Definitive Agreement",
+  "date": "2026-12-30T21:01:49.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "acd3b3a59068f092",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Sizzle Acquisition Corp. II (0002030663) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2030663/000121390026134034/0001213900-26-134034-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001213900-26-134034 <b>Size:</b> 267 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 5.07: Submission of Matters to",
+  "date": "2026-12-30T21:01:16.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "f3e97f7f8bd731c2",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Oyster Enterprises II Acquisition Corp (0002042182) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026134033/0001213900-26-134033-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001213900-26-134033 <b>Size:</b> 258 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 5.07: Submission of Matters to",
+  "date": "2026-12-30T21:01:15.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "d36499016708cedb",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - NORTHPOINTE BANCSHARES INC (0001336706) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1336706/000133670626000102/0001336706-26-000102-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001336706-26-000102 <b>Size:</b> 173 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-30T21:01:09.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "88c60d466e5c81a4",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PALATIN TECHNOLOGIES INC (0000911216) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/911216/000149315226058843/0001493152-26-058843-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001493152-26-058843 <b>Size:</b> 202 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-30T21:00:35.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "33329a82070484ce",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Crescent Private Credit Income Corp (0001954360) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1954360/000119312526515216/0001193125-26-515216-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001193125-26-515216 <b>Size:</b> 1 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 9.01: ",
+  "date": "2026-12-30T21:00:20.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "5460a780defdcbcf",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - AGL Private Credit Income Fund (0002011498) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2011498/000119312526515215/0001193125-26-515215-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-30 <b>AccNo:</b> 0001193125-26-515215 <b>Size:</b> 201 KB <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 7.01: Regulation FD Disclosure <br>Item 8.01: Other Events",
+  "date": "2026-12-30T21:00:16.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "7a7c8e7b577205d8",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חמש ענקיות הטכנולוגיה צפויות להשקיע ב־2027 יותר מכל שאר חברות ה־S&P 500 יחד - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmUUFZZ1FTZkk4N3dOSGpYWjFqYnB2em9IMzBycUQyNThsYm43VVQ0VWxmemtWYWVKengyS0lqb2szRU5YcktJWGdaT1NwWEF6N0UzQ2dqdFFGaS1JVnJUVVFBaWR4Vkg5SmFTVUQ4Tmo?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBmUUFZZ1FTZkk4N3dOSGpYWjFqYnB2em9IMzBycUQyNThsYm43VVQ0VWxmemtWYWVKengyS0lqb2szRU5YcktJWGdaT1NwWEF6N0UzQ2dqdFFGaS1JVnJUVVFBaWR4Vkg5SmFTVUQ4Tmo?oc=5\" target=\"_blank\">חמש ענקיות הטכנולוגיה צפויות להשקיע ב־2027 יותר מכל שאר ",
+  "date": "2026-12-30T20:53:00.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "58cde5289766cbb6",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Need a CFO two days a week? This search firm has you covered - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVU1SV0F4cTMyQm5nNTR5X1hvVnFFQ2xWc0FGUC1nTVJZMXlXV0J2dFZuZm9kY0dzYlU1QWdnOXVGeElacEc4b19qNm5NVG9PS0tveTdMUkxaTndGT1dIOGRsclNxUHhRM0E1N0QycEVPMXNfNU5iZTFPSlhEbklEZVFrX1pCOWJnWkRqcXljVk01bTNkclBNOWZR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVU1SV0F4cTMyQm5nNTR5X1hvVnFFQ2xWc0FGUC1nTVJZMXlXV0J2dFZuZm9kY0dzYlU1QWdnOXVGeElacEc4b19qNm5NVG9PS0tveTdMUkxaTndGT1dIOGRsclNxUHhRM0E1N0QycEVPMXNfNU5iZTFPSlhEbklEZVFrX1pCOWJnWkRqcXljVk01bTNkclBNOWZR?oc=5\" target=\"_blank\"",
+  "date": "2026-12-30T20:42:00.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "a61d2400850a1e5e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "העלאת הריבית בינואר כמעט מתומחרת במלואה, אבל הסוחרים חלוקים לגבי המשך 2027 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnlRdWlrWXkzQ1V6MEF2ejQ4OVRrT2lIQ2VXcjAwbXJ0YkNxaUx0UjFHSVlLeW5NYk9XbWhrWHBzSlUtVUx5M0tSejZGeWppQjJ0QmxnUDZ4VjNzbURZOGFOeXBVYUJVUlo5MWwySnc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnlRdWlrWXkzQ1V6MEF2ejQ4OVRrT2lIQ2VXcjAwbXJ0YkNxaUx0UjFHSVlLeW5NYk9XbWhrWHBzSlUtVUx5M0tSejZGeWppQjJ0QmxnUDZ4VjNzbURZOGFOeXBVYUJVUlo5MWwySnc?oc=5\" target=\"_blank\">העלאת הריבית בינואר כמעט מתומחרת במלואה, אבל הסוחרים חלו",
+  "date": "2026-12-30T20:32:00.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "3dc07606c915ea90",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Harvard Ave Acquisition Further Postpones Annual Meeting to January 7 - The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZlgxZ3FCWWtzdmh5dWtDWmtvdm52cF9IVkpRdWxWTFlrT2dBMDF3TTViSDdaeTd2UzFLS3ZYZ09oaWV6QUhpMGEtNUlUekF4ZE9rZ3BBV0xRcENUVFVMQjVMN05fV3NnMlEyTmtfbVJGcTRnN0VOM25mbVAxbVNxczBJVWpBeHZDZU5uaDEtRTY5V3U4eC1aenBBVlFCWTlyelhycDQ0MkViMVRzdVVIZEd6enEzYTRIMGVnQ0JRX2tSZ3N1cHQ2ZFo1Ymw2TzBfYkZvelA2cG5CaGQydWVnWFd1Nms?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZlgxZ3FCWWtzdmh5dWtDWmtvdm52cF9IVkpRdWxWTFlrT2dBMDF3TTViSDdaeTd2UzFLS3ZYZ09oaWV6QUhpMGEtNUlUekF4ZE9rZ3BBV0xRcENUVFVMQjVMN05fV3NnMlEyTmtfbVJGcTRnN0VOM25mbVAxbVNxczBJVWpBeHZDZU5uaDEtRTY5V3U4eC1aenBBVlFCWTlyelhycDQ0MkViMV",
+  "date": "2026-12-30T20:27:14.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
   "id": "9dfccbd7b875131e",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -88,6 +209,17 @@
   "fromCloud": "2026-12-30T2003.json"
  },
  {
+  "id": "ced3eedc53e16805",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Intel Stock (NASDAQ:INTC) Slips amid Possible Plans for a New Acquisition - TipRanks",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTm5CTTVIbG1FUXo1QTE1V1RsWGZ4WS0ya0hINjN0dzFVV18tWm93dTZ5TmxoUDQtRHpoMDEwTVdwWnF5eUdnZ1lnRmt4MTNGU0VMZkhGSGRONW83QVZJUVFKZ2R4cTlLaTZqeThHVE9yRWNYZVdybWRGb3pxRWdfWVZUZXhBaDZGaFdzNmh4eW1nVUN0dlV3a2tRSC1DTi1wVGc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPTm5CTTVIbG1FUXo1QTE1V1RsWGZ4WS0ya0hINjN0dzFVV18tWm93dTZ5TmxoUDQtRHpoMDEwTVdwWnF5eUdnZ1lnRmt4MTNGU0VMZkhGSGRONW83QVZJUVFKZ2R4cTlLaTZqeThHVE9yRWNYZVdybWRGb3pxRWdfWVZUZXhBaDZGaFdzNmh4eW1nVUN0dlV3a2tRSC1DTi1wVGc?oc=5\" targ",
+  "date": "2026-12-30T19:44:30.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
   "id": "f0bdb0fd303222c8",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -110,6 +242,17 @@
   "fromCloud": "2026-12-30T2003.json"
  },
  {
+  "id": "60dcacf14ee68f3b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בג\"ץ - כל הכתבות והמידע הקשורים לבג\"ץ - עמוד 9 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nWjJtREpXQ0lvZWZMbDB4NVlLQXJKRmhfS0tud3dBOUdHaHkwUkxxaXNUU2tzc2t2Nk5SRTd4RHEybWN2NFI2NkZpTkh5aDI3dWN5QVBTN241MXZiaEtZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nWjJtREpXQ0lvZWZMbDB4NVlLQXJKRmhfS0tud3dBOUdHaHkwUkxxaXNUU2tzc2t2Nk5SRTd4RHEybWN2NFI2NkZpTkh5aDI3dWN5QVBTN241MXZiaEtZ?oc=5\" target=\"_blank\">בג\"ץ - כל הכתבות והמידע הקשורים לבג\"ץ - עמוד 9</a>&nbsp;&nbsp;<font color=\"#6f6",
+  "date": "2026-12-30T19:36:44.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
   "id": "98db0a558b702924",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -119,6 +262,17 @@
   "date": "2026-12-30T19:36:38.000Z",
   "fetched": "2026-12-30T20:33:15.640Z",
   "fromCloud": "2026-12-30T2033.json"
+ },
+ {
+  "id": "6736d73b37a47cc1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "גינדי - כל הכתבות והמידע הקשורים לגינדי - עמוד 12 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jOFNsbWxoSTR4aFdycXRhSTJoY2x1RjVoT0dPNTdyZC1OcnRPZm1GcEprNlQ0bGs2dnVoYWVZZ2FPaDhtNkRpTHVKVFZneDJaRjVVNFFrZm9jakRCT1c5MQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jOFNsbWxoSTR4aFdycXRhSTJoY2x1RjVoT0dPNTdyZC1OcnRPZm1GcEprNlQ0bGs2dnVoYWVZZ2FPaDhtNkRpTHVKVFZneDJaRjVVNFFrZm9jakRCT1c5MQ?oc=5\" target=\"_blank\">גינדי - כל הכתבות והמידע הקשורים לגינדי - עמוד 12</a>&nbsp;&nbsp;<font color=",
+  "date": "2026-12-30T19:35:00.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
  },
  {
   "id": "bbc8e3d57db68258",
@@ -185,6 +339,39 @@
   "date": "2026-12-30T19:15:20.000Z",
   "fetched": "2026-12-30T19:33:17.074Z",
   "fromCloud": "2026-12-30T1933.json"
+ },
+ {
+  "id": "98e5e3919ac06716",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "חדשות 2 - כל הכתבות והמידע הקשורים לחדשות 2 - עמוד 60 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VYzNSX05JNkI5OTZERy1Ca0h1dTYzRnFRMTh2M0FpX3ZrMEowTXFkTmRiVkpHa0tfNFlaV3B0VVJpbXlST3N3RkhIN3ZrdERzd01BbDhCSnQ1TU1lTE5FQg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VYzNSX05JNkI5OTZERy1Ca0h1dTYzRnFRMTh2M0FpX3ZrMEowTXFkTmRiVkpHa0tfNFlaV3B0VVJpbXlST3N3RkhIN3ZrdERzd01BbDhCSnQ1TU1lTE5FQg?oc=5\" target=\"_blank\">חדשות 2 - כל הכתבות והמידע הקשורים לחדשות 2 - עמוד 60</a>&nbsp;&nbsp;<font co",
+  "date": "2026-12-30T19:11:47.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "668c175295752e1f",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "קונטור טכנולוגיות - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXotQlRIWnlnRXF5LUtOalJTYk54Q0swY0dUM05VM2RZenlsQmFydE1Gb0xfLW94VnRsdDE1aXFJMjRBUl9URFdxSVVYRUFRZXhuZGpNakQyb3JndkZBQkRsS1BPT1F4UVIzcXFmWkRSWEJzcUdQNGkzR2dXbVlrd3k3X2xOa0IzTXQ3MnhCZnZpYkladXBWQVVpSUprN3RudUpmYkhDTTVXVFRsb0gwbjV0clZPU1JfOHV6SDAyekVmZ0RFM1RKWkRn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNOXotQlRIWnlnRXF5LUtOalJTYk54Q0swY0dUM05VM2RZenlsQmFydE1Gb0xfLW94VnRsdDE1aXFJMjRBUl9URFdxSVVYRUFRZXhuZGpNakQyb3JndkZBQkRsS1BPT1F4UVIzcXFmWkRSWEJzcUdQNGkzR2dXbVlrd3k3X2xOa0IzTXQ3MnhCZnZpYkladXBWQVVpSUprN3RudUpmYkhDTTVXVF",
+  "date": "2026-12-30T19:10:33.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
+ },
+ {
+  "id": "9fb4392a0fa3dfe1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אנרגיה ותשתיות כתבות נוספות - עמוד 452 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pbW1PWXM3akFGOWpjMWNURnZEYlIwajctamJZR2V0bUZ2eHhLTWQyZWpaWFZwWVA4S1RXRlJ2eERnSUw2cXhxVGhXRHgxNGVZaEk4X2QyU20yTWQ5Mnowbw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pbW1PWXM3akFGOWpjMWNURnZEYlIwajctamJZR2V0bUZ2eHhLTWQyZWpaWFZwWVA4S1RXRlJ2eERnSUw2cXhxVGhXRHgxNGVZaEk4X2QyU20yTWQ5Mnowbw?oc=5\" target=\"_blank\">אנרגיה ותשתיות כתבות נוספות - עמוד 452</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ב",
+  "date": "2026-12-30T19:07:37.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
  },
  {
   "id": "c619f0d57afc3184",
@@ -350,6 +537,17 @@
   "date": "2026-12-30T18:42:51.000Z",
   "fetched": "2026-12-30T20:03:18.180Z",
   "fromCloud": "2026-12-30T2003.json"
+ },
+ {
+  "id": "47e27fd898039838",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "צו הרחבה - כל הכתבות והמידע הקשורים לצו הרחבה - עמוד 5 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMkRrc29FU2xPSjh1dEJtMzRkdUlORWREcFc3ZFJMZ29KZFY2aVdKV21JR29SUFlXUkt4OG5BcF9pOHV0ZWhULURiNW80R2otWEtZUzU0ZEh2U1V5YWpn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMkRrc29FU2xPSjh1dEJtMzRkdUlORWREcFc3ZFJMZ29KZFY2aVdKV21JR29SUFlXUkt4OG5BcF9pOHV0ZWhULURiNW80R2otWEtZUzU0ZEh2U1V5YWpn?oc=5\" target=\"_blank\">צו הרחבה - כל הכתבות והמידע הקשורים לצו הרחבה - עמוד 5</a>&nbsp;&nbsp;<font col",
+  "date": "2026-12-30T18:42:44.000Z",
+  "fetched": "2026-12-30T21:03:15.442Z",
+  "fromCloud": "2026-12-30T2103.json"
  },
  {
   "id": "a8ccd0df01b36cdc",
