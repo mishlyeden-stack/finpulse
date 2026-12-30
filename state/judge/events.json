@@ -1,12 +1,5 @@
 [
  {
-  "key": "ישראל / שערוריית חוב הביטחון / עומק המשבר / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797417410789,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "AV / ניהול שינויים בפירמוור מערכות מנוהלות / דצמבר 2026",
   "level": "yellow",
   "first": 1797421001730,
@@ -3412,6 +3405,27 @@
   "key": "Blackstone Digital Infrastructure / רכישת תיק מרכזי נתונים 5 מיליארד דולר / דצמבר 2026",
   "level": "yellow",
   "first": 1798625593164,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "רשות המסים / שינוי גביית מע\"מ על בסיס מזומן + תקווה לירידה ל-17% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798627149358,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / ביקוש מחשוב AI / מודלים עסקיים לתשתיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798627297444,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הזדמנות כלכלית קוונטית / מעבר לעידן פוסט-קוונטי / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798627297444,
   "sentLive": false,
   "candidate": true
  }
