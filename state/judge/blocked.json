@@ -13,7 +13,7 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 428
+  "blocked": 429
  },
  "news.google.com": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 303
+  "blocked": 304
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -52,7 +52,7 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 171,
+  "ok": 172,
   "blocked": 1
  },
  "securityweek.com": {
@@ -257,7 +257,7 @@
  },
  "moomoo.com": {
   "ok": 0,
-  "blocked": 5
+  "blocked": 6
  },
  "reuters.com": {
   "ok": 0,
