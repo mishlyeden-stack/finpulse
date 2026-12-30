@@ -1,19 +1,5 @@
 [
  {
-  "key": "AV / ניהול שינויים בפירמוור מערכות מנוהלות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797421001730,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רכישה כמשטח תקיפה / אבטחת M&A / דצמבר 2026",
-  "level": "learn",
-  "first": 1797421001731,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Cyera ישראלית / גיוס מיליארד דולר נוסף / שווי 20 מיליארד / דצמבר 2026",
   "level": "yellow",
   "first": 1797428316425,
@@ -3426,6 +3412,27 @@
   "key": "ישראל / הזדמנות כלכלית קוונטית / מעבר לעידן פוסט-קוונטי / דצמבר 2026",
   "level": "yellow",
   "first": 1798627297444,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרטל מחשוב ישראל / מאסר מנכ״לים / תיאום מחירים תע״א / דצמבר 2026",
+  "level": "learn",
+  "first": 1798630703098,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Google / פריצה לסביבת הבדיקה של Gemini / העתקת קוד מודל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798630703099,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מחיר דלק ינואר 2027 / עולה ל-7.77 שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798630703099,
   "sentLive": false,
   "candidate": true
  }
