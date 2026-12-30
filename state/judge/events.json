@@ -1,54 +1,5 @@
 [
  {
-  "key": "Cyera ישראלית / גיוס מיליארד דולר נוסף / שווי 20 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316425,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "סלברייט / רכישת Vetric ישראלית / 60 מיליון דולר / OSINT וידאו / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Oracle / עדכון אבטחה דצמבר 2026 / 797 פגיעויות / חולשה קריטית 24 שנה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מנהלי השקעות / תחזית ת״א 2027 / נובמבר חלש + ציפיות חיוביות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "SDVoE Alliance / תוכנית מוצרים מוסמכים / Kramer ועוד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AV + AI / אודיו עכשיו קריטי בחדרי ישיבות / תובנות מנהיגי מחשבה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אוצר ישראל / פערים בדיווחי הטבות מימון קבלנים / עסקאות 20-80 / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797428316426,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "נדל״ן ישראל / ירידת מחירי דירות חדשות 9% / מלאי שיא / דצמבר 2026",
   "level": "yellow",
   "first": 1797480489215,
@@ -3468,6 +3419,27 @@
   "key": "גרמניה / ייצוא נשק שיא / ישראל במקום 6 / דצמבר 2026",
   "level": "yellow",
   "first": 1798637856017,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AI סייבר / חשבון אבטחה 2026 / סיכום שנה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798641498714,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Kramer / AVoIP במעבדה וטרינרית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798641498714,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רפורמת מענק עבודה לתשלום רבעוני / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798641498714,
   "sentLive": false,
   "candidate": true
  }
