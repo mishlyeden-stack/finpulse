@@ -1,47 +1,5 @@
 [
  {
-  "key": "בנק ישראל / אזהרה על חוב לתוצר 93% + תקציב ביטחון 185 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797345615164,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "טלפוניקה / ערעור על חסימת רכישת Netomnia 2.4 מיליארד אירו / UK / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797345615165,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / אג״ח זבל נדל״ן / תשואה דו-ספרתית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394101427,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "UnitedHealth / תחזית 2027 מעורבת + קיצוץ עלויות / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394286834,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / מחירי יצרנים ליבה 4.9% / מכסי טראמפ ו-AI / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394509181,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "נדל״ן ישראל / ספיגת ההפסדים מתחילה / חשבון ענף / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797394509181,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "Jupiter Systems / סגירה + תוכניות מיגרציה Userful Activu / דצמבר 2026",
   "level": "yellow",
   "first": 1797394749937,
@@ -3370,6 +3328,118 @@
   "key": "Israel Defense / סקירת טכנולוגיות שדה הקרב 2026 / דצמבר 2026",
   "level": "yellow",
   "first": 1798554965996,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "IFRS 18 / תקן חדש דוחות כספיים / ינואר 2027",
+  "level": "red",
+  "first": 1798603614627,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "וול סטריט / צלב המוות S&P ודאו / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798603614627,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הייטק ישראלי / מפוטרים עולים על מתפטרים / 2026",
+  "level": "yellow",
+  "first": 1798603614628,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "AstraZeneca / רכישת Rhythm 12 מיליארד דולר / תמלוגים LG Chem ירדו ל-1% / דצמבר 2026",
+  "level": "learn",
+  "first": 1798603723477,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נדל״ן ישראל / מלאי שיא 84,580 דירות / הנחות 20% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798603723477,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ZoomInfo / סגירת מרכז ישראל + תשלום 11 מיליון דולר לצאת ממשרד / דצמבר 2026",
+  "level": "learn",
+  "first": 1798603876175,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "בנק ישראל / ניסויים הצפנה פוסט-קוונטית לחברות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798603876175,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשייה אווירית / ארנונה נתב״ג / העברה לרשויות מקומיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798603876175,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "דנגוט / חובות 32.5 מיליון שקל / עיכוב הליכים / BOS מציעה רכישה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798604050262,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / איחוד רשות גז ורשות חשמל / חוק הסדרים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798604050262,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ועדת הכספים / קיצוץ רוחבי + תוספת 2.6 מיליארד לביטחון / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798604274003,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פרטנר / סיכום 2026 / גלישת 5G זינקה 90% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798604274003,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Intuit / CFO מוכר 97% ממניותיו / שנת השפל / דצמבר 2026",
+  "level": "learn",
+  "first": 1798604274003,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראכרט / רכישת וואן זירו 750 מיליון שקל / פרטים נוספים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798604274003,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / הימור על מניות סיניות 2027 / למרות אכזבת 2026",
+  "level": "yellow",
+  "first": 1798604274003,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "זהב / התנהגות כמניה לא כנכס מקלט / סיכום 2026",
+  "level": "yellow",
+  "first": 1798604274004,
   "sentLive": false,
   "candidate": true
  }
