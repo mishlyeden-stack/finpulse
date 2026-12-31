@@ -1,68 +1,5 @@
 [
  {
-  "key": "אנבידיה / השהיית מכירות מעבדים לסין / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482632610,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "גוגל / הגבלת סוכני AI חיצוניים מגישה לנתוני משתמשים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482632610,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל / ביטול קיצוץ 300 מיליון שקל מתקציבי שיקום עוטף וצפון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482632610,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארקיע / בעלים חדש / תחרות עם אל על / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482632610,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "תקן חשבונאי נדל״ן מניב / שינוי דיווחים / ינואר 2027",
-  "level": "yellow",
-  "first": 1797482849911,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "AI בשיחות רווחים / עלויות עוקפות חיסכון / דצמבר 2026",
-  "level": "learn",
-  "first": 1797482849911,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מע״מ 25% / רשות המסים מגיבה + שרת אוצר מכחישה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482849911,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "רשות המסים / אכיפת קריפטו / מאות מכתבי דרישה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482849911,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ניו זילנד / ממשלה מזהירה ממתקפות סייבר / אגירת מזון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482849911,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "וול סטריט / רצף שלילי היסטורי 4 חודשים / דצמבר 2026",
   "level": "yellow",
   "first": 1797485888578,
@@ -3405,6 +3342,13 @@
   "key": "כלל ביטוח / רכישת 20% בValue Base / 145 מיליון שקל / דצמבר 2026",
   "level": "yellow",
   "first": 1798692067564,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "וול סטריט / חוזים אדומים אחרי פרוטוקול פד / 31 דצמבר 2026",
+  "level": "yellow",
+  "first": 1798695357284,
   "sentLive": false,
   "candidate": true
  }
