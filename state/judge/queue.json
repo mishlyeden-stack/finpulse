@@ -1,1 +1,200 @@
-[]
+[
+ {
+  "id": "d3b684888db88531",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+  "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+  "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+  "date": "2026-12-31T10:30:44.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "30e1eecf4f182544",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "פרדוקס הכוח האיראני: חלשה יותר, אבל תוקפנית ומסוכנת פי כמה",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569794#utm_source=RSS",
+  "summary": "כותרות העיתונים בעולם: מדוע המלחמה הפכה את איראן למסוכנת יותר, מה הקשר בין הפלת סדאם לחיסול חמינאי - והעיירה האיטלקית שמסמלת את אתגר התדמית של ישראל &bull; גלובס מגיש מדי יום סקירה קצרה של ידיעות מעניינות מהתקשורת העולמית על ישראל",
+  "date": "2026-12-31T10:28:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "ef316e0264752c9b",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "מאות דירות ומרכז הפיתוח של רפאל: שני מגדלי ענק יוקמו בלב תל אביב",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569793#utm_source=RSS",
+  "summary": "רוטשטיין הנדסה ואשטרום קבלנות חתמו על חוזה בהיקף של כ־752 מיליון שקל להקמת השלב הראשון של פרויקט קוסמופוליטן במתחם חסן עראפה בתל אביב &#8226; באחד המגדלים ייבנו 334 דירות, ובשני רכשה רפאל שש קומות וחצי למרכז הפיתוח שלה",
+  "date": "2026-12-31T10:26:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "da7e1908eb4af174",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מסתמן: ד\"ר חיים זיכרמן ימונה ליו\"ר מטה התכנון הלאומי - נדל\"ן - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTRLSjhDYWVrS1lfcE5TM3pfQkNVZm9HMWpZY3dPLXRacmNvbWZtR1RqN1RTdThTNmVqVkxPVjREcWJJcnl5NUtJNGlFZHhkUUNiZHlXQ1ppc0c4eUg2VFJhWWpSNHhMamt0WVItS2JyWXN6Nm9rbEhkaEg1clptdXZpWnhuSmlBVmh2SDdBNE9BaGJpMzRJbzdFampvNnRlcjlGMTZRQTZvQQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTRLSjhDYWVrS1lfcE5TM3pfQkNVZm9HMWpZY3dPLXRacmNvbWZtR1RqN1RTdThTNmVqVkxPVjREcWJJcnl5NUtJNGlFZHhkUUNiZHlXQ1ppc0c4eUg2VFJhWWpSNHhMamt0WVItS2JyWXN6Nm9rbEhkaEg1clptdXZpWnhuSmlBVmh2SDdBNE9BaGJpMzRJbzdFampvNnRlcjlGMTZRQTZvQQ",
+  "date": "2026-12-31T10:24:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "6a052733ce9ef2fd",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "חמש בדיקות כלכליות לינואר, מדמי הניהול בפנסיה ועד החזר המס - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nSkoxemhwSFlKY1l2MkV1dS00WU85WEJWdzJQU3JrY3MybkZ5STkwUmdBcEdYVkFQYmk0RHdFcUlNbXlrY0JvcjFxYzY3cXpJVE1BLVJIYUQxUWxFZzVkdUd5dUpqZ2c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nSkoxemhwSFlKY1l2MkV1dS00WU85WEJWdzJQU3JrY3MybkZ5STkwUmdBcEdYVkFQYmk0RHdFcUlNbXlrY0JvcjFxYzY3cXpJVE1BLVJIYUQxUWxFZzVkdUd5dUpqZ2c?oc=5\" target=\"_blank\">חמש בדיקות כלכליות לינואר, מדמי הניהול בפנסיה ועד החזר המס</a>&nbsp;",
+  "date": "2026-12-31T10:24:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "f9fb48fdd8b4f5c0",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "המחוז שהוביל את העליות בשוק הנדל\"ן בשנת 2026",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569792#utm_source=RSS",
+  "summary": "בזמן שמחירי הדירות ירדו ברוב הארץ בשנה החולפת, מחוז חיפה דווקא רשם עלייה &#8226; מה עומד מאחורי המגמה החריגה?",
+  "date": "2026-12-31T10:16:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "f9f0904405c74177",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "דירות תמורת מוצרי חשמל: הפתרון היצירתי למשבר הנדל\"ן של ברימאג ואבגד - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjYUlIWjBGbXNlMGlSTG45UF9rOTBCV1BnQ2VJOVZVU2xSTmdyOXNvR0hWTHFkZGxqRktIc0lINUptMEJHSjR4WGZVdjZLaFdpcXF0TFhwNmREVW43eDF5NHdQMTVISGFr?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjYUlIWjBGbXNlMGlSTG45UF9rOTBCV1BnQ2VJOVZVU2xSTmdyOXNvR0hWTHFkZGxqRktIc0lINUptMEJHSjR4WGZVdjZLaFdpcXF0TFhwNmREVW43eDF5NHdQMTVISGFr?oc=5\" target=\"_blank\">דירות תמורת מוצרי חשמל: הפתרון היצירתי למשבר הנדל\"ן של ברימאג ואבגד",
+  "date": "2026-12-31T10:14:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "e539d5c89f970747",
+  "source": "SecurityWeek",
+  "group": "industry",
+  "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+  "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+  "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+  "date": "2026-12-31T10:11:07.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "028d5096c0ff5797",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Alachua Conservation Trust protects 780 acres around Orange Lake - Gainesville Sun",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnhDbnlXOWNVVnVaR29QQjdJSDg4U0ZGU0RIakNENk4wb29BTDJTYVp4T0tNM0N1VENLX1laRlE0aEctR1dUeTZEOHlfT3p3Ul9WSEhJY3RyMVd2eXdSWFlScW1rSXNDYU9CdVpUaUhMVGJaZ3ZndTQzX28zdnBXXzl3V21IX0FLcUU2ZENqT3dua19iT3BiUERNX01Fck84RE1uVFZpcEVoemtGcTk4NEZOV3phQXFPN0R1Y2Z3ZjE0NXA0aW1uTUlrMHNNb1Q5TFE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnhDbnlXOWNVVnVaR29QQjdJSDg4U0ZGU0RIakNENk4wb29BTDJTYVp4T0tNM0N1VENLX1laRlE0aEctR1dUeTZEOHlfT3p3Ul9WSEhJY3RyMVd2eXdSWFlScW1rSXNDYU9CdVpUaUhMVGJaZ3ZndTQzX28zdnBXXzl3V21IX0FLcUU2ZENqT3dua19iT3BiUERNX01Fck84RE1uVFZpcEVoem",
+  "date": "2026-12-31T10:08:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "5546e3fa514492b7",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "\"עמד בהרבה מאוד אתגרים\" - 103FM",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWU5LMnh3emlmZElPdUNDU05mYjRSOWRXTE1fOUNZZEllWUtrczdyb1JvSi1mUkZkYl9qS0V6R0pCVzlsT0gyUlpsQTVobklpbWdIQUFseXNLWGJHUmJLRnowREZEcDZIWEI2SjQ1Zm15MVNVWTVuLWY3aEZRaHVFaw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQWU5LMnh3emlmZElPdUNDU05mYjRSOWRXTE1fOUNZZEllWUtrczdyb1JvSi1mUkZkYl9qS0V6R0pCVzlsT0gyUlpsQTVobklpbWdIQUFseXNLWGJHUmJLRnowREZEcDZIWEI2SjQ1Zm15MVNVWTVuLWY3aEZRaHVFaw?oc=5\" target=\"_blank\">\"עמד בהרבה מאוד אתגרים\"</a>&nbsp;",
+  "date": "2026-12-31T10:04:58.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "6a5d76d3c813599b",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "מה קורה לביטוח הסיעודי של קופת החולים כשעוברים לקופה אחרת? - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05bjRsOWF3VW1UMy1saENlTmtub21nR3ZoamhsQl9jSEFvU3FIWkt1VHotMUp4NUFMd1lELUphNjU2a3JIa2tJN2VJYUVVWjBFNnVIVDFCRVFRYVpVbVVCVDgzbDhvUHZ2aFpJ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE05bjRsOWF3VW1UMy1saENlTmtub21nR3ZoamhsQl9jSEFvU3FIWkt1VHotMUp4NUFMd1lELUphNjU2a3JIa2tJN2VJYUVVWjBFNnVIVDFCRVFRYVpVbVVCVDgzbDhvUHZ2aFpJ?oc=5\" target=\"_blank\">מה קורה לביטוח הסיעודי של קופת החולים כשעוברים לקופה אחרת?</a>&",
+  "date": "2026-12-31T10:03:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "4ade445018cfff47",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Flipkart Group CFO Sriram Venkataraman to stay on, months after exit announcement - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWTFBUk81U3FzS0F5aTFWaERPTDFCNkJJRkROTkJYUWtXYlh2MnYzcFFiT0xqdktrSmNWRDlXazNGaG9WZnBueXloM0llRnA2WlE0QUZxVzA3WkhaTm9pb1NVekpQYzZMbGQtZ3VRdmJkOC01RXV3aDZ2eGRqWEhvSW1XMnZNT3B2XzFQRGNSTXZyTWNyUVB2XzVHMEpXd2tYRDlVaGRLZF9DRlJsUElKRVRLSTlTaFozQV9rSjNJMkZ6OF85ODBXaTVkeS1OT09ONWcw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWTFBUk81U3FzS0F5aTFWaERPTDFCNkJJRkROTkJYUWtXYlh2MnYzcFFiT0xqdktrSmNWRDlXazNGaG9WZnBueXloM0llRnA2WlE0QUZxVzA3WkhaTm9pb1NVekpQYzZMbGQtZ3VRdmJkOC01RXV3aDZ2eGRqWEhvSW1XMnZNT3B2XzFQRGNSTXZyTWNyUVB2XzVHMEpXd2tYRDlVaGRLZF9DRl",
+  "date": "2026-12-31T10:01:06.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "76f9a371c814b5dd",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מערכת שלמה של הגנה - פרק הבית המוגן - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkQ2RzM1akxTNTZEWXV6OXozdmdBYTRTWVZtWFp3S2p5cG01cVMwNk8ta3VQb2hSVGpWNjF4dmplZWM3WENHeFhCSjRxUTN6THRFdE9oSDZVYzExcm05U2dmUm1xXzR6WC1lTl8zQmJDTndWZmxWaWk5WFVNdGxTYlExRFpaUUVXN3h1VmdPY0VlcHVCY1JTdU9aaXBWb2lOLW96eDZoTFIxbExf?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkQ2RzM1akxTNTZEWXV6OXozdmdBYTRTWVZtWFp3S2p5cG01cVMwNk8ta3VQb2hSVGpWNjF4dmplZWM3WENHeFhCSjRxUTN6THRFdE9oSDZVYzExcm05U2dmUm1xXzR6WC1lTl8zQmJDTndWZmxWaWk5WFVNdGxTYlExRFpaUUVXN3h1VmdPY0VlcHVCY1JTdU9aaXBWb2lOLW96eDZoTFIxbE",
+  "date": "2026-12-31T08:27:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "fffb4ce3b57b3f98",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "ניצן סדן - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbG94S0xHRVpheGZMTlBkU3JoUlJDdXo1bVJwVy1LWGhXZ3RTd2JqTWo4eTFRNHFhRlltR1Z0dFdKc1RqZl9ZYUZwU1JhOXJwdEctWVpVb2Zva3pGblVqOGNubnZyejBnQVR6TS1pWkRhM1dEeV9tWHJlbkFLVFZhWUlDQ19mUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQbG94S0xHRVpheGZMTlBkU3JoUlJDdXo1bVJwVy1LWGhXZ3RTd2JqTWo4eTFRNHFhRlltR1Z0dFdKc1RqZl9ZYUZwU1JhOXJwdEctWVpVb2Zva3pGblVqOGNubnZyejBnQVR6TS1pWkRhM1dEeV9tWHJlbkFLVFZhWUlDQ19mUQ?oc=5\" target=\"_blank\">ניצן סדן</a>&nbsp;&nbsp;<",
+  "date": "2026-12-31T07:52:12.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "7280215ab04d2c19",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "המעבר של המכונות לאינטליגנטציה קולקטיבית הוא הקפיצה הבאמת גדולה של השנ - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GRDMzYkN4Z2xFeHZ1YXVFam81MjNRNjRId29fRFF0bzA4eUFscTVDSjI3TnpmeHUtckNqY01ja01KUGZzQ2VrX2k0Y3NaLVR4S25oYzNUTnlBejdKMHJnQm1nRk0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GRDMzYkN4Z2xFeHZ1YXVFam81MjNRNjRId29fRFF0bzA4eUFscTVDSjI3TnpmeHUtckNqY01ja01KUGZzQ2VrX2k0Y3NaLVR4S25oYzNUTnlBejdKMHJnQm1nRk0?oc=5\" target=\"_blank\">המעבר של המכונות לאינטליגנטציה קולקטיבית הוא הקפיצה הבאמת גדולה של השנ</",
+  "date": "2026-12-31T07:00:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "362ada1bff5d54ef",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "דירת 3 חדרים בקריית ראשון בראשון לציון עולה כ-1.75 מיליון שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NT2VsZHBqMVUxb3RxdUNGNXBPZGlJYUVSbW50LXFWTTQyaExmUUtadDI2eHBJSW9WM29fTk0yTmRUajJJZS0ydVJhTTBuTHBZbTlsUUZDVHR5eFdmaXVIUFdlS19sUGYzVndsYXdB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5NT2VsZHBqMVUxb3RxdUNGNXBPZGlJYUVSbW50LXFWTTQyaExmUUtadDI2eHBJSW9WM29fTk0yTmRUajJJZS0ydVJhTTBuTHBZbTlsUUZDVHR5eFdmaXVIUFdlS19sUGYzVndsYXdB?oc=5\" target=\"_blank\">דירת 3 חדרים בקריית ראשון בראשון לציון עולה כ-1.75 מיליון ש",
+  "date": "2026-12-31T05:11:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "28f70210d24844d8",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow of KONCAR Distribution and Special Transformers Inc. – ZSE:HRKODTRB0006 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUlKN3o4dW1Dcjg0cWRCLUpidTdfZk9MbF9vWVM1WWpDa0YxUGZDUmo5ckU3bjhIY3gtSTRIMWNxTEpFYUxkdzlaLVIwSHlJWlV6SHBJNDdlSUtUZmJDd1V5N3AxMEhKLU1Md0pKdExTZ3REaEJYSmNtQWpqYjhya0s1LThtRm1pQVV2VFJHOFlwYUE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUlKN3o4dW1Dcjg0cWRCLUpidTdfZk9MbF9vWVM1WWpDa0YxUGZDUmo5ckU3bjhIY3gtSTRIMWNxTEpFYUxkdzlaLVIwSHlJWlV6SHBJNDdlSUtUZmJDd1V5N3AxMEhKLU1Md0pKdExTZ3REaEJYSmNtQWpqYjhya0s1LThtRm1pQVV2VFJHOFlwYUE?oc=5\" target=\"_blank\">Free cas",
+  "date": "2026-12-31T04:16:36.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ },
+ {
+  "id": "46537876d169aa31",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "7.86 שקל או 807 שקל: אותו שימוש ב-AI, והחשבון תלוי במודל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjcjE4QVo0LXlaem5nNzJrM1VCSGNKcVBRUy16Z2dreFVUN2FUM0F0MUNuOGthUXlNMTdoSTB1bXhUUUtWaWtjdmMtU2dvLU4xV3ljZjNPUGZXM1RCQUpEMC1R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjcjE4QVo0LXlaem5nNzJrM1VCSGNKcVBRUy16Z2dreFVUN2FUM0F0MUNuOGthUXlNMTdoSTB1bXhUUUtWaWtjdmMtU2dvLU4xV3ljZjNPUGZXM1RCQUpEMC1R?oc=5\" target=\"_blank\">7.86 שקל או 807 שקל: אותו שימוש ב-AI, והחשבון תלוי במודל</a>&nbsp;&nbsp;<fo",
+  "date": "2026-12-30T22:38:00.000Z",
+  "fetched": "2026-12-31T10:33:15.170Z",
+  "fromCloud": "2026-12-31T1033.json"
+ }
+]
