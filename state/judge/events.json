@@ -1,33 +1,5 @@
 [
  {
-  "key": "ECB / העלאת ריבית ל-2.75% / דצמבר 2026",
-  "level": "red",
-  "first": 1797516546095,
-  "sentLive": true,
-  "candidate": false
- },
- {
-  "key": "אלביט גרמניה / חוזה 5 מיליארד דולר / חתימה רשמית / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797516546095,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Catena / CFO ראשון / בנק לסוכני AI / דצמבר 2026",
-  "level": "learn",
-  "first": 1797516546095,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ICL / חוזה אשלג סין / סיכון שילוח ים סוף / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797516546096,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ביזפורטל / עלות גיוס אג״ח בבורסה מול הלוואה בנקאית / דצמבר 2026",
   "level": "learn",
   "first": 1797518581031,
@@ -3510,6 +3482,34 @@
   "key": "ספיר / בקשת מיזוג עם קרפור ישראל / רשות התחרות / דצמבר 2026",
   "level": "yellow",
   "first": 1798724239487,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חיל האוויר האמריקאי / מכרז הצפנה עמידת-קוונטום לחומרה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798727835254,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תחנת כוח אשכול / הזרמת הון 300 מיליון שקל / עמידת אמות מידה פיננסיות / דצמבר 2026",
+  "level": "learn",
+  "first": 1798727835254,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ServiceNow / שנת AI 2026 / רכישות מרובות + ארגון מחדש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798727835254,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "צבא ארה״ב / מכרז הגנה אווירית נגד רחפנים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798727835254,
   "sentLive": false,
   "candidate": true
  }
