@@ -3238,7 +3238,7 @@
   "level": "red",
   "first": 1798690436225,
   "sentLive": true,
-  "candidate": false
+  "candidate": true
  },
  {
   "key": "קרנות נאמנות ישראל / העלאת דמי ניהול ינואר 2027 / דצמבר 2026",
@@ -3307,6 +3307,83 @@
   "key": "Satair / רכישת Unical Aviation ו-ecube / שרשרת אספקה אווירונאוטיקה / דצמבר 2026",
   "level": "yellow",
   "first": 1798704434588,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שקל / דולר מעל 3.33 / 31 דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706205899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Entrust / רכישת PlainID ישראלית 250 מיליון דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706205899,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שאול אלוביץ' / קריסת אימפריה ממונפת / בזק ואנלייט / דצמבר 2026",
+  "level": "learn",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "הונג קונג / שבבים קוונטיים / זיהוי האזנה על סיבים מסחריים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ParaZero / הזמנות DefendAir 350 אלף דולר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / סין / עקיפת סנקציות איראן / נפט ביואן / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / מס שכירות 10% / משכירים מכניסים סעיפי הגנה לחוזים / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "נדל״ן ישראל / קבלנים פספסו תחזית / מחירים ירדו 10% / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798706611030,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ContextLogic / הנפקת זכויות 650 מיליון דולר למימון רכישה / דצמבר 2026",
+  "level": "learn",
+  "first": 1798707017374,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Wix / מנכ״לים משותפים מקבלים 19 מיליון דולר בתמריצי מניות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798707017374,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "שווקים גלובליים / סיכום שנת 2026 / בורסות אסיה ודרום קוריאה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798707017374,
   "sentLive": false,
   "candidate": true
  }
