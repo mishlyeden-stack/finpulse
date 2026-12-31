@@ -1,19 +1,5 @@
 [
  {
-  "key": "ריבית עולמית / חזרה להעלאות ריבית בעולם / האם ישראל תוכל להוריד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797503725358,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Deel / פיטורים כשירות / layoffs as a service / דצמבר 2026",
-  "level": "learn",
-  "first": 1797503725358,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "רפאל גרמניה / חוזה 1.4 מיליארד אירו מוקשים נגד טנקים + Trophy / דצמבר 2026",
   "level": "yellow",
   "first": 1797507356949,
@@ -3447,6 +3433,27 @@
   "key": "סייבר עולמי / מתקפות AI על בנקים וממשלות / דצמבר 2026",
   "level": "yellow",
   "first": 1798711937780,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אוצר ישראל / רפורמת שוק סוכני ביטוח / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798715136239,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Zoho / גניבת נתוני לקוחות / הנדסה חברתית / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798715136239,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "סייבר / Starlink Hack 100K / Linux Backdoor / Pentagon Cyber Strategy / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798715136239,
   "sentLive": false,
   "candidate": true
  }
