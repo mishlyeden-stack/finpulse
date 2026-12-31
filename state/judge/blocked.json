@@ -1,23 +1,23 @@
 {
  "globes.co.il": {
-  "ok": 760,
+  "ok": 762,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 638
+  "blocked": 651
  },
  "en.globes.co.il": {
-  "ok": 129,
+  "ok": 131,
   "blocked": 0
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 488
+  "blocked": 495
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 751
+  "blocked": 755
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 320
+  "blocked": 326
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,7 +41,7 @@
  },
  "pc.co.il": {
   "ok": 103,
-  "blocked": 127
+  "blocked": 129
  },
  "ft.com": {
   "ok": 0,
@@ -52,12 +52,12 @@
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 178,
+  "ok": 179,
   "blocked": 1
  },
  "securityweek.com": {
-  "ok": 148,
-  "blocked": 40
+  "ok": 149,
+  "blocked": 41
  },
  "ice.co.il": {
   "ok": 41,
@@ -72,7 +72,7 @@
   "blocked": 37
  },
  "calcalistech.com": {
-  "ok": 235,
+  "ok": 236,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -176,7 +176,7 @@
   "blocked": 10
  },
  "cnbc.com": {
-  "ok": 33,
+  "ok": 34,
   "blocked": 3
  },
  "inquirer.com": {
@@ -213,7 +213,7 @@
  },
  "economist.com": {
   "ok": 0,
-  "blocked": 24
+  "blocked": 27
  },
  "einpresswire.com": {
   "ok": 1,
@@ -1437,7 +1437,7 @@
  },
  "tashtiot.co.il": {
   "ok": 0,
-  "blocked": 1
+  "blocked": 2
  },
  "theinformation.com": {
   "ok": 0,

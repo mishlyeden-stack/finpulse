@@ -3386,5 +3386,47 @@
   "first": 1798707017374,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "ישראל / שינויים פיננסיים ינואר 2027 / קרנות פנסיה מס IFRS / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798708050915,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CISA / 7 פגיעויות מנוצלות פעיל / תיקון דחוף / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798708050915,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מסעדות ארה״ב / שיא פשיטות רגל 790 / 2026",
+  "level": "learn",
+  "first": 1798708050915,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ריווחית / המשך השבתה + היעדר פיקוח + AI תקיפות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798708294555,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אינטל / סוכני AI דורשים פי שניים CPU מ-GPU / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798708477795,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / רק 13% ממשקי הבית יכולים לרכוש דירה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798708762136,
+  "sentLive": false,
+  "candidate": true
  }
 ]
