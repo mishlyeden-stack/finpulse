@@ -1,12 +1,5 @@
 [
  {
-  "key": "Lux Capital / פתיחת משרד ישראל + שיחות עם יוסי כהן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797492943771,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אלביט ורפאל / עסקאות ענק גרמניה 7 מיליארד + מיליארדים נוספים / דצמבר 2026",
   "level": "yellow",
   "first": 1797500139916,
@@ -3300,6 +3293,20 @@
   "key": "וול סטריט / חוזים אדומים אחרי פרוטוקול פד / 31 דצמבר 2026",
   "level": "yellow",
   "first": 1798695357284,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פאלו אלטו / עלייה 184% ב-2026 / אסטרטגיית רכישות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798704434588,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Satair / רכישת Unical Aviation ו-ecube / שרשרת אספקה אווירונאוטיקה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798704434588,
   "sentLive": false,
   "candidate": true
  }
