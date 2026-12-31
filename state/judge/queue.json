@@ -1,5 +1,104 @@
 [
  {
+  "id": "f0b6240a0e89278f",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "US to set 15% tariff on refined copper imports",
+  "link": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+  "summary": "<p data-block-key=\"v2jz6\">New year, new costs</p>",
+  "date": "2026-12-31T22:30:31.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "ec44e0ca6f79625c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - PATRIOT NATIONAL BANCORP INC (0001098146) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1098146/000143774926040994/0001437749-26-040994-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001437749-26-040994 <b>Size:</b> 505 KB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T22:25:47.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "7fc67857d6f88597",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - MANGOCEUTICALS, INC. (0001938046) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/0001493152-26-059133-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059133 <b>Size:</b> 275 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 5.07: Submission of Matters to",
+  "date": "2026-12-31T22:25:16.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "d80eec4c646298e6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Sports Entertainment Gaming Global Corp (0001673481) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/0001493152-26-059134-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059134 <b>Size:</b> 234 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 3.03: Material Modifications to Rights of Security Holders <br>Item 5.03: Am",
+  "date": "2026-12-31T22:25:16.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "98b5ec985e2b2066",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ExchangeRight Income Fund (0001771514) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526516461/0001193125-26-516461-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001193125-26-516461 <b>Size:</b> 341 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T22:25:15.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "2cb00cf33622b06b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Zoned Properties, Inc. (0001279620) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134660 <b>Size:</b> 633 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 3.03: Materi",
+  "date": "2026-12-31T22:23:29.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "f9cf34b6f9a03644",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - AMERICAS CARMART INC (0000799850) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326008328/0001171843-26-008328-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001171843-26-008328 <b>Size:</b> 59 MB <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T22:18:27.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "c10478f00dbf8dab",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GRAN TIERRA ENERGY INC. (0001273441) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526516450/0001193125-26-516450-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001193125-26-516450 <b>Size:</b> 162 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-31T22:11:32.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
+  "id": "890a330370d154b8",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ARBOR REALTY TRUST INC (0001253986) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1253986/000125398626000072/0001253986-26-000072-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001253986-26-000072 <b>Size:</b> 1 MB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 7.01: Regulation FD Disclosure <br>Item 9.01: Financial Statements and Exhibit",
+  "date": "2026-12-31T22:07:38.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
+ },
+ {
   "id": "7d612499137a5360",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -53,6 +152,17 @@
   "date": "2026-12-31T22:00:23.000Z",
   "fetched": "2026-12-31T22:03:12.656Z",
   "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "38a07f34e48d4831",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "\"לא קניתי מוצר מעלי אקספרס ושמתי את הפרצוף שלי\": העסק החדש של רותם סלע",
+  "link": "https://www.ynet.co.il/economy/article/yokra15006747",
+  "summary": "אחת הפרזנטוריות המרוויחות בישראל החליטה לעבור לצד השני ולהשקיע מכספה במותג משלה - Better. יחד עם שותפה יונתן גל היא מספרת על הכניסה לשוק הצפוף של תוספי התזונה, הפגישות העסקיות בסלון ביתה, המחירים הגבוהים והשאיפה להקים אימפריית וולנס כמו גווינת' פאלטרו",
+  "date": "2026-12-31T22:00:00.000Z",
+  "fetched": "2026-12-31T22:33:28.424Z",
+  "fromCloud": "2026-12-31T2233.json"
  },
  {
   "id": "83f641c011a6426b",
