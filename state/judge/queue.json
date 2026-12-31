@@ -1,5 +1,104 @@
 [
  {
+  "id": "6fba1d9976d9c952",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Richmond Mutual Bancorporation, Inc. (0001767837) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001628280-26-081545 <b>Size:</b> 148 KB <br>Item 2.06: Material Impairments <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-31T17:00:28.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "8cba4231dae8bafa",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Form S-4/A KIKA Technology INC. Filed by: Wintergreen Acquisition Corp. - StreetInsider",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0gwMlhxOG5BMTMxLTZ3cFl0dEpYTWJsclA1UW1MU1pPYnFQUGNTYTBGTFhrZjdUTkQtamtQWU9nTkRPUHJUY2hsRGxNajhuMFZhXzJDQWw3NXhIMjY5aEpOajdNUmp1MGRTYWx3cER4UnRFT29na0FvUkZHdXdocGtQcEhsMGprRGNhekZSMWNtRjhaaUhUbFViQmIyRU9jRXdoUjdpT0tLMWt5cVpsY2M1TzUzMmxXOVNxczlIV0FiTUl3UUNn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0gwMlhxOG5BMTMxLTZ3cFl0dEpYTWJsclA1UW1MU1pPYnFQUGNTYTBGTFhrZjdUTkQtamtQWU9nTkRPUHJUY2hsRGxNajhuMFZhXzJDQWw3NXhIMjY5aEpOajdNUmp1MGRTYWx3cER4UnRFT29na0FvUkZHdXdocGtQcEhsMGprRGNhekZSMWNtRjhaaUhUbFViQmIyRU9jRXdoUjdpT0tLMW",
+  "date": "2026-12-31T16:56:19.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "abbf2df3dd9c8e11",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Kingston Collection, Dartmouth Mall owners in acquisition talks, report says - The Business Journals",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2F4cWcyVEV3XzRUVjVYM190ZzVpeEtHZ09lTjZXOTVvMkRxNzZHWFJVSmk2b0FyYjZqbW1GaV9GZzFaUmY5ejhIaGdSbG9HRWJVLWFsSHBJWllLT1F2MVFkS0dhUG52bXhxRWNQZ2phZmFsZUcyWlNlVXFOWDFVLWo3elB0R0tTQl8tUks1NnlWMGdZQ1gzZlNUdWZVX3pOcEE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2F4cWcyVEV3XzRUVjVYM190ZzVpeEtHZ09lTjZXOTVvMkRxNzZHWFJVSmk2b0FyYjZqbW1GaV9GZzFaUmY5ejhIaGdSbG9HRWJVLWFsSHBJWllLT1F2MVFkS0dhUG52bXhxRWNQZ2phZmFsZUcyWlNlVXFOWDFVLWo3elB0R0tTQl8tUks1NnlWMGdZQ1gzZlNUdWZVX3pOcEE?oc=5\" targ",
+  "date": "2026-12-31T16:55:00.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "9eab8c7af4531788",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Compass Diversified: The Recovery Is Priced In, But Refinancing Risk Isn't (NYSE:CODI) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkpxdG5uT0czXzF6S1ItTklLeHBzNGxaNzZ0RHh3ZjFIWHRMdUl0RFkxZkdveGJSdGZEczlIWkx4RTVVZGNzSjMzOVd3R0V5QlA4VmZXNzMyYXQ4X0hlemI3SElWQkdRSl9yT25YRkkyRkV1ZmdsM21GbWk1SXFpemJ1VDEzcTVCLVY5M1ZhTlVncEF1NmpvTm5PUkRGbldTcEVLYnNETTZBUUh2VkFNXzFR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkpxdG5uT0czXzF6S1ItTklLeHBzNGxaNzZ0RHh3ZjFIWHRMdUl0RFkxZkdveGJSdGZEczlIWkx4RTVVZGNzSjMzOVd3R0V5QlA4VmZXNzMyYXQ4X0hlemI3SElWQkdRSl9yT25YRkkyRkV1ZmdsM21GbWk1SXFpemJ1VDEzcTVCLVY5M1ZhTlVncEF1NmpvTm5PUkRGbldTcEVLYnNETTZBUU",
+  "date": "2026-12-31T16:46:44.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "e0bdaf7df880dcaa",
+  "source": "DCD – Data Center Dynamics",
+  "group": "industry",
+  "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+  "link": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+  "summary": "<p data-block-key=\"hlvz6\">Starlink for the Moon</p>",
+  "date": "2026-12-31T16:46:33.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "06a62358822b3741",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - HNO International, Inc. (0001342916) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1342916/000134291626000077/0001342916-26-000077-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001342916-26-000077 <b>Size:</b> 3 MB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T16:41:53.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "f9aab0e18baa14e3",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Advasa Holdings, Inc. (0002084227) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/0001493152-26-058982-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-058982 <b>Size:</b> 228 KB <br>Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T16:35:59.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "65dab6924a8e177d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Star Bulk Carriers (SBLK) CFO Christos Begleris Sells 30000 - GuruFocus",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejBPcWNYMDcyWVA0eXlHdHF6ZzVUcTkwakJPWEZBc0RyVTQ3eE0tTmRqamExTDgwWG9RRDRlS3ZLRU9JRWFEOGR0aWs1TjZRbWVwc2FNRHBmS2xSS3o4S2tuSWMyQ2czNTU3U0RRWEszdXhJaWNBM3F2ZXVRNEFYTmlXMTR1Q21JQzhSRm1XS0Z5V2VlbFgzN25hYWg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOejBPcWNYMDcyWVA0eXlHdHF6ZzVUcTkwakJPWEZBc0RyVTQ3eE0tTmRqamExTDgwWG9RRDRlS3ZLRU9JRWFEOGR0aWs1TjZRbWVwc2FNRHBmS2xSS3o4S2tuSWMyQ2czNTU3U0RRWEszdXhJaWNBM3F2ZXVRNEFYTmlXMTR1Q21JQzhSRm1XS0Z5V2VlbFgzN25hYWg?oc=5\" target=\"_bla",
+  "date": "2026-12-31T16:34:02.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "6e176f81efb49ecd",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "ברקע הדיווחים על איראן: שינוי חד בתמחור החוזים בפולימרקט",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569935#utm_source=RSS",
+  "summary": "בצל הדיווחים על אפשרות לחידוש הלחימה, הסיכוי שמייחסים הסוחרים בפולימרקט לתקיפה אמריקאית באיראן עד 8 בינואר זינק בתוך יממה מכ־23% לכ־67% &#8226; גם הסיכוי לעימות ישיר בין ישראל לאיראן עלה ל־35% &#8226; למרות הזינוק, הסוחרים עדיין מייחסים סיכוי גבוה יותר לכך שהפסקת האש תישמר עד סוף",
+  "date": "2026-12-31T16:33:00.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
   "id": "758a69fe791bdf0c",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -9,6 +108,17 @@
   "date": "2026-12-31T16:30:00.000Z",
   "fetched": "2026-12-31T16:33:26.356Z",
   "fromCloud": "2026-12-31T1633.json"
+ },
+ {
+  "id": "b9cca44d49a040b7",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "לאחר שנחשדו במידע פנים: IBI תשלם קנס 2 מיליון שקל, היו\"ר יפרוש לשנה - שוק ההון - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFJzeUJZcjB5UVdCMThING5xZUtYRHZ0UVJrRTlmd1dqenNER3loYVhtakoya3FJelVDekhkQ1ZDbTdrSXVDQWFXbDdDMTRHRm4wNGZSd3o4QWZKZ0RHQ21iZWZRRUxsWVhQVEtpS0ZhMWZFdTZlblBvNUktekhrbVU1ZXJNaHRCaHlZUHNrQndqb28?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFJzeUJZcjB5UVdCMThING5xZUtYRHZ0UVJrRTlmd1dqenNER3loYVhtakoya3FJelVDekhkQ1ZDbTdrSXVDQWFXbDdDMTRHRm4wNGZSd3o4QWZKZ0RHQ21iZWZRRUxsWVhQVEtpS0ZhMWZFdTZlblBvNUktekhrbVU1ZXJNaHRCaHlZUHNrQndqb28?oc=5\" target=\"_blank\">לאחר שנח",
+  "date": "2026-12-31T16:28:00.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
  },
  {
   "id": "c92c623f17723419",
@@ -176,6 +286,17 @@
   "fromCloud": "2026-12-31T1603.json"
  },
  {
+  "id": "48cbd295816208ad",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "אריה ברין - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTBRVjZEUzdYd3VFQlRsU19DUFo2NjVvd1JuRlhxa0ROcUVIakxMQVFxSWd0QXY1ZG5VTE11NHhzY2NuLWwxWFJjMENkXy1jdF9hLXVMdmpPaldpT3dOb3BvR2pqeDFobHE4Szk0UXZrODE1WVZGX0ZqcnpGVG9MT1N3bUJ5azdlNlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTBRVjZEUzdYd3VFQlRsU19DUFo2NjVvd1JuRlhxa0ROcUVIakxMQVFxSWd0QXY1ZG5VTE11NHhzY2NuLWwxWFJjMENkXy1jdF9hLXVMdmpPaldpT3dOb3BvR2pqeDFobHE4Szk0UXZrODE1WVZGX0ZqcnpGVG9MT1N3bUJ5azdlNlE?oc=5\" target=\"_blank\">אריה ברין</a>&nbsp;&",
+  "date": "2026-12-31T15:48:58.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
   "id": "c1402b6a288b1a3f",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -306,6 +427,17 @@
   "date": "2026-12-31T15:24:21.000Z",
   "fetched": "2026-12-31T16:33:26.356Z",
   "fromCloud": "2026-12-31T1633.json"
+ },
+ {
+  "id": "386e6d88e78b6fc9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Star Bulk Carriers (SBLK) CFO Begleris sold 30,000 shares for $902K at $30.07 under a 10b5-1 plan - Quantisnow",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNampXaHNrWUNvR0dGNkJNLWZxeWYyYkRidUdMVG1wNkl0Tk1nSTlRcmozdm1OZmkxeVpaa1Y1aFN1dUpPNjBmODBYQk4xQ2NoanlvSzVzcHMzVWRwRncxWHJUZE4zRTdFVzVWYVlDWWs1MmdvMHJnMXNSaEowWTVMT0lHM0ladk9rRDZONkRXUkJKRmx1eFRqNEoxWmh4Q0xzcXJYUg?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNampXaHNrWUNvR0dGNkJNLWZxeWYyYkRidUdMVG1wNkl0Tk1nSTlRcmozdm1OZmkxeVpaa1Y1aFN1dUpPNjBmODBYQk4xQ2NoanlvSzVzcHMzVWRwRncxWHJUZE4zRTdFVzVWYVlDWWs1MmdvMHJnMXNSaEowWTVMT0lHM0ladk9rRDZONkRXUkJKRmx1eFRqNEoxWmh4Q0xzcXJYUg?oc=5\" t",
+  "date": "2026-12-31T15:24:21.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
  },
  {
   "id": "7038a57264460fa7",
@@ -814,6 +946,17 @@
   "fromCloud": "2026-12-31T1533.json"
  },
  {
+  "id": "7d0ffd492f84049b",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "DB Finance No.12 Special Purpose Acquisition Co Ltd (477760.KS) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uYzluZVR2cGtQVUVjWHVzWGlPb0NfblFycllTTTBuanFIbGFyakMzaFVEVUROTjYteTJxckg3ODNrYTAwSHI2Wm5KSkszc3RxRzFFVTZ3Z3ZybW1RRk9kbGwxX045WVRJ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uYzluZVR2cGtQVUVjWHVzWGlPb0NfblFycllTTTBuanFIbGFyakMzaFVEVUROTjYteTJxckg3ODNrYTAwSHI2Wm5KSkszc3RxRzFFVTZ3Z3ZybW1RRk9kbGwxX045WVRJ?oc=5\" target=\"_blank\">DB Finance No.12 Special Purpose Acquisition Co Ltd (477760.KS) Sea",
+  "date": "2026-12-31T11:10:22.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
+ },
+ {
   "id": "71bf691d2f986a0d",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -845,6 +988,17 @@
   "date": "2026-12-31T09:54:06.000Z",
   "fetched": "2026-12-31T15:03:15.924Z",
   "fromCloud": "2026-12-31T1503.json"
+ },
+ {
+  "id": "5f3d19015e2a9451",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ביטוח המשנה לאסונות טבע הוזל בכ-15% בחידושי ינואר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NTlUtNnJoLWExRVhNYjh5aWZJVlI5cUgyOEJSaVhGbU5JcGNKbi1ZZW1mYjNyenlNcEpyOUlSYXBRaHZMdFhzcC1VYnVRTnBvdnp6OHZOSnhCNVY4czRtenlYRGdyaTI0TWhZ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5NTlUtNnJoLWExRVhNYjh5aWZJVlI5cUgyOEJSaVhGbU5JcGNKbi1ZZW1mYjNyenlNcEpyOUlSYXBRaHZMdFhzcC1VYnVRTnBvdnp6OHZOSnhCNVY4czRtenlYRGdyaTI0TWhZ?oc=5\" target=\"_blank\">ביטוח המשנה לאסונות טבע הוזל בכ-15% בחידושי ינואר</a>&nbsp;&nbs",
+  "date": "2026-12-31T09:38:00.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
  },
  {
   "id": "aef6dc5226c72270",
@@ -944,6 +1098,17 @@
   "date": "2026-12-31T05:13:00.000Z",
   "fetched": "2026-12-31T15:03:15.924Z",
   "fromCloud": "2026-12-31T1503.json"
+ },
+ {
+  "id": "ba5c17b517468c2a",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of LITIGATION CAPITAL MGMT LTD – OTC:LGCMF - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzNkTktzS3h2NlNKM3JMNkpxb3BrOThwUFE5ZHdLaGRtODlmUkJ2clNRTmRSM2o2X094Y0pFZTBtcGpfMGF2X1Q5LUpJVmprMURidGdzMGR5VGh2d040Wm45Yng1XzhBOHpoV1J3SlFab2ZOWW5xdVY0STM2NHFTYUQtMkVDZ2ZrOFp2em1uWWQ4N2tpY1hFS0tjTFdFUUVKWFV2YXNHRQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzNkTktzS3h2NlNKM3JMNkpxb3BrOThwUFE5ZHdLaGRtODlmUkJ2clNRTmRSM2o2X094Y0pFZTBtcGpfMGF2X1Q5LUpJVmprMURidGdzMGR5VGh2d040Wm45Yng1XzhBOHpoV1J3SlFab2ZOWW5xdVY0STM2NHFTYUQtMkVDZ2ZrOFp2em1uWWQ4N2tpY1hFS0tjTFdFUUVKWFV2YXNHRQ?oc=",
+  "date": "2026-12-31T05:11:46.000Z",
+  "fetched": "2026-12-31T17:03:14.546Z",
+  "fromCloud": "2026-12-31T1703.json"
  },
  {
   "id": "b5b50cfdbbca92b5",
