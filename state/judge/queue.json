@@ -1,5 +1,27 @@
 [
  {
+  "id": "39a7a8bfca8ae3d6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Palisades Venture Inc. (0002010982) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009839/0001683168-26-009839-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001683168-26-009839 <b>Size:</b> 204 KB <br>Item 4.01: Changes in Registrant's Certifying Accountant <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T19:04:26.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
+ },
+ {
+  "id": "4fc5ae6316ac3eca",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Proofpoint completes $6.3B acquisition of Miami-based Varonis, creating global cybersecurity powerhouse - Refresh Miami",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWIwS1lBblV0cHNPNlh2bWUyRkd0cGpzbEpSVURXTklqZ0JjOXJlRTk4eENMWVNISjlTRTlLYkhQX090OEFfa0g1NWNTMFhPY3FUVTIxell4M2QtV0ZPR1o1dVZYQlk5VVVOc0J6MmZLVW51NFdrUW1QQV9jSGtsQzhndGlLUExkU0RUTVhqTFFERU41eVQ5OGEzTmRKNGpfNldQVDU3dXhtQVFDeWRQb0N6N1hpWEtmVTdOMzgyaXMwWXI4RG1FcWszbnE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWIwS1lBblV0cHNPNlh2bWUyRkd0cGpzbEpSVURXTklqZ0JjOXJlRTk4eENMWVNISjlTRTlLYkhQX090OEFfa0g1NWNTMFhPY3FUVTIxell4M2QtV0ZPR1o1dVZYQlk5VVVOc0J6MmZLVW51NFdrUW1QQV9jSGtsQzhndGlLUExkU0RUTVhqTFFERU41eVQ5OGEzTmRKNGpfNldQVDU3dXhtQV",
+  "date": "2026-12-31T19:02:16.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
+ },
+ {
   "id": "94ca41372e64a12d",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -9,6 +31,17 @@
   "date": "2026-12-31T19:00:00.000Z",
   "fetched": "2026-12-31T19:03:14.037Z",
   "fromCloud": "2026-12-31T1903.json"
+ },
+ {
+  "id": "c5ea20c8fc2393cb",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Luminate Bank announces third Q4 acquisition, grows in Texas - National Mortgage News",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXRaVXVSSVBUZG1wOTNiTlphRm80UDBBaFBpM1N2YVA5ZlpoV2hnTjNydThlbHFpOV84cV9QaldFdTFDdTlzZG5qZFdxRVZnN0J1R0ZubUU1VEhNc19SSHZCc3R1aFRxWmppSDVhZmp3Qm9iTGpOM2Q1aW00dXE4SDlhd3ZDd3k5TERObUJJcDY2VkxablpwZkVidngwcGZ1eWlJ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXRaVXVSSVBUZG1wOTNiTlphRm80UDBBaFBpM1N2YVA5ZlpoV2hnTjNydThlbHFpOV84cV9QaldFdTFDdTlzZG5qZFdxRVZnN0J1R0ZubUU1VEhNc19SSHZCc3R1aFRxWmppSDVhZmp3Qm9iTGpOM2Q1aW00dXE4SDlhd3ZDd3k5TERObUJJcDY2VkxablpwZkVidngwcGZ1eWlJ?oc=5\" tar",
+  "date": "2026-12-31T18:59:18.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "e5d9f00704c9424b",
@@ -110,6 +143,17 @@
   "fromCloud": "2026-12-31T1833.json"
  },
  {
+  "id": "4850b6c361039b8f",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Hao Wen Holdings Ltd. TEMP – HKEX:8593 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblRNSjNra3M3LUxEakplbUJueFF0OGctY3NCeHc1Nm1zSVpNaVZGako5M2QwbTZYWHVYcGdqWm9jNy1oRHkyUThSTTllRzhvaHBSN244Y0cyblZSTTYtWEJCYU9BRGRzUlZLVmpwMExwNm9fN0MzSmxYRmFiUnZ3TUVzYjF3b1FNZVdfd0ZIdWI0XzlNbnljS3VfQlFLS0d3TWlVcExiZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQblRNSjNra3M3LUxEakplbUJueFF0OGctY3NCeHc1Nm1zSVpNaVZGako5M2QwbTZYWHVYcGdqWm9jNy1oRHkyUThSTTllRzhvaHBSN244Y0cyblZSTTYtWEJCYU9BRGRzUlZLVmpwMExwNm9fN0MzSmxYRmFiUnZ3TUVzYjF3b1FNZVdfd0ZIdWI0XzlNbnljS3VfQlFLS0d3TWlVcExiZw?oc=",
+  "date": "2026-12-31T18:13:42.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
+ },
+ {
   "id": "907400e3fac1faa8",
   "source": "ynet כלכלה",
   "group": "israel-press",
@@ -185,6 +229,17 @@
   "date": "2026-12-31T17:50:13.000Z",
   "fetched": "2026-12-31T18:03:16.831Z",
   "fromCloud": "2026-12-31T1803.json"
+ },
+ {
+  "id": "56e2ffaf3d48fa41",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "סיכום 2026 ברפואה בישראל | TheMarker Labels - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4M1hUQkhKN2o3b1VNVjFxVFh6SnpoZmFzTm84ZFlxOGx1MTkza3dpR1pjdW50V0pocklmUVVxRk5WWnNNV21CcUlIVFR0bENzZkpTNV80RFlQZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4M1hUQkhKN2o3b1VNVjFxVFh6SnpoZmFzTm84ZFlxOGx1MTkza3dpR1pjdW50V0pocklmUVVxRk5WWnNNV21CcUlIVFR0bENzZkpTNV80RFlQZw?oc=5\" target=\"_blank\">סיכום 2026 ברפואה בישראל | TheMarker Labels</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheM",
+  "date": "2026-12-31T17:48:28.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "796f7890dc9210e6",
@@ -284,6 +339,17 @@
   "date": "2026-12-31T17:31:27.000Z",
   "fetched": "2026-12-31T18:03:16.831Z",
   "fromCloud": "2026-12-31T1803.json"
+ },
+ {
+  "id": "c3bb47b8dbf2f63e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Meshflow Acquisition Corp. Balance Sheet – NASDAQ:MESH - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanBPMlM3NzVXOFdxVk5DREp6YWE4VWludHBZaGRXdEZCYjdMWHMxNjc1V0hCVE40ZDdpNHV0ODhKQ19VWVRrNXNkVnYxV0VMRE9GY3k4c3BxTGpYTWNMcFBfRU1abTE2R0JVdHRKR1VlTW9iTVIwSmpiMmhrWXU2RzlzaXR6eU00bllFRHN1VnlrWmZvYUxPVjNB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPanBPMlM3NzVXOFdxVk5DREp6YWE4VWludHBZaGRXdEZCYjdMWHMxNjc1V0hCVE40ZDdpNHV0ODhKQ19VWVRrNXNkVnYxV0VMRE9GY3k4c3BxTGpYTWNMcFBfRU1abTE2R0JVdHRKR1VlTW9iTVIwSmpiMmhrWXU2RzlzaXR6eU00bllFRHN1VnlrWmZvYUxPVjNB?oc=5\" target=\"_blank\"",
+  "date": "2026-12-31T17:28:38.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "dd67ab2c7e74dea9",
@@ -801,6 +867,17 @@
   "date": "2026-12-31T15:48:58.000Z",
   "fetched": "2026-12-31T17:03:14.546Z",
   "fromCloud": "2026-12-31T1703.json"
+ },
+ {
+  "id": "8ac9ab617c332bdf",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Atlantic Acquisition Corp I (ATLQU) balance sheet - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qUDQwWFdWdkd4VV94djAtZDNyTnBHdjFCRGpnbzZadzNlTkNiVnhJeVV0X01nRF93bVdxb3F3RU1mS3dKa1hTbmRVLUZwcnZuN2l4Tzg5OGF3SzhaeVdDcEhjX0VXdw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qUDQwWFdWdkd4VV94djAtZDNyTnBHdjFCRGpnbzZadzNlTkNiVnhJeVV0X01nRF93bVdxb3F3RU1mS3dKa1hTbmRVLUZwcnZuN2l4Tzg5OGF3SzhaeVdDcEhjX0VXdw?oc=5\" target=\"_blank\">Atlantic Acquisition Corp I (ATLQU) balance sheet</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-31T15:48:49.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "c1402b6a288b1a3f",
@@ -1529,6 +1606,17 @@
   "fromCloud": "2026-12-31T1503.json"
  },
  {
+  "id": "893829d9c679aac9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Gujarat Themis Biosyn Revises Acquisition Completion Timeline Of Sanofi Products Portfolio To End Feb 2027 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVV9KalE5Vkc4ZkJKb2NnTUFHZmQ4blFYV1pnNXpheXpnV190SXgya1Vfak5RTGVlTlAwREVSVFZLZGF3cFJ5MXpYZldvaDRDdElTU3lDaXZKaTZPZkZaejR3aVZscktjOGV5X1VPRE5wbHk5WTQ1a2dqUTFXcmNOZXJoT2h4ZzRUd3RnYUo3T1VBdTFLUjV4R0U3SWx5cTNTa1dNSEFHczBHemNYelo0ZmNBbWdYdW8zWFhlZWpsSUdfdFRFNUNuUTZuOV9VV1c2SU9fT0RUQVBHNTR0UGhHelpPaFZ6WWIzN1BqNzhVaDF1SVBnc29pVGVDSWlyTlp3WmR3Z1JVRQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOVV9KalE5Vkc4ZkJKb2NnTUFHZmQ4blFYV1pnNXpheXpnV190SXgya1Vfak5RTGVlTlAwREVSVFZLZGF3cFJ5MXpYZldvaDRDdElTU3lDaXZKaTZPZkZaejR3aVZscktjOGV5X1VPRE5wbHk5WTQ1a2dqUTFXcmNOZXJoT2h4ZzRUd3RnYUo3T1VBdTFLUjV4R0U3SWx5cTNTa1dNSEFHczBHem",
+  "date": "2026-12-31T13:08:20.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
+ },
+ {
   "id": "6913b3c24eeaee54",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1582,6 +1670,17 @@
   "date": "2026-12-31T12:30:09.000Z",
   "fetched": "2026-12-31T16:03:12.309Z",
   "fromCloud": "2026-12-31T1603.json"
+ },
+ {
+  "id": "352ef59ea3864a41",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of CHINA BOHAI BANK CO LIMITED – OTC:CHBBY - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmVOVHp5QzlZNFdmcHoydU9FQ0VZc0pzX3N6RWR0TkN0azFrN1FHblFzeURfRTd4RWJjNm5wNjFsTVZHdW1HNlBTNXdpa3VQd3VTTFpUanpCWnRhcEtiV3hsa2dWbnNzY0ttM0hBR2NLUzd0ejFKVldORjZtQjkwT0Z5VnI4a3Rxck0ta0Z5UmtoMGt2RlRTbUlEeWlkdmRfb3BENFgwMA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmVOVHp5QzlZNFdmcHoydU9FQ0VZc0pzX3N6RWR0TkN0azFrN1FHblFzeURfRTd4RWJjNm5wNjFsTVZHdW1HNlBTNXdpa3VQd3VTTFpUanpCWnRhcEtiV3hsa2dWbnNzY0ttM0hBR2NLUzd0ejFKVldORjZtQjkwT0Z5VnI4a3Rxck0ta0Z5UmtoMGt2RlRTbUlEeWlkdmRfb3BENFgwMA?oc=",
+  "date": "2026-12-31T12:28:23.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "d11e80b25e05e0df",
@@ -1747,6 +1846,17 @@
   "date": "2026-12-31T09:21:19.000Z",
   "fetched": "2026-12-31T17:33:17.924Z",
   "fromCloud": "2026-12-31T1733.json"
+ },
+ {
+  "id": "40eaee9f0e0f38f5",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of CEO Group JSC – HOSE:CEO - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONDhvSzB4d1paUmV4bGxNNklzcHNTYWo5VlFWUmNjWHhiemVtYV9ndjRCbDBQVTZ0Q1pleHJVRnJxZGkzSWtiWjdMZW5idVJqeVBTU1RRVTJtVklJM2ZFTjJNOHFfc1NEYmRQY1V4SWh2MjRlaG1KVzhCMGcwOTdBTmZxSHNQNUs1dXBrOVd3bFBjVDdTbUp0NnpvejhGTldaSzlHd19R?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxONDhvSzB4d1paUmV4bGxNNklzcHNTYWo5VlFWUmNjWHhiemVtYV9ndjRCbDBQVTZ0Q1pleHJVRnJxZGkzSWtiWjdMZW5idVJqeVBTU1RRVTJtVklJM2ZFTjJNOHFfc1NEYmRQY1V4SWh2MjRlaG1KVzhCMGcwOTdBTmZxSHNQNUs1dXBrOVd3bFBjVDdTbUp0NnpvejhGTldaSzlHd19R?oc=5\"",
+  "date": "2026-12-31T08:52:30.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "cf0e6a96208362c8",
@@ -2044,6 +2154,17 @@
   "date": "2026-12-31T04:01:00.000Z",
   "fetched": "2026-12-31T19:03:14.037Z",
   "fromCloud": "2026-12-31T1903.json"
+ },
+ {
+  "id": "4ecc92651b882803",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אמנון שעשוע חיכה שמונה שנים למכונית הראשונה, ומכר את מובילאיי ב-15.3 מיליארד דולר - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUkhrcnJRdWdjSW1mS2EyN3YtXzBMX0lTeTRiRWdGMzBSNnhPYUNUOXVLUXBBLWtQVHVxVzJLWVRCTnBrTFdmVG9ieVQxSXRYclNvUkNyS2ZQMXpiajA4elJzSFRiVEZqRHNiNGJvZkk1V1FX?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUkhrcnJRdWdjSW1mS2EyN3YtXzBMX0lTeTRiRWdGMzBSNnhPYUNUOXVLUXBBLWtQVHVxVzJLWVRCTnBrTFdmVG9ieVQxSXRYclNvUkNyS2ZQMXpiajA4elJzSFRiVEZqRHNiNGJvZkk1V1FX?oc=5\" target=\"_blank\">אמנון שעשוע חיכה שמונה שנים למכונית הראשונה, ומכר א",
+  "date": "2026-12-31T04:01:00.000Z",
+  "fetched": "2026-12-31T19:06:18.445Z",
+  "fromCloud": "2026-12-31T1906.json"
  },
  {
   "id": "42683478b293100a",
