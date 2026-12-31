@@ -1,6 +1,6 @@
 {
   "_note": "נתונים שאין להם API רשמי. מתעדכן ע\"י ה-Daily רק עם מקור מאומת. ערך לא מאומת לא נכתב. asOf = תאריך הנתון; maxAgeDays = אחרי כמה ימים הנתון נחשב ישן ומוסתר. (אבטלה מגיעה אוטומטית מסדרת בנק ישראל, זהה ל-Pulse; לא מעדכנים ידנית.)",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "numbers": [
     {
       "key": "cpi",
@@ -16,34 +16,34 @@
     {
       "key": "ta35",
       "label": "מדד ת״א 35",
-      "value": "4,233",
-      "change": "-0.05%",
-      "note": "נעילת 26 דצמבר 2026",
-      "source": "https://www.globes.co.il/news/article.aspx?did=1001568954",
+      "value": "4,215",
+      "change": "-0.23%",
+      "note": "נעילת 30 דצמבר 2026",
+      "source": "https://www.globes.co.il/news/article.aspx?did=1001569044",
       "by": "גלובס / TASE",
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-30",
       "maxAgeDays": 5
     },
     {
       "key": "il10y",
       "label": "אג״ח ממשלתי 10ש׳ ישראל",
-      "value": "4.11%",
-      "change": "+0.02",
-      "note": "26 דצמבר 2026",
+      "value": "4.15%",
+      "change": "+0.04",
+      "note": "31 דצמבר 2026",
       "source": "https://www.worldgovernmentbonds.com/country/israel/",
       "by": "World Government Bonds",
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-31",
       "maxAgeDays": 5
     },
     {
       "key": "us10y",
       "label": "אג״ח 10ש׳ ארה״ב",
-      "value": "5.03%",
-      "change": "+0.00",
-      "note": "26 דצמבר 2026",
+      "value": "5.09%",
+      "change": "+0.06",
+      "note": "30 דצמבר 2026",
       "source": "https://tradingeconomics.com/united-states/government-bond-yield",
       "by": "Trading Economics",
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-30",
       "maxAgeDays": 5
     },
     {
