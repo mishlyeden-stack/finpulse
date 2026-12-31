@@ -1,5 +1,115 @@
 [
  {
+  "id": "7d612499137a5360",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "OceanLight Acquisition amends finder agreement to include equity compensation in AIRE merger - Investing.com Australia",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQVRLYVB4QTBMeTYtVEVrRFBiZW85NWdBTzdPSGlOdkkwT2VTek1Qd1ZvdGliZEVpWHZSX055VWNfTkZsTzFFWVlhLTYtVGdTaG1fV0RBNU9vV0dkaEtkd213dW5UWVB3T0hLVWdrR3ZqcWtTbndCWUhIQjluUzEyaG1GOHN4ME8xSzE3b3BjcGw3RHdZSnRmeXVCNmZObzFvOTlLQ1RyTHp6VXREUVdhSHZCR19xR09iYUFVSWp3Qm9aMWJkQ1NQV19jZUlNcHBZZlh2S0haT25lM0dMNTJEYVB2Q2t5OWxK?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQVRLYVB4QTBMeTYtVEVrRFBiZW85NWdBTzdPSGlOdkkwT2VTek1Qd1ZvdGliZEVpWHZSX055VWNfTkZsTzFFWVlhLTYtVGdTaG1fV0RBNU9vV0dkaEtkd213dW5UWVB3T0hLVWdrR3ZqcWtTbndCWUhIQjluUzEyaG1GOHN4ME8xSzE3b3BjcGw3RHdZSnRmeXVCNmZObzFvOTlLQ1RyTHp6VX",
+  "date": "2026-12-31T22:02:28.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "c2ce53940e59b90c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - RMX INDUSTRIES, INC. (0001970743) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026134651/0001213900-26-134651-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134651 <b>Size:</b> 359 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 3.02",
+  "date": "2026-12-31T22:01:15.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "a10210d258e514d9",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Microbot Medical Inc. (0000883975) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/883975/000149315226059113/0001493152-26-059113-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059113 <b>Size:</b> 208 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T22:00:38.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "c686fa8643872ddc",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Jaws Mustang Acquisition Corp (0001831359) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926142006/0001104659-26-142006-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001104659-26-142006 <b>Size:</b> 246 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-31T22:00:35.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "6b4c38f98017eab0",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Tessera Defense & Homeland Security Inc. (0001739174) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026134649/0001213900-26-134649-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134649 <b>Size:</b> 332 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T22:00:23.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "83f641c011a6426b",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Clean Energy Technologies, Inc. (0001329606) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226059109/0001493152-26-059109-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059109 <b>Size:</b> 205 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+  "date": "2026-12-31T21:53:42.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "4ccf8e4dc6f2855d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Pool Corp completes Team Horner acquisition, eyes $200M sales - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXJzNDhVREhKbS1ZeFJ3YUxVNTFmSGJiZVBoS2ZLZDI5eVFXajF4YjEwTnBVRGxiM2RhYlZPYmVJdUNWbVkwNkRSOG5OUmUyUmNGUlpJVkJtOF9HS3pHQ0JVUnZtRVJPWEszTWFubjNZa0JvNHJrUjdXc1Q3dnc3ZEJlQXlGSjAwclFNS0R6ejg5cG55a3J4TkNKMDJEeW1jMHdob0dRRnkyVHQxT0M0M0dIWFM1TlU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXJzNDhVREhKbS1ZeFJ3YUxVNTFmSGJiZVBoS2ZLZDI5eVFXajF4YjEwTnBVRGxiM2RhYlZPYmVJdUNWbVkwNkRSOG5OUmUyUmNGUlpJVkJtOF9HS3pHQ0JVUnZtRVJPWEszTWFubjNZa0JvNHJrUjdXc1Q3dnc3ZEJlQXlGSjAwclFNS0R6ejg5cG55a3J4TkNKMDJEeW1jMHdob0dRRnkyVH",
+  "date": "2026-12-31T21:47:16.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "6d9bf1e50bfd74e0",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ACURA PHARMACEUTICALS, INC (0000786947) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/786947/000110465926142000/0001104659-26-142000-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001104659-26-142000 <b>Size:</b> 269 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation un",
+  "date": "2026-12-31T21:45:50.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "eabb662d94d0e0a0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "IPG Photonics completes Lumibird Medical acquisition - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0tWd3Zpa3dCYlExdGdidEpKc2RqQ1k4WDNkMEllbjRTNVQwbWhHZV84YkV3SzlLWllxbmNORHVTM1pUbm9aSVhfSy1mSnc5V255MWlEbTFDWXBjSldzckRwQmg4MFBPblpMYjA3QmRtX3dxWFdVY3dELWxnTDVnYVRYblFxczdiVm5tRG1sOUh6WkZqTzhNd25JU0E0SmFXRU5XTV9vRFBIY1kyYkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0tWd3Zpa3dCYlExdGdidEpKc2RqQ1k4WDNkMEllbjRTNVQwbWhHZV84YkV3SzlLWllxbmNORHVTM1pUbm9aSVhfSy1mSnc5V255MWlEbTFDWXBjSldzckRwQmg4MFBPblpMYjA3QmRtX3dxWFdVY3dELWxnTDVnYVRYblFxczdiVm5tRG1sOUh6WkZqTzhNd25JU0E0SmFXRU5XTV9vRFBIY1",
+  "date": "2026-12-31T21:39:24.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "da1382c1cf7d3a18",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "הממשלה צפויה לאשר ביום ראשון את מינוי אודי ניסן למנכ\"ל האוצר - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxdXg2SlNtX1BHLTlpSElxa2doVnY4ZUpHb1FLUTlvb2l6bFVaZHN6RVFhQWhwcEwzV3UzaUd1bC16YnB0VTdYamt6cG9STjRqc1Q3LUFhQm51TzVzeDFTR3Y0VFFEeGFV?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxdXg2SlNtX1BHLTlpSElxa2doVnY4ZUpHb1FLUTlvb2l6bFVaZHN6RVFhQWhwcEwzV3UzaUd1bC16YnB0VTdYamt6cG9STjRqc1Q3LUFhQm51TzVzeDFTR3Y0VFFEeGFV?oc=5\" target=\"_blank\">הממשלה צפויה לאשר ביום ראשון את מינוי אודי ניסן למנכ\"ל האוצר</a>&nb",
+  "date": "2026-12-31T21:38:00.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
   "id": "fec0022fc70e57da",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -9,6 +119,17 @@
   "date": "2026-12-31T21:32:20.000Z",
   "fetched": "2026-12-31T21:33:10.856Z",
   "fromCloud": "2026-12-31T2133.json"
+ },
+ {
+  "id": "49506c6b20a39670",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "H2APEX: CFO Bert Althaus to Leave the Company - Jorg Klowat to Take Over on an Interim Basis - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWNQTGZBc3NqT055QUN3VUN6V0JkcWNta2FaNTRZbU9fR2k2Qy1fQkdxRHZxakhrOXB1clBxMUpWVnotcjNuSEVQalZEa1hLOWZTYU5UVTczNjV2Y2RMN2J5WkVRY2JlV2xaQ210YjFDRUxjaVJlbk9lcGZsYm9mVE1FOUdOcXNKaVB1bmp5Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWNQTGZBc3NqT055QUN3VUN6V0JkcWNta2FaNTRZbU9fR2k2Qy1fQkdxRHZxakhrOXB1clBxMUpWVnotcjNuSEVQalZEa1hLOWZTYU5UVTczNjV2Y2RMN2J5WkVRY2JlV2xaQ210YjFDRUxjaVJlbk9lcGZsYm9mVE1FOUdOcXNKaVB1bmp5Zw?oc=5\" target=\"_blank\">H2APEX: CFO B",
+  "date": "2026-12-31T21:31:24.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
  },
  {
   "id": "e7af5546047cd76f",
@@ -429,6 +550,17 @@
   "fromCloud": "2026-12-31T2103.json"
  },
  {
+  "id": "4dbafd9fee3f2de0",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Hefei Youibot Robotics Co., Ltd. Class H – HKEX:3671 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblRKUTJ0NkZEVUVjLUlJelV4QUI5WVZ5QThfN3RSR29iRDJqYXladWw4QmVqejZJUW83bWE0ak1GSHk0Rm45MHlDVmpjc25EazV6NUpQV1FteTRYRlItYlFFU09TZGRONm53bkFvWWl1MExXWWdWaVFDTkEtVlBmWEVZa28zN1BDLUNxcVFFbHJRVUlvb0lBaFR6RzFEWXU5OHhTS2YzNA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNblRKUTJ0NkZEVUVjLUlJelV4QUI5WVZ5QThfN3RSR29iRDJqYXladWw4QmVqejZJUW83bWE0ak1GSHk0Rm45MHlDVmpjc25EazV6NUpQV1FteTRYRlItYlFFU09TZGRONm53bkFvWWl1MExXWWdWaVFDTkEtVlBmWEVZa28zN1BDLUNxcVFFbHJRVUlvb0lBaFR6RzFEWXU5OHhTS2YzNA?oc=",
+  "date": "2026-12-31T20:34:48.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
+ },
+ {
   "id": "3e8898dfd1c7ecf9",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -625,6 +757,17 @@
   "date": "2026-12-31T18:48:11.000Z",
   "fetched": "2026-12-31T21:33:10.856Z",
   "fromCloud": "2026-12-31T2133.json"
+ },
+ {
+  "id": "948b0fff98f8a9d3",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ג'ל ניקוי בלי סימון בעברית עלה למשווק 37 אלף שקל - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tVnRTSm5sbXhRb2dDUXVJZk9kOGdpZmNGR1lwVEMzaHNxV09CRTNxVFJ1NThybTBNZHZTODU2Q1VrN053LXRsZ0NYLTIzYzVEN1JENkJUTk81Q2FxN1pRNTlhLXJkVlE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tVnRTSm5sbXhRb2dDUXVJZk9kOGdpZmNGR1lwVEMzaHNxV09CRTNxVFJ1NThybTBNZHZTODU2Q1VrN053LXRsZ0NYLTIzYzVEN1JENkJUTk81Q2FxN1pRNTlhLXJkVlE?oc=5\" target=\"_blank\">ג'ל ניקוי בלי סימון בעברית עלה למשווק 37 אלף שקל</a>&nbsp;&nbsp;<fon",
+  "date": "2026-12-31T18:48:00.000Z",
+  "fetched": "2026-12-31T22:03:12.656Z",
+  "fromCloud": "2026-12-31T2203.json"
  },
  {
   "id": "b32a31ec66d07e87",
@@ -2946,16 +3089,5 @@
   "date": "2026-12-30T23:13:27.000Z",
   "fetched": "2026-12-31T15:33:14.999Z",
   "fromCloud": "2026-12-31T1533.json"
- },
- {
-  "id": "f77bbd7eb77c6309",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "שער הדולר ביחס לשקל - עמוד 466 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90MnV4akViYklGOHo3eHVzVmVURWNjN3lKWUc3MFFWZm11MXR5NG5Dd1N0dVdldTRiNm9GZUQ4WC1Obm5aMm92MkpUM2JCVmQ5OVp0Z2lfNkJIYVlxWVZiRnVB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE90MnV4akViYklGOHo3eHVzVmVURWNjN3lKWUc3MFFWZm11MXR5NG5Dd1N0dVdldTRiNm9GZUQ4WC1Obm5aMm92MkpUM2JCVmQ5OVp0Z2lfNkJIYVlxWVZiRnVB?oc=5\" target=\"_blank\">שער הדולר ביחס לשקל - עמוד 466</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורט",
-  "date": "2026-12-30T21:35:49.000Z",
-  "fetched": "2026-12-31T18:03:16.831Z",
-  "fromCloud": "2026-12-31T1803.json"
  }
 ]
