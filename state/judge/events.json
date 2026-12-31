@@ -1,61 +1,5 @@
 [
  {
-  "key": "נדל״ן ישראל / ירידת מחירי דירות חדשות 9% / מלאי שיא / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480489215,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ארה״ב / חוק חסימת רכבים מחוברים סינים / סנאט / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480489215,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ישראל ארה״ב / מו״מ הפחתת מכס ל-10% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480672218,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CFOs / ציפיות AI לרווחים 2027 / סקר Grant Thornton / דצמבר 2026",
-  "level": "learn",
-  "first": 1797480672218,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "CFOs / ציפיות העלאת מחירים 4% / Duke-Fed / דצמבר 2026",
-  "level": "learn",
-  "first": 1797480877554,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "בנק ישראל / דילמה דולר-משכנתא / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480877554,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "אבן קיסר / קיבוץ שדות ים / קרן טנא / נפילת ערך 99% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480877554,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "FASB / דיווח חצי-שנתי / פרויקט חדש / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797480877554,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "ארנונה 2027 / העלאות חריגות + עלייה אוטומטית 3.05% / דצמבר 2026",
   "level": "yellow",
   "first": 1797481107882,
@@ -3440,6 +3384,97 @@
   "key": "ישראל / רפורמת מענק עבודה לתשלום רבעוני / דצמבר 2026",
   "level": "yellow",
   "first": 1798641498714,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CDK / מימון מחדש אחרי מתקפת סייבר / חיסכון בריבית מזומן / דצמבר 2026",
+  "level": "learn",
+  "first": 1798690060418,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "מסעדות ארה״ב / צוק מימון מחדש 2027 / לחץ חוב / דצמבר 2026",
+  "level": "learn",
+  "first": 1798690060418,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Verizon / רכישת Fidium / 6.5 מיליארד דולר סיב + 1.5 מיליארד ספקטרום / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690060418,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תעשיה אווירית / ארנונה נתב״ג / העברה לרשויות מקומיות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690060418,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "Intel / שקילת רכישת סטארטאפ RosaicLabs לחיזוק CPU / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690060418,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "חקלאים ישראל / איום חידוש מחאה / רפורמת חלב ומכסי יבוא / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690138405,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "CCC Intelligent Solutions / רכישה על ידי GTCR ואליוט / אישור בעלי מניות / דצמבר 2026",
+  "level": "learn",
+  "first": 1798690283942,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "פד / פרוטוקול דצמבר 2026 / אינפלציה נתקעה והעלאות ריבית צפויות / דצמבר 2026",
+  "level": "red",
+  "first": 1798690436225,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "קרנות נאמנות ישראל / העלאת דמי ניהול ינואר 2027 / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690436225,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ניהול משבר סייבר / ניהול לקוחות ותקשורת / דצמבר 2026",
+  "level": "learn",
+  "first": 1798690618630,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "אינטל / מאיץ AI בישראל / מעבר לעידן סוכני AI / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690618630,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ישראל / הפרטת נמל אשדוד / מתווה חדש / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690618630,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "תמר פטרוליום / הדחת רוני בר-און מתפקיד יו״ר / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798690618630,
   "sentLive": false,
   "candidate": true
  }

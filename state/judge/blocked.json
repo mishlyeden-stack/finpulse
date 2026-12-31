@@ -1,11 +1,11 @@
 {
  "globes.co.il": {
-  "ok": 747,
+  "ok": 752,
   "blocked": 8
  },
  "calcalist.co.il": {
   "ok": 0,
-  "blocked": 615
+  "blocked": 623
  },
  "en.globes.co.il": {
   "ok": 128,
@@ -13,11 +13,11 @@
  },
  "bizportal.co.il": {
   "ok": 567,
-  "blocked": 449
+  "blocked": 461
  },
  "news.google.com": {
   "ok": 0,
-  "blocked": 742
+  "blocked": 744
  },
  "13tv.co.il": {
   "ok": 0,
@@ -33,7 +33,7 @@
  },
  "themarker.com": {
   "ok": 0,
-  "blocked": 310
+  "blocked": 311
  },
  "silicon.co.uk": {
   "ok": 1,
@@ -41,18 +41,18 @@
  },
  "pc.co.il": {
   "ok": 103,
-  "blocked": 122
+  "blocked": 124
  },
  "ft.com": {
   "ok": 0,
-  "blocked": 351
+  "blocked": 353
  },
  "ecb.europa.eu": {
   "ok": 9,
   "blocked": 0
  },
  "ynet.co.il": {
-  "ok": 176,
+  "ok": 177,
   "blocked": 1
  },
  "securityweek.com": {
@@ -72,7 +72,7 @@
   "blocked": 36
  },
  "calcalistech.com": {
-  "ok": 232,
+  "ok": 233,
   "blocked": 0
  },
  "ptnow.co.il": {
@@ -173,7 +173,7 @@
  },
  "streetinsider.com": {
   "ok": 0,
-  "blocked": 9
+  "blocked": 10
  },
  "cnbc.com": {
   "ok": 33,
@@ -245,7 +245,7 @@
  },
  "finance.yahoo.com": {
   "ok": 0,
-  "blocked": 45
+  "blocked": 47
  },
  "techtarget.com": {
   "ok": 1,
@@ -684,7 +684,7 @@
   "blocked": 2
  },
  "briefs.co": {
-  "ok": 7,
+  "ok": 9,
   "blocked": 0
  },
  "admiralmarkets.com": {
@@ -800,7 +800,7 @@
   "blocked": 0
  },
  "federalreserve.gov": {
-  "ok": 6,
+  "ok": 7,
   "blocked": 0
  },
  "kanisrael.co.il": {
@@ -828,7 +828,7 @@
   "blocked": 0
  },
  "shattered.io": {
-  "ok": 4,
+  "ok": 5,
   "blocked": 0
  },
  "nonwovens-industry.com": {
@@ -1096,7 +1096,7 @@
   "blocked": 0
  },
  "globenewswire.com": {
-  "ok": 1,
+  "ok": 2,
   "blocked": 0
  },
  "nationaldefensemagazine.org": {
@@ -1444,6 +1444,14 @@
   "blocked": 1
  },
  "alquds.com": {
+  "ok": 0,
+  "blocked": 1
+ },
+ "eurasiabusinessnews.com": {
+  "ok": 1,
+  "blocked": 0
+ },
+ "wsgr.com": {
   "ok": 0,
   "blocked": 1
  }
