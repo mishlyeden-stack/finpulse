@@ -1,5 +1,38 @@
 [
  {
+  "id": "26d564d8db688d1a",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Cardiff Lexington Corp (0000811222) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/0001683168-26-009845-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001683168-26-009845 <b>Size:</b> 272 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under ",
+  "date": "2026-12-31T19:31:06.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
+ },
+ {
+  "id": "4fc8ec6f4ed0e3ed",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Steele Creek Capital Corp (0001817825) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1817825/000121390026134459/0001213900-26-134459-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134459 <b>Size:</b> 360 KB <br>Item 8.01: Other Events <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T19:12:41.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
+ },
+ {
+  "id": "ca07d68c8796620c",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Invesco Commercial Real Estate Finance Trust, Inc. (0001976927) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1976927/000197692726000100/0001976927-26-000100-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001976927-26-000100 <b>Size:</b> 148 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-31T19:07:42.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
+ },
+ {
   "id": "39a7a8bfca8ae3d6",
   "source": "SEC EDGAR 8-K",
   "group": "filings",
@@ -176,6 +209,17 @@
   "fromCloud": "2026-12-31T1833.json"
  },
  {
+  "id": "efd86905d83ea798",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Canada faces looming Trump tariff deadline",
+  "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+  "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+  "date": "2026-12-31T18:05:18.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
+ },
+ {
   "id": "4592ca334ded2136",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -185,6 +229,17 @@
   "date": "2026-12-31T18:05:00.000Z",
   "fetched": "2026-12-31T18:33:12.330Z",
   "fromCloud": "2026-12-31T1833.json"
+ },
+ {
+  "id": "412e1d3d766fd707",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Number of employees of Art Technology Acquisition Corp. – NASDAQ:ARTCU - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDZhRXFyUEhfb0xuUHJzOEtSRFFjczVHNml3VWR2bnRoZ2dHYU5LOU00blBpQ3ZCSmJfaGcyWkI3dkg1NUZBZ2JwVTdvcWdRNE00dHJjb1k2SWJuXzNTODF2MHV6eVpqOGk2a19scFJ3S3VlX0ctWGpxTGlJeVFzd2Fscnp3OFJDSmQ2aE9YMmlIUG9xcDdXMmpIX0plSlN3UXpFYw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDZhRXFyUEhfb0xuUHJzOEtSRFFjczVHNml3VWR2bnRoZ2dHYU5LOU00blBpQ3ZCSmJfaGcyWkI3dkg1NUZBZ2JwVTdvcWdRNE00dHJjb1k2SWJuXzNTODF2MHV6eVpqOGk2a19scFJ3S3VlX0ctWGpxTGlJeVFzd2Fscnp3OFJDSmQ2aE9YMmlIUG9xcDdXMmpIX0plSlN3UXpFYw?oc=5\" t",
+  "date": "2026-12-31T18:03:04.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
  },
  {
   "id": "7a6d80f8404ce5e1",
@@ -229,6 +284,17 @@
   "date": "2026-12-31T17:50:13.000Z",
   "fetched": "2026-12-31T18:03:16.831Z",
   "fromCloud": "2026-12-31T1803.json"
+ },
+ {
+  "id": "ed472b525eee95f3",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers - ETLegalWorld",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlNaODJGamowNnFqUU5oeUUzdUFRUzdJM0pSTF96UHV1X3lHMWt4eDhrdXFaaDdOZklVX0FNcTJ5d3BGTk12dVpuUWxITUNkNkRsRHQ4M1Bnb1E5dmxkUnhLVkRJaWJuVVZEZUthR3EtWnU3ODR1ZlpwQlBTX1FjZGdQcW5OMFlsS1J4REJFZnJxN3NpNnlJenhGa1ByQWw1XzJFdjBWd1RRN1JpbkpXT1hmTF9yaWVvS1dQaGZWN08yNGMxVm1GYVJCb1JiX3RSZHNhUzNtaDZERjRTSlV6LXZleDZzd9IB6wFBVV95cUxPQjFPRXpnZzZEM09VTmZRTUNhVXNaajZHb29WZ2tBV2UxOEx6TTIyaUg3SXBkSEhWc0hqbUJFZXlUTE1hSmQyRmY5Mmlib1JUSFpmZkl3WlI2Qzh1NDk4ZGxpWDJERGRhV1A4X1E1TU85UkZ2OVRXdmFuM0N3dFAxS19leVdud2ItMDNJcmNDSUtpRDhDN3RaSnRYSDJZUFFsNndBblhWbk96NU9tQUl6eTd1TWtNLU5zYi01SmxfeFppbUc1X19tUVNXaDhoY0ZJSHhfQ1U5WFBYQlo3QmtDaFIwNHhBeFJsbFZ3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlNaODJGamowNnFqUU5oeUUzdUFRUzdJM0pSTF96UHV1X3lHMWt4eDhrdXFaaDdOZklVX0FNcTJ5d3BGTk12dVpuUWxITUNkNkRsRHQ4M1Bnb1E5dmxkUnhLVkRJaWJuVVZEZUthR3EtWnU3ODR1ZlpwQlBTX1FjZGdQcW5OMFlsS1J4REJFZnJxN3NpNnlJenhGa1ByQWw1XzJFdjBWd1RRN1",
+  "date": "2026-12-31T17:49:06.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
  },
  {
   "id": "56e2ffaf3d48fa41",
@@ -515,6 +581,17 @@
   "date": "2026-12-31T16:51:42.000Z",
   "fetched": "2026-12-31T17:33:17.924Z",
   "fromCloud": "2026-12-31T1733.json"
+ },
+ {
+  "id": "38ea10edc7d44408",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Cambridge Acquisition Corp. Class A Ordinary Shares (CAQ) Stock Price and Data - Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fdHBJTXZpRHNieTM4N0dDUm42M0Z1WXdCMEo5eHljWlpVNGJGdlRZZ1VGN1dESGs0cVlhSUgtVkduazI2dVdzSTVZaDJ5dlI0UzFSbFlBNGEta1ZFSFlKMjRrV2NwWUU?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fdHBJTXZpRHNieTM4N0dDUm42M0Z1WXdCMEo5eHljWlpVNGJGdlRZZ1VGN1dESGs0cVlhSUgtVkduazI2dVdzSTVZaDJ5dlI0UzFSbFlBNGEta1ZFSFlKMjRrV2NwWUU?oc=5\" target=\"_blank\">Cambridge Acquisition Corp. Class A Ordinary Shares (CAQ) Stock Pric",
+  "date": "2026-12-31T16:47:01.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
  },
  {
   "id": "9eab8c7af4531788",
@@ -1738,6 +1815,17 @@
   "fromCloud": "2026-12-31T1733.json"
  },
  {
+  "id": "ccf1f3c0c9fc0f36",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+  "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+  "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+  "date": "2026-12-31T11:00:07.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
+ },
+ {
   "id": "8f73a20db3b0dd6b",
   "source": "בנק ישראל ומשק (Google News)",
   "group": "israel-official",
@@ -1901,6 +1989,17 @@
   "date": "2026-12-31T08:00:12.000Z",
   "fetched": "2026-12-31T16:03:12.309Z",
   "fromCloud": "2026-12-31T1603.json"
+ },
+ {
+  "id": "3d89f943e6fe0cad",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "אדם נוימן, מייסד WeWork: שווי של 47 מיליארד דולר גרם לנו להרגיש שאנחנו צודקים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14YUo0R0x4Z3RCOTJWYmRXNDlVOWVXWlR0dlNtSmV3SURFTmdla1lVQ25uWXZfS0VfOERoU0VsbFlrZEU1MFphLUZvX25iNm14dGpQYnYwUEcwU2tfQi1YVHlqb1VzQVlKZGJLN2JGY3ExV1RX?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE14YUo0R0x4Z3RCOTJWYmRXNDlVOWVXWlR0dlNtSmV3SURFTmdla1lVQ25uWXZfS0VfOERoU0VsbFlrZEU1MFphLUZvX25iNm14dGpQYnYwUEcwU2tfQi1YVHlqb1VzQVlKZGJLN2JGY3ExV1RX?oc=5\" target=\"_blank\">אדם נוימן, מייסד WeWork: שווי של 47 מיליארד דולר גר",
+  "date": "2026-12-31T07:12:00.000Z",
+  "fetched": "2026-12-31T19:33:14.801Z",
+  "fromCloud": "2026-12-31T1933.json"
  },
  {
   "id": "935e16c85f040d03",
