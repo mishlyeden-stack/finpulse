@@ -3484,5 +3484,33 @@
   "first": 1798720645653,
   "sentLive": false,
   "candidate": true
+ },
+ {
+  "key": "שקל / דולר מזנק ל-3.37 / 31 דצמבר 2026",
+  "level": "red",
+  "first": 1798724239486,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "נפט / זינוק 6% / חשש תקיפה איראן / 31 דצמבר 2026",
+  "level": "red",
+  "first": 1798724239486,
+  "sentLive": true,
+  "candidate": false
+ },
+ {
+  "key": "רשות התחרות / איגוד הבנקים / הגבלת פעילות מול ממשלה / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798724239487,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "ספיר / בקשת מיזוג עם קרפור ישראל / רשות התחרות / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798724239487,
+  "sentLive": false,
+  "candidate": true
  }
 ]
