@@ -1,5 +1,137 @@
 [
  {
+  "id": "6293b19e12992a66",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "AIBotics extends Empulser acquisition deadline to February 2027 - StreetInsider",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQlpWdHdKQmRXTUdZUF9PWnVQVFI0NFNkOHVJY0xBc2tJUDRxT3pGVDNsU0ZVWlhtUFd5WHRuTklUZDlObG50SVRVN2dYelo0VmJnVF9QRXRNQmhCamhhekNGeXpfSXZnT2VfQlR0dUY1Vm9HZURUVkwzNVY0SzB5RTJIZEFjNTNJVmJWbE82STdTTjhVNUNhZ0c3Tk9TbEtVeWJldTU4N1hGWGFpZTBpRkZxNnJwX2RPQjVOTElUMA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNQlpWdHdKQmRXTUdZUF9PWnVQVFI0NFNkOHVJY0xBc2tJUDRxT3pGVDNsU0ZVWlhtUFd5WHRuTklUZDlObG50SVRVN2dYelo0VmJnVF9QRXRNQmhCamhhekNGeXpfSXZnT2VfQlR0dUY1Vm9HZURUVkwzNVY0SzB5RTJIZEFjNTNJVmJWbE82STdTTjhVNUNhZ0c3Tk9TbEtVeWJldTU4N1hGWG",
+  "date": "2026-12-31T21:02:39.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "4d4c8b82a2d2b784",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Texas Roadhouse, Inc. (0001289460) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026081564/0001628280-26-081564-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001628280-26-081564 <b>Size:</b> 340 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-31T21:02:22.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "7c10c453990529b7",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GAMCO Global Gold, Natural Resources & Income Trust (0001313510) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1313510/000182912626014029/0001829126-26-014029-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001829126-26-014029 <b>Size:</b> 245 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-31T21:02:13.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "2c09ca953d720eac",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - MESA LABORATORIES INC /CO/ (0000724004) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/724004/000143774926040975/0001437749-26-040975-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001437749-26-040975 <b>Size:</b> 151 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers <br>Item 9.01: Financial Statements and",
+  "date": "2026-12-31T21:01:29.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "585bf3045594df71",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - ABVC BIOPHARMA, INC. (0001173313) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1173313/000121390026134567/0001213900-26-134567-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134567 <b>Size:</b> 547 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 3.02: Unregistered Sales of Equity Securities <br>Item 9.01: Financial Statements and Exhibits",
+  "date": "2026-12-31T21:01:27.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "59e91f6f9ffd5181",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GAMCO Natural Resources, Gold & Income Trust (0001438893) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1438893/000182912626014028/0001829126-26-014028-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001829126-26-014028 <b>Size:</b> 245 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-31T21:01:25.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "4a18441ea6468ced",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - Organogenesis Holdings Inc. (0001661181) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1661181/000119312526516352/0001193125-26-516352-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001193125-26-516352 <b>Size:</b> 136 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+  "date": "2026-12-31T21:01:19.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "47e2705e8944aa40",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - GABELLI GLOBAL UTILITY & INCOME TRUST (0001282957) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1282957/000182912626014027/0001829126-26-014027-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001829126-26-014027 <b>Size:</b> 250 KB <br>Item 8.01: Other Events",
+  "date": "2026-12-31T21:00:27.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "5f3f4041d8ef4dce",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - North Haven Net REIT (0001999784) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/1999784/000199978426000094/0001999784-26-000094-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001999784-26-000094 <b>Size:</b> 186 KB <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-31T21:00:18.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "f6002f0a427dd4c6",
+  "source": "SEC EDGAR 8-K",
+  "group": "filings",
+  "title": "8-K - New Mountain Net Lease Trust (0002033695) (Filer)",
+  "link": "https://www.sec.gov/Archives/edgar/data/2033695/000119312526516349/0001193125-26-516349-index.htm",
+  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001193125-26-516349 <b>Size:</b> 183 KB <br>Item 7.01: Regulation FD Disclosure",
+  "date": "2026-12-31T21:00:16.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "678b9bbf819c532b",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "שעות לפני המועד האחרון להחזרי המילואימניקים: האתר קרס והמוקד לא עונה - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTnRWcmh6NEJkcUtld2NFbUJMei01QW1DOXpKZjVFTW53andEbUQ4cFFIeWh6dkhxMmhLcUdSNHlzdlk1Rk5mbUVtR0RFSDl5dVZnQ1RKckx1eUF5Q0ZEVUJuSTVNV2VrLWdoeXYtWXRvOFJ1TTNYQ0lCcUhudXBOTFNiaW5NWmNOSkhnMWo5YzFnN1pIV3FvbDFrOEt6UWdYMVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPTnRWcmh6NEJkcUtld2NFbUJMei01QW1DOXpKZjVFTW53andEbUQ4cFFIeWh6dkhxMmhLcUdSNHlzdlk1Rk5mbUVtR0RFSDl5dVZnQ1RKckx1eUF5Q0ZEVUJuSTVNV2VrLWdoeXYtWXRvOFJ1TTNYQ0lCcUhudXBOTFNiaW5NWmNOSkhnMWo5YzFnN1pIV3FvbDFrOEt6UWdYMVE?oc=5\" targ",
+  "date": "2026-12-31T20:42:00.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
+  "id": "80a0e71f1fb9222c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Clorox's 4.9% Yield Comes With a Catch: Payout Swallows 133% of Free Cash Flow - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HN01uV1JkaDR5bFpaYzlleTNtczVocHhFTWdONDUzeUJOSEF0bmllSEszMFI2VEhvaDE2SE9Ed3p3QnNLUWdKSXhrVklscFVlbmVkNGNrRWtBWjYtc0RyZGpZVUFmTHhxLUhETE1kQ0poaDhoOXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1HN01uV1JkaDR5bFpaYzlleTNtczVocHhFTWdONDUzeUJOSEF0bmllSEszMFI2VEhvaDE2SE9Ed3p3QnNLUWdKSXhrVklscFVlbmVkNGNrRWtBWjYtc0RyZGpZVUFmTHhxLUhETE1kQ0poaDhoOXc?oc=5\" target=\"_blank\">Clorox's 4.9% Yield Comes With a Catch: Payout S",
+  "date": "2026-12-31T20:35:00.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
+ },
+ {
   "id": "3e8898dfd1c7ecf9",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1912,6 +2044,17 @@
   "date": "2026-12-31T12:14:00.000Z",
   "fetched": "2026-12-31T18:33:12.330Z",
   "fromCloud": "2026-12-31T1833.json"
+ },
+ {
+  "id": "c754e38a257412f1",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "לקראת ההפגנות במוצ\"ש: רכבת ישראל תתגבר את הקווים - ערוץ 7",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qaVVQRWdKZk1ybGRtUTZ6MERDSUc3ZnBRbjhEcXlKSXJWbzhpVEtMLU1UV1dMbnFaOUZXcXVXdnFNeXVsdHpjdFh6WFZfUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qaVVQRWdKZk1ybGRtUTZ6MERDSUc3ZnBRbjhEcXlKSXJWbzhpVEtMLU1UV1dMbnFaOUZXcXVXdnFNeXVsdHpjdFh6WFZfUQ?oc=5\" target=\"_blank\">לקראת ההפגנות במוצ\"ש: רכבת ישראל תתגבר את הקווים</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ערוץ 7</font>",
+  "date": "2026-12-31T12:05:00.000Z",
+  "fetched": "2026-12-31T21:03:13.908Z",
+  "fromCloud": "2026-12-31T2103.json"
  },
  {
   "id": "1383dec453ea4a4b",
