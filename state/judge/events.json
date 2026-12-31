@@ -1,89 +1,5 @@
 [
  {
-  "key": "ארנונה 2027 / העלאות חריגות + עלייה אוטומטית 3.05% / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797481107882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Inwit איטליה / רכישה פרטית 1.8 מיליארד דולר / בעלי מניות מובילים / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797481107882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Renesas / רכישת מפעל שבבים מ-Sharp 525 מיליון / יפן / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797481107882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "ביטקוין / מחקר קריפטוגרפי סיני / צניחה מתחת 43 אלף / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797481107882,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "מע״מ 25% / רשות המיסים מגיבה + שרת אוצר מכחישה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370384,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Chime / מינוי CFO חדש מ-Intuit / לקראת הנפקה / דצמבר 2026",
-  "level": "learn",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Sysco / סגירת רכישת Restaurant Depot 29 מיליארד דולר / דצמבר 2026",
-  "level": "learn",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "STMicroelectronics / רכישת טכנולוגיית לייזר + עסקת אינטרקונקט ענן עם AWS / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Nscale / מו״מ עם גוגל להשקעת הון / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Rocket Lab / אישור FCC לרכישת Iridium 8 מיליארד / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Nebius / קישוריות multi-terabit לתמיכה בהרחבת AI בבריטניה / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
-  "key": "Microsoft Azure / Azure Boost הרחבה לכל VM חדש / 400 Gbps / דצמבר 2026",
-  "level": "yellow",
-  "first": 1797482370385,
-  "sentLive": false,
-  "candidate": true
- },
- {
   "key": "אנבידיה / השהיית מכירות מעבדים לסין / דצמבר 2026",
   "level": "yellow",
   "first": 1797482632610,
@@ -3475,6 +3391,20 @@
   "key": "תמר פטרוליום / הדחת רוני בר-און מתפקיד יו״ר / דצמבר 2026",
   "level": "yellow",
   "first": 1798690618630,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "קרינג גוצ'י / סרטון מנכ״ל מודלף + תמחור שקרי / קריסת מניה / דצמבר 2026",
+  "level": "learn",
+  "first": 1798691896810,
+  "sentLive": false,
+  "candidate": true
+ },
+ {
+  "key": "כלל ביטוח / רכישת 20% בValue Base / 145 מיליון שקל / דצמבר 2026",
+  "level": "yellow",
+  "first": 1798692067564,
   "sentLive": false,
   "candidate": true
  }
