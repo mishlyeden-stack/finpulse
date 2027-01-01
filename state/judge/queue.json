@@ -5938,16 +5938,5 @@
   "date": "2026-12-31T16:05:00.000Z",
   "fetched": "2027-01-01T06:03:12.698Z",
   "fromCloud": "2027-01-01T0603.json"
- },
- {
-  "id": "62318b97c7595c4a",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Invesco Real Estate Income Trust Inc. (0001756761) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1756761/000175676126000172/0001756761-26-000172-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001756761-26-000172 <b>Size:</b> 143 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-31T16:03:26.000Z",
-  "fetched": "2026-12-31T16:33:26.356Z",
-  "fromCloud": "2026-12-31T1633.json"
  }
 ]
