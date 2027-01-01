@@ -1,5 +1,16 @@
 [
  {
+  "id": "f204dae01f8c18d8",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "הזהב איבד כ-18% ב-2026, ובמונחי שקל ירד ב-13% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82c182XzMtOU41VG1OQ0JJN1FtMkViTlNkTVNkOXBGS1huLWZnaUZsSWp2RlJ4Y1RIRURpWXFpMFlOclFWemxWZUFkVEh3N0xwdm9taFpwZ2lfeGxGLVdZcDc0R29vdl94LVFSSy1ZOXI?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE82c182XzMtOU41VG1OQ0JJN1FtMkViTlNkTVNkOXBGS1huLWZnaUZsSWp2RlJ4Y1RIRURpWXFpMFlOclFWemxWZUFkVEh3N0xwdm9taFpwZ2lfeGxGLVdZcDc0R29vdl94LVFSSy1ZOXI?oc=5\" target=\"_blank\">הזהב איבד כ-18% ב-2026, ובמונחי שקל ירד ב-13%</a>&nbsp;&",
+  "date": "2026-12-31T23:34:00.000Z",
+  "fetched": "2027-01-01T00:03:19.425Z",
+  "fromCloud": "2027-01-01T0003.json"
+ },
+ {
   "id": "9da54782e2d46873",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -339,6 +350,17 @@
   "date": "2026-12-31T22:01:15.000Z",
   "fetched": "2026-12-31T22:03:12.656Z",
   "fromCloud": "2026-12-31T2203.json"
+ },
+ {
+  "id": "3d583b0a8e7f2e24",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Criterium Energy Announces Agreements in Principle with New and Existing Lenders to Support Debt Refinancing - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXF2NEdVQ3g3RzNXeFRXcTVlQnZOM3IxMDdNSlRkbE1SMzR5UnJ2Z2F5b1pqcEszVTNvSlp2S040OWVQSVJGcjd1X1VHa1FsaUtnU0Zhckt3cTRNTF9vajBPZGdvUDk3MVBHdW1HZXZibFdQM1pIRWdZTFktcXRWSmR3WlV5ZFZ4TmNRVzFwNkhsTWZGMVk3c3hiN3o?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXF2NEdVQ3g3RzNXeFRXcTVlQnZOM3IxMDdNSlRkbE1SMzR5UnJ2Z2F5b1pqcEszVTNvSlp2S040OWVQSVJGcjd1X1VHa1FsaUtnU0Zhckt3cTRNTF9vajBPZGdvUDk3MVBHdW1HZXZibFdQM1pIRWdZTFktcXRWSmR3WlV5ZFZ4TmNRVzFwNkhsTWZGMVk3c3hiN3o?oc=5\" target=\"_bla",
+  "date": "2026-12-31T22:01:00.000Z",
+  "fetched": "2027-01-01T00:03:19.425Z",
+  "fromCloud": "2027-01-01T0003.json"
  },
  {
   "id": "a10210d258e514d9",
@@ -759,6 +781,17 @@
   "fromCloud": "2026-12-31T2303.json"
  },
  {
+  "id": "9dd8b584cda5a268",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "נדל\"ן למגורים - כל הכתבות והמידע הקשורים לנדל\"ן למגורים - עמוד 72 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zLVI5N2dmbDYzczdicWdzUUItS1pGdkJrZ0ZKV09Vc2laYXoxTDMyazdZQWYxdjU4dUtydmJ0UlJKMHhiWFZmWlloM3BHYTlLd3FsZVFaejJHX1BLdV9ENA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zLVI5N2dmbDYzczdicWdzUUItS1pGdkJrZ0ZKV09Vc2laYXoxTDMyazdZQWYxdjU4dUtydmJ0UlJKMHhiWFZmWlloM3BHYTlLd3FsZVFaejJHX1BLdV9ENA?oc=5\" target=\"_blank\">נדל\"ן למגורים - כל הכתבות והמידע הקשורים לנדל\"ן למגורים - עמוד 72</a>&nbsp;&n",
+  "date": "2026-12-31T21:09:03.000Z",
+  "fetched": "2027-01-01T00:03:19.425Z",
+  "fromCloud": "2027-01-01T0003.json"
+ },
+ {
   "id": "322b6d4ae58b23d8",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1109,6 +1142,17 @@
   "date": "2026-12-31T20:05:00.000Z",
   "fetched": "2026-12-31T20:33:12.383Z",
   "fromCloud": "2026-12-31T2033.json"
+ },
+ {
+  "id": "68fe57a523398621",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "סרביס-נאו איבדה 47% השנה, אבל האנליסטים צופים אפסייד של כ-86% - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpSjFnRENrVndadXJnNEJ4aG8wOHFpZkJrRmxVUGFrMk1fOE1vd3hNSWVIV1Rab0lDRHc4NVNxLU5ISlZpWlJzUEJ5cEplX1hBVmNoa0pqb0toZk5KbGF4RXlWbTJsOGYwS1JrdEY3REM?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpSjFnRENrVndadXJnNEJ4aG8wOHFpZkJrRmxVUGFrMk1fOE1vd3hNSWVIV1Rab0lDRHc4NVNxLU5ISlZpWlJzUEJ5cEplX1hBVmNoa0pqb0toZk5KbGF4RXlWbTJsOGYwS1JrdEY3REM?oc=5\" target=\"_blank\">סרביס-נאו איבדה 47% השנה, אבל האנליסטים צופים אפסייד של ",
+  "date": "2026-12-31T20:02:00.000Z",
+  "fetched": "2027-01-01T00:03:19.425Z",
+  "fromCloud": "2027-01-01T0003.json"
  },
  {
   "id": "e7baf0275995bd12",
