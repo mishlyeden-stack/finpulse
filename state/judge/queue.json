@@ -1,5 +1,16 @@
 [
  {
+  "id": "e9fc06b788846eb8",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "US launches new strikes on Iran",
+  "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+  "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+  "date": "2027-01-01T23:14:46.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
+ },
+ {
   "id": "9b2f9da41caf7253",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -20,6 +31,17 @@
   "date": "2027-01-01T22:57:48.000Z",
   "fetched": "2027-01-01T23:03:28.166Z",
   "fromCloud": "2027-01-01T2303.json"
+ },
+ {
+  "id": "8205145424970c1a",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בכיר אמריקני: ארה\"ב וישראל תוקפות באיראן - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRldqOXlOYXpQODNVTUJvOG1tT3lCSG9FN25YUk5qVE1UWV9Pd3JNeFRrMUs4MXNtRUdwY25vb0s0VXF1T1RVRU5tTlBjcTZtRnZCcnYzUHRfemdZSVRVdy1FSTZmQm1C?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRldqOXlOYXpQODNVTUJvOG1tT3lCSG9FN25YUk5qVE1UWV9Pd3JNeFRrMUs4MXNtRUdwY25vb0s0VXF1T1RVRU5tTlBjcTZtRnZCcnYzUHRfemdZSVRVdy1FSTZmQm1C?oc=5\" target=\"_blank\">בכיר אמריקני: ארה\"ב וישראל תוקפות באיראן</a>&nbsp;&nbsp;<font color",
+  "date": "2027-01-01T22:54:00.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "0be23d221ade7b01",
@@ -53,6 +75,17 @@
   "date": "2027-01-01T21:58:08.000Z",
   "fetched": "2027-01-01T22:33:13.044Z",
   "fromCloud": "2027-01-01T2233.json"
+ },
+ {
+  "id": "db48beb647e4689e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Air Water Ventures Appoints Rob Rodriguez Interim CFO After Dec. 30 Resignation - The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVJGRUp1WHc3WmZfWEUycFgycjd3aFN3RlJVZ3p4MHJZYVd0Y24xOF81RGFCZ0ZCTnc5a0s2bzdrNHJ1Z2JiVEJxX0hfNkFCUDMxRkRQcnc1N1RGbVdLc05LZTZ1aDYxdDRNNDFtc2hFYzRJeWdxSTU2cW1yQlVXaGdSNldCZDhscFJucW5LR1FEdlYwa1ZaTjE2U25JdkhSMzFNRWlnbDZHeG4yVnVYcjRjZndmUXFfTmRsd0hOY3pfV1FsT0VKMnRPTUdiU2c2QmxpVUVzLWtnQV9qUjlWQ0lqWHhFMDFlLVlaQzNQa1c?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVJGRUp1WHc3WmZfWEUycFgycjd3aFN3RlJVZ3p4MHJZYVd0Y24xOF81RGFCZ0ZCTnc5a0s2bzdrNHJ1Z2JiVEJxX0hfNkFCUDMxRkRQcnc1N1RGbVdLc05LZTZ1aDYxdDRNNDFtc2hFYzRJeWdxSTU2cW1yQlVXaGdSNldCZDhscFJucW5LR1FEdlYwa1ZaTjE2U25JdkhSMzFNRWlnbDZHeG",
+  "date": "2027-01-01T21:46:49.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "645312857f561b25",
@@ -526,6 +559,17 @@
   "date": "2027-01-01T17:00:00.000Z",
   "fetched": "2027-01-01T17:03:12.388Z",
   "fromCloud": "2027-01-01T1703.json"
+ },
+ {
+  "id": "821383bff45f0178",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Power Engineering Consulting 4 JSC – HOSE:TV4 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTE5sMzlfbE9zVnR3TTlpOVdfMm5iZXRzdkNUbmQ2SktfMU12ZnpxMnEzZzE4OVE4R2FmZmtEcXROZmlUeFZrSFpkV2dTZlRQSThEdHp0NXpkb3gyX2RmdzlfNUl6MjllMjFQLWtKblB0VDdoM25MOE5aTl9ZNDBhSW9hOUZDS1BSUjhvYWdGUkk3UnZFZUFpbTdkUFg5bXluTnV2QjZ3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPTE5sMzlfbE9zVnR3TTlpOVdfMm5iZXRzdkNUbmQ2SktfMU12ZnpxMnEzZzE4OVE4R2FmZmtEcXROZmlUeFZrSFpkV2dTZlRQSThEdHp0NXpkb3gyX2RmdzlfNUl6MjllMjFQLWtKblB0VDdoM25MOE5aTl9ZNDBhSW9hOUZDS1BSUjhvYWdGUkk3UnZFZUFpbTdkUFg5bXluTnV2QjZ3?oc=5\"",
+  "date": "2027-01-01T16:58:01.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "89d1bf2a04a12d9d",
@@ -1021,6 +1065,17 @@
   "date": "2027-01-01T14:05:42.000Z",
   "fetched": "2027-01-01T16:33:12.025Z",
   "fromCloud": "2027-01-01T1633.json"
+ },
+ {
+  "id": "9678d0bd64cff579",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Martin Marietta Materials, Inc. (GEM) – EURONEXT:1MLM - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDFtS1ZZQm04Um5EX29ILTE2Q3BwR3lpbG9ZRlB4X2REZzZyT1VPSnRwcUs3VVQ4Y0x0elhmOVBjQTI3RWZnRlIzRi1DQjRkaE1MbTVzNmdZMmRBMlYtZ3lwSjRwZVlsUEdfTV9zLW5jUDBuX19DU2dJcmVPY0U4bWZ2czRZWUdWVHFSYjhtUFBLNXNUZ0tLNElZUFI2ek52bHN0akhnc3JaYnIz?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDFtS1ZZQm04Um5EX29ILTE2Q3BwR3lpbG9ZRlB4X2REZzZyT1VPSnRwcUs3VVQ4Y0x0elhmOVBjQTI3RWZnRlIzRi1DQjRkaE1MbTVzNmdZMmRBMlYtZ3lwSjRwZVlsUEdfTV9zLW5jUDBuX19DU2dJcmVPY0U4bWZ2czRZWUdWVHFSYjhtUFBLNXNUZ0tLNElZUFI2ek52bHN0akhnc3JaYn",
+  "date": "2027-01-01T14:04:46.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "9a77199d9b788c72",
@@ -2706,6 +2761,17 @@
   "fromCloud": "2027-01-01T1503.json"
  },
  {
+  "id": "59e49cce46228ed9",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "השיבושים הרוסיים בסטארלינק מאיצים את המרוץ לתחליף אירופי עבור אוקראינה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LQzFxLVNrR0luc3hGc3dXY1hGVEhOU3pQcXBTYzZwSWdmNWh5Skw4eW1TRlhES3ZncDhWRkNhWXdwVGYzdENUcHJjSDhDcXBXc2JfVHVMZVZxX2VYS09IWmpndlZXcEpzUXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5LQzFxLVNrR0luc3hGc3dXY1hGVEhOU3pQcXBTYzZwSWdmNWh5Skw4eW1TRlhES3ZncDhWRkNhWXdwVGYzdENUcHJjSDhDcXBXc2JfVHVMZVZxX2VYS09IWmpndlZXcEpzUXc?oc=5\" target=\"_blank\">השיבושים הרוסיים בסטארלינק מאיצים את המרוץ לתחליף אירופי עבור או",
+  "date": "2027-01-01T08:34:00.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
+ },
+ {
   "id": "e69c799836d0c3b3",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -3960,6 +4026,17 @@
   "fromCloud": "2027-01-01T0503.json"
  },
  {
+  "id": "dc6a26c20855ea98",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZV9xU3daSTc1NVl1dEUtUW5BOW0yTDJQajNMdndaS0FWUk1RY1ZYNmhfTlNnU3YxeGc2QzZ6blFBNE84d2Z2cFlDdXFQTFJlaENmbU16TlJqOXZmbTdGR2pTZGppdExmQ2ZKSjhTWmI5LWItX0pUd0hqZkh4ZkNEamY1a2xhRFhqQWUwbVkxZ0s3dzhDNUI4b1VmTFVmYV9VaC1Ka3NtWGtSaU85ekNlOHBXNE10TnAtNFo4NzZ3TWcwbTYwdXB2NmQ2REZfOFdnZ2p1YVcyZFJuNjhhdk0tbWJmX00?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZV9xU3daSTc1NVl1dEUtUW5BOW0yTDJQajNMdndaS0FWUk1RY1ZYNmhfTlNnU3YxeGc2QzZ6blFBNE84d2Z2cFlDdXFQTFJlaENmbU16TlJqOXZmbTdGR2pTZGppdExmQ2ZKSjhTWmI5LWItX0pUd0hqZkh4ZkNEamY1a2xhRFhqQWUwbVkxZ0s3dzhDNUI4b1VmTFVmYV9VaC1Ka3NtWGtSaU",
+  "date": "2027-01-01T04:30:41.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
+ },
+ {
   "id": "247b0eada626ca0c",
   "source": "TheMarker (Google News)",
   "group": "israel-press",
@@ -4002,6 +4079,17 @@
   "date": "2027-01-01T04:23:00.000Z",
   "fetched": "2027-01-01T04:33:16.871Z",
   "fromCloud": "2027-01-01T0433.json"
+ },
+ {
+  "id": "25c48d211374b000",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "TSLA Stock Could Fall To $320 Without SpaceX Deal, This Analyst Warns – Retail Sees More Long-Term Trouble - Stocktwits",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbk1UWlpCQVJZd1Jzb1lSQVVYU1B6c0JtS1ZTZ3pWc3NzejNDMFRYN0FkblNzdnFoSUxpNkRJczRBQ0ZHUHlUZkdjZVZnYzRGVVRGS3ZFc0hFZW5SdW15czlQdlJpMW5SYXp0RGxvRkc1WWVYVzBZZjR1QnlWVWI1X3dyUUh2RjVfeWhheXZTbTZxM2RGR0R4Zk5SUTVfT3BaYzNhUjlxdG9yTGlseWFHWWZwZTFubVpPcVFSd2pZaDdxd3NwRTBHRGV1MjAtVmZiZmxVVA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbk1UWlpCQVJZd1Jzb1lSQVVYU1B6c0JtS1ZTZ3pWc3NzejNDMFRYN0FkblNzdnFoSUxpNkRJczRBQ0ZHUHlUZkdjZVZnYzRGVVRGS3ZFc0hFZW5SdW15czlQdlJpMW5SYXp0RGxvRkc1WWVYVzBZZjR1QnlWVWI1X3dyUUh2RjVfeWhheXZTbTZxM2RGR0R4Zk5SUTVfT3BaYzNhUjlxdG9yTG",
+  "date": "2027-01-01T04:21:49.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "25167ba4cc126239",
@@ -4321,6 +4409,17 @@
   "date": "2027-01-01T02:55:23.000Z",
   "fetched": "2027-01-01T03:33:11.091Z",
   "fromCloud": "2027-01-01T0333.json"
+ },
+ {
+  "id": "28d1fc186029b399",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Altria’s Potential Acquisition Of Imperial Brands Is ‘No Doubt Accretive,’ Says Stifel - Stocktwits",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb2NUUjM1bTNianE5SDc0RzZLbzYtYV85Y0tkVkQ4MmlwaUhsUUJfdkZKSUQ2ODlnZjFhUy01YmZIb1pxRThWb09WNVdDcFdkbVRZTXlYSkpZYUpQVGNNek5oa1pfeEUwMjN4YXZwWWRQVnhNclVpMHBqeTZsWTlyc0JtODFUODh6bkFHLWpWdW9tRWlwWGM1M3NDdjFUYVpoQlVSTVp2Rm1fRzBkUV90Wld1OVNaSFB4Y08wZWg5ak1iNGZUdzJlbjQ1SWZmd3JmR0w1eHhNYm9EVy02Umc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb2NUUjM1bTNianE5SDc0RzZLbzYtYV85Y0tkVkQ4MmlwaUhsUUJfdkZKSUQ2ODlnZjFhUy01YmZIb1pxRThWb09WNVdDcFdkbVRZTXlYSkpZYUpQVGNNek5oa1pfeEUwMjN4YXZwWWRQVnhNclVpMHBqeTZsWTlyc0JtODFUODh6bkFHLWpWdW9tRWlwWGM1M3NDdjFUYVpoQlVSTVp2Rm1fRz",
+  "date": "2027-01-01T02:51:20.000Z",
+  "fetched": "2027-01-01T23:33:11.407Z",
+  "fromCloud": "2027-01-01T2333.json"
  },
  {
   "id": "184545dfebb80715",
@@ -4728,93 +4827,5 @@
   "date": "2026-12-31T23:34:00.000Z",
   "fetched": "2027-01-01T00:03:19.425Z",
   "fromCloud": "2027-01-01T0003.json"
- },
- {
-  "id": "9da54782e2d46873",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Ooma CFO sells $309,853 in company stock - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmhQMzlrVW5USENSZ19qUTFweGJhcGMzZXBZMk5reVpfcm9CUG5aWTBwZmZ4Z0NGNFNXSFZGcUQ3MjJaeXVyczI2TFpiYW1hQm1Md1pQRHBfcl8zblUtZlVCMEVORjF1aVcxbzRhVmtlaUs5dVhQQ2RrVk1SVWthelF0WFVlWlkyYWNDYUc5c0pmNDBOQmYzYUdUWGpITlBVT1FtU1d3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxONmhQMzlrVW5USENSZ19qUTFweGJhcGMzZXBZMk5reVpfcm9CUG5aWTBwZmZ4Z0NGNFNXSFZGcUQ3MjJaeXVyczI2TFpiYW1hQm1Md1pQRHBfcl8zblUtZlVCMEVORjF1aVcxbzRhVmtlaUs5dVhQQ2RrVk1SVWthelF0WFVlWlkyYWNDYUc5c0pmNDBOQmYzYUdUWGpITlBVT1FtU1d3?oc=5\"",
-  "date": "2026-12-31T23:27:51.000Z",
-  "fetched": "2026-12-31T23:33:15.866Z",
-  "fromCloud": "2026-12-31T2333.json"
- },
- {
-  "id": "ab428fadd01dbd0f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "United Microelectronics Corporation (NEW) (UMC) CFO Liu returned to the company 83,160 shares - Quantisnow",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHAzSUxxb29rcC1jU1p1NjExREhpN3FpeGJEaGN5OEhDOGVVQVRGRHAzY0JNelo4RzdYelA2cDQ5Qk1yMjFCdWRxckxkZzBFTEw0a3dQTjVud1JyZmJZYXd4TnZyT0hJV2RxOVBaSllnWHlMdklhbUJDTWxtM2VTUlRkakRSbHVtZnVxdVRlZnVXRXJETWFjWEdVT25kVVRk?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHAzSUxxb29rcC1jU1p1NjExREhpN3FpeGJEaGN5OEhDOGVVQVRGRHAzY0JNelo4RzdYelA2cDQ5Qk1yMjFCdWRxckxkZzBFTEw0a3dQTjVud1JyZmJZYXd4TnZyT0hJV2RxOVBaSllnWHlMdklhbUJDTWxtM2VTUlRkakRSbHVtZnVxdVRlZnVXRXJETWFjWEdVT25kVVRk?oc=5\" target=",
-  "date": "2026-12-31T23:24:03.000Z",
-  "fetched": "2027-01-01T01:03:11.659Z",
-  "fromCloud": "2027-01-01T0103.json"
- },
- {
-  "id": "eef1c69effcdb0b9",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "טראמפ העלה ל-35% את המכס על מכוניות וחלקי רכב מקנדה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QcmQtTnNwOFhjeUZkcDU2U2xadVI5Y2JhYS15ekt0dElVM1oySmd1Rkd0eFVBa1JKZG9JbjlJUEFGZktvTklhTjJkNHRNdnJqMnlqOXpLWUJNbzdHUUoycFRFUTh5VmZMR05FU2VJa1U?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1QcmQtTnNwOFhjeUZkcDU2U2xadVI5Y2JhYS15ekt0dElVM1oySmd1Rkd0eFVBa1JKZG9JbjlJUEFGZktvTklhTjJkNHRNdnJqMnlqOXpLWUJNbzdHUUoycFRFUTh5VmZMR05FU2VJa1U?oc=5\" target=\"_blank\">טראמפ העלה ל-35% את המכס על מכוניות וחלקי רכב מקנדה</a>&",
-  "date": "2026-12-31T23:24:00.000Z",
-  "fetched": "2027-01-01T02:03:17.375Z",
-  "fromCloud": "2027-01-01T0203.json"
- },
- {
-  "id": "6ffbad3fdddb1ec1",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "שוק העבודה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXFQMnJLcGNJbHdkY3Z6WFpnc1c1Y2RnWFFzY2ZySEV0NzJWTjdwU0RCY1NwTGxHUXNIdWJjSVo0SWY0X2U1TkhQRDFFUEJ3VTA0WHY0eWQzNnppbzFfbjZPYlZNNjFoLTYtSTNzMzZFZnVPX29iZjZtRXNlR0tHQ1dHaTktMFNTSjFRby1EQ3JlMHR5dVE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXFQMnJLcGNJbHdkY3Z6WFpnc1c1Y2RnWFFzY2ZySEV0NzJWTjdwU0RCY1NwTGxHUXNIdWJjSVo0SWY0X2U1TkhQRDFFUEJ3VTA0WHY0eWQzNnppbzFfbjZPYlZNNjFoLTYtSTNzMzZFZnVPX29iZjZtRXNlR0tHQ1dHaTktMFNTSjFRby1EQ3JlMHR5dVE?oc=5\" target=\"_blank\">שוק ",
-  "date": "2026-12-31T23:20:28.000Z",
-  "fetched": "2027-01-01T01:03:11.659Z",
-  "fromCloud": "2027-01-01T0103.json"
- },
- {
-  "id": "e9b90691de6f5cb3",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שופרסל תפצה עובד ניקיון עם מוגבלות שלא בוטח בפנסיה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBabU16Y1ZOR1FwUnhfSjZXZTNTaVNDUV9KeUdzX3JyQWpuUG5FclY4Nlh3RWhvZ2xNUFF4cmYzUGliZ2c2WlFRUXMzTWkyc3JyaFF4c2FWUzhmWWVuN0xPVUVkZkN1WVU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBabU16Y1ZOR1FwUnhfSjZXZTNTaVNDUV9KeUdzX3JyQWpuUG5FclY4Nlh3RWhvZ2xNUFF4cmYzUGliZ2c2WlFRUXMzTWkyc3JyaFF4c2FWUzhmWWVuN0xPVUVkZkN1WVU?oc=5\" target=\"_blank\">שופרסל תפצה עובד ניקיון עם מוגבלות שלא בוטח בפנסיה</a>&nbsp;&nbsp;<f",
-  "date": "2026-12-31T23:18:00.000Z",
-  "fetched": "2027-01-01T04:33:16.871Z",
-  "fromCloud": "2027-01-01T0433.json"
- },
- {
-  "id": "a65770a8e5a1fbf4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Form 4 Spark I Acquisition Corp: James Rhee (Director, Director; CEO) For: 10 December - Investing.com South Africa",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZm13cnMtb2JCMWU2c2RtTFpteVJweE1PSDExVGNOLTFoOVNNZDFuM052dGVTQ2s2RFRsMGlDcGd1b2lPZEU1ZUdoalhTbko3aHJodEM4YnJMdGhKVGdzLVVFMVcwZ2NfNlE1RmlGcmRXdDFmR1lsVFR1VGFKUFJidUxwcklZNGw0czBiemxscnZJZDFrME1JNTJBTTVfS0c5bzY0RjA2UzFHcWtYTl9sbmNvTk9TTTJ3aC0xYVFlU0gzaXl0WWdndWN3aE1reW81SDg0eU05ZnY?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZm13cnMtb2JCMWU2c2RtTFpteVJweE1PSDExVGNOLTFoOVNNZDFuM052dGVTQ2s2RFRsMGlDcGd1b2lPZEU1ZUdoalhTbko3aHJodEM4YnJMdGhKVGdzLVVFMVcwZ2NfNlE1RmlGcmRXdDFmR1lsVFR1VGFKUFJidUxwcklZNGw0czBiemxscnZJZDFrME1JNTJBTTVfS0c5bzY0RjA2UzFHcW",
-  "date": "2026-12-31T23:17:01.000Z",
-  "fetched": "2027-01-01T01:03:11.659Z",
-  "fromCloud": "2027-01-01T0103.json"
- },
- {
-  "id": "8e43b8ee1b722055",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "תקשורת ומדיה כתבות נוספות - עמוד 1659 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZGNZZ2stUlhSSHVIbElUQ0xyOGp6aXpZeDl0STBNVXFXUlR6LTRtczQ4RHI2b280NzhhdTFGSkJWR2JzMHk3MzRmRkdRY1JLLTFSMHhibEVwLWFSNTFMZER2WmhxS2xTbk1CbEFDR0NXNmJH?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZGNZZ2stUlhSSHVIbElUQ0xyOGp6aXpZeDl0STBNVXFXUlR6LTRtczQ4RHI2b280NzhhdTFGSkJWR2JzMHk3MzRmRkdRY1JLLTFSMHhibEVwLWFSNTFMZER2WmhxS2xTbk1CbEFDR0NXNmJH?oc=5\" target=\"_blank\">תקשורת ומדיה כתבות נוספות - עמוד 1659</a>&nbsp;&nbs",
-  "date": "2026-12-31T23:15:19.000Z",
-  "fetched": "2027-01-01T14:33:14.592Z",
-  "fromCloud": "2027-01-01T1433.json"
- },
- {
-  "id": "04a6a169e880d15c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Siddhi Acquisition Agrees to Merge with US Critical Materials Corp. - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXhDbkdxZ0J2S25iOFlpenBEazFRaGtIMFdkMklYZDR3bVlGQVg2Mmoxc2RjS2diOUMyeUh2SThpV2ZFNS1MWUZWOUhzNUU1bi12R012MmkxeGpyOExCOWc1bDN6TGxJZmYzWk13Z3JkeGpobVBuNFRVbU1xeGNEWGNnQk94M1pUU2I0WkhEVW5RZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXhDbkdxZ0J2S25iOFlpenBEazFRaGtIMFdkMklYZDR3bVlGQVg2Mmoxc2RjS2diOUMyeUh2SThpV2ZFNS1MWUZWOUhzNUU1bi12R012MmkxeGpyOExCOWc1bDN6TGxJZmYzWk13Z3JkeGpobVBuNFRVbU1xeGNEWGNnQk94M1pUU2I0WkhEVW5RZw?oc=5\" target=\"_blank\">Siddhi Ac",
-  "date": "2026-12-31T23:15:00.000Z",
-  "fetched": "2027-01-01T05:33:13.545Z",
-  "fromCloud": "2027-01-01T0533.json"
  }
 ]
