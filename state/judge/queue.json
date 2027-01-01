@@ -1,5 +1,38 @@
 [
  {
+  "id": "2f38b9c249b5c883",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "ממיסוי שכר הדירה ועד פיצול דירות: סעיפי הדיור בטיוטת חוק ההסדרים",
+  "link": "https://www.ynet.co.il/economy/article/sjkbvmrmxe",
+  "summary": "שרת האוצר הציגה את התוכנית הכלכלית לשנים 2027-2028, הכוללת שורה של רפורמות בענף הנדל\"ן. על הפרק: שינויים בהטבות מס למשכירים, החלפת היטלי השבחה בהיטל מכירה במיזמי התחדשות עירונית, קידום בנייה בקרקע פרטית בהסכמת 51% מבעלי הזכויות ותמריצים כספיים לעיריות שיגדילו את היצע הדיור",
+  "date": "2027-01-01T13:26:18.000Z",
+  "fetched": "2027-01-01T13:33:27.590Z",
+  "fromCloud": "2027-01-01T1333.json"
+ },
+ {
+  "id": "df46922ea08f0bad",
+  "source": "ynet כלכלה",
+  "group": "israel-press",
+  "title": "חוק ההסדרים: החקלאים מאיימים בהשבתה, בהסתדרות חוגגים \"ניצחון\"",
+  "link": "https://www.ynet.co.il/economy/article/s11174mrgme",
+  "summary": "חוק ההסדרים שהגישה שרת האוצר מעורר סערה: ההנהגה החקלאית תוקפת בחריפות את פתיחת השוק ליבוא ומזהירה מחיסול הענף. במקביל, בהסתדרות חוגגים את הסרת המיסוי על קרנות ההשתלמות, אך גורם באוצר מבהיר כי פרקי המיסוי יוגשו בהמשך בנפרד",
+  "date": "2027-01-01T13:06:37.000Z",
+  "fetched": "2027-01-01T13:33:27.590Z",
+  "fromCloud": "2027-01-01T1333.json"
+ },
+ {
+  "id": "48b6d5337fc31770",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "המכה החדשה שתיפול על חוות השרתים",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569977#utm_source=RSS",
+  "summary": "טיוטת חוק ההסדרים מציעה להעביר את חלוקת היתרי החיבור מרשות החשמל ונגה למטה לבינה מלאכותית &#8226; הקמת חוות שרתים תותנה במכרז - גם למי שכבר קיבל היתר חיבור &#8226; המכרזים יכללו שיקולי יעילות אנרגטית, תרומה למשק המקומי ותמחור חשמל דיפרנציאלי - כדי למנוע התייקרות לשאר הצרכנים &#82",
+  "date": "2027-01-01T13:03:00.000Z",
+  "fetched": "2027-01-01T13:33:27.590Z",
+  "fromCloud": "2027-01-01T1333.json"
+ },
+ {
   "id": "883eaa7e8cb56a86",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -6037,82 +6070,5 @@
   "date": "2026-12-31T13:34:00.000Z",
   "fetched": "2026-12-31T17:33:17.924Z",
   "fromCloud": "2026-12-31T1733.json"
- },
- {
-  "id": "f7a4b709542cd526",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Eureka Acquisition Corp Cl A (EURK-Q) Stock Price and News - The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzaFUtY3BaN0c5enpHdzNkN3I5eHoxQ2VqZHJzUG1HejZ2bkhuMFFCSmE5VWZZMXd1NWs4bWxQd1ZzbFlHX3ZLN2FHd1V1aHczZUMzRWZfNm1ncHlCa2xndW9VLWk1akJ1dEZpczRUVQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFAzaFUtY3BaN0c5enpHdzNkN3I5eHoxQ2VqZHJzUG1HejZ2bkhuMFFCSmE5VWZZMXd1NWs4bWxQd1ZzbFlHX3ZLN2FHd1V1aHczZUMzRWZfNm1ncHlCa2xndW9VLWk1akJ1dEZpczRUVQ?oc=5\" target=\"_blank\">Eureka Acquisition Corp Cl A (EURK-Q) Stock Price and New",
-  "date": "2026-12-31T13:29:49.000Z",
-  "fetched": "2026-12-31T15:03:15.924Z",
-  "fromCloud": "2026-12-31T1503.json"
- },
- {
-  "id": "69bc9594825ebcb5",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מחזור משכנתה: איך להימנע מתשלום מיותר לבנק? - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iLUpoYmlscURrSlhCR25Va09BWGUzQVo2RTdKMUFpVHlrWUg0WTVpS1VBbWdvZHBOSUloQzFUc2RUN3MtaFRZREUwdHNxeS02RmpNLVkyWklYZw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iLUpoYmlscURrSlhCR25Va09BWGUzQVo2RTdKMUFpVHlrWUg0WTVpS1VBbWdvZHBOSUloQzFUc2RUN3MtaFRZREUwdHNxeS02RmpNLVkyWklYZw?oc=5\" target=\"_blank\">מחזור משכנתה: איך להימנע מתשלום מיותר לבנק?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">כלכל",
-  "date": "2026-12-31T13:25:00.000Z",
-  "fetched": "2026-12-31T15:03:15.924Z",
-  "fromCloud": "2026-12-31T1503.json"
- },
- {
-  "id": "0d87748cabb06293",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הנאסד״ק יורד ב-1.4%; סטרטג׳י עולה ב-4%, אנתרופיק נופלת ב-6% - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yOE83NU9id2hXcGI0TmRfUW8xXzlZdExxUU5FRy1QSldZdEd2Q3U0eFk3SnFhejA3NDNGRFRVRDhDWTcycnZiZXdhMk1PTExBbS1Udllhejl1cDFMLUdfME8wNldUVURyQ3V4UTJkVjU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1yOE83NU9id2hXcGI0TmRfUW8xXzlZdExxUU5FRy1QSldZdEd2Q3U0eFk3SnFhejA3NDNGRFRVRDhDWTcycnZiZXdhMk1PTExBbS1Udllhejl1cDFMLUdfME8wNldUVURyQ3V4UTJkVjU?oc=5\" target=\"_blank\">הנאסד״ק יורד ב-1.4%; סטרטג׳י עולה ב-4%, אנתרופיק נופלת ב",
-  "date": "2026-12-31T13:25:00.000Z",
-  "fetched": "2026-12-31T18:03:16.831Z",
-  "fromCloud": "2026-12-31T1803.json"
- },
- {
-  "id": "3e996dca45651801",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "דירת 3 חדרים ברובע ג׳ באשדוד נמכרת בכ-1.55 מיליון שקל - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYVkJXZFJKS0FXbXg3MGhaaTFKQVM3Y1NDT3lxTG5CbU1YU2NlLUlMMG1PTVV2UEd2WFBxRjhTWUw0YjNBTnhXaEhxOVhMU1dmQ1NJTVV6WHpNSG1NLVdXMV9iekdZY2ZsQTkyb1F3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBYVkJXZFJKS0FXbXg3MGhaaTFKQVM3Y1NDT3lxTG5CbU1YU2NlLUlMMG1PTVV2UEd2WFBxRjhTWUw0YjNBTnhXaEhxOVhMU1dmQ1NJTVV6WHpNSG1NLVdXMV9iekdZY2ZsQTkyb1F3?oc=5\" target=\"_blank\">דירת 3 חדרים ברובע ג׳ באשדוד נמכרת בכ-1.55 מיליון שקל</a>&n",
-  "date": "2026-12-31T13:23:00.000Z",
-  "fetched": "2027-01-01T07:33:11.689Z",
-  "fromCloud": "2027-01-01T0733.json"
- },
- {
-  "id": "428a3932986ee7eb",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Supreet Chemicals Limited – NSE:SUPREET - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUxCY2tjeHlFMGZMbzB2OVdQWkJ0a2RkcTBOeU9rM1oxTTZQMGhweGwwZW81OXp3VWszdTI0RnVZbjN5cUd2bTNvTDJvNmxnZHRNMFN6bWVDUkc2RFFGZnAySXpiUklBeDQySml1WjFyY2c2WUhuT1B2U25ISnpmbDhrSTFJbzhRcTl5MWk4OEt2WF85a3dUUU1ldHZYNFo4WVJHVVoxZllNUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUxCY2tjeHlFMGZMbzB2OVdQWkJ0a2RkcTBOeU9rM1oxTTZQMGhweGwwZW81OXp3VWszdTI0RnVZbjN5cUd2bTNvTDJvNmxnZHRNMFN6bWVDUkc2RFFGZnAySXpiUklBeDQySml1WjFyY2c2WUhuT1B2U25ISnpmbDhrSTFJbzhRcTl5MWk4OEt2WF85a3dUUU1ldHZYNFo4WVJHVVoxZllNUQ",
-  "date": "2026-12-31T13:17:53.000Z",
-  "fetched": "2026-12-31T17:33:17.924Z",
-  "fromCloud": "2026-12-31T1733.json"
- },
- {
-  "id": "2accaa76c1f1367a",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SC II Acquisition appoints Scott Silverman as director, Rachel Vidal Regev resigns By Investing.com - Investing.com South Africa",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSDJfU1RaQ0dQSGhaRV9SLUZBeXV4SUkwRGRrRlhvb2lUazctT0tPc2QxY2pnaWw1YzFicjV0dktxXzI2RjV4N0VuMGd0d0hnMVRUYUUzckxCbzdQdzM0bzZlVnMtU1N6SVBCMUN0RnNSNUtiUFNLT0Y2cndiZWloX0VzVGxnYjVCOXZxLUlKTVFaUFBHZlpPU2l0N1RsSXVEZ3ExVnRPTUpUdDZ1RFptT2pOWm90U1ZnYXlzUHpHWmFVQkFFUUxMaDhZSmNjMXZwa0xwdkNxNUZJQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSDJfU1RaQ0dQSGhaRV9SLUZBeXV4SUkwRGRrRlhvb2lUazctT0tPc2QxY2pnaWw1YzFicjV0dktxXzI2RjV4N0VuMGd0d0hnMVRUYUUzckxCbzdQdzM0bzZlVnMtU1N6SVBCMUN0RnNSNUtiUFNLT0Y2cndiZWloX0VzVGxnYjVCOXZxLUlKTVFaUFBHZlpPU2l0N1RsSXVEZ3ExVnRPTUpUdD",
-  "date": "2026-12-31T13:09:30.000Z",
-  "fetched": "2026-12-31T15:03:15.924Z",
-  "fromCloud": "2026-12-31T1503.json"
- },
- {
-  "id": "893829d9c679aac9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Gujarat Themis Biosyn Revises Acquisition Completion Timeline Of Sanofi Products Portfolio To End Feb 2027 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVV9KalE5Vkc4ZkJKb2NnTUFHZmQ4blFYV1pnNXpheXpnV190SXgya1Vfak5RTGVlTlAwREVSVFZLZGF3cFJ5MXpYZldvaDRDdElTU3lDaXZKaTZPZkZaejR3aVZscktjOGV5X1VPRE5wbHk5WTQ1a2dqUTFXcmNOZXJoT2h4ZzRUd3RnYUo3T1VBdTFLUjV4R0U3SWx5cTNTa1dNSEFHczBHemNYelo0ZmNBbWdYdW8zWFhlZWpsSUdfdFRFNUNuUTZuOV9VV1c2SU9fT0RUQVBHNTR0UGhHelpPaFZ6WWIzN1BqNzhVaDF1SVBnc29pVGVDSWlyTlp3WmR3Z1JVRQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOVV9KalE5Vkc4ZkJKb2NnTUFHZmQ4blFYV1pnNXpheXpnV190SXgya1Vfak5RTGVlTlAwREVSVFZLZGF3cFJ5MXpYZldvaDRDdElTU3lDaXZKaTZPZkZaejR3aVZscktjOGV5X1VPRE5wbHk5WTQ1a2dqUTFXcmNOZXJoT2h4ZzRUd3RnYUo3T1VBdTFLUjV4R0U3SWx5cTNTa1dNSEFHczBHem",
-  "date": "2026-12-31T13:08:20.000Z",
-  "fetched": "2026-12-31T19:06:18.445Z",
-  "fromCloud": "2026-12-31T1906.json"
  }
 ]
