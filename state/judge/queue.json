@@ -11,6 +11,17 @@
   "fromCloud": "2027-01-01T2133.json"
  },
  {
+  "id": "f3b4db314a0761c1",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "האוצר מבקש לרסן את ייצוא הגז: 15% עודף למשק המקומי כבר מ-2030 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeVI4OGFPV19BalMxVFIwM3VRYWpQb2xkV0tUOHgxcjU1RmIwRUpLWDFtUm1pS2VhMTNGQ3B6LUdxbXduOTVQVzJVTC03RDZybk5LVGJUSGJIeWVfS29TaWl6aF9Id3M?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeVI4OGFPV19BalMxVFIwM3VRYWpQb2xkV0tUOHgxcjU1RmIwRUpLWDFtUm1pS2VhMTNGQ3B6LUdxbXduOTVQVzJVTC03RDZybk5LVGJUSGJIeWVfS29TaWl6aF9Id3M?oc=5\" target=\"_blank\">האוצר מבקש לרסן את ייצוא הגז: 15% עודף למשק המקומי כבר מ-2030</a>&nb",
+  "date": "2027-01-01T21:30:00.000Z",
+  "fetched": "2027-01-01T22:03:11.591Z",
+  "fromCloud": "2027-01-01T2203.json"
+ },
+ {
   "id": "a59b87cd8ebb5cd9",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -2486,6 +2497,17 @@
   "fromCloud": "2027-01-01T0933.json"
  },
  {
+  "id": "5b62202bde01c071",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "China Index Academy: Total land acquisition by key real… - Longbridge",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvUm5aWDQtQ1pvQjVwUnREQzVpN3RUZUQ0M2JvR2Z2VFZUZ2xWS3YzUUR0cHltVjhueUo4allBZEFkZkcwWkRULV9NYUFYbG9heHc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvUm5aWDQtQ1pvQjVwUnREQzVpN3RUZUQ0M2JvR2Z2VFZUZ2xWS3YzUUR0cHltVjhueUo4allBZEFkZkcwWkRULV9NYUFYbG9heHc?oc=5\" target=\"_blank\">China Index Academy: Total land acquisition by key real…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lo",
+  "date": "2027-01-01T08:29:03.000Z",
+  "fetched": "2027-01-01T22:03:11.591Z",
+  "fromCloud": "2027-01-01T2203.json"
+ },
+ {
   "id": "0ba746b45b461ce9",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -4345,6 +4367,17 @@
   "fromCloud": "2027-01-01T0026.json"
  },
  {
+  "id": "e3253b61953dedb9",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "FutureCrest Acquisition Corp. (FCRS) Stock Price and Data - Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ldk14MzlhMmQyTVA5RTAzZDBDZ3Z3UVNYUExVR192eWx6VGhNRndnRDU0UnRvczhnOW9TalpCY1htU1UyMVFOVFRyaUNNRkNJTjByMGZGdTdmZ1oxR1VYRkN1TnlzOHNh?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ldk14MzlhMmQyTVA5RTAzZDBDZ3Z3UVNYUExVR192eWx6VGhNRndnRDU0UnRvczhnOW9TalpCY1htU1UyMVFOVFRyaUNNRkNJTjByMGZGdTdmZ1oxR1VYRkN1TnlzOHNh?oc=5\" target=\"_blank\">FutureCrest Acquisition Corp. (FCRS) Stock Price and Data</a>&nbsp;",
+  "date": "2027-01-01T00:15:00.000Z",
+  "fetched": "2027-01-01T22:03:11.591Z",
+  "fromCloud": "2027-01-01T2203.json"
+ },
+ {
   "id": "c29a6ee96e00651c",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -4860,269 +4893,5 @@
   "date": "2026-12-31T22:07:38.000Z",
   "fetched": "2026-12-31T22:33:28.424Z",
   "fromCloud": "2026-12-31T2233.json"
- },
- {
-  "id": "7d612499137a5360",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "OceanLight Acquisition amends finder agreement to include equity compensation in AIRE merger - Investing.com Australia",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQVRLYVB4QTBMeTYtVEVrRFBiZW85NWdBTzdPSGlOdkkwT2VTek1Qd1ZvdGliZEVpWHZSX055VWNfTkZsTzFFWVlhLTYtVGdTaG1fV0RBNU9vV0dkaEtkd213dW5UWVB3T0hLVWdrR3ZqcWtTbndCWUhIQjluUzEyaG1GOHN4ME8xSzE3b3BjcGw3RHdZSnRmeXVCNmZObzFvOTlLQ1RyTHp6VXREUVdhSHZCR19xR09iYUFVSWp3Qm9aMWJkQ1NQV19jZUlNcHBZZlh2S0haT25lM0dMNTJEYVB2Q2t5OWxK?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQVRLYVB4QTBMeTYtVEVrRFBiZW85NWdBTzdPSGlOdkkwT2VTek1Qd1ZvdGliZEVpWHZSX055VWNfTkZsTzFFWVlhLTYtVGdTaG1fV0RBNU9vV0dkaEtkd213dW5UWVB3T0hLVWdrR3ZqcWtTbndCWUhIQjluUzEyaG1GOHN4ME8xSzE3b3BjcGw3RHdZSnRmeXVCNmZObzFvOTlLQ1RyTHp6VX",
-  "date": "2026-12-31T22:02:28.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "ff6ff2c33587f182",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "26 מוקשים צפים בים האדום מאיימים על נתיב הנפט העוקף של סעודיה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdzhCN3FxZ0hrRkR1MzhObDktV2VfUFVsT0RrU24xSG5wRExLcmlhZmJ2VS1Dc0luX094SFdvbnBmMlRtc2poYk1wN2xqRTluZmN5eFpJV0ExeTVFLXFQV3kyYVZQRmQ0UDk1VTlRdDU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdzhCN3FxZ0hrRkR1MzhObDktV2VfUFVsT0RrU24xSG5wRExLcmlhZmJ2VS1Dc0luX094SFdvbnBmMlRtc2poYk1wN2xqRTluZmN5eFpJV0ExeTVFLXFQV3kyYVZQRmQ0UDk1VTlRdDU?oc=5\" target=\"_blank\">26 מוקשים צפים בים האדום מאיימים על נתיב הנפט העוקף של ס",
-  "date": "2026-12-31T22:02:00.000Z",
-  "fetched": "2027-01-01T05:33:13.545Z",
-  "fromCloud": "2027-01-01T0533.json"
- },
- {
-  "id": "39103aefab812bf2",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "zSpace places CEO Paul Kellenberger and CFO Erick DeOliveira on furlough - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMGVJQVRUZVQ4VC00UUhneWJDQXUxUHpuNm5SWkY4dUt1dWJORml2S0xGUlM1YjA3RTNROEtiUHR0dno4T3JkQ044Y3dtNWczaWRRVWc5QjJJLUpETzNJMjM3cFpFZC1CWWM5dHI5NjNfZGFhQnVac3FGeFZ5eTJyTXdLaV9sNEI4RS1TOVFJWEhTbnpFdkx4YTBLTldiQWwwakNqTVl6ZDZidEZXcGJONkhqM0d6c1dqWlRWZGhKVF9BcktOTXVIeGptb0dDWjA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOMGVJQVRUZVQ4VC00UUhneWJDQXUxUHpuNm5SWkY4dUt1dWJORml2S0xGUlM1YjA3RTNROEtiUHR0dno4T3JkQ044Y3dtNWczaWRRVWc5QjJJLUpETzNJMjM3cFpFZC1CWWM5dHI5NjNfZGFhQnVac3FGeFZ5eTJyTXdLaV9sNEI4RS1TOVFJWEhTbnpFdkx4YTBLTldiQWwwakNqTVl6ZDZidE",
-  "date": "2026-12-31T22:01:17.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "2dbc87512f6a48f6",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Jaws Mustang Acquisition to Wind Down and Redeem Public Shares by Jan. 14 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcVhnRF9mN3k0djlhOFhWZHozVlBna0t4dENreFJVN3lQRUZOYTlNUTI1Q0liZERqZVYwZTNXUkloV1M4cm9MbkhqbHVVRWFweEFOU3Q3bXhZQTBJbm9hSDdtcXA5ZFFhMU1CcGlJTXpQUlloT3M0R2NCdGxXU2VrN2xZQ1AzUUtzV2dwZDhFMzAwc0NzSEdUUFF3TjJrcF9OZUEzYWp1SmFoLUh0cG03TXY5dDNqWWtwaGFkb1ZJNXJaUFZ0RU82NDBFbGRYcEU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOcVhnRF9mN3k0djlhOFhWZHozVlBna0t4dENreFJVN3lQRUZOYTlNUTI1Q0liZERqZVYwZTNXUkloV1M4cm9MbkhqbHVVRWFweEFOU3Q3bXhZQTBJbm9hSDdtcXA5ZFFhMU1CcGlJTXpQUlloT3M0R2NCdGxXU2VrN2xZQ1AzUUtzV2dwZDhFMzAwc0NzSEdUUFF3TjJrcF9OZUEzYWp1SmFoLU",
-  "date": "2026-12-31T22:01:17.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "c2ce53940e59b90c",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - RMX INDUSTRIES, INC. (0001970743) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026134651/0001213900-26-134651-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134651 <b>Size:</b> 359 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant <br>Item 3.02",
-  "date": "2026-12-31T22:01:15.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "3d583b0a8e7f2e24",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Criterium Energy Announces Agreements in Principle with New and Existing Lenders to Support Debt Refinancing - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXF2NEdVQ3g3RzNXeFRXcTVlQnZOM3IxMDdNSlRkbE1SMzR5UnJ2Z2F5b1pqcEszVTNvSlp2S040OWVQSVJGcjd1X1VHa1FsaUtnU0Zhckt3cTRNTF9vajBPZGdvUDk3MVBHdW1HZXZibFdQM1pIRWdZTFktcXRWSmR3WlV5ZFZ4TmNRVzFwNkhsTWZGMVk3c3hiN3o?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXF2NEdVQ3g3RzNXeFRXcTVlQnZOM3IxMDdNSlRkbE1SMzR5UnJ2Z2F5b1pqcEszVTNvSlp2S040OWVQSVJGcjd1X1VHa1FsaUtnU0Zhckt3cTRNTF9vajBPZGdvUDk3MVBHdW1HZXZibFdQM1pIRWdZTFktcXRWSmR3WlV5ZFZ4TmNRVzFwNkhsTWZGMVk3c3hiN3o?oc=5\" target=\"_bla",
-  "date": "2026-12-31T22:01:00.000Z",
-  "fetched": "2027-01-01T00:03:19.425Z",
-  "fromCloud": "2027-01-01T0003.json"
- },
- {
-  "id": "a10210d258e514d9",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Microbot Medical Inc. (0000883975) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/883975/000149315226059113/0001493152-26-059113-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059113 <b>Size:</b> 208 KB <br>Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-31T22:00:38.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "c686fa8643872ddc",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Jaws Mustang Acquisition Corp (0001831359) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926142006/0001104659-26-142006-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001104659-26-142006 <b>Size:</b> 246 KB <br>Item 8.01: Other Events",
-  "date": "2026-12-31T22:00:35.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "6b4c38f98017eab0",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Tessera Defense & Homeland Security Inc. (0001739174) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026134649/0001213900-26-134649-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001213900-26-134649 <b>Size:</b> 332 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 1.02: Termination of a Material Definitive Agreement <br>Item 9.01: Financial Statements and Exhibits",
-  "date": "2026-12-31T22:00:23.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "38a07f34e48d4831",
-  "source": "ynet כלכלה",
-  "group": "israel-press",
-  "title": "\"לא קניתי מוצר מעלי אקספרס ושמתי את הפרצוף שלי\": העסק החדש של רותם סלע",
-  "link": "https://www.ynet.co.il/economy/article/yokra15006747",
-  "summary": "אחת הפרזנטוריות המרוויחות בישראל החליטה לעבור לצד השני ולהשקיע מכספה במותג משלה - Better. יחד עם שותפה יונתן גל היא מספרת על הכניסה לשוק הצפוף של תוספי התזונה, הפגישות העסקיות בסלון ביתה, המחירים הגבוהים והשאיפה להקים אימפריית וולנס כמו גווינת' פאלטרו",
-  "date": "2026-12-31T22:00:00.000Z",
-  "fetched": "2026-12-31T22:33:28.424Z",
-  "fromCloud": "2026-12-31T2233.json"
- },
- {
-  "id": "b1a3281a17d250a6",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "רצוי נגיד כחול–לבן - Ynet",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YaW96dmptdm9abWRaaEd0Ymd5VWJHUU0yTHlraGRnM1Bvb3NXVVJvVnZVbnFwMENRSTlDS3VRa1pWNEg0NmE0cXRjeHpiMkxxZ2pna1JUOVU0M3N0cFZ1Ul9R?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YaW96dmptdm9abWRaaEd0Ymd5VWJHUU0yTHlraGRnM1Bvb3NXVVJvVnZVbnFwMENRSTlDS3VRa1pWNEg0NmE0cXRjeHpiMkxxZ2pna1JUOVU0M3N0cFZ1Ul9R?oc=5\" target=\"_blank\">רצוי נגיד כחול–לבן</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ynet</font>",
-  "date": "2026-12-31T22:00:00.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "0d2ee2edb1ac60a4",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "UraniumX Closes Acquisition and NeoCore Option Amendment - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczNrRTc5MVl4cnFuQ2dMc3V1TzA0X0VhZUJoeTdRc25NVXFQekd4MFpnYkUtWmZwWVh5LVZvdkxhZDVpNWpvNlB0YUpMMVV3UzBQVnJZTkdieHVBQmMxNmlKWXlDTTlPUkgyTXZBRXdSa1JrU2ttQ2xQSFVZREt2dW1VM0VxZnQ2RENadFVVSVJaR3VkMUFJREV3S3BMbFVsT09nUkd5Ri1fWENfUEh3X05IWFprb2c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQczNrRTc5MVl4cnFuQ2dMc3V1TzA0X0VhZUJoeTdRc25NVXFQekd4MFpnYkUtWmZwWVh5LVZvdkxhZDVpNWpvNlB0YUpMMVV3UzBQVnJZTkdieHVBQmMxNmlKWXlDTTlPUkgyTXZBRXdSa1JrU2ttQ2xQSFVZREt2dW1VM0VxZnQ2RENadFVVSVJaR3VkMUFJREV3S3BMbFVsT09nUkd5Ri1fWE",
-  "date": "2026-12-31T22:00:00.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "f4ddd8399cf90d52",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Geron Corporation (GEM) – EURONEXT:1GERN - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmJkY1o2NTc3RXkzYUFsLTh3MjJCMXJ1VmJSbUdwLUs3V3pkTXl3RUk0QnM5cXV0cWw0RjlHbHZESl9OT2JvTDhXYlV3d1VSTkk3TXFieUxodDF0bWE1SFFIVTNldXA1NEtMLVNwMFdTamhMTFQxYmN5UVA2NzhHa0RIU3pNZE9UU25LMXFCQy1QazhKZGgwUkQ4NW8wamRjZV9HUTFTcEVCemJBYWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmJkY1o2NTc3RXkzYUFsLTh3MjJCMXJ1VmJSbUdwLUs3V3pkTXl3RUk0QnM5cXV0cWw0RjlHbHZESl9OT2JvTDhXYlV3d1VSTkk3TXFieUxodDF0bWE1SFFIVTNldXA1NEtMLVNwMFdTamhMTFQxYmN5UVA2NzhHa0RIU3pNZE9UU25LMXFCQy1QazhKZGgwUkQ4NW8wamRjZV9HUTFTcEVCem",
-  "date": "2026-12-31T21:59:37.000Z",
-  "fetched": "2026-12-31T23:33:15.866Z",
-  "fromCloud": "2026-12-31T2333.json"
- },
- {
-  "id": "83f641c011a6426b",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - Clean Energy Technologies, Inc. (0001329606) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226059109/0001493152-26-059109-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001493152-26-059109 <b>Size:</b> 205 KB <br>Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-  "date": "2026-12-31T21:53:42.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "06a8272a5125205d",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מפעל הפיס - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0gxUHczV01rdjVoakdyX0xIOGQxQkt3Qk42TjJGNmNtcFN1eXA1N3RfcDByVjBjR3diWHJCRWxHQzVONWVra3lpS2RYVGZrZ2lRN1I4Wnd0V3JuSDgtcGplNkFGSWdMdjRfbTYzd29kYmFxS0w1Q2UyYjhydmFpdWpjRnEydmtBTVRuVg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0gxUHczV01rdjVoakdyX0xIOGQxQkt3Qk42TjJGNmNtcFN1eXA1N3RfcDByVjBjR3diWHJCRWxHQzVONWVra3lpS2RYVGZrZ2lRN1I4Wnd0V3JuSDgtcGplNkFGSWdMdjRfbTYzd29kYmFxS0w1Q2UyYjhydmFpdWpjRnEydmtBTVRuVg?oc=5\" target=\"_blank\">מפעל הפיס</a>&nbs",
-  "date": "2026-12-31T21:50:22.000Z",
-  "fetched": "2026-12-31T23:33:15.866Z",
-  "fromCloud": "2026-12-31T2333.json"
- },
- {
-  "id": "e12bb909492ddab9",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Pool Corp. Completes Team Horner Acquisition, Expects $200 Million in Added Sales - Distribution Strategy Group",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYkk4V0R1MmRuZy0xOWhhbF9yLW1xNU4xUl9VbE9XUkI3MFVsZWFzQW5hcjgyX2NBOC1qcjlmS3J1dTRBczVmdUpYclZSVjdhdUhWc196UTdMeEJPSnVOY1pXeXF0Z1hranZPd2NWMFNpTl9wanRiMmd1ZFB5TUJ1NHRJbndLbWh6S01kTUNMaDBZdk12OGRwZWd6TUFKTk1mcnBpalJBUmZPSjVrZUNLbWYxZ29kRllvSFpIcw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNYkk4V0R1MmRuZy0xOWhhbF9yLW1xNU4xUl9VbE9XUkI3MFVsZWFzQW5hcjgyX2NBOC1qcjlmS3J1dTRBczVmdUpYclZSVjdhdUhWc196UTdMeEJPSnVOY1pXeXF0Z1hranZPd2NWMFNpTl9wanRiMmd1ZFB5TUJ1NHRJbndLbWh6S01kTUNMaDBZdk12OGRwZWd6TUFKTk1mcnBpalJBUmZPSj",
-  "date": "2026-12-31T21:47:37.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "399a8161aecb6d93",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Bark terminates Anya Hamill; Andrew Barton named interim CFO - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXZ1Q3FHT0Y5Vm1oeHRhNlJLYmpRMVF1QkRZMnZCcTdOWEcwMnhOTGt2bjluc2VYdWpMYVg2WWNSLU5ZZ0MtbW9pN2JqQUlmNmczVUpqWXN6TnVHQ1p6RVlPUkVoT3hZbURZU05pUkw2dzFFZVFRZlloSnZ5Z0N0ZHgzQnpScVpIaDVtRk5nVElKYWJ6aEd0dUV5bUpkdXRGOWJ0RHEtTHdMS1QzVHUwaDRPcVdUemJLOXY1eVlB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXZ1Q3FHT0Y5Vm1oeHRhNlJLYmpRMVF1QkRZMnZCcTdOWEcwMnhOTGt2bjluc2VYdWpMYVg2WWNSLU5ZZ0MtbW9pN2JqQUlmNmczVUpqWXN6TnVHQ1p6RVlPUkVoT3hZbURZU05pUkw2dzFFZVFRZlloSnZ5Z0N0ZHgzQnpScVpIaDVtRk5nVElKYWJ6aEd0dUV5bUpkdXRGOWJ0RHEtTHdMS1",
-  "date": "2026-12-31T21:47:20.000Z",
-  "fetched": "2026-12-31T23:03:12.656Z",
-  "fromCloud": "2026-12-31T2303.json"
- },
- {
-  "id": "4ccf8e4dc6f2855d",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Pool Corp completes Team Horner acquisition, eyes $200M sales - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXJzNDhVREhKbS1ZeFJ3YUxVNTFmSGJiZVBoS2ZLZDI5eVFXajF4YjEwTnBVRGxiM2RhYlZPYmVJdUNWbVkwNkRSOG5OUmUyUmNGUlpJVkJtOF9HS3pHQ0JVUnZtRVJPWEszTWFubjNZa0JvNHJrUjdXc1Q3dnc3ZEJlQXlGSjAwclFNS0R6ejg5cG55a3J4TkNKMDJEeW1jMHdob0dRRnkyVHQxT0M0M0dIWFM1TlU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXJzNDhVREhKbS1ZeFJ3YUxVNTFmSGJiZVBoS2ZLZDI5eVFXajF4YjEwTnBVRGxiM2RhYlZPYmVJdUNWbVkwNkRSOG5OUmUyUmNGUlpJVkJtOF9HS3pHQ0JVUnZtRVJPWEszTWFubjNZa0JvNHJrUjdXc1Q3dnc3ZEJlQXlGSjAwclFNS0R6ejg5cG55a3J4TkNKMDJEeW1jMHdob0dRRnkyVH",
-  "date": "2026-12-31T21:47:16.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "6d9bf1e50bfd74e0",
-  "source": "SEC EDGAR 8-K",
-  "group": "filings",
-  "title": "8-K - ACURA PHARMACEUTICALS, INC (0000786947) (Filer)",
-  "link": "https://www.sec.gov/Archives/edgar/data/786947/000110465926142000/0001104659-26-142000-index.htm",
-  "summary": "<b>Filed:</b> 2026-12-31 <b>AccNo:</b> 0001104659-26-142000 <b>Size:</b> 269 KB <br>Item 1.01: Entry into a Material Definitive Agreement <br>Item 2.01: Completion of Acquisition or Disposition of Assets <br>Item 2.03: Creation of a Direct Financial Obligation or an Obligation un",
-  "date": "2026-12-31T21:45:50.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "9e100e8ae2539b9e",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "HeartCore Enterprises, Inc. Terminates Services Agreement And Stock Acquisition Rights Allotment Agreement With Koei Group Co., Ltd. And KOEI JAPAN CO., LTD - www.marketscreener.com",
-  "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNSHc1TkZvdnRoeGFtYklPRDZ2ZWhNM1Z0MVh3OUdVX3hwVlh5TXpFelhNLW80YkM0ZHlQcWNORmFKUUZsaURIdHh4bVRrVnZoWlFBUFltVC1xYnF0UmRjenVYdTI0ZWVOOUYzVy1nM0FTNmZzRllIdDlrdGJWRzloZk5wWDRka3NpSFRZQUI0clhUVUNlY0pLUUpJT0U1THJnUzZYUTM1eEpqaEFfVVh3QjA5cUNJbmFvbk5GUW5DT1RIcWQ4c1ltcVk5T1NnalJ6QXphX2ZUWWJEbXRpeVl3ZVJDV2JVWmh3aFBUaHhTcGp5c1hnM3E5c09XX2pnbExNb1p4VzF3TW10SHlUb2VwazQzcW5heU9NTUVyRl9lVERSeUxUOGJOU2lkcDF1Qmo2WUhTUmhfWG5YTU1WaVVUejc1blM3Y3RXakkzWkMza0NnS3ZEVGRMeFBfNHJvTk9wcDMxejI3cURIQQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gJBVV95cUxNSHc1TkZvdnRoeGFtYklPRDZ2ZWhNM1Z0MVh3OUdVX3hwVlh5TXpFelhNLW80YkM0ZHlQcWNORmFKUUZsaURIdHh4bVRrVnZoWlFBUFltVC1xYnF0UmRjenVYdTI0ZWVOOUYzVy1nM0FTNmZzRllIdDlrdGJWRzloZk5wWDRka3NpSFRZQUI0clhUVUNlY0pLUUpJT0U1THJnUzZYUTM1eEpqaE",
-  "date": "2026-12-31T21:43:00.000Z",
-  "fetched": "2027-01-01T08:33:31.036Z",
-  "fromCloud": "2027-01-01T0833.json"
- },
- {
-  "id": "84811f02c7b0b577",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "בריאות כתבות נוספות - עמוד 38 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcEplYUZDd1VDWW1BeHVjNWVNb3d5TVRQQXJlMVIya3hZdWFlRkJnRWZOQkhNbTI1MmJaZ1E2Zmk1MVY0XzVhMkI5dkVIQjJUT05ZakY4dDFuTHc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcEplYUZDd1VDWW1BeHVjNWVNb3d5TVRQQXJlMVIya3hZdWFlRkJnRWZOQkhNbTI1MmJaZ1E2Zmk1MVY0XzVhMkI5dkVIQjJUT05ZakY4dDFuTHc?oc=5\" target=\"_blank\">בריאות כתבות נוספות - עמוד 38</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
-  "date": "2026-12-31T21:39:56.000Z",
-  "fetched": "2027-01-01T21:33:11.962Z",
-  "fromCloud": "2027-01-01T2133.json"
- },
- {
-  "id": "64e11fcab33788dd",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "PHLX SEMICONDUCTOR SECTOR - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxcUJ1NWVYbldSdzZtZkxZTm9Fb1Y0SlZEOEZwakM0dkkzZUFwWDFRdHNPckVPSHBHWEhUa25ZZ3dZWDVYejV5VGI4bkU0dDhYUEoySnFjWXlMaFZVY1UtNEduVko4Xy1YYmlPZjV3Q0ltZW1ReUwyaUpfWQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBxcUJ1NWVYbldSdzZtZkxZTm9Fb1Y0SlZEOEZwakM0dkkzZUFwWDFRdHNPckVPSHBHWEhUa25ZZ3dZWDVYejV5VGI4bkU0dDhYUEoySnFjWXlMaFZVY1UtNEduVko4Xy1YYmlPZjV3Q0ltZW1ReUwyaUpfWQ?oc=5\" target=\"_blank\">PHLX SEMICONDUCTOR SECTOR</a>&nbsp;&nbsp;",
-  "date": "2026-12-31T21:39:41.000Z",
-  "fetched": "2027-01-01T08:03:11.025Z",
-  "fromCloud": "2027-01-01T0803.json"
- },
- {
-  "id": "eabb662d94d0e0a0",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "IPG Photonics completes Lumibird Medical acquisition - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0tWd3Zpa3dCYlExdGdidEpKc2RqQ1k4WDNkMEllbjRTNVQwbWhHZV84YkV3SzlLWllxbmNORHVTM1pUbm9aSVhfSy1mSnc5V255MWlEbTFDWXBjSldzckRwQmg4MFBPblpMYjA3QmRtX3dxWFdVY3dELWxnTDVnYVRYblFxczdiVm5tRG1sOUh6WkZqTzhNd25JU0E0SmFXRU5XTV9vRFBIY1kyYkE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0tWd3Zpa3dCYlExdGdidEpKc2RqQ1k4WDNkMEllbjRTNVQwbWhHZV84YkV3SzlLWllxbmNORHVTM1pUbm9aSVhfSy1mSnc5V255MWlEbTFDWXBjSldzckRwQmg4MFBPblpMYjA3QmRtX3dxWFdVY3dELWxnTDVnYVRYblFxczdiVm5tRG1sOUh6WkZqTzhNd25JU0E0SmFXRU5XTV9vRFBIY1",
-  "date": "2026-12-31T21:39:24.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
- },
- {
-  "id": "da1382c1cf7d3a18",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "הממשלה צפויה לאשר ביום ראשון את מינוי אודי ניסן למנכ\"ל האוצר - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxdXg2SlNtX1BHLTlpSElxa2doVnY4ZUpHb1FLUTlvb2l6bFVaZHN6RVFhQWhwcEwzV3UzaUd1bC16YnB0VTdYamt6cG9STjRqc1Q3LUFhQm51TzVzeDFTR3Y0VFFEeGFV?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxdXg2SlNtX1BHLTlpSElxa2doVnY4ZUpHb1FLUTlvb2l6bFVaZHN6RVFhQWhwcEwzV3UzaUd1bC16YnB0VTdYamt6cG9STjRqc1Q3LUFhQm51TzVzeDFTR3Y0VFFEeGFV?oc=5\" target=\"_blank\">הממשלה צפויה לאשר ביום ראשון את מינוי אודי ניסן למנכ\"ל האוצר</a>&nb",
-  "date": "2026-12-31T21:38:00.000Z",
-  "fetched": "2026-12-31T22:03:12.656Z",
-  "fromCloud": "2026-12-31T2203.json"
  }
 ]
