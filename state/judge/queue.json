@@ -275,6 +275,17 @@
   "fromCloud": "2027-01-01T0603.json"
  },
  {
+  "id": "c3b0bf229c6a5292",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "\"וישימו עליו שרי מיסים למען ענותו בסבלותם\" - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UejdNYTIweXFESFpSQ1VhcDNnY3VrVnI3RG96WlRIdldnajYySGQyOEROellkamF4c1prWUlQNndYS08yMnBGSVZYLWo1dTFLOU5wXzVpSkdkUDJlT1dlQjZSalc5TXhWY3o2OFowcXA4UQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1UejdNYTIweXFESFpSQ1VhcDNnY3VrVnI3RG96WlRIdldnajYySGQyOEROellkamF4c1prWUlQNndYS08yMnBGSVZYLWo1dTFLOU5wXzVpSkdkUDJlT1dlQjZSalc5TXhWY3o2OFowcXA4UQ?oc=5\" target=\"_blank\">\"וישימו עליו שרי מיסים למען ענותו בסבלותם\"</a>&nbsp;&",
+  "date": "2027-01-01T05:53:00.000Z",
+  "fetched": "2027-01-01T07:35:08.719Z",
+  "fromCloud": "2027-01-01T0735.json"
+ },
+ {
   "id": "998670d4a2e34fbe",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -614,6 +625,17 @@
   "date": "2027-01-01T04:36:00.000Z",
   "fetched": "2027-01-01T05:03:11.372Z",
   "fromCloud": "2027-01-01T0503.json"
+ },
+ {
+  "id": "8166ecc753ef4591",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ג'י סיטי - בעלי עניין - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDdWLW91Zk9FRE1JTUxsZjFvNnk4aW5IN1hUS2NVVmFqS3FTSmZkUEFJNGNGS2pMa1M1T0dWcUV6UE5FcEZtam5yalBHUjFDSEZ5Q3JOdDFlQXJYLXlWZ21GSkxudG5SR25jOGQyS2dIMVFWWV9QTkxkTzdRa1NIN25ORmRDZUQ2MU5VMjRGal9GN3FUN2NDT0N3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDdWLW91Zk9FRE1JTUxsZjFvNnk4aW5IN1hUS2NVVmFqS3FTSmZkUEFJNGNGS2pMa1M1T0dWcUV6UE5FcEZtam5yalBHUjFDSEZ5Q3JOdDFlQXJYLXlWZ21GSkxudG5SR25jOGQyS2dIMVFWWV9QTkxkTzdRa1NIN25ORmRDZUQ2MU5VMjRGal9GN3FUN2NDT0N3?oc=5\" target=\"_blank\"",
+  "date": "2027-01-01T04:33:56.000Z",
+  "fetched": "2027-01-01T07:35:08.719Z",
+  "fromCloud": "2027-01-01T0735.json"
  },
  {
   "id": "184493c974463546",
