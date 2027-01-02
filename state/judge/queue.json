@@ -11,6 +11,17 @@
   "fromCloud": "2027-01-02T1403.json"
  },
  {
+  "id": "314e5f4e95c2e33a",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "What is the ‘Mother of all bombs’?",
+  "link": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+  "summary": "The GBU-43/B weighs almost 10,000kg and has a payload so powerful it creates a blast wave that stretches for a mile in every direction",
+  "date": "2027-01-02T13:51:36.000Z",
+  "fetched": "2027-01-02T14:33:31.689Z",
+  "fromCloud": "2027-01-02T1433.json"
+ },
+ {
   "id": "af95355cf9a6e6bb",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -4002,137 +4013,5 @@
   "date": "2027-01-01T14:34:51.000Z",
   "fetched": "2027-01-02T09:40:02.659Z",
   "fromCloud": "2027-01-02T0940.json"
- },
- {
-  "id": "e9e181765717565b",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "שיח מדיקל - בעלי עניין - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkhpdmpkNi0yR1lfU28zR1AxOXNNWU1Ea2pGUWw1TkI1WFNUNGZPdHRfU0xzOEEzcXRobzdBYWRnN05pZGVGUWoyWFN1QU1LR3E2S2RUb09mUUtrSGlhUjNrZFpEU1N6SThfbmZRM3lBbUlIVDN2UzByVFdFZGIwZEUycXRRNGtuc0xfN1I4TkhXVE0?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORkhpdmpkNi0yR1lfU28zR1AxOXNNWU1Ea2pGUWw1TkI1WFNUNGZPdHRfU0xzOEEzcXRobzdBYWRnN05pZGVGUWoyWFN1QU1LR3E2S2RUb09mUUtrSGlhUjNrZFpEU1N6SThfbmZRM3lBbUlIVDN2UzByVFdFZGIwZEUycXRRNGtuc0xfN1I4TkhXVE0?oc=5\" target=\"_blank\">שיח מדיק",
-  "date": "2027-01-01T14:33:33.000Z",
-  "fetched": "2027-01-01T18:33:12.126Z",
-  "fromCloud": "2027-01-01T1833.json"
- },
- {
-  "id": "7904ee456988b9c4",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "בלחץ יעקב אשר: הרפורמה שנועדה להעניק לשלטון המקומי יותר עצמאות נמחקה ברגע האחרון - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VXpSSEdtaDM1S3NCQndybmRGUWp6SjZXR3dvdnBrNWl5bTJNUHFKblNNbENGeVdzMnpzN2ZmdGxNbWFYS0ozYmJ3UTNWcjd3YWxXYjNDbjJvRGFrNnh3SGNNMzNiZ3pL?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VXpSSEdtaDM1S3NCQndybmRGUWp6SjZXR3dvdnBrNWl5bTJNUHFKblNNbENGeVdzMnpzN2ZmdGxNbWFYS0ozYmJ3UTNWcjd3YWxXYjNDbjJvRGFrNnh3SGNNMzNiZ3pL?oc=5\" target=\"_blank\">בלחץ יעקב אשר: הרפורמה שנועדה להעניק לשלטון המקומי יותר עצמאות נמחק",
-  "date": "2027-01-01T14:32:00.000Z",
-  "fetched": "2027-01-01T15:03:12.007Z",
-  "fromCloud": "2027-01-01T1503.json"
- },
- {
-  "id": "dc8d949368772467",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "ראשי הרשויות מוחים: ביזור הסמכויות לרשויות המקומיות לא בחוק ההסדרים",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569981#utm_source=RSS",
-  "summary": "נציגי הרשויות המקומיות החזקות מוחים על כך שחוק ההסדרים שהוגש אינו כולל רפורמות משמעותיות שכבר הוסכמו בעבר &#8226; פורום ה-15 שלח מכתב זועם לראש הממשלה גדי איזנקוט ולשרת האוצר לירן אבישר בן חורין",
-  "date": "2027-01-01T14:28:00.000Z",
-  "fetched": "2027-01-01T14:33:14.592Z",
-  "fromCloud": "2027-01-01T1433.json"
- },
- {
-  "id": "3944ee3f7686cdae",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מחקר של דרון אג'מוגלו מזהיר ש-AI מדויק מדי עלול למוטט את הידע האנושי - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTSGlzTzNTRUplZ1B4d2dwYXV3OEhfQmZfcUtGc0dZMDVRTUVhcUM4SUFqR29weWkyZ3B2STRTbldGQWdzb1o0NG9yVE1jck1ELUJFT1hpUnZYdVNUMzFJX1JaRUp2eWpn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTSGlzTzNTRUplZ1B4d2dwYXV3OEhfQmZfcUtGc0dZMDVRTUVhcUM4SUFqR29weWkyZ3B2STRTbldGQWdzb1o0NG9yVE1jck1ELUJFT1hpUnZYdVNUMzFJX1JaRUp2eWpn?oc=5\" target=\"_blank\">מחקר של דרון אג'מוגלו מזהיר ש-AI מדויק מדי עלול למוטט את הידע האנוש",
-  "date": "2027-01-01T14:25:00.000Z",
-  "fetched": "2027-01-01T15:03:12.007Z",
-  "fromCloud": "2027-01-01T1503.json"
- },
- {
-  "id": "9cc645f868787d90",
-  "source": "Financial Times",
-  "group": "global-press",
-  "title": "Trump, Cuba and a recipe for global conflict",
-  "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-  "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
-  "date": "2027-01-01T14:19:19.000Z",
-  "fetched": "2027-01-01T15:03:12.007Z",
-  "fromCloud": "2027-01-01T1503.json"
- },
- {
-  "id": "f50154dc874814e5",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "האוצר דורש לצמצם את מערך המילואים ולהגביר את הפיקוח על תקציב הביטחון והרכש - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4VEVIOG96X2ROOFJSRHN1amJLNjlWR0thWF9BM1QyWGxELXVhUkc5UmN1SV9JRVlKQUpwZTNQaWlScVFIYktfX3ZEb1g0WGhHOHB2T1lsSDFGLTlXOGlEd1lKNkQzRnJI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4VEVIOG96X2ROOFJSRHN1amJLNjlWR0thWF9BM1QyWGxELXVhUkc5UmN1SV9JRVlKQUpwZTNQaWlScVFIYktfX3ZEb1g0WGhHOHB2T1lsSDFGLTlXOGlEd1lKNkQzRnJI?oc=5\" target=\"_blank\">האוצר דורש לצמצם את מערך המילואים ולהגביר את הפיקוח על תקציב הביטחו",
-  "date": "2027-01-01T14:18:00.000Z",
-  "fetched": "2027-01-01T14:33:14.592Z",
-  "fromCloud": "2027-01-01T1433.json"
- },
- {
-  "id": "a0bf46bdbe1f400f",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "שער הדולר ביחס לשקל - עמוד 472 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xWHY5RXBUSGd0MnZ1NnRTaFZLWUVfLTB6N2NFOHFLeDk0dThBMnZPZUFwQlMxc0dhRkxWX2lxNW5tTUxZSm51YUdFU0NzWXdVTFE5WDl6RFluODhjU29ZaUZR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xWHY5RXBUSGd0MnZ1NnRTaFZLWUVfLTB6N2NFOHFLeDk0dThBMnZPZUFwQlMxc0dhRkxWX2lxNW5tTUxZSm51YUdFU0NzWXdVTFE5WDl6RFluODhjU29ZaUZR?oc=5\" target=\"_blank\">שער הדולר ביחס לשקל - עמוד 472</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורט",
-  "date": "2027-01-01T14:17:27.000Z",
-  "fetched": "2027-01-01T16:33:12.025Z",
-  "fromCloud": "2027-01-01T1633.json"
- },
- {
-  "id": "f554ec58b6afdfaf",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "ממשלת ישראל - כל הכתבות והמידע הקשורים לממשלת ישראל - עמוד 15 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBId0lkYVRlUUJhZFpUSkV4ZVpoUzJiTzM4YXZ1RGpQWWV4LTVDbzN4RlU4S0FHODc3ZnotRERrU2JjM2RObU1OZ2JYNWpKQW9kdG90eFpxYWNuc1ZPWVB4Vg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBId0lkYVRlUUJhZFpUSkV4ZVpoUzJiTzM4YXZ1RGpQWWV4LTVDbzN4RlU4S0FHODc3ZnotRERrU2JjM2RObU1OZ2JYNWpKQW9kdG90eFpxYWNuc1ZPWVB4Vg?oc=5\" target=\"_blank\">ממשלת ישראל - כל הכתבות והמידע הקשורים לממשלת ישראל - עמוד 15</a>&nbsp;&nbsp;",
-  "date": "2027-01-01T14:16:50.000Z",
-  "fetched": "2027-01-01T15:33:11.387Z",
-  "fromCloud": "2027-01-01T1533.json"
- },
- {
-  "id": "6c38c02576ef9398",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "German Green Steel and Power CFO to Resign Effective Jan. 31, 2027 - TipRanks",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3BQMEh4ejUzbHMwc3J6ZG8xZ2V6eGxmOE5MRmJOQlNNV0xEa2dRSzhiYlI1WnJKVUxndm1LN2xmOFpWY2YwVUhDSjQwdEJ1Y2Z2bXVQOWRnUHJ6Skg0RFFIbVBrWnpJQTNHR19HN3dCMDNVbmRmMUlDY1l4V3ZGZ0JOQVV1UFRXaHJfMlctcWNoM185WUttbHVkU2txWWtHb3BhZDRsbG5UZ2tOY2JnbmFDcjJuSTg?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3BQMEh4ejUzbHMwc3J6ZG8xZ2V6eGxmOE5MRmJOQlNNV0xEa2dRSzhiYlI1WnJKVUxndm1LN2xmOFpWY2YwVUhDSjQwdEJ1Y2Z2bXVQOWRnUHJ6Skg0RFFIbVBrWnpJQTNHR19HN3dCMDNVbmRmMUlDY1l4V3ZGZ0JOQVV1UFRXaHJfMlctcWNoM185WUttbHVkU2txWWtHb3BhZDRsbG5UZ2",
-  "date": "2027-01-01T14:15:16.000Z",
-  "fetched": "2027-01-01T21:33:11.962Z",
-  "fromCloud": "2027-01-01T2133.json"
- },
- {
-  "id": "64718f5311cf7970",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "OpenAI העלתה קוד של מפתחים לשרתים שלה גם כשביקשו שלא - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzTjc1aXZhVUpBVWYtM0JDSVVoV25HWDFiT2t6NnFjTThIQXZfX2N4SzFmMDk1NTIwaTFHLU1XU3FUR2Q3ZkxVbTczQ0N3bnduYkVsNmdTYkZDM1JWNDVtZFRB?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzTjc1aXZhVUpBVWYtM0JDSVVoV25HWDFiT2t6NnFjTThIQXZfX2N4SzFmMDk1NTIwaTFHLU1XU3FUR2Q3ZkxVbTczQ0N3bnduYkVsNmdTYkZDM1JWNDVtZFRB?oc=5\" target=\"_blank\">OpenAI העלתה קוד של מפתחים לשרתים שלה גם כשביקשו שלא</a>&nbsp;&nbsp;<font c",
-  "date": "2027-01-01T14:11:00.000Z",
-  "fetched": "2027-01-01T20:33:11.970Z",
-  "fromCloud": "2027-01-01T2033.json"
- },
- {
-  "id": "0b0f5e9b6db4752c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "עלמדב ריל אפ 1 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1pSdVFjR3BjZnBBT0l2aWlPVFExUURkU1V3MURlSjJxSWxXbHR0TDF6eDFsSXpCWHdLbFFIOXdDVjZhbkkyV2Y1OUxoZ3B0V29kZWl4dzhVdmlsdDRGYlQ2dEY2eHJ2ekJTOWpwMEYyXzdlRExnak9jajFmbzNlY19feDk1a0hDd19SNGRVU0treDBMTHc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1pSdVFjR3BjZnBBT0l2aWlPVFExUURkU1V3MURlSjJxSWxXbHR0TDF6eDFsSXpCWHdLbFFIOXdDVjZhbkkyV2Y1OUxoZ3B0V29kZWl4dzhVdmlsdDRGYlQ2dEY2eHJ2ekJTOWpwMEYyXzdlRExnak9jajFmbzNlY19feDk1a0hDd19SNGRVU0treDBMTHc?oc=5\" target=\"_blank\">עלמד",
-  "date": "2027-01-01T14:05:42.000Z",
-  "fetched": "2027-01-01T16:33:12.025Z",
-  "fromCloud": "2027-01-01T1633.json"
- },
- {
-  "id": "9678d0bd64cff579",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Martin Marietta Materials, Inc. (GEM) – EURONEXT:1MLM - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDFtS1ZZQm04Um5EX29ILTE2Q3BwR3lpbG9ZRlB4X2REZzZyT1VPSnRwcUs3VVQ4Y0x0elhmOVBjQTI3RWZnRlIzRi1DQjRkaE1MbTVzNmdZMmRBMlYtZ3lwSjRwZVlsUEdfTV9zLW5jUDBuX19DU2dJcmVPY0U4bWZ2czRZWUdWVHFSYjhtUFBLNXNUZ0tLNElZUFI2ek52bHN0akhnc3JaYnIz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDFtS1ZZQm04Um5EX29ILTE2Q3BwR3lpbG9ZRlB4X2REZzZyT1VPSnRwcUs3VVQ4Y0x0elhmOVBjQTI3RWZnRlIzRi1DQjRkaE1MbTVzNmdZMmRBMlYtZ3lwSjRwZVlsUEdfTV9zLW5jUDBuX19DU2dJcmVPY0U4bWZ2czRZWUdWVHFSYjhtUFBLNXNUZ0tLNElZUFI2ek52bHN0akhnc3JaYn",
-  "date": "2027-01-01T14:04:46.000Z",
-  "fetched": "2027-01-01T23:33:11.407Z",
-  "fromCloud": "2027-01-01T2333.json"
  }
 ]
