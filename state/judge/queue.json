@@ -11,6 +11,17 @@
   "fromCloud": "2027-01-02T0533.json"
  },
  {
+  "id": "d8ff3668155f06f0",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "לימור לאור - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmtxV3ZFaURGcWxDNEswcFB3WVpleS1UTzFzWWs4aUl3ZGR3eFRCempybW1wWERndlpod2FFQTBRbVNfclpYNWUtSnBXc2RwcnVxc0NMZVRwSVhSZ3pNQ21IUW0xbE8zZmJLMzNLMHBab3hmbTFSeUgwWVFrRFNiVW5jeVQzNTZGc0Y2THNhRUZJZw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmtxV3ZFaURGcWxDNEswcFB3WVpleS1UTzFzWWs4aUl3ZGR3eFRCempybW1wWERndlpod2FFQTBRbVNfclpYNWUtSnBXc2RwcnVxc0NMZVRwSVhSZ3pNQ21IUW0xbE8zZmJLMzNLMHBab3hmbTFSeUgwWVFrRFNiVW5jeVQzNTZGc0Y2THNhRUZJZw?oc=5\" target=\"_blank\">לימור לאו",
+  "date": "2027-01-02T05:20:18.000Z",
+  "fetched": "2027-01-02T06:03:11.471Z",
+  "fromCloud": "2027-01-02T0603.json"
+ },
+ {
   "id": "c3e6632d9e813db6",
   "source": "Financial Times",
   "group": "global-press",
@@ -86,6 +97,17 @@
   "date": "2027-01-02T04:39:05.000Z",
   "fetched": "2027-01-02T05:03:13.592Z",
   "fromCloud": "2027-01-02T0503.json"
+ },
+ {
+  "id": "c60f11edb6ea777e",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of PT Garuda Indonesia (Persero) Tbk Rights 2026-07.01.27 Series 3 for shares – IDX:GIAA-R - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1JDYTR6a0M0aWRLUFY5ZnlWaGh2RkJZUXFCOFV3bEVyOG5RMnZnNkdxMzNvZjVoOFlrUGM5dWF1b3lza1lZcGcxQzFHaHJ1MEFId3BnMGlFQXlFQ0NFUVhRLTV5ZU9Sem0wUEZYMTcxYVl3MXdoSFdDT0h3cm9KSUhxeGVYZW5hYnVTME8tVVllYUxHMG9aQjdyODdseThreFBsT1lZZDA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1JDYTR6a0M0aWRLUFY5ZnlWaGh2RkJZUXFCOFV3bEVyOG5RMnZnNkdxMzNvZjVoOFlrUGM5dWF1b3lza1lZcGcxQzFHaHJ1MEFId3BnMGlFQXlFQ0NFUVhRLTV5ZU9Sem0wUEZYMTcxYVl3MXdoSFdDT0h3cm9KSUhxeGVYZW5hYnVTME8tVVllYUxHMG9aQjdyODdseThreFBsT1lZZDA?oc",
+  "date": "2027-01-02T04:22:03.000Z",
+  "fetched": "2027-01-02T06:03:11.471Z",
+  "fromCloud": "2027-01-02T0603.json"
  },
  {
   "id": "648e12e819d69030",
@@ -328,6 +350,17 @@
   "date": "2027-01-02T02:23:00.000Z",
   "fetched": "2027-01-02T02:33:11.731Z",
   "fromCloud": "2027-01-02T0233.json"
+ },
+ {
+  "id": "da7e99f8a3f8ee35",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SPACCircle Acquisition Corp. Class A Ordinary Shares (SCQC) Historical Quotes - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVFRiTFRSSkVwRzNoZlBQdTYtVU9sU052LXg0bEt2d3JleEM2dmFydElnZDhRVkN3STBpNTVMX1RTU1VWVDM5X1pMMUpqX0lMWTF4TnZfMlhoLTdoY2w5X2tvMGUxR2JQd24xa004ZjI3Zw?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9tVFRiTFRSSkVwRzNoZlBQdTYtVU9sU052LXg0bEt2d3JleEM2dmFydElnZDhRVkN3STBpNTVMX1RTU1VWVDM5X1pMMUpqX0lMWTF4TnZfMlhoLTdoY2w5X2tvMGUxR2JQd24xa004ZjI3Zw?oc=5\" target=\"_blank\">SPACCircle Acquisition Corp. Class A Ordinary Shares ",
+  "date": "2027-01-02T02:20:59.000Z",
+  "fetched": "2027-01-02T06:03:11.471Z",
+  "fromCloud": "2027-01-02T0603.json"
  },
  {
   "id": "10459db0660b4e61",
@@ -4684,126 +4717,5 @@
   "date": "2027-01-01T06:08:47.000Z",
   "fetched": "2027-01-01T06:33:11.449Z",
   "fromCloud": "2027-01-01T0633.json"
- },
- {
-  "id": "0c82668f0520d5d5",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "רז עודד משתלט על ICR ב-400 מיליון שקל; לאומי והפועלים מצטרפים - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGk3a2JkWEF2bDJaSlpNS2pMbWh0eGJOb2dtS0w3ajZvZ3pYUjA3NE1ab25tM1lYTTEwQnBvQ1hWMGlWdnJ4Vl93cEQ0UHM1QjNyQ0R4Qlp2M3VJbUs5c0dialkyS0IxOTRyT0NkU2ViX2Q1RVNSR1dFR0toNndVWG1PMG5UX09SaUZkUnhCdS05NTFiV3dScG50TDIwUjh4Y2Q4?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGk3a2JkWEF2bDJaSlpNS2pMbWh0eGJOb2dtS0w3ajZvZ3pYUjA3NE1ab25tM1lYTTEwQnBvQ1hWMGlWdnJ4Vl93cEQ0UHM1QjNyQ0R4Qlp2M3VJbUs5c0dialkyS0IxOTRyT0NkU2ViX2Q1RVNSR1dFR0toNndVWG1PMG5UX09SaUZkUnhCdS05NTFiV3dScG50TDIwUjh4Y2Q4?oc=5\" tar",
-  "date": "2027-01-01T06:01:00.000Z",
-  "fetched": "2027-01-01T06:33:11.449Z",
-  "fromCloud": "2027-01-01T0633.json"
- },
- {
-  "id": "5d6c15aa53ce9432",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "להתכרבל עם פינגווין בקור של מינוס 50 מעלות - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JVUo3NC11bVJXTkxUU2lpZHRWRERpUUNzZFhNanJpZkFlelduY3RSWGhhR0RoUm8yU3hGTWF3bm9xNDRwdDUzMlo2VTA2Q09vZjlUek5qeFVMZWktS3ZyejJxQnliRnhV?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JVUo3NC11bVJXTkxUU2lpZHRWRERpUUNzZFhNanJpZkFlelduY3RSWGhhR0RoUm8yU3hGTWF3bm9xNDRwdDUzMlo2VTA2Q09vZjlUek5qeFVMZWktS3ZyejJxQnliRnhV?oc=5\" target=\"_blank\">להתכרבל עם פינגווין בקור של מינוס 50 מעלות</a>&nbsp;&nbsp;<font col",
-  "date": "2027-01-01T06:00:00.000Z",
-  "fetched": "2027-01-01T06:03:12.698Z",
-  "fromCloud": "2027-01-01T0603.json"
- },
- {
-  "id": "d3606b0658bcf76c",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "תנו לפילם לנצח: קודאק חוזרת לכבוש את הוליווד - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzNzBWVXp6UGw0NXB5czZTRWtqOWJfbjJmN05uZXRfTExGSVdFTW15TmZ0V0JXYUFLcnM4bzFpUXlUM1lQaXpIQ2VBWVlOTXlLWVp2ellxT2IzZVNhYll5dW9wMm5XLVBE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzNzBWVXp6UGw0NXB5czZTRWtqOWJfbjJmN05uZXRfTExGSVdFTW15TmZ0V0JXYUFLcnM4bzFpUXlUM1lQaXpIQ2VBWVlOTXlLWVp2ellxT2IzZVNhYll5dW9wMm5XLVBE?oc=5\" target=\"_blank\">תנו לפילם לנצח: קודאק חוזרת לכבוש את הוליווד</a>&nbsp;&nbsp;<font c",
-  "date": "2027-01-01T06:00:00.000Z",
-  "fetched": "2027-01-01T06:03:12.698Z",
-  "fromCloud": "2027-01-01T0603.json"
- },
- {
-  "id": "fb0cfd71e99a967f",
-  "source": "TheMarker (Google News)",
-  "group": "israel-press",
-  "title": "פרק הבית המוגן - TheMarker",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMVDNvTDVBd1ZiM2Q5dzV5c19HV21HcXZDSFd3RUZnRXJ5OVRicjFybHE1Sk0xaVlyYjF0cUZxY3cyeC00aFY5OWRXUmwyM0w5NW1BTA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMVDNvTDVBd1ZiM2Q5dzV5c19HV21HcXZDSFd3RUZnRXJ5OVRicjFybHE1Sk0xaVlyYjF0cUZxY3cyeC00aFY5OWRXUmwyM0w5NW1BTA?oc=5\" target=\"_blank\">פרק הבית המוגן</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheMarker</font>",
-  "date": "2027-01-01T05:57:31.000Z",
-  "fetched": "2027-01-01T06:03:12.698Z",
-  "fromCloud": "2027-01-01T0603.json"
- },
- {
-  "id": "842b504f4aa3c701",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ציון להשבחה? העליון בלם את העיריות, אבל ההיטל עודנו מורכב - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MS2NHa2pWTFhRWjVVdHhONHBCNEJRZEJzZHB5S3Y0VHcwTUJCUXY0U19naWFWRmI1Tk5CLWNZOVB4NmFIVHpWMG9KMHFiX2F4ZnlFbTNyZldfWVZqVzAxXy1vMFZzTVU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MS2NHa2pWTFhRWjVVdHhONHBCNEJRZEJzZHB5S3Y0VHcwTUJCUXY0U19naWFWRmI1Tk5CLWNZOVB4NmFIVHpWMG9KMHFiX2F4ZnlFbTNyZldfWVZqVzAxXy1vMFZzTVU?oc=5\" target=\"_blank\">ציון להשבחה? העליון בלם את העיריות, אבל ההיטל עודנו מורכב</a>&nbsp;&",
-  "date": "2027-01-01T05:55:00.000Z",
-  "fetched": "2027-01-01T12:33:11.305Z",
-  "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "63621ef892130bcc",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "\"המשפט הפלילי פשט את הרגל, לך על צעדים מינהליים\" - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mNHBZemRJTUlxOTlZUVZQZk9kczZyRldLanFZVEtxNGFxN09ETzFhckRpZ0d3ME9haDdseUlYa2diUzZPNDJNcFVvcnJrZ2xoR0ExRGgwTV94ODhOX29yNDdYWTRDblE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mNHBZemRJTUlxOTlZUVZQZk9kczZyRldLanFZVEtxNGFxN09ETzFhckRpZ0d3ME9haDdseUlYa2diUzZPNDJNcFVvcnJrZ2xoR0ExRGgwTV94ODhOX29yNDdYWTRDblE?oc=5\" target=\"_blank\">\"המשפט הפלילי פשט את הרגל, לך על צעדים מינהליים\"</a>&nbsp;&nbsp;<fon",
-  "date": "2027-01-01T05:54:00.000Z",
-  "fetched": "2027-01-01T12:33:11.305Z",
-  "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "c3b0bf229c6a5292",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "\"וישימו עליו שרי מיסים למען ענותו בסבלותם\" - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UejdNYTIweXFESFpSQ1VhcDNnY3VrVnI3RG96WlRIdldnajYySGQyOEROellkamF4c1prWUlQNndYS08yMnBGSVZYLWo1dTFLOU5wXzVpSkdkUDJlT1dlQjZSalc5TXhWY3o2OFowcXA4UQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1UejdNYTIweXFESFpSQ1VhcDNnY3VrVnI3RG96WlRIdldnajYySGQyOEROellkamF4c1prWUlQNndYS08yMnBGSVZYLWo1dTFLOU5wXzVpSkdkUDJlT1dlQjZSalc5TXhWY3o2OFowcXA4UQ?oc=5\" target=\"_blank\">\"וישימו עליו שרי מיסים למען ענותו בסבלותם\"</a>&nbsp;&",
-  "date": "2027-01-01T05:53:00.000Z",
-  "fetched": "2027-01-01T07:35:08.719Z",
-  "fromCloud": "2027-01-01T0735.json"
- },
- {
-  "id": "5699ece05d64eec8",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SSR Mining: A Much Weaker Year For Free Cash Flow On Deck (NASDAQ:SSRM) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeGpDUE90c2o1UWl2cDJkblhIbWtuS3BMY2REeGlpbjlvQ1QzX040QVI0aHFkUG5VNkhESUw2STdoUjRfU3BRQ2JMRmFQX1g0S1o5UmlXZ09pN3pCdE1vV1B0dE9tSF9kZTVfYlY5ajVXSl9vNlZNWk80el9YYlF5ZnpRbW1reGRyalU3MWtCemZvZUVkNmdQX3docWZUN01Ydjd3bFRVbGpuMlhwSFFTNk51eFgwRElCZlJUZndXdUMtWGJjdUF3SzVUS3dLLVNQWFJ4SXVWRQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeGpDUE90c2o1UWl2cDJkblhIbWtuS3BMY2REeGlpbjlvQ1QzX040QVI0aHFkUG5VNkhESUw2STdoUjRfU3BRQ2JMRmFQX1g0S1o5UmlXZ09pN3pCdE1vV1B0dE9tSF9kZTVfYlY5ajVXSl9vNlZNWk80el9YYlF5ZnpRbW1reGRyalU3MWtCemZvZUVkNmdQX3docWZUN01Ydjd3bFRVbGpuMl",
-  "date": "2027-01-01T05:48:12.000Z",
-  "fetched": "2027-01-01T10:33:11.262Z",
-  "fromCloud": "2027-01-01T1033.json"
- },
- {
-  "id": "89390420e9b06e6f",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "ביצועי מטבע - TRON - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYNEx4QmZzcXh3WDltRGNnWlM3ZFFJUlVnU2E1RU94QV9qcWhGTUE5QzZJeXJXWXlwelAwYmVNMmZuNGY1WW40T1pnWVZuNkJZR1BMMXlINVluNkdncU9qVXdPZUhhMDB2Q3BaLQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBYNEx4QmZzcXh3WDltRGNnWlM3ZFFJUlVnU2E1RU94QV9qcWhGTUE5QzZJeXJXWXlwelAwYmVNMmZuNGY1WW40T1pnWVZuNkJZR1BMMXlINVluNkdncU9qVXdPZUhhMDB2Q3BaLQ?oc=5\" target=\"_blank\">ביצועי מטבע - TRON</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפו",
-  "date": "2027-01-01T05:39:40.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "9270e1c2c1fac585",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מדע כתבות נוספות - עמוד 48 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBweTdNQWdsOU1UYXlkWWlVdDZRS0JQTHNpQmt5Ymg0dWVvRHZRUmlnd2treXBXZFRjcW9oaWVDenZUM1ZpVXFVN1cwRTBXYXdnVlNqYzcxTTdNWi1S?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBweTdNQWdsOU1UYXlkWWlVdDZRS0JQTHNpQmt5Ymg0dWVvRHZRUmlnd2treXBXZFRjcW9oaWVDenZUM1ZpVXFVN1cwRTBXYXdnVlNqYzcxTTdNWi1S?oc=5\" target=\"_blank\">מדע כתבות נוספות - עמוד 48</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
-  "date": "2027-01-01T05:36:17.000Z",
-  "fetched": "2027-01-01T17:33:11.897Z",
-  "fromCloud": "2027-01-01T1733.json"
- },
- {
-  "id": "a39d462fa03596c6",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "קרן כספית - כל הכתבות והמידע הקשורים לקרן כספית - עמוד 7 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJOUxuUGxmbnJwbTgyMGtNdk14ZlFKZ0JOd1Qxd1hCak1ISzl5QWxUdUpPRGZSRkFnTkNZWloyYTRkZzk5M0tyLXhnSE80amptWUpBRExwcndzWGhlWUVn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJOUxuUGxmbnJwbTgyMGtNdk14ZlFKZ0JOd1Qxd1hCak1ISzl5QWxUdUpPRGZSRkFnTkNZWloyYTRkZzk5M0tyLXhnSE80amptWUpBRExwcndzWGhlWUVn?oc=5\" target=\"_blank\">קרן כספית - כל הכתבות והמידע הקשורים לקרן כספית - עמוד 7</a>&nbsp;&nbsp;<font c",
-  "date": "2027-01-01T05:35:24.000Z",
-  "fetched": "2027-01-01T19:03:10.527Z",
-  "fromCloud": "2027-01-01T1903.json"
  }
 ]
