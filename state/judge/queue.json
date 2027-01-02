@@ -1,5 +1,38 @@
 [
  {
+  "id": "4670218f7187dc41",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Creditas Completes Acquisition Of Payflow For €38.4 Million (About $41.1 Million) - Pulse 2.0",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFY0RHNHc25NdXJWNkgyMVRMdS0wMXY2UEpwWWtoa3AzRnlLRERPTHQ0ME1lQ2dUQUtwQXBMYVEwRG9kMGQ5WTd4N2VxcjA2Wm03Vm5ZNERJMkQ2QmQ1dDlkQ2FsYmhDdkY0cTJvcUszcWxLa3c3d3liNktUUVQ3U3F0eWFpanFyRFZET3BLbGVYQ0hKa1FGa3NZNWptbXc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFY0RHNHc25NdXJWNkgyMVRMdS0wMXY2UEpwWWtoa3AzRnlLRERPTHQ0ME1lQ2dUQUtwQXBMYVEwRG9kMGQ5WTd4N2VxcjA2Wm03Vm5ZNERJMkQ2QmQ1dDlkQ2FsYmhDdkY0cTJvcUszcWxLa3c3d3liNktUUVQ3U3F0eWFpanFyRFZET3BLbGVYQ0hKa1FGa3NZNWptbXc?oc=5\" target=\"",
+  "date": "2027-01-02T11:48:42.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
+  "id": "466c46d85138c073",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "צרכנות פיננסית והכסף שלכם כתבות נוספות - עמוד 151 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jLXdjLUI0UXUzUlR1M241SHdPeGdzMlAxMVA3Z19tcTFOblJ4VThVcnAzeVV6LUFWajlpMy02SHJkcGw1THhUWlcxSW10Z0hDbVN1anhUdnU1SzYxbXdoSGt6OGRVb05LVlRuQkFmUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jLXdjLUI0UXUzUlR1M241SHdPeGdzMlAxMVA3Z19tcTFOblJ4VThVcnAzeVV6LUFWajlpMy02SHJkcGw1THhUWlcxSW10Z0hDbVN1anhUdnU1SzYxbXdoSGt6OGRVb05LVlRuQkFmUQ?oc=5\" target=\"_blank\">צרכנות פיננסית והכסף שלכם כתבות נוספות - עמוד 151</a>&nbs",
+  "date": "2027-01-02T11:48:17.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
+  "id": "0e8dec4db971a3c4",
+  "source": "TheMarker (Google News)",
+  "group": "israel-press",
+  "title": "מערך הסייבר: \"צופים מתקפות מסוגים חדשים, בעוצמות, בהיקפים ובקצב גבוהים מבעבר\" - חדשות - TheMarker - TheMarker",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0l4N0RKcHFYSXFfc1FJVHpkMG1IeGpLTUVCQzY5MHIzRGd5TmlpMXBzWGdlUTRfSWpRcExJZGI3V0lxb0JEeEY1TkFIdDZ0aFJnand3ZFhncUcwYi00Tk8tdEZKa1hfYlI0RHE2WkJkSy1Kc3hvaG8yTW1MbHZkeWNwOHZZOXVSRnZHT090NEctcjA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0l4N0RKcHFYSXFfc1FJVHpkMG1IeGpLTUVCQzY5MHIzRGd5TmlpMXBzWGdlUTRfSWpRcExJZGI3V0lxb0JEeEY1TkFIdDZ0aFJnand3ZFhncUcwYi00Tk8tdEZKa1hfYlI0RHE2WkJkSy1Kc3hvaG8yTW1MbHZkeWNwOHZZOXVSRnZHT090NEctcjA?oc=5\" target=\"_blank\">מערך הסי",
+  "date": "2027-01-02T11:41:00.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "5a0c3b3795a63c69",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -42,6 +75,17 @@
   "date": "2027-01-02T11:23:00.000Z",
   "fetched": "2027-01-02T11:33:13.866Z",
   "fromCloud": "2027-01-02T1133.json"
+ },
+ {
+  "id": "8a6f2a80877a3570",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Silicon Valley Acquisition Corp. Class A Ordinary Shares (SVAQ) Stock Price and Data - Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84M1R0N0RaUnMtREF0czBna2JkVHAyc3ZyaUVVc3JNTFQxRXMxbms2NURVXzZUVjJjZ2dtdVdnVWliRjkyQTZsQmtSRWxfRWd5cTBOdUlVMmtSLXNqQmlJaHlYbVRCQkNl?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE84M1R0N0RaUnMtREF0czBna2JkVHAyc3ZyaUVVc3JNTFQxRXMxbms2NURVXzZUVjJjZ2dtdVdnVWliRjkyQTZsQmtSRWxfRWd5cTBOdUlVMmtSLXNqQmlJaHlYbVRCQkNl?oc=5\" target=\"_blank\">Silicon Valley Acquisition Corp. Class A Ordinary Shares (SVAQ) Sto",
+  "date": "2027-01-02T11:21:41.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "c675776cb081e680",
@@ -154,6 +198,17 @@
   "fromCloud": "2027-01-02T1103.json"
  },
  {
+  "id": "a65a66edb33ab696",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "קרקע מזוהמת ליד הדירה? ב-285 אתרים במאגר כבר רשום שאין זיהום - כך בודקים לפי יישוב - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81cUFfNkpnZ3V3dDQ5NGVJdmQtTm9PZWttS2lUUVlIdEFxOWdDNTFUSWVoalZrQXdRTVJGX3dGMjY1cENPUWpKNlZ0NDduajBaT2NfQVpmWENWeU85QllSWFNmOFFJb1NuWXNXQkRn?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE81cUFfNkpnZ3V3dDQ5NGVJdmQtTm9PZWttS2lUUVlIdEFxOWdDNTFUSWVoalZrQXdRTVJGX3dGMjY1cENPUWpKNlZ0NDduajBaT2NfQVpmWENWeU85QllSWFNmOFFJb1NuWXNXQkRn?oc=5\" target=\"_blank\">קרקע מזוהמת ליד הדירה? ב-285 אתרים במאגר כבר רשום שאין זיהו",
+  "date": "2027-01-02T10:44:00.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "04191dfd4f6e3f27",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -174,6 +229,17 @@
   "date": "2027-01-02T10:39:00.000Z",
   "fetched": "2027-01-02T11:03:12.714Z",
   "fromCloud": "2027-01-02T1103.json"
+ },
+ {
+  "id": "ba191c3ae01f4a0b",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "השבתת מאגרי הגז מחזירה את משק החשמל לדלקים חלופיים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RRjd0aW5RNVFGZ281aTFlSWE2RXlJQ2xwT3ZraVhSZThCbGtEeG5GRnI0YllzTDZfWXBnQ2lyeExWU2QxVjJrS2ZrNGpDUzd1dHFHeENlRU1FREcycVE5QXF5UmpPVTA?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RRjd0aW5RNVFGZ281aTFlSWE2RXlJQ2xwT3ZraVhSZThCbGtEeG5GRnI0YllzTDZfWXBnQ2lyeExWU2QxVjJrS2ZrNGpDUzd1dHFHeENlRU1FREcycVE5QXF5UmpPVTA?oc=5\" target=\"_blank\">השבתת מאגרי הגז מחזירה את משק החשמל לדלקים חלופיים</a>&nbsp;&nbsp;<f",
+  "date": "2027-01-02T10:33:00.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "901e8b3c6da3be56",
@@ -207,6 +273,17 @@
   "date": "2027-01-02T10:21:56.000Z",
   "fetched": "2027-01-02T10:33:12.448Z",
   "fromCloud": "2027-01-02T1033.json"
+ },
+ {
+  "id": "b7aa2a41f7fcf400",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "למה דלקת מפרקים שגרונית צריכה להגיע לראומטולוג תוך שלושה חודשים - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01UXE2WWtfQmUzRHpYMGc5dFhhWTgtd1lsSFgtMVhFb0Q2Rm9hdTZXa0ZraWRQbC1XQnAwUGpNRTk3dDZrcVQxT0JnSWRrVWkyZzI1NWRBVGF1ZjBuMmcybkhFS3FFNkE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01UXE2WWtfQmUzRHpYMGc5dFhhWTgtd1lsSFgtMVhFb0Q2Rm9hdTZXa0ZraWRQbC1XQnAwUGpNRTk3dDZrcVQxT0JnSWRrVWkyZzI1NWRBVGF1ZjBuMmcybkhFS3FFNkE?oc=5\" target=\"_blank\">למה דלקת מפרקים שגרונית צריכה להגיע לראומטולוג תוך שלושה חודשים</a>&",
+  "date": "2027-01-02T10:21:00.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "37f7d20710374172",
@@ -462,6 +539,17 @@
   "fromCloud": "2027-01-02T0933.json"
  },
  {
+  "id": "d890be2a3d8f0fb9",
+  "source": "בנק ישראל ומשק (Google News)",
+  "group": "israel-official",
+  "title": "בנק ישראל - כל הכתבות והמידע הקשורים לבנק ישראל - עמוד 361 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kNVZyX081Zm54bHdlOUVwMWJjME5VXzQ5UUhBWTktUlVEZUd2dF9mc0R1eWY5cko1V2pLd0UtNURrSU1nV2oyU1pZd0x0enJuTnlLUDY5cm1SQldtYmF4eE1n?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kNVZyX081Zm54bHdlOUVwMWJjME5VXzQ5UUhBWTktUlVEZUd2dF9mc0R1eWY5cko1V2pLd0UtNURrSU1nV2oyU1pZd0x0enJuTnlLUDY5cm1SQldtYmF4eE1n?oc=5\" target=\"_blank\">בנק ישראל - כל הכתבות והמידע הקשורים לבנק ישראל - עמוד 361</a>&nbsp;&nbsp;<",
+  "date": "2027-01-02T09:13:20.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "dcc5c9d5c008d1ba",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -691,6 +779,17 @@
   "date": "2027-01-02T07:42:36.000Z",
   "fetched": "2027-01-02T08:03:11.648Z",
   "fromCloud": "2027-01-02T0803.json"
+ },
+ {
+  "id": "2d021f288084fb93",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מפה חדשה של המוח חשפה כמעט 31 אלף גרסאות גנים שאיש לא תיעד - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56U2d0UmU3S1ZWZERJaHlHTWhjblByUWdQX0FUZ2tucFhyWTd0RVRyRkJXNVkyUnpwUjNUdF8yVTFLc2xvQ0poOWt5Q2lsR25KcDNBbVpudWlYMnZUZWt2NmpjRzNoUElE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE56U2d0UmU3S1ZWZERJaHlHTWhjblByUWdQX0FUZ2tucFhyWTd0RVRyRkJXNVkyUnpwUjNUdF8yVTFLc2xvQ0poOWt5Q2lsR25KcDNBbVpudWlYMnZUZWt2NmpjRzNoUElE?oc=5\" target=\"_blank\">מפה חדשה של המוח חשפה כמעט 31 אלף גרסאות גנים שאיש לא תיעד</a>&nbsp",
+  "date": "2027-01-02T07:41:00.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "32f7b2cad439cc26",
@@ -946,6 +1045,17 @@
   "fromCloud": "2027-01-02T0633.json"
  },
  {
+  "id": "cb24ab18dbe23318",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "SK Securities No.9 Special Purpose Acquisition Co Ltd (455910.KS) performance history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwancwSG1PQ1RxS3hYaVZFWDdNaE9EU3VxN1QxQVd0azZYNDNTekRvdWZDYVpMNEk3ZUpNUEpvYm85X3c0RXpyX3d1M09CYlh3a3hIOWtKRlBRa2F3OWZnSkhMZzA1Mzly?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwancwSG1PQ1RxS3hYaVZFWDdNaE9EU3VxN1QxQVd0azZYNDNTekRvdWZDYVpMNEk3ZUpNUEpvYm85X3c0RXpyX3d1M09CYlh3a3hIOWtKRlBRa2F3OWZnSkhMZzA1Mzly?oc=5\" target=\"_blank\">SK Securities No.9 Special Purpose Acquisition Co Ltd (455910.KS) p",
+  "date": "2027-01-02T05:49:41.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "88848393b47bda66",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1166,6 +1276,17 @@
   "fromCloud": "2027-01-02T0433.json"
  },
  {
+  "id": "5b04e167f824bf1c",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "מדריכים כתבות נוספות - עמוד 81 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdTZ3VUhQaG5wWWNBRUxLejJ4c3Y5X2hTbGlaSS0tOERsMk40SmtnR2JhYi1Eelo0SGZnNk1CT3JMNlhzZGdRTWR1TzVaX1BmY2NUeXFrWlhReFk?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdTZ3VUhQaG5wWWNBRUxLejJ4c3Y5X2hTbGlaSS0tOERsMk40SmtnR2JhYi1Eelo0SGZnNk1CT3JMNlhzZGdRTWR1TzVaX1BmY2NUeXFrWlhReFk?oc=5\" target=\"_blank\">מדריכים כתבות נוספות - עמוד 81</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
+  "date": "2027-01-02T04:06:09.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "0dcd0a3df1fdf281",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -1219,6 +1340,17 @@
   "date": "2027-01-02T03:36:00.000Z",
   "fetched": "2027-01-02T05:33:27.810Z",
   "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "5a5c2d9c4b0dc33c",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Forefront Tech Holdings Acquisition Corp. (FTHA) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VU1JmSHV6cUlJV0FFaGtyTUxsUmxUVlNQeHUxX1k5TEJzNFNlZHVtMkdINDVOejhSa0IyOEd4aTltNjBLakF2OEFHRnFaOHdicFNhOUF2Zm1QVDRLWVc5c3FB?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VU1JmSHV6cUlJV0FFaGtyTUxsUmxUVlNQeHUxX1k5TEJzNFNlZHVtMkdINDVOejhSa0IyOEd4aTltNjBLakF2OEFHRnFaOHdicFNhOUF2Zm1QVDRLWVc5c3FB?oc=5\" target=\"_blank\">Forefront Tech Holdings Acquisition Corp. (FTHA) Seasonal Returns Chart - Y",
+  "date": "2027-01-02T03:29:11.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "585acddc7f5a03e4",
@@ -1815,6 +1947,17 @@
   "fromCloud": "2027-01-02T0103.json"
  },
  {
+  "id": "2a2dedcd3ffb79e6",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "ביטוח כתבות נוספות - עמוד 45 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByY2NoX2JjWmpZQVliS2N0WFdVNWd5YjlZLWF5Vnh0ZHdzWHNpaGRaY0pEaWEzNDFmbC00WG9JRS1GTjJ1R1d6NkliU2ItYXdoUE91NmVmMlliRzZDLWU0?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFByY2NoX2JjWmpZQVliS2N0WFdVNWd5YjlZLWF5Vnh0ZHdzWHNpaGRaY0pEaWEzNDFmbC00WG9JRS1GTjJ1R1d6NkliU2ItYXdoUE91NmVmMlliRzZDLWU0?oc=5\" target=\"_blank\">ביטוח כתבות נוספות - עמוד 45</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</fon",
+  "date": "2027-01-02T00:04:16.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
+ },
+ {
   "id": "63629c5ca13b1532",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1901,6 +2044,17 @@
   "date": "2027-01-01T23:39:00.000Z",
   "fetched": "2027-01-02T00:03:11.533Z",
   "fromCloud": "2027-01-02T0003.json"
+ },
+ {
+  "id": "06fc033191c3043e",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "BizTech כתבות נוספות - עמוד 312 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKYmJsblNpNXBJb0hVTjBjV0N0N0NFRXIzYTBMSVp4MDNPWUN5Yl9kaUR6Q3hpMVdpdWJvYkRhMEppaFBScmNneExQTVhLWjlmanlYa3FnN2dTS2RtRnc?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKYmJsblNpNXBJb0hVTjBjV0N0N0NFRXIzYTBMSVp4MDNPWUN5Yl9kaUR6Q3hpMVdpdWJvYkRhMEppaFBScmNneExQTVhLWjlmanlYa3FnN2dTS2RtRnc?oc=5\" target=\"_blank\">BizTech כתבות נוספות - עמוד 312</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</f",
+  "date": "2027-01-01T23:37:05.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "2a0c27f15cbc5d1e",
@@ -2462,6 +2616,17 @@
   "date": "2027-01-01T20:17:14.000Z",
   "fetched": "2027-01-01T22:11:23.834Z",
   "fromCloud": "2027-01-01T2211.json"
+ },
+ {
+  "id": "df56a529f60cf085",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Free cash flow per share of Addendo Group – EURONEXT:ALADD - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGhCUVEwREQtSXNGS091Y1FiSERjZGdla1QyX3VQTnBWRlpJTTlKcmRoanlGcC01TEJIRzY4Y2hnenpOUTdZVHR3bTM3emdfWWlIYUhwUVRMblpicjlVZFdBbkVLTU1kbmxXRFU5cDBUSGg4VUxfMDdFWHdBZ21ET3hUckNVbXNQY1M5TldIUVVTR0hra1Q5UDgzRXV6dTlBLTVUWXJvWVByM3FMTVE?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGhCUVEwREQtSXNGS091Y1FiSERjZGdla1QyX3VQTnBWRlpJTTlKcmRoanlGcC01TEJIRzY4Y2hnenpOUTdZVHR3bTM3emdfWWlIYUhwUVRMblpicjlVZFdBbkVLTU1kbmxXRFU5cDBUSGg4VUxfMDdFWHdBZ21ET3hUckNVbXNQY1M5TldIUVVTR0hra1Q5UDgzRXV6dTlBLTVUWXJvWVByM3",
+  "date": "2027-01-01T20:14:26.000Z",
+  "fetched": "2027-01-02T12:03:14.440Z",
+  "fromCloud": "2027-01-02T1203.json"
  },
  {
   "id": "ac6aa00c1101bdad",
@@ -4211,258 +4376,5 @@
   "date": "2027-01-01T12:04:00.000Z",
   "fetched": "2027-01-01T12:33:11.305Z",
   "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "8de60193538a2f9f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "From Cursor to Mercor: Indian American entrepreneurs who made big deals in 2026 - The American Bazaar",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcENhZS1UVDR5Q1R2NlN2MUpYTU9fVENjajlER1RfSUVhV1dNTDVnUTNza3ZOQ054cG8zUG5MNTREc2xvTnM0V19GczBHa1BWRTBUS0VvNzBwb2k1eWpJblRrR0J4b01KOEpINzRqUjc4M1c1aFpsYjlxaHBReHlraDI1OFVRSWVTLWFiZGNkMXB2Z25EQjBfZzhSYTFHd1FMdUVzc1RMbjJLclNf?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNcENhZS1UVDR5Q1R2NlN2MUpYTU9fVENjajlER1RfSUVhV1dNTDVnUTNza3ZOQ054cG8zUG5MNTREc2xvTnM0V19GczBHa1BWRTBUS0VvNzBwb2k1eWpJblRrR0J4b01KOEpINzRqUjc4M1c1aFpsYjlxaHBReHlraDI1OFVRSWVTLWFiZGNkMXB2Z25EQjBfZzhSYTFHd1FMdUVzc1RMbjJLcl",
-  "date": "2027-01-01T12:03:33.000Z",
-  "fetched": "2027-01-01T12:33:11.305Z",
-  "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "145b6fc9ab266fe7",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "חוק ההסדרים 2027 - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlhvb1ZjV1JQWFU4ejdoTHM4dll3Z0prbDJZN3lqUVBmTnJMdDE5MFNFa3dCZzU0SG1oYTJnQ0xmYURjNEk2Z0VlamxmZUxTOVNETEhnSUJqVXBWdkZMNEZmNE10UDdCNVYzbmZPNFNIdFVkSTZablkxX2tTYXhPYldtM0V6NnhtbDZTMTBtdTduc1lnblFPWFdzTTZ6Xzkz?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlhvb1ZjV1JQWFU4ejdoTHM4dll3Z0prbDJZN3lqUVBmTnJMdDE5MFNFa3dCZzU0SG1oYTJnQ0xmYURjNEk2Z0VlamxmZUxTOVNETEhnSUJqVXBWdkZMNEZmNE10UDdCNVYzbmZPNFNIdFVkSTZablkxX2tTYXhPYldtM0V6NnhtbDZTMTBtdTduc1lnblFPWFdzTTZ6Xzkz?oc=5\" target=",
-  "date": "2027-01-01T12:03:08.000Z",
-  "fetched": "2027-01-01T12:33:11.305Z",
-  "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "803857c05a7b5ee7",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Valvoline Global Operations Completes Acquisition Of Chilean Lubricant Maker Luval - Pulse 2.0",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0Z5MG1VcmZGZVJuSS1NR3daWk5FNFZFbjdEbmxXeFZQNl84YUdMUzdWZDJRQnRtV05URDFncVQ5MHVzLXdJVWZEQ3VGd2d0X091SF9iTlVIYnVlUjZnT1FXbk9JaVk3VlowVUNIQnZCZDZRdXBhNGcxUUlaOU1zRTh6TGVENl9TZGJPbjV0R3BqbHo3NXFqZ3E1TjUzaG5HMkZZeA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0Z5MG1VcmZGZVJuSS1NR3daWk5FNFZFbjdEbmxXeFZQNl84YUdMUzdWZDJRQnRtV05URDFncVQ5MHVzLXdJVWZEQ3VGd2d0X091SF9iTlVIYnVlUjZnT1FXbk9JaVk3VlowVUNIQnZCZDZRdXBhNGcxUUlaOU1zRTh6TGVENl9TZGJPbjV0R3BqbHo3NXFqZ3E1TjUzaG5HMkZZeA?oc=5\" t",
-  "date": "2027-01-01T11:58:24.000Z",
-  "fetched": "2027-01-01T12:33:11.305Z",
-  "fromCloud": "2027-01-01T1233.json"
- },
- {
-  "id": "b22615ea8805ca62",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "ההמלצות: חובה לשמור גז ל-25 שנה עבור השוק המקומי, ולאחד רשויות בתחום האנרגיה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UcVdNTzFHMUtnWTQyUUN3ZDNjVEZ1QXFSYmxiUml3UFFwTG5kbW51Q2JMZWtsbk5GNDByTGtJRGhudzF2Q1JRb3dmYzQ3c05QSjRBcmpBb1kyNUM4MTNoc0Q0RmhLRExJ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UcVdNTzFHMUtnWTQyUUN3ZDNjVEZ1QXFSYmxiUml3UFFwTG5kbW51Q2JMZWtsbk5GNDByTGtJRGhudzF2Q1JRb3dmYzQ3c05QSjRBcmpBb1kyNUM4MTNoc0Q0RmhLRExJ?oc=5\" target=\"_blank\">ההמלצות: חובה לשמור גז ל-25 שנה עבור השוק המקומי, ולאחד רשויות בתחו",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "7128e0808b9527bd",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הראל חתמה על רכישת קאבר ביום שהאוצר מבקש להגביל החזקת סוכנויות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SX1RvXzBXTS05d2NsY1BmRDFLdnhPejcya0ZIRzE4U1BDSFVoZTNwZmJWWXdrWHVmSklEcU5zZ3hXV0tDbkpjZzkwalhKYXNHaTJKYU9PMFFBWlNyM0tvdnJ1cjJHdHhtYUZJVk1BVEM?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5SX1RvXzBXTS05d2NsY1BmRDFLdnhPejcya0ZIRzE4U1BDSFVoZTNwZmJWWXdrWHVmSklEcU5zZ3hXV0tDbkpjZzkwalhKYXNHaTJKYU9PMFFBWlNyM0tvdnJ1cjJHdHhtYUZJVk1BVEM?oc=5\" target=\"_blank\">הראל חתמה על רכישת קאבר ביום שהאוצר מבקש להגביל החזקת סו",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T14:03:13.788Z",
-  "fromCloud": "2027-01-01T1403.json"
- },
- {
-  "id": "5f2e63b2f965c193",
-  "source": "בנק ישראל ומשק (Google News)",
-  "group": "israel-official",
-  "title": "ניו-מד לא מוותרת על ונצואלה גם אחרי שתקופת הבלעדיות פגה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZV3ZNRFdPaTNDejFVRWJEZ3ZnamJKdC1XcUl3cEVzNE10T1U3MXRuLUJIMVdoNFFPXzBJSlNKVkZEazRlTDBIWmJpVUlQTHJleEtJZ0FqV1NFMWJocHcyRmdVQ2Jkay0wWWVNcTBfSUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBZV3ZNRFdPaTNDejFVRWJEZ3ZnamJKdC1XcUl3cEVzNE10T1U3MXRuLUJIMVdoNFFPXzBJSlNKVkZEazRlTDBIWmJpVUlQTHJleEtJZ0FqV1NFMWJocHcyRmdVQ2Jkay0wWWVNcTBfSUE?oc=5\" target=\"_blank\">ניו-מד לא מוותרת על ונצואלה גם אחרי שתקופת הבלעדיות פגה<",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T14:33:14.592Z",
-  "fromCloud": "2027-01-01T1433.json"
- },
- {
-  "id": "5ee597900fd3734c",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "רשות ניירות ערך העבירה לאכיפה את תיק כרטיסי האשראי של פוםוום - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wOHBQT2NNM0RtSVcxYXhqNXZPY1lrMDBIdzR0RW45T3QxYzY2OWRVQWtGTUZTb1BFTHZoRlJ0dkhzNTRVSGZuUENiNmF2REVQQWdGMGtYNHNITEFLX0NiWEU2dnZMcUNSbm1scFpnQnY?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5wOHBQT2NNM0RtSVcxYXhqNXZPY1lrMDBIdzR0RW45T3QxYzY2OWRVQWtGTUZTb1BFTHZoRlJ0dkhzNTRVSGZuUENiNmF2REVQQWdGMGtYNHNITEFLX0NiWEU2dnZMcUNSbm1scFpnQnY?oc=5\" target=\"_blank\">רשות ניירות ערך העבירה לאכיפה את תיק כרטיסי האשראי של פו",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "359d8a5830dea5ca",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אפקון מקבלת עוד 100 מיליון שקל בפרויקט תחנות השנאה לחברה ממשלתית - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQkFoaEQ4ejB0WGY5ZkNoajRYSW5USGVLQlJaLXJCemIwbldqUXpKOTJRalcwdU1lTjRVbXFlZjk0X211UXpQbWNaOTZ5TjYyd2RSdExxY3B2Y2JxRmszeERmdmtjbkNKN19sbHpGZDI?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQkFoaEQ4ejB0WGY5ZkNoajRYSW5USGVLQlJaLXJCemIwbldqUXpKOTJRalcwdU1lTjRVbXFlZjk0X211UXpQbWNaOTZ5TjYyd2RSdExxY3B2Y2JxRmszeERmdmtjbkNKN19sbHpGZDI?oc=5\" target=\"_blank\">אפקון מקבלת עוד 100 מיליון שקל בפרויקט תחנות השנאה לחברה",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "6a9cd54ddc4e2843",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הבורסה השעתה את סדרת האג\"ח האחרונה של דה זראסאי שעוד נסחרה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Rk8waTZYWTYza2FoQ3hWT1JRUkQ0bzg4Tk5GV0E4WXVpMkJYTEFFTE5BeVVBWWdRclZpdS1pNEswM19KZ08zMDkyZEZWVFZhODg4aGhuSW9MemZ3Y29Ydjk1b1RLT2VqMUtJX0VrX1M?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE44Rk8waTZYWTYza2FoQ3hWT1JRUkQ0bzg4Tk5GV0E4WXVpMkJYTEFFTE5BeVVBWWdRclZpdS1pNEswM19KZ08zMDkyZEZWVFZhODg4aGhuSW9MemZ3Y29Ydjk1b1RLT2VqMUtJX0VrX1M?oc=5\" target=\"_blank\">הבורסה השעתה את סדרת האג\"ח האחרונה של דה זראסאי שעוד נסח",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "2d0d244e403b7f18",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "תדהר צפויה להרוויח כ-25 מיליון שקל ממכירת חלקה בפרויקט באפקה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45djdieVI5MWJBWE1aNzVkckUyQ21WQXRYRjZadDBxMnJvVjJjLW54UFdtamhRZl9EV210SVgzVGRMMDdETnh2cXRZa0VCcktJbllPSUxpSERjTEZsT1Vlclg1dmdEYXRuV0tHZTNR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE45djdieVI5MWJBWE1aNzVkckUyQ21WQXRYRjZadDBxMnJvVjJjLW54UFdtamhRZl9EV210SVgzVGRMMDdETnh2cXRZa0VCcktJbllPSUxpSERjTEZsT1Vlclg1dmdEYXRuV0tHZTNR?oc=5\" target=\"_blank\">תדהר צפויה להרוויח כ-25 מיליון שקל ממכירת חלקה בפרויקט באפק",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "92855bc971e82431",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "אלמוג תחזיק 29% ברשת מלונות פרא אחרי שהתקיימו התנאים למיזוג - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlYktEMHVtb3FDZ1RCcU1wVkpORk56WG5HTnJ0Nnp4TGwtQ1BER05kaVZVT0Z5VHZEUk9JckJ2YlpVLXZaelItQ25WZjk0T1hzR0FHSktkeEQwYzFNWTZRMmhGenFNWGpqbV92MUd3?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBlYktEMHVtb3FDZ1RCcU1wVkpORk56WG5HTnJ0Nnp4TGwtQ1BER05kaVZVT0Z5VHZEUk9JckJ2YlpVLXZaelItQ25WZjk0T1hzR0FHSktkeEQwYzFNWTZRMmhGenFNWGpqbV92MUd3?oc=5\" target=\"_blank\">אלמוג תחזיק 29% ברשת מלונות פרא אחרי שהתקיימו התנאים למיזוג",
-  "date": "2027-01-01T11:53:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "b307eedc59a644c9",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "בית המשפט אישר ייצוגית נגד ביטוח ישיר על החזר נסיעות במקום רכב חלופי - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EWGhpUjJrdW00SUFDYm52RlZWbWZVRE9kYWZORl9XYVBZNWVBUG16NVBjemJyU1NnRkVmSHhyaVNiY1YxTXo2c3hTWWtFNEQ3amZUUDRoQmd6ZjZQbEhOUlB6Xy1ZODJ5cXhFZ1FoTzA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9EWGhpUjJrdW00SUFDYm52RlZWbWZVRE9kYWZORl9XYVBZNWVBUG16NVBjemJyU1NnRkVmSHhyaVNiY1YxTXo2c3hTWWtFNEQ3amZUUDRoQmd6ZjZQbEhOUlB6Xy1ZODJ5cXhFZ1FoTzA?oc=5\" target=\"_blank\">בית המשפט אישר ייצוגית נגד ביטוח ישיר על החזר נסיעות במק",
-  "date": "2027-01-01T11:52:00.000Z",
-  "fetched": "2027-01-01T17:33:11.897Z",
-  "fromCloud": "2027-01-01T1733.json"
- },
- {
-  "id": "3eb5931dac8a4254",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "הבנקים הורידו לאלטשולר שחם את רף דמי הניהול שנדרש בהלוואות - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sV3FiTklzcWhtVmY3S19Mb2FsTjBweGpzaUVYS0x0dFgtdk1QRjhGOU5KcnprcjJVOWEwT3RXOUt6YXZlMjY5RkVJNnNfbHF2YkRucHpERFRoSkdfRE14S1NhRVB2LVVhbWw1bDNMU0I?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1sV3FiTklzcWhtVmY3S19Mb2FsTjBweGpzaUVYS0x0dFgtdk1QRjhGOU5KcnprcjJVOWEwT3RXOUt6YXZlMjY5RkVJNnNfbHF2YkRucHpERFRoSkdfRE14S1NhRVB2LVVhbWw1bDNMU0I?oc=5\" target=\"_blank\">הבנקים הורידו לאלטשולר שחם את רף דמי הניהול שנדרש בהלווא",
-  "date": "2027-01-01T11:52:00.000Z",
-  "fetched": "2027-01-01T18:03:10.836Z",
-  "fromCloud": "2027-01-01T1803.json"
- },
- {
-  "id": "7812d0d523666cbc",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "BEL Says Damodar Bhattad S Retires As Director (Finance) & CFO On Dec 31, 2026 - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV3h4aGxSOUtDMnBmcGwtZkhsTUVwYmZ2RmN1QzlYYzkzdllqT0phbmp4QXEzSVRSNVYyVGVMUURyajhYeHpTbXZFTmFtOTd6NUxsMEdPMWRpTzFqV3BtZG9qWUdoeW1OZGFfUjZwc3hTVzJGRkhpbnJzSmFLQzk0cFFJbmlhSFdLNHhJY1NzU2taMVNyTDRTaFNPVUdTS1llU3V0Rm02WTNtenJOd0NWSWdmeXBNdERDNEpYOWpUcFJabkVhTW1aV1BoZzl5LU55c25VSnU5YXVjSm8?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV3h4aGxSOUtDMnBmcGwtZkhsTUVwYmZ2RmN1QzlYYzkzdllqT0phbmp4QXEzSVRSNVYyVGVMUURyajhYeHpTbXZFTmFtOTd6NUxsMEdPMWRpTzFqV3BtZG9qWUdoeW1OZGFfUjZwc3hTVzJGRkhpbnJzSmFLQzk0cFFJbmlhSFdLNHhJY1NzU2taMVNyTDRTaFNPVUdTS1llU3V0Rm02WTNten",
-  "date": "2027-01-01T11:51:38.000Z",
-  "fetched": "2027-01-01T14:33:14.592Z",
-  "fromCloud": "2027-01-01T1433.json"
- },
- {
-  "id": "53ec866620bc2bfd",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "האוצר מציע לבטל את הווטו של רשות הטבע והגנים על תשתיות בשמורות - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uVk5WbmpmQ2hPOWxzNW1yMW5XaHpabElxeDZuS2RMWjc4VXZsZks2UjRtVnNhTXhRa3g3UjlyZnRyUm9tcjJwMlhzcmlQTG5NRjAwalA4VHBBNE1udkVoVGxsY2VQZWFZ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uVk5WbmpmQ2hPOWxzNW1yMW5XaHpabElxeDZuS2RMWjc4VXZsZks2UjRtVnNhTXhRa3g3UjlyZnRyUm9tcjJwMlhzcmlQTG5NRjAwalA4VHBBNE1udkVoVGxsY2VQZWFZ?oc=5\" target=\"_blank\">האוצר מציע לבטל את הווטו של רשות הטבע והגנים על תשתיות בשמורות</a>&",
-  "date": "2027-01-01T11:50:00.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "85a8759a47906587",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Proem Acquisition Corp I (PAACU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01dXpoY1k0T3cwSjB0a3lJRW9jUk41T2M3ZGJraFgzZG1sN3hqWWRNLUxjWmtDSnVVdjBnQ01LQUlaQVdJTmNBZW5ya3ItdFFwa25EbGZuaFdIYzRVd3d6RHVfUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE01dXpoY1k0T3cwSjB0a3lJRW9jUk41T2M3ZGJraFgzZG1sN3hqWWRNLUxjWmtDSnVVdjBnQ01LQUlaQVdJTmNBZW5ya3ItdFFwa25EbGZuaFdIYzRVd3d6RHVfUQ?oc=5\" target=\"_blank\">Proem Acquisition Corp I (PAACU) Seasonal Returns Chart - Yahoo Finance</",
-  "date": "2027-01-01T11:48:54.000Z",
-  "fetched": "2027-01-01T19:03:10.527Z",
-  "fromCloud": "2027-01-01T1903.json"
- },
- {
-  "id": "a66eeb26121f9be2",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "אי.די.איי - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1hVN0hFSUQzM0tzQUZXRnM3T3M1NWh0RWFsUkxHNDJxNVJ3U0FsTU5NMHR1ZXFCUHpXQ1EtZ25HOVlNWG5EaWNvSDNpNmw2WEVtX2FXaVpNc0ZEcG5YTHlyYzBjZVFfczJNbm9DLU5XbF9lb01kbUhXWXh0eElGMEJDUQ?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1hVN0hFSUQzM0tzQUZXRnM3T3M1NWh0RWFsUkxHNDJxNVJ3U0FsTU5NMHR1ZXFCUHpXQ1EtZ25HOVlNWG5EaWNvSDNpNmw2WEVtX2FXaVpNc0ZEcG5YTHlyYzBjZVFfczJNbm9DLU5XbF9lb01kbUhXWXh0eElGMEJDUQ?oc=5\" target=\"_blank\">אי.די.איי</a>&nbsp;&nbsp;<fon",
-  "date": "2027-01-01T11:48:42.000Z",
-  "fetched": "2027-01-01T15:33:11.387Z",
-  "fromCloud": "2027-01-01T1533.json"
- },
- {
-  "id": "5e6673efb8926b92",
-  "source": "גלובס – ראשי",
-  "group": "israel-press",
-  "title": "בלי החרגות: כל בעלי הדירות להשכרה יידרשו לדווח לרשות המסים",
-  "link": "https://www.globes.co.il/news/article.aspx?did=1001569969#utm_source=RSS",
-  "summary": "במסגרת טיוטת חוק ההסדרים, מוצע לבטל את הפטור מחובת הדיווח ולחייב גם את בעלי הדירות להצהיר על הכנסותיהם משכר דירה &#8226; סעיף דומה נכלל בעבר כמה פעמים בטיוטת חוק ההסדרים, אולם מעולם לא אושר &ndash; בין היתר, בגלל החשש שיותר בעלי דירות ייאלצו לשלם מס על ההשכרה &ndash; ויגלגלו את ה",
-  "date": "2027-01-01T11:41:00.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "d7738ea3c0ae6255",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Miller Consulting Group - yespress.io",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wUXFTSlQ1Y29lbHlOcVpDTWNMb3I3X2xWbDVlTmRUbU5JUUs5LXA2ZGNmVUowMHdsNXltdFo0N2hOYUxDT0ZUajhaNGtqX0o2OTUxV3Bn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wUXFTSlQ1Y29lbHlOcVpDTWNMb3I3X2xWbDVlTmRUbU5JUUs5LXA2ZGNmVUowMHdsNXltdFo0N2hOYUxDT0ZUajhaNGtqX0o2OTUxV3Bn?oc=5\" target=\"_blank\">Miller Consulting Group</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
-  "date": "2027-01-01T11:41:00.000Z",
-  "fetched": "2027-01-01T14:03:13.788Z",
-  "fromCloud": "2027-01-01T1403.json"
- },
- {
-  "id": "a99021c8374502be",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Vista Equity Partners Completes Acquisition Of ASSA ABLOY’s HID PKI Business Unit - Pulse 2.0",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVG5LNktRSElvT0x1dzJoM3JPeWRDcTVISU5GTFFKV3pnWi1OOFA1MnFMZU9IRHdPSFhrVnQzalRKV0s2T0tiQjFNMnlBOHVWQUF4S0VrNW1UZ0pHenhvN0NJRlhTM2lLY1g3M0sxN0FQU1lkbmMweWhTaVZ2R1I1a3lDTkxEWDlMOTBGd0hNdHRKNE5XSlk2ejdrS19fSERiM3c?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQVG5LNktRSElvT0x1dzJoM3JPeWRDcTVISU5GTFFKV3pnWi1OOFA1MnFMZU9IRHdPSFhrVnQzalRKV0s2T0tiQjFNMnlBOHVWQUF4S0VrNW1UZ0pHenhvN0NJRlhTM2lLY1g3M0sxN0FQU1lkbmMweWhTaVZ2R1I1a3lDTkxEWDlMOTBGd0hNdHRKNE5XSlk2ejdrS19fSERiM3c?oc=5\" targ",
-  "date": "2027-01-01T11:40:40.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "f236722d4a091824",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow of Ghani Chemical Industries Limited Rights 2026- 19.01.27 for Shares – PSX:GCILR - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0VuTkRpVS1MTjFEMjIzSkZ1OUFNTmFYaS1GVFpiSEJUYnRqSFhKZW5Pak9jMVRVWVdYZjZIMVk3aU9qMTJmMWt5NVdtZE9nRElqeHo5Y2VUVTdaWC1mR1g4SGNnR1ZsYmRKcld0S0JFakpMbk5QeVhQYnc1RktRdGtBcjVmNEhaTWc?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0VuTkRpVS1MTjFEMjIzSkZ1OUFNTmFYaS1GVFpiSEJUYnRqSFhKZW5Pak9jMVRVWVdYZjZIMVk3aU9qMTJmMWt5NVdtZE9nRElqeHo5Y2VUVTdaWC1mR1g4SGNnR1ZsYmRKcld0S0JFakpMbk5QeVhQYnc1RktRdGtBcjVmNEhaTWc?oc=5\" target=\"_blank\">Free cash flow of Gh",
-  "date": "2027-01-01T11:40:11.000Z",
-  "fetched": "2027-01-01T22:11:23.834Z",
-  "fromCloud": "2027-01-01T2211.json"
- },
- {
-  "id": "e86c26bc949318f8",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "האוצר רוצה לשנות את כללי המשחק במערכת הבריאות – כמעט בלי להוסיף שקל - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2eGFTOHk2RGh5Sm5LT3ZKd1ZTWVVTS0MydUktVGhCOGdDamZPM2lFQmFlWUJIOVhqRnVKdWdkZnphN05haU1hanR6TkZmY0VJdDRXd1ZaSzBnY3Ywcld0dGY3TDJHYVR2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2eGFTOHk2RGh5Sm5LT3ZKd1ZTWVVTS0MydUktVGhCOGdDamZPM2lFQmFlWUJIOVhqRnVKdWdkZnphN05haU1hanR6TkZmY0VJdDRXd1ZaSzBnY3Ywcld0dGY3TDJHYVR2?oc=5\" target=\"_blank\">האוצר רוצה לשנות את כללי המשחק במערכת הבריאות – כמעט בלי להוסיף שקל",
-  "date": "2027-01-01T11:38:00.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "41b2563cd52bf1b6",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מהפכה בתחבורה: נמלים פרטיים, זכיינים ברכבת ותעריפים חדשים בשדות התעופה - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13eWNTdmgyeEFjdjRoVjdJNVBKQlppcUFZYzY0Szd3RTR2V2Jtb1kyQXNBUHZvWEU3TVdqbk5fektqYW9YQzNZZTVXR3g0RUVRSWV1T1o5M1A2MDlFNTZvNzF4aUN1WTYtdUE?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE13eWNTdmgyeEFjdjRoVjdJNVBKQlppcUFZYzY0Szd3RTR2V2Jtb1kyQXNBUHZvWEU3TVdqbk5fektqYW9YQzNZZTVXR3g0RUVRSWV1T1o5M1A2MDlFNTZvNzF4aUN1WTYtdUE?oc=5\" target=\"_blank\">מהפכה בתחבורה: נמלים פרטיים, זכיינים ברכבת ותעריפים חדשים בשדות ",
-  "date": "2027-01-01T11:37:00.000Z",
-  "fetched": "2027-01-01T12:03:10.833Z",
-  "fromCloud": "2027-01-01T1203.json"
  }
 ]
