@@ -1,5 +1,38 @@
 [
  {
+  "id": "3f79fa63d55b91b0",
+  "source": "גלובס – ראשי",
+  "group": "israel-press",
+  "title": "ארה\"ב תקפה את האתר האיראני המבוצר ביותר",
+  "link": "https://www.globes.co.il/news/article.aspx?did=1001569994#utm_source=RSS",
+  "summary": "לפי דיווחים ארה\"ב תקפה את הר המכוש, מתחם תת־קרקעי מבוצר היטב שמשמש לפיתוח נשק גרעיני &#8226; מה החשיבות של הר המכוש, ומה יכולות התקיפה של ארה\"ב? &#8226; גלובס עושה סדר",
+  "date": "2027-01-02T02:23:00.000Z",
+  "fetched": "2027-01-02T02:33:11.731Z",
+  "fromCloud": "2027-01-02T0233.json"
+ },
+ {
+  "id": "72ea05b3045998cc",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+  "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+  "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
+  "date": "2027-01-02T02:14:41.000Z",
+  "fetched": "2027-01-02T02:33:11.731Z",
+  "fromCloud": "2027-01-02T0233.json"
+ },
+ {
+  "id": "b9b2a95b2bc861ca",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Boeing’s CEO expects free cash flow to reach $1... - Pluang",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnBRQjVOSEg5VmtlQW5ndjE1bHNzc0xzc3NZY0tFcmEyNl9zOEJWYmFXdHhPQWgxc25kWHFndUl5MGNmMi0tMFM5SEFJT0xYc2lyQWtwbWxpcmJwSl9MdWRjUWNQZkFIMkRCTHZJR3cyamdYakZwWTd2TkRoR19HaTBLN3ljb3FpdWhDczdR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnBRQjVOSEg5VmtlQW5ndjE1bHNzc0xzc3NZY0tFcmEyNl9zOEJWYmFXdHhPQWgxc25kWHFndUl5MGNmMi0tMFM5SEFJT0xYc2lyQWtwbWxpcmJwSl9MdWRjUWNQZkFIMkRCTHZJR3cyamdYakZwWTd2TkRoR19HaTBLN3ljb3FpdWhDczdR?oc=5\" target=\"_blank\">Boeing’s CEO ex",
+  "date": "2027-01-02T02:12:45.000Z",
+  "fetched": "2027-01-02T02:33:11.731Z",
+  "fromCloud": "2027-01-02T0233.json"
+ },
+ {
   "id": "b16e881a583b4182",
   "source": "גלובס – ראשי",
   "group": "israel-press",
@@ -405,6 +438,17 @@
   "date": "2027-01-01T22:45:00.000Z",
   "fetched": "2027-01-02T00:03:11.533Z",
   "fromCloud": "2027-01-02T0003.json"
+ },
+ {
+  "id": "c830a5d1d490c488",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "איתיחאד תשלם כ-10,500 שקל לנוסע שגילה בשדה שההזמנה שלו בוטלה - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CajNTNWJDWE9EQW13LTZsMjIzU3NCaFdIdHNKWjRpdDVFV0F4c05uZUpwMkpfQ0xvTUgwenJMSEVXMU5RaEJfT2VneVdRYm1sU01hV3RlNm5Nb1JkQUxPX2VaenBHS2s?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CajNTNWJDWE9EQW13LTZsMjIzU3NCaFdIdHNKWjRpdDVFV0F4c05uZUpwMkpfQ0xvTUgwenJMSEVXMU5RaEJfT2VneVdRYm1sU01hV3RlNm5Nb1JkQUxPX2VaenBHS2s?oc=5\" target=\"_blank\">איתיחאד תשלם כ-10,500 שקל לנוסע שגילה בשדה שההזמנה שלו בוטלה</a>&nbs",
+  "date": "2027-01-01T22:42:00.000Z",
+  "fetched": "2027-01-02T02:33:11.731Z",
+  "fromCloud": "2027-01-02T0233.json"
  },
  {
   "id": "0be23d221ade7b01",
@@ -4970,38 +5014,5 @@
   "date": "2027-01-01T02:43:00.000Z",
   "fetched": "2027-01-01T07:03:11.151Z",
   "fromCloud": "2027-01-01T0703.json"
- },
- {
-  "id": "28cf0a5f2d12eb59",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Free cash flow per share of Son La Sugar JSC – HOSE:SLS - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkNEZUUwQ19pQXh2SURqTGZSZDRIemstbWNUcWJUVlJaNXRqT1E1Yjl6T3JyenB1NVRNYXZOSVRzZ2ZqQjJNZUI5OFA2b0xHbFI5NmRCcG41aUJOeFJOdy13U1RjVzV6dF9yTlp5Y3JsZzlIUkFtOUdNWVJDd2UxenpHcTRzWURjalE3VGZDWnZPRmZubGRlUjZudjZxOGN3b3pIVF9B?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkNEZUUwQ19pQXh2SURqTGZSZDRIemstbWNUcWJUVlJaNXRqT1E1Yjl6T3JyenB1NVRNYXZOSVRzZ2ZqQjJNZUI5OFA2b0xHbFI5NmRCcG41aUJOeFJOdy13U1RjVzV6dF9yTlp5Y3JsZzlIUkFtOUdNWVJDd2UxenpHcTRzWURjalE3VGZDWnZPRmZubGRlUjZudjZxOGN3b3pIVF9B?oc=5\"",
-  "date": "2027-01-01T02:27:24.000Z",
-  "fetched": "2027-01-01T10:03:11.348Z",
-  "fromCloud": "2027-01-01T1003.json"
- },
- {
-  "id": "e1de9bf640e0fd16",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "משרד הבריאות - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWFqUXBWU3lYcTlNeS1kekhiN1lENTNjR0VrM0pFclhoSlVPUlNwTXVzWXBuS1hqRzktT29VRDFyeXVRYVdsZHNaRVpZYW84NWVIZ1NEb09IQk9IMTBScXprdzFmMHB4bWJROFBPQUZLN3BNRXk4d1JkejZ5MDlrbzk5M3VxUDJ2NkZHM2xxV2U2cmJLQTd0ZTRzUFlnbkdJcXJueXFn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWFqUXBWU3lYcTlNeS1kekhiN1lENTNjR0VrM0pFclhoSlVPUlNwTXVzWXBuS1hqRzktT29VRDFyeXVRYVdsZHNaRVpZYW84NWVIZ1NEb09IQk9IMTBScXprdzFmMHB4bWJROFBPQUZLN3BNRXk4d1JkejZ5MDlrbzk5M3VxUDJ2NkZHM2xxV2U2cmJLQTd0ZTRzUFlnbkdJcXJueXFn?oc=5\"",
-  "date": "2027-01-01T02:26:25.000Z",
-  "fetched": "2027-01-01T04:33:16.871Z",
-  "fromCloud": "2027-01-01T0433.json"
- },
- {
-  "id": "36974881bee2cd20",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "מטא וגוגל נכשלו בניסיון לעצור את חוק הפיד לבני נוער בקליפורניה - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjeWViTWx1czI1Z254cVp4UmFSQ3llWGtHeU5Qczd5TS1HblpJOEEzRFdsTmtTdVd2ak1McWEzRWZqVGpRVDJGa0VaY2JYTVBfTDRjRndPbmxIa045WURQRTk0dFRfdFo5T2Nqdw?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBjeWViTWx1czI1Z254cVp4UmFSQ3llWGtHeU5Qczd5TS1HblpJOEEzRFdsTmtTdVd2ak1McWEzRWZqVGpRVDJGa0VaY2JYTVBfTDRjRndPbmxIa045WURQRTk0dFRfdFo5T2Nqdw?oc=5\" target=\"_blank\">מטא וגוגל נכשלו בניסיון לעצור את חוק הפיד לבני נוער בקליפורני",
-  "date": "2027-01-01T02:20:00.000Z",
-  "fetched": "2027-01-01T05:03:11.372Z",
-  "fromCloud": "2027-01-01T0503.json"
  }
 ]
