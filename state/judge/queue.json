@@ -1,5 +1,82 @@
 [
  {
+  "id": "a8a3cc11e91d5201",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "צ'יינה טלקום פתחה מודל AI שאומן כולו על שבבים של וואווי - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HUlJrR05fN0RhQlQ4RWtSdnFWWF9SdGdUWkFYdTN1azRnMk1fLVBPZ1pCQm9CT2l4V0Vpa0ZjVTFxcDZMU3BDTERPSEQxdWxZc0ZMZHBuQnh6bks0elpNT3p3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HUlJrR05fN0RhQlQ4RWtSdnFWWF9SdGdUWkFYdTN1azRnMk1fLVBPZ1pCQm9CT2l4V0Vpa0ZjVTFxcDZMU3BDTERPSEQxdWxZc0ZMZHBuQnh6bks0elpNT3p3?oc=5\" target=\"_blank\">צ'יינה טלקום פתחה מודל AI שאומן כולו על שבבים של וואווי</a>&nbsp;&nbsp;<fon",
+  "date": "2027-01-02T05:28:00.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "c3e6632d9e813db6",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+  "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+  "summary": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
+  "date": "2027-01-02T05:00:21.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "906249336af3bfcb",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Penguin Random House owner targets AI earnings boost",
+  "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+  "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+  "date": "2027-01-02T05:00:20.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "43386e39f9decec8",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Western brands confront new reality in China",
+  "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+  "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+  "date": "2027-01-02T05:00:10.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "d10beda0b88cd1f8",
+  "source": "Financial Times",
+  "group": "global-press",
+  "title": "Brussels set to shake up EU copyright laws for the age of AI",
+  "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+  "summary": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+  "date": "2027-01-02T05:00:10.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "c9e80ab8066e795d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Essex County Open Space acquisition doubles acreage near Poke-O-Moonshine - Press-Republican",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHItR0VwVFdMWFFxRnU5RmRydkwzNHpndmJsaXFDOWNnNlVKXzlLdnlUbTNTZmJQbE42aGFUT2dFS2dDRW1GY21QNVBVSkpMWDI0THg3algwT0JpYmpVX0EwYTFYbERIdFRPdHRUamt1SnE1Y1J1bk1sMjVDeE1mTXpuMzVOMlZiX245OUdQVWNYbFhUcmd5aFdMU1hLWFJhVDc5QVBvRzVWTEotZVN6eHFSWEc1NlJSYmpEVnBUNEVZc0RrdTBZa2tUZmRWUWZDS3hTMkRoTTczZkVYN3QxNHFQR0hscTVMeUNUZkkxYnFmUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHItR0VwVFdMWFFxRnU5RmRydkwzNHpndmJsaXFDOWNnNlVKXzlLdnlUbTNTZmJQbE42aGFUT2dFS2dDRW1GY21QNVBVSkpMWDI0THg3algwT0JpYmpVX0EwYTFYbERIdFRPdHRUamt1SnE1Y1J1bk1sMjVDeE1mTXpuMzVOMlZiX245OUdQVWNYbFhUcmd5aFdMU1hLWFJhVDc5QVBvRzVWTE",
+  "date": "2027-01-02T05:00:00.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
+  "id": "50bce493e061f385",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Talenom’s High Yield Depends on Recurring Growth and Acquisition Cash Needs - kalkine.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVNhOG8xSkl5aUREcDRYa1JadmRDNjdLdzJxRmVzcnlRR0IyNWpNNWw4ckV3TmxWVG5ta1hVdjVUaXBGbjc0aXFGZXluUzc2Yk9hYmRwNXNQengyWVhPUTVoQVB2VnZWVmdvNnVSQmJkalFvWU5nWG10Q1BiSWp3LUNvdXRubTlGNlhXR3ZiNmNfLXlmNFNqRFplTk9BazM2cm12VThzUmlGRHdjUlNBcXNGUkdDeVlN?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVNhOG8xSkl5aUREcDRYa1JadmRDNjdLdzJxRmVzcnlRR0IyNWpNNWw4ckV3TmxWVG5ta1hVdjVUaXBGbjc0aXFGZXluUzc2Yk9hYmRwNXNQengyWVhPUTVoQVB2VnZWVmdvNnVSQmJkalFvWU5nWG10Q1BiSWp3LUNvdXRubTlGNlhXR3ZiNmNfLXlmNFNqRFplTk9BazM2cm12VThzUmlGRH",
+  "date": "2027-01-02T05:00:00.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
   "id": "de68441710f3eca4",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -53,6 +130,17 @@
   "date": "2027-01-02T03:53:24.000Z",
   "fetched": "2027-01-02T04:33:10.956Z",
   "fromCloud": "2027-01-02T0433.json"
+ },
+ {
+  "id": "542b3458a073a791",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "3 Things Investors Should Know About Nerdy's Q3 - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTdjYzg5VFZQejlUd3JvMmFPRVJqeDRNNzRVb3RxNWQybVh5TGlKUlpFMjMtb1RfQkFLNEdCMVZBSFRadF95RFpXX2txZ3ZYR29tX3JiR0czRmpjLTEwNW5wTXlyYUxqUzVacXR6Y2c1Rk0tOG5ScTUzRVY2c1ZrLXNRWXQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTdjYzg5VFZQejlUd3JvMmFPRVJqeDRNNzRVb3RxNWQybVh5TGlKUlpFMjMtb1RfQkFLNEdCMVZBSFRadF95RFpXX2txZ3ZYR29tX3JiR0czRmpjLTEwNW5wTXlyYUxqUzVacXR6Y2c1Rk0tOG5ScTUzRVY2c1ZrLXNRWXQ?oc=5\" target=\"_blank\">3 Things Investors Should Kn",
+  "date": "2027-01-02T03:36:00.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
  },
  {
   "id": "585acddc7f5a03e4",
@@ -946,6 +1034,17 @@
   "fromCloud": "2027-01-02T0103.json"
  },
  {
+  "id": "68c88c06aa8f8a1d",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "Government approves Vodafone stake acquisition deal with Essar JV - Projects Today",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWg0SDdFS19MTnpCb3NINWpwS0VaRHQ2bWNjOXAwYlM2MnZWS3pKMnpyXzg5MnlPR2FCVmk0Njlpck55VHlPMDVHSkZnWkg4UjdXT3A4VFdUc0Z5Y0hNUXV3QWg5c3BBTkNia0FYYjFpT1h2bWFQeW50eXJuY1ZaOERxaHBwSXFRYXRmakNxYnJMUTdxVXlOUGdTS3AyZDZUV0dHZXBR?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWg0SDdFS19MTnpCb3NINWpwS0VaRHQ2bWNjOXAwYlM2MnZWS3pKMnpyXzg5MnlPR2FCVmk0Njlpck55VHlPMDVHSkZnWkg4UjdXT3A4VFdUc0Z5Y0hNUXV3QWg5c3BBTkNia0FYYjFpT1h2bWFQeW50eXJuY1ZaOERxaHBwSXFRYXRmakNxYnJMUTdxVXlOUGdTS3AyZDZUV0dHZXBR?oc=5\"",
+  "date": "2027-01-01T22:00:26.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
+ },
+ {
   "id": "bbee7de2a39c41ce",
   "source": "Google News – CFO / M&A",
   "group": "cfo",
@@ -1670,6 +1769,17 @@
   "date": "2027-01-01T16:21:02.000Z",
   "fetched": "2027-01-01T16:33:12.025Z",
   "fromCloud": "2027-01-01T1633.json"
+ },
+ {
+  "id": "dcbb39e8207a66ab",
+  "source": "Google News – CFO / M&A",
+  "group": "cfo",
+  "title": "RKLB Stock Rebounds Into Thanksgiving: CFO, COO And Other Execs Sell Nearly $4M In Shares Ahead Of Electron Launch - Stocktwits",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkxSSWtIdlcteWd5X012bzd2RFZ1eXZwSnN5M3BUMWxjdmZacGFWSEpOVjJYc3FlTm9Qa0dSR0VIaTN3Ti1KVkQzYWFCdWswMG1TRFFfUVMxMFJkakN3QlcyQ2RGZlBkZUFpT2VjMmFjbXdDZEtmZlVKUjBmNWVjZUo1VDdlcTRKS3R0Z1ROQkdkeUZya1lYcmt2VnNDNi0zZ0dwS2dwS2FDUDA1UVVFSVdIcVRzU2YxN2trNWxOUzh2ZmMzWXdEdHljTQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkxSSWtIdlcteWd5X012bzd2RFZ1eXZwSnN5M3BUMWxjdmZacGFWSEpOVjJYc3FlTm9Qa0dSR0VIaTN3Ti1KVkQzYWFCdWswMG1TRFFfUVMxMFJkakN3QlcyQ2RGZlBkZUFpT2VjMmFjbXdDZEtmZlVKUjBmNWVjZUo1VDdlcTRKS3R0Z1ROQkdkeUZya1lYcmt2VnNDNi0zZ0dwS2dwS2FDUD",
+  "date": "2027-01-01T16:19:17.000Z",
+  "fetched": "2027-01-02T05:33:27.810Z",
+  "fromCloud": "2027-01-02T0533.json"
  },
  {
   "id": "12d252c466b922d3",
@@ -4695,71 +4805,5 @@
   "date": "2027-01-01T05:35:24.000Z",
   "fetched": "2027-01-01T19:03:10.527Z",
   "fromCloud": "2027-01-01T1903.json"
- },
- {
-  "id": "998670d4a2e34fbe",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "השנה המורכבת בשוק הקריפטו: התבגרות, לגיטימציה ורגולציה, אך שבירת מחזור 4 השנים ושוק דובי - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMHBFQkxKNzhmSldrNDJBaTRTbE9Vc0hZbXpKRE5jaEtqZFpINmljTl90bnloNjZSbmxOMnFENHFFYUo4aHczSU1hQ1lxWjVPN1ZVdlJnQTI2T0gxUU90bWdVYXhTbXRhZVlfQnBicWMtVUg2?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMHBFQkxKNzhmSldrNDJBaTRTbE9Vc0hZbXpKRE5jaEtqZFpINmljTl90bnloNjZSbmxOMnFENHFFYUo4aHczSU1hQ1lxWjVPN1ZVdlJnQTI2T0gxUU90bWdVYXhTbXRhZVlfQnBicWMtVUg2?oc=5\" target=\"_blank\">השנה המורכבת בשוק הקריפטו: התבגרות, לגיטימציה ורגול",
-  "date": "2027-01-01T05:33:00.000Z",
-  "fetched": "2027-01-01T07:03:11.151Z",
-  "fromCloud": "2027-01-01T0703.json"
- },
- {
-  "id": "6ee1d6d0932156ff",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "CFO Outlook 2027: Not Without Cybersecurity - cfo.economictimes.indiatimes.com",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDV6OW4xTzdvTXpCZk1iRFIwLS1LUjZ2OThZRzUzMlI0NTJvZzdqbm5fRkRZbFo2WWdNODROV3ZGT2hPVmRNNlVGVEhBQnBQX0t3bjdwdVZoek5XSDhWTllhak1YcDVneG1YbkMxMDMzRDQtWXZpcjZ1NF9lMUI2aVRFLVFxQWtDUnRyRFBKUHFrMmNSVlptN0ZFdTBrbDBld0d4Q3JnQ1VNMGvSAbABQVVfeXFMTlAtMWZ6dkxDdUxTZl93UFhwQTBranNXV2pLTEd4eC1COEZCakRoT2VueE1yaGZYcDlzbXMyblZCWk1jZWdHdFBBdXBaV1ZhdlJCdzRnOWp1TVNGZllVdDlSTDhuQkJHS2x0Yzd1QmJvdVR5cUlsSHBQOXd2WjFxczRVSjhIbWpaQTdHMkJjZ2tZdnk5MkpTRnplMUNSOV8zMDZnVElpazJScWtxeTEyTWs?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDV6OW4xTzdvTXpCZk1iRFIwLS1LUjZ2OThZRzUzMlI0NTJvZzdqbm5fRkRZbFo2WWdNODROV3ZGT2hPVmRNNlVGVEhBQnBQX0t3bjdwdVZoek5XSDhWTllhak1YcDVneG1YbkMxMDMzRDQtWXZpcjZ1NF9lMUI2aVRFLVFxQWtDUnRyRFBKUHFrMmNSVlptN0ZFdTBrbDBld0d4Q3JnQ1VNMG",
-  "date": "2027-01-01T05:32:07.000Z",
-  "fetched": "2027-01-01T06:33:11.449Z",
-  "fromCloud": "2027-01-01T0633.json"
- },
- {
-  "id": "2c676fe13b67bbad",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "21,400 שקל למ״ר ברובע ה׳ באשדוד, 16% מתחת למחיר הממוצע בעיר - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtYWNkc1Jmejd6T0JORkQ5eDgtcWtGY0ZxRUpQdWo3dXpweVR1TlpqTU5Kc041VzFFTS1vUHV4ZVU1MjhUZVVzRnhmYThsWkxZV09wbURuQ1ZUaG40UlB3STVCTG44Wk1Rcm9Yel9B?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBtYWNkc1Jmejd6T0JORkQ5eDgtcWtGY0ZxRUpQdWo3dXpweVR1TlpqTU5Kc041VzFFTS1vUHV4ZVU1MjhUZVVzRnhmYThsWkxZV09wbURuQ1ZUaG40UlB3STVCTG44Wk1Rcm9Yel9B?oc=5\" target=\"_blank\">21,400 שקל למ״ר ברובע ה׳ באשדוד, 16% מתחת למחיר הממוצע בעיר",
-  "date": "2027-01-01T05:13:00.000Z",
-  "fetched": "2027-01-01T08:33:31.036Z",
-  "fromCloud": "2027-01-01T0833.json"
- },
- {
-  "id": "f86a402bc337902b",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "לא על הגימיק לבדו: למחשב של לנובו יש מסך שעוקב אחריכם - ועוד כמה דברים להציע - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vUFYxWEVtMkJ6WFhDQ0pfazFjSFlnYzRGX3JZTTB4SElnTlgzTDAzSGV1dW9iZldyQjBidU5oTEd0dDF1WmkwcEd5TDF0cG5WRTJmUmYzejNuZTBwWjhoS3k2NFAtMjAzTG1TZA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9vUFYxWEVtMkJ6WFhDQ0pfazFjSFlnYzRGX3JZTTB4SElnTlgzTDAzSGV1dW9iZldyQjBidU5oTEd0dDF1WmkwcEd5TDF0cG5WRTJmUmYzejNuZTBwWjhoS3k2NFAtMjAzTG1TZA?oc=5\" target=\"_blank\">לא על הגימיק לבדו: למחשב של לנובו יש מסך שעוקב אחריכם - ועוד ",
-  "date": "2027-01-01T05:11:00.000Z",
-  "fetched": "2027-01-01T05:33:13.545Z",
-  "fromCloud": "2027-01-01T0533.json"
- },
- {
-  "id": "2e9b6f139203f1c1",
-  "source": "כלכליסט (Google News)",
-  "group": "israel-press",
-  "title": "מיג במלכודת, פאנטום במסכה: כך כבשה ארה\"ב את שמי וייטנאם - כלכליסט",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VUUl2TnFHa1ZXSUVwWlM0N0psNjU2UUozQU9MQ244a0tyMTMtZVZVeG1oTnZxcHJKbGVpSXZYem1IZVVzQVBoTlVkcjFOOUk0VEYxLVBoUG9CMTNxM1QzRll1bHA0YXAzbHlR?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1VUUl2TnFHa1ZXSUVwWlM0N0psNjU2UUozQU9MQ244a0tyMTMtZVZVeG1oTnZxcHJKbGVpSXZYem1IZVVzQVBoTlVkcjFOOUk0VEYxLVBoUG9CMTNxM1QzRll1bHA0YXAzbHlR?oc=5\" target=\"_blank\">מיג במלכודת, פאנטום במסכה: כך כבשה ארה\"ב את שמי וייטנאם</a>&nbs",
-  "date": "2027-01-01T05:09:00.000Z",
-  "fetched": "2027-01-01T05:33:13.545Z",
-  "fromCloud": "2027-01-01T0533.json"
- },
- {
-  "id": "87a97566cb72941f",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition from Manchester United - Managing Madrid",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1FubWZGb0xuUlJHcWJBNFhxNVRRLVN1V2xsNjRfMUVqd0dFUUxkbE1uQ3l2ZWhCRzZoeTJPY1dnQm5MSTdFck9KR3ZvWW5STXBLbmt5UGZWTy1iVnBTZmpneFlBMHcyaFpueVc1VmI1LU5XVDV1NnpIVnEtRTA3TjlPWTFscjJpZFIwVFpkNzBBa1Bmbmx1YXVsaUZybVptLUNEdGVQTWFsOVVaUUNkbUluR1o5cmR5OGVwTWhUV0FET01KVkJ6UE1HUjBBVnZYWnJMc3lSNkoyQ1R0Q1J6NHpn?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1FubWZGb0xuUlJHcWJBNFhxNVRRLVN1V2xsNjRfMUVqd0dFUUxkbE1uQ3l2ZWhCRzZoeTJPY1dnQm5MSTdFck9KR3ZvWW5STXBLbmt5UGZWTy1iVnBTZmpneFlBMHcyaFpueVc1VmI1LU5XVDV1NnpIVnEtRTA3TjlPWTFscjJpZFIwVFpkNzBBa1Bmbmx1YXVsaUZybVptLUNEdGVQTWFsOV",
-  "date": "2027-01-01T05:04:00.000Z",
-  "fetched": "2027-01-01T05:33:13.545Z",
-  "fromCloud": "2027-01-01T0533.json"
  }
 ]
