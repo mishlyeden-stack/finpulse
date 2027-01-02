@@ -165,6 +165,17 @@
   "fromCloud": "2027-01-02T0833.json"
  },
  {
+  "id": "11a03eae5acd4e0d",
+  "source": "כלכליסט (Google News)",
+  "group": "israel-press",
+  "title": "מילת השבוע - כלכליסט",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbE1iYnpxcXlaTXg4V2F3enpHMkhwTUdQQ2ljb0x5MGRNNTFUXzdFMFpvR3V4Skl5eXZlTmNOcEFGQl9FMVNtNEFSS3lNUklxNUFhMGpkR3otRzhaeFRpTXF6bjJBSWVUYUs1OVZHdzhQa09KVmxZYnV2UndnUmUzWVVZd0ljVUtCZ1hiOUlaQlZTUQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNbE1iYnpxcXlaTXg4V2F3enpHMkhwTUdQQ2ljb0x5MGRNNTFUXzdFMFpvR3V4Skl5eXZlTmNOcEFGQl9FMVNtNEFSS3lNUklxNUFhMGpkR3otRzhaeFRpTXF6bjJBSWVUYUs1OVZHdzhQa09KVmxZYnV2UndnUmUzWVVZd0ljVUtCZ1hiOUlaQlZTUQ?oc=5\" target=\"_blank\">מילת השבו",
+  "date": "2027-01-02T08:22:47.000Z",
+  "fetched": "2027-01-02T09:40:02.659Z",
+  "fromCloud": "2027-01-02T0940.json"
+ },
+ {
   "id": "85eb735ac263a3e0",
   "source": "כלכליסט (Google News)",
   "group": "israel-press",
@@ -174,6 +185,17 @@
   "date": "2027-01-02T08:18:27.000Z",
   "fetched": "2027-01-02T08:33:11.773Z",
   "fromCloud": "2027-01-02T0833.json"
+ },
+ {
+  "id": "6ab38c997ff17c18",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בארץ כתבות נוספות - עמוד 10412 - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWE9TWXZleHNoeG05TUxkMG1SYmhQNEY5REE5M3dmUzIwX2VUZ09OLVNrbWh1Zmd6dzB3bDBwc2ZnbDVva3NBMG9jUkl1dm1OaHZFTHBSQkRNTi1TSlE1bQ?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWE9TWXZleHNoeG05TUxkMG1SYmhQNEY5REE5M3dmUzIwX2VUZ09OLVNrbWh1Zmd6dzB3bDBwc2ZnbDVva3NBMG9jUkl1dm1OaHZFTHBSQkRNTi1TSlE1bQ?oc=5\" target=\"_blank\">בארץ כתבות נוספות - עמוד 10412</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל<",
+  "date": "2027-01-02T08:07:00.000Z",
+  "fetched": "2027-01-02T09:40:02.659Z",
+  "fromCloud": "2027-01-02T0940.json"
  },
  {
   "id": "f29d183e3b42f524",
@@ -2794,6 +2816,17 @@
   "fromCloud": "2027-01-01T1602.json"
  },
  {
+  "id": "2aee2df47144a294",
+  "source": "ביזפורטל (Google News)",
+  "group": "israel-press",
+  "title": "בזק אגח 16 - חדשות האג\"ח - ביזפורטל",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KcDdKWFhXcU1xMEpWejc0aDdISmJGRGRjTkFXYVFoaTE4VGItdVNxNEZyNlFtVG5BNjJ4OVlGaUN6WXFkNFoyaU9vV1lsOWhzcjh5cm9NYXp5dHVITnhyWEx3?oc=5",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KcDdKWFhXcU1xMEpWejc0aDdISmJGRGRjTkFXYVFoaTE4VGItdVNxNEZyNlFtVG5BNjJ4OVlGaUN6WXFkNFoyaU9vV1lsOWhzcjh5cm9NYXp5dHVITnhyWEx3?oc=5\" target=\"_blank\">בזק אגח 16 - חדשות האג\"ח</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</fon",
+  "date": "2027-01-01T14:34:51.000Z",
+  "fetched": "2027-01-02T09:40:02.659Z",
+  "fromCloud": "2027-01-02T0940.json"
+ },
+ {
   "id": "e9e181765717565b",
   "source": "ביזפורטל (Google News)",
   "group": "israel-press",
@@ -4453,38 +4486,5 @@
   "date": "2027-01-01T09:41:27.000Z",
   "fetched": "2027-01-01T12:03:10.833Z",
   "fromCloud": "2027-01-01T1203.json"
- },
- {
-  "id": "813139dd3f5be4e4",
-  "source": "ביזפורטל (Google News)",
-  "group": "israel-press",
-  "title": "משפט כתבות נוספות - עמוד 734 - ביזפורטל",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsOC1MWmp2UW00RDRBMFprY3RNTmRWQUJVWlNvWEJ1cDFKM2k0SmhWVF8ySmFNZWZqWl9xVU9FSkVremQ3ekt6VUdTMEs1aUV5R21iZi1fWHNPVTZU?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsOC1MWmp2UW00RDRBMFprY3RNTmRWQUJVWlNvWEJ1cDFKM2k0SmhWVF8ySmFNZWZqWl9xVU9FSkVremQ3ekt6VUdTMEs1aUV5R21iZi1fWHNPVTZU?oc=5\" target=\"_blank\">משפט כתבות נוספות - עמוד 734</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ביזפורטל</font>",
-  "date": "2027-01-01T09:39:31.000Z",
-  "fetched": "2027-01-01T17:33:11.897Z",
-  "fromCloud": "2027-01-01T1733.json"
- },
- {
-  "id": "80014d9d51f4594c",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "Thomas Rühl - Founder and CFO, CURSOR Software AG - yespress.io",
-  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ndGpaWVNYakVoWFNlZDN3bjNia01fYkIxNnZPR3BfS2tRLWFpbk9XdnptendVU3VacVFINVpPSHFXMmUtWG1z?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ndGpaWVNYakVoWFNlZDN3bjNia01fYkIxNnZPR3BfS2tRLWFpbk9XdnptendVU3VacVFINVpPSHFXMmUtWG1z?oc=5\" target=\"_blank\">Thomas Rühl - Founder and CFO, CURSOR Software AG</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
-  "date": "2027-01-01T09:37:24.000Z",
-  "fetched": "2027-01-01T11:03:13.330Z",
-  "fromCloud": "2027-01-01T1103.json"
- },
- {
-  "id": "25578acc482e0254",
-  "source": "Google News – CFO / M&A",
-  "group": "cfo",
-  "title": "American Exceptionalism Acquisition Corp. A Income Statement – NYSE:AEXA - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzB2cUVGcTAxTlpPRHpjcmNvcGt5cDF2cGMtMWZTZ1loNzhGdzlTbXppOWVBWk9BWVpKTkxkN1dQSjU2RGIwdldseHpseHdkZUJ3MWhxYkhCRlZ0ejFKN0I5Vm5Pendib3RyTTJXYWw0OENaLXE4ZHlMTG5aYUhxRVdxZG1lMnNMS1VUeWhhblNxRnpGczczN015MA?oc=5",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzB2cUVGcTAxTlpPRHpjcmNvcGt5cDF2cGMtMWZTZ1loNzhGdzlTbXppOWVBWk9BWVpKTkxkN1dQSjU2RGIwdldseHpseHdkZUJ3MWhxYkhCRlZ0ejFKN0I5Vm5Pendib3RyTTJXYWw0OENaLXE4ZHlMTG5aYUhxRVdxZG1lMnNMS1VUeWhhblNxRnpGczczN015MA?oc=5\" target=\"_blan",
-  "date": "2027-01-01T09:36:41.000Z",
-  "fetched": "2027-01-02T06:33:11.427Z",
-  "fromCloud": "2027-01-02T0633.json"
  }
 ]
